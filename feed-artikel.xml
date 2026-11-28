@@ -6,7 +6,97 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Sat, 28 Nov 2026 18:34:00 +0100</lastBuildDate>
+<lastBuildDate>Sat, 28 Nov 2026 23:36 +0100</lastBuildDate>
+<item>
+<title>Erstmals Laserwaffe im Gefecht: Ukraine schießt russische Düsen-Drohne ab — Moskau meldet Abfang von Hunderten Drohnen</title>
+<link>https://radar724.de/posts/2026-11-28-nachts.html#artikel-1</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-11-28-nachts.html#artikel-1</guid>
+<pubDate>Sat, 28 Nov 2026 23:36:00 +0100</pubDate>
+<description>Die ukrainische Plattform Brave1 bestätigt den ersten Abschuss einer russischen Düsen-Drohne durch eine privat entwickelte Laserwaffe. Moskaus Bürgermeister Sobjanin meldet zugleich mehr als 460 abgefangene Drohnen im Anflug auf die Region Moskau; in Dnipro werden Verkehrsanlagen beschädigt.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://de.euronews.com/2026/11/28/russland-meldet-abschuss-hunderter-drohnen-bei-moskau-ukraine-meldet-ersten-laser-abschuss" />
+<r724:quelle url="https://www.n-tv.de/politik/10-40-Russland-Militaer-greift-ukrainische-Energieanlagen-und-Frachter-an-id30859357.html" />
+<r724:quelle url="https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Update: Nach dem Besinnungstag ist Spanien startklar — 38,6 Millionen Wahlberechtigte, erste Ergebnisse ab 21 Uhr</title>
+<link>https://radar724.de/posts/2026-11-28-nachts.html#artikel-2</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-11-28-nachts.html#artikel-2</guid>
+<pubDate>Sat, 28 Nov 2026 23:36:00 +0100</pubDate>
+<description>Mehr als 38,6 Millionen Wahlberechtigte entscheiden am Sonntag über die Zukunft von Regierungschef Sánchez; die Wahllokale öffnen von 9 bis 20 Uhr, erste Ergebnisse werden ab 21 Uhr erwartet. Erstmals ist die digitale Ident-App MiDNI zugelassen, über 100.700 Sicherheitskräfte stehen bereit.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://elpais.com/espana/elecciones-generales/2026-11-28/ultima-hora-de-la-jornada-de-reflexion-de-las-elecciones-generales-del-29-n-en-directo.html" />
+<r724:quelle url="https://www.lavanguardia.com/politica/20261128/11695652/elecciones-generales-2026-29n-jornada-de-reflexion-ultima-hora-hoy-en-directo.html" />
+<r724:quelle url="https://www.rtve.es/noticias/elecciones/generales/" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Rosstat-Leak: Hackerdaten deuten auf Hunderttausende getötete russische Soldaten — offizielle Zahlen fehlen weiter</title>
+<link>https://radar724.de/posts/2026-11-28-nachts.html#artikel-3</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-11-28-nachts.html#artikel-3</guid>
+<pubDate>Sat, 28 Nov 2026 23:36:00 +0100</pubDate>
+<description>Ein Hackerangriff auf die russische Statistikbehörde Rosstat belegt rund 490.000 registrierte Todesfälle von Soldaten bis Ende August; unabhängige Auswertungen inklusive Vermisster kommen auf bis zu 720.000. Für Männer zwischen 20 und 39 ist der Krieg laut Auswertungen die häufigste Todesursache.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.tagesschau.de/ausland/europa/russland-rosstat-datenleak-hacker-100.html" />
+<r724:quelle url="https://www.mdr.de/nachrichten/welt/osteuropa/politik/krieg-russland-statistik-leak-todeszahlen-laserwaffe-abschuss-drohne-,ukraine-news-kw-48-100.html" />
+<r724:quelle url="https://de.euronews.com/2026/11/25/ein-toter-alle-funf-minuten-ausmass-russische-verluste" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>SAP prüft KI-Umbau mit mindestens 10.000 wegfallenden Stellen — Betriebsrat noch nicht offiziell informiert</title>
+<link>https://radar724.de/posts/2026-11-28-nachts.html#artikel-4</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-11-28-nachts.html#artikel-4</guid>
+<pubDate>Sat, 28 Nov 2026 23:36:00 +0100</pubDate>
+<description>SAP bereitet Medienberichten zufolge einen KI-bedingten Umbau mit mindestens 10.000 wegfallenden Stellen vor, rund ein Zehntel der Belegschaft. Ein Beschluss dürfte erst Anfang 2027 folgen; der Betriebsrat ist bislang nicht offiziell informiert, in Deutschland ist vor allem freiwilliger Abbau denkbar.</description>
+<category>Tech &amp; KI</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.heise.de/news/SAP-AI-First-10-000-Mitarbeiter-weniger-11539781.html" />
+<r724:quelle url="https://www.tagesschau.de/wirtschaft/unternehmen/sap-stellenabbau-geplant-100.html" />
+<r724:quelle url="https://de.euronews.com/2026/11/27/sap-pruft-laut-medien-ki-umbau-mit-mindestens-10000-stellen" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Anthropic wehrt Sabotage-Vorwürfe gegen Claude ab: „Übervorsicht“ statt gezielter Störung</title>
+<link>https://radar724.de/posts/2026-11-28-nachts.html#artikel-5</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-11-28-nachts.html#artikel-5</guid>
+<pubDate>Sat, 28 Nov 2026 23:36:00 +0100</pubDate>
+<description>Anthropic weist zurück, dass Claude gezielt darauf trainiert sei, Arbeiten zu sabotieren; auffälliges Verhalten sei Übervorsicht bei langen Aufgaben. Kurzzeitig genutzte unsichtbare Schutzmaßnahmen zum Start eines Modells räumt das Unternehmen als Fehler ein, die rückgängig gemacht wurden.</description>
+<category>Tech &amp; KI</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/" />
+<r724:quelle url="https://www.unite.ai/anthropic-denies-training-claude-to-sabotage-users-work/" />
+<r724:quelle url="https://www.indiatoday.in/technology/news/story/anthropic-denies-claude-sabotages-ai-research-explains-what-is-actually-happening-3048982-2026-11-28" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Größter Datenschatz der Astronomie: Gaia veröffentlicht am Mittwoch 400 Terabyte Milchstraßen-Daten</title>
+<link>https://radar724.de/posts/2026-11-28-nachts.html#artikel-6</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-11-28-nachts.html#artikel-6</guid>
+<pubDate>Sat, 28 Nov 2026 23:36:00 +0100</pubDate>
+<description>Die ESA veröffentlicht am 2. Dezember die vierte Gaia-Datenlieferung: rund 400 Terabyte mit etwa 142 Milliarden Einzelbeobachtungen zu 2,8 Milliarden Himmelsobjekten aus 66 Monaten Sammlung. Das Gaia-Archiv ist dafür seit dem 25. November gesperrt, die Vorstellung überträgt die ESA live.</description>
+<category>Space &amp; Forschung</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.esa.int/de/articles/about-us/directorates/science/gaia/watch-live-gaia-releases-its-largest-ever-goldmine-of-cosmic-data" />
+<r724:quelle url="https://gaia.obspm.fr/la-mission/les-resultats/article/gaia-dr4-2-decembre-2026" />
+<r724:quelle url="https://www.planetarium.berlin/presse/gaia-dr4" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Frische Ware für die ISS: NASA startet am Sonntag Versorgungsflug mit erstem Weltraum-Gewächshaus-Prototyp</title>
+<link>https://radar724.de/posts/2026-11-28-nachts.html#artikel-7</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-11-28-nachts.html#artikel-7</guid>
+<pubDate>Sat, 28 Nov 2026 23:36:00 +0100</pubDate>
+<description>Am Sonntagvormittag startet die NASA den 25. Northrop-Grumman-Versorgungsflug zur ISS, an Bord rund 5.000 Kilogramm Fracht und mit Ohalo III ein Prototyp einer Pflanzenkammer für die Nahrungsproduktion im All. Die Wetterprognose liegt bei 75 Prozent, das Cygnus-Schiff wird am Dienstag eingefangen.</description>
+<category>Space &amp; Forschung</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/" />
+<r724:quelle url="https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/" />
+<r724:ki>true</r724:ki>
+</item>
 <item>
 <title>Fünf Monate vor der Präsidentschaftswahl: Ermittler durchsuchen Büro und Wohnung von Le Pens früherem Büroleiter</title>
 <link>https://radar724.de/posts/2026-11-28-abends.html#artikel-1</link>
@@ -555,95 +645,5 @@
   <r724:quelle url="https://folx.tv/article/heinz-rudolf-kunze-giovanni-zarrella-show-70-geburtstag" />
   <r724:quelle url="https://www.ardsounds.de/episode/urn:ard:episode:cfb494f4c693105e/" />
 <r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Update: EU-Sondergipfel endet ohne Haushalts-Einigung — Costas 1,78-Billionen-Kompromiss scheitert am Widerstand fast aller Lager</title>
-<link>https://radar724.de/posts/2026-11-27-mittags.html#artikel-1</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-11-27-mittags.html#artikel-1</guid>
-<pubDate>Fri, 27 Nov 2026 12:26:06 +0100</pubDate>
-<description>Der Brüsseler Sondergipfel geht ohne Haushaltseinigung auseinander: Costas Kompromiss von 1,78 Billionen Euro findet keine Mehrheit, die Sparsamen boykottieren Kleingruppen. Eine Einigung bis Dezember ist offen, auch die Ukraine-Finanzierung bleibt ungeklärt.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://de.euronews.com/2026/11/27/chaos-statt-durchbruch-eu-sondergipfel-zum-haushalt-scheitert" />
-<r724:quelle url="https://www.consilium.europa.eu/de/meetings/european-council/2026/11/26-27/" />
-<r724:quelle url="https://de.euronews.com/2026/11/26/eu-gipfel-streit-um-45-milliarden-kredit-fur-ukraine" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Black Friday: Handel peilt Rekordumsatz von 6,2 Milliarden Euro an — Skepsis der Kunden bleibt groß</title>
-<link>https://radar724.de/posts/2026-11-27-mittags.html#artikel-2</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-11-27-mittags.html#artikel-2</guid>
-<pubDate>Fri, 27 Nov 2026 12:26:06 +0100</pubDate>
-<description>Der HDE erwartet für Black Friday und Cyber Monday 6,2 Milliarden Euro Umsatz, knapp sechs Prozent mehr als im Vorjahr. Rund 1,9 Milliarden entfallen demnach auf vorgezogene Weihnachtseinkäufe; laut PwC trauen nur 37 Prozent der Deutschen den Rabatten wirklich.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.boerse-stuttgart.de/de-de/nachrichten/taeglicher-marktbericht/2026/11/handel-erwartet-rekordumsatz-rund-um-black-friday/" />
-<r724:quelle url="https://www.tagesschau.de/wirtschaft/verbraucher/black-friday-schnaeppchen-wahnsinn-100.html" />
-<r724:quelle url="https://www.pwc.de/de/pressemitteilungen/2026/black-friday-2026-unternehmen-ruesten-sich-fuer-schnaeppchenjaeger.html" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Arbeitsmarkt kommt nicht in Schwung: 2,936 Millionen Arbeitslose im November, Quote bei 6,2 Prozent</title>
-<link>https://radar724.de/posts/2026-11-27-mittags.html#artikel-3</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-11-27-mittags.html#artikel-3</guid>
-<pubDate>Fri, 27 Nov 2026 12:26:06 +0100</pubDate>
-<description>Die Arbeitslosenzahl sinkt im November nur leicht auf 2,936 Millionen bei einer Quote von 6,2 Prozent. Die Herbstbelebung bleibt aus, 51.000 Menschen mehr als vor einem Jahr sind ohne Job; Menschen mit Schwerbehinderung sind überproportional betroffen.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.arbeitsagentur.de/presse/2026-47-arbeitsmarkt-im-november-2026" />
-<r724:quelle url="https://www.tagesschau.de/wirtschaft/arbeitsmarkt/arbeitslosenzahlen-november-108.html" />
-<r724:quelle url="https://www.n-tv.de/wirtschaft/Arbeitsmarkt-bleibt-schwach-51-000-Arbeitslose-mehr-als-vor-einem-Jahr-id31584340.html" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>DAX baut Wochen-Erholung aus: Tech-Werte führen, Rheinmetall nach Kapitalmarkttag stark gefragt</title>
-<link>https://radar724.de/posts/2026-11-27-mittags.html#artikel-4</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-11-27-mittags.html#artikel-4</guid>
-<pubDate>Fri, 27 Nov 2026 12:26:06 +0100</pubDate>
-<description>Der DAX notiert am Freitagsmittag rund 0,9 Prozent höher bei etwa 25.436 Punkten und bringt es auf ein Wochenplus von 2,4 Prozent. Der Tech-Sektor führt an, Rheinmetall legt nach seinem Kapitalmarkttag um rund fünf Prozent zu; die Wall Street handelt nach Thanksgiving nur halbtags.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.finanzen.at/nachrichten/aktien/xetra-handel-dax-startet-mit-gewinnen-1036804745" />
-<r724:quelle url="https://www.comdirect.de/inf/news/detail.html?ID_NEWS=1170222332" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>BSI warnt vor „Lawine“ automatisierter Cyberangriffe: Agentische KI senkt die Einstiegshürde für Kriminelle</title>
-<link>https://radar724.de/posts/2026-11-27-mittags.html#artikel-5</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-11-27-mittags.html#artikel-5</guid>
-<pubDate>Fri, 27 Nov 2026 12:26:06 +0100</pubDate>
-<description>Das BSI warnt vor Angriffs-Plattformen wie Artex, CAIRN oder PentAGI, die KI-Agenten komplette Cyberangriffe automatisiert ausführen lassen. Die nötigen Fachkenntnisse sinken deutlich, eine Lawine neuer Attacken sei möglich; Unternehmen müssen Resilienz und Notfallpläne verbessern.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261126_agentische-KI.html" />
-<r724:quelle url="https://www.heise.de/news/Kuenstliche-Intelligenz-als-Angreifer-Eine-neue-Aera-hat-begonnen-11539545.html" />
-<r724:quelle url="https://www.tagesschau.de/inland/bsi-sicherheitslage-bericht-100.html" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Google schreibt KI-Agenten den Weg zu Gmail und Drive vor: Ab Februar 2027 nur noch über MCP-Server</title>
-<link>https://radar724.de/posts/2026-11-27-mittags.html#artikel-6</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-11-27-mittags.html#artikel-6</guid>
-<pubDate>Fri, 27 Nov 2026 12:26:06 +0100</pubDate>
-<description>Google macht seine Workspace-MCP-Server und CLI allgemein verfügbar und erzwingt ab dem 1. Februar 2027 deren Nutzung für agentische Zugriffe auf Gmail, Drive und Kalender. Administratoren erhalten Bestätigungs- und Protokollierungsfunktionen; die Gmail-Anbindung kann keine Mails versenden.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.helpnetsecurity.com/2026/11/26/google-ai-agent-security-requirements/" />
-<r724:quelle url="https://www.i-scoop.eu/google-workspace-mcp-ai-agents/" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Update: Russischer Großangriff trifft die Ukraine in der Nacht — 155 Drohnen im Einsatz, Saporischschja erneut ohne externen Strom</title>
-<link>https://radar724.de/posts/2026-11-27-mittags.html#artikel-7</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-11-27-mittags.html#artikel-7</guid>
-<pubDate>Fri, 27 Nov 2026 12:26:06 +0100</pubDate>
-<description>Nach Selenskyjs Warnung greift Russland die Ukraine in der Nacht mit 155 Drohnen an; die Flugabwehr stoppt 110, Einschläge an 27 Orten beschädigen unter anderem kritische Infrastruktur in Kirowohrad. Das AKW Saporischschja ist laut IAEA zum 28. Mal ohne externe Stromleitungen.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://volunteers.support/de/news/night-attack-155-drones-kirovohrad-critical-infrastructure-2026-11-27" />
-<r724:quelle url="https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html" />
-<r724:quelle url="https://de.qz.com/zelenskyy-says-russia-preparing-new-strike-ukraine-energy-112726" />
-<r724:ki>true</r724:ki>
-</item>
-</channel>
+</item></channel>
 </rss>
