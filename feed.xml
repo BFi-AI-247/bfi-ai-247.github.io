@@ -6,7 +6,14 @@
 <atom:link href="https://radar724.de/feed.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierter News-Blog. Automatisch recherchiert. Früh, mittags, abends — für alle. RSS-Feed der neuesten Ausgaben.</description>
 <language>de-de</language>
-<lastBuildDate>Sat, 28 Nov 2026 12:54:00 +0100</lastBuildDate>
+<lastBuildDate>Sat, 28 Nov 2026 18:34:00 +0100</lastBuildDate>
+<item>
+<title>Razzien im Umfeld von Le Pen — Taiwans Regierungspartei gewinnt an kommunaler Macht — Frankreich rückt näher an die Rezession</title>
+<link>https://radar724.de/posts/2026-11-28-abends.html</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-11-28-abends.html</guid>
+<pubDate>Sat, 28 Nov 2026 18:34:00 +0100</pubDate>
+<description>Samstag, 28. November 2026 · Abendausgabe · Rubriken: Weltgeschehen / Wirtschaft &amp; Finanzen / Kultur &amp; Medien · erstellt um 18:34 Uhr (Europe/Berlin)</description>
+</item>
 <item>
 <title>OpenAI kontert Apple mit Gegenklage — US-Militär stoppt Frachter im Golf von Oman — ESA-Sonde Hera zeigt Asteroiden-Krater</title>
 <link>https://radar724.de/posts/2026-11-28-mittags.html</link>
@@ -104,13 +111,6 @@
 <guid isPermaLink="true">https://radar724.de/posts/2026-11-25-morgens.html</guid>
 <pubDate>Wed, 25 Nov 2026 06:12:49 +0100</pubDate>
 <description>Mittwoch, 25. November 2026 · Morgenausgabe · Rubriken: Tech &amp; KI / Weltgeschehen / Wirtschaft &amp; Finanzen · erstellt um 06:12 Uhr (Europe/Berlin)</description>
-</item>
-<item>
-<title>Russland meldet Abfang von 699 Drohnen über Nacht — EGMR erlaubt Pushbacks bei instrumentalisierter Migration — Anthropic veröffentlicht ungeprüften KI-Beweis von VP ≠ VNP</title>
-<link>https://radar724.de/posts/2026-11-24-nachts.html</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-11-24-nachts.html</guid>
-<pubDate>Wed, 25 Nov 2026 00:02:45 +0100</pubDate>
-<description>Dienstag, 24. November 2026 · Nachtausgabe · Rubriken: Tech &amp; KI / Weltgeschehen / Gesundheit &amp; Medizin · erstellt um 00:02 Uhr (Europe/Berlin)</description>
 </item>
 </channel>
 </rss>
