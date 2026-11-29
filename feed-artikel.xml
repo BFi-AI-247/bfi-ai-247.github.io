@@ -6,7 +6,95 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Sun, 29 Nov 2026 07:14 +0100</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 12:35:00 +0100</lastBuildDate>
+<item>
+<title>Drohnen-Nacht im Ukraine-Krieg: Moskau meldet Abschuss von mehr als 1.000 unbemannten Flugkörpern</title>
+<link>https://radar724.de/posts/2026-11-29-mittags.html#artikel-1</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-11-29-mittags.html#artikel-1</guid>
+<pubDate>Sun, 29 Nov 2026 12:35:00 +0100</pubDate>
+<description>Russland meldet die Abwehr von über 1.000 ukrainischen Drohnen in einer Nacht, hunderte davon vor dem Raum Moskau. Ukrainische Behörden melden derweil drei Tote durch russische Angriffe.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://de.euronews.com/2026/11/29/russland-meldet-abschuss-von-uber-1000-ukrainischen-drohnen-in-einer-nacht" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Ärzte ohne Grenzen: Israelischer Drohnenangriff tötet zwei Wachleute einer Klinik in Gaza</title>
+<link>https://radar724.de/posts/2026-11-29-mittags.html#artikel-2</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-11-29-mittags.html#artikel-2</guid>
+<pubDate>Sun, 29 Nov 2026 12:35:00 +0100</pubDate>
+<description>Zwei MSF-Mitarbeiter sind bei einem Drohnenangriff auf eine klar gekennzeichnete Klinik in Gaza-Stadt getötet worden. Die Zahl getöteter MSF-Mitarbeiter seit Oktober 2023 steigt damit auf 17.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.doctorswithoutborders.org/latest/israeli-drone-strike-kills-two-msf-staff-gaza-city" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Update: Georgien — Zehntausende bleiben trotz drohender Parteiverbote auf der Straße</title>
+<link>https://radar724.de/posts/2026-11-29-mittags.html#artikel-3</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-11-29-mittags.html#artikel-3</guid>
+<pubDate>Sun, 29 Nov 2026 12:35:00 +0100</pubDate>
+<description>In Tiflis haben Zehntausende zum Jahrestag der Protestbewegung demonstriert. Fünf Oppositionsparteien fürchten Verbotsverfahren, Regierungschef Kobakhidze betont derweil den EU-Kurs.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.euronews.com/2026/11/29/tens-of-thousands-rally-in-georgia-to-demand-return-to-eu-path" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>WHO-Chef Tedros fordert nach Klinikbesuch Aufhebung der US-Sanktionen gegen Kuba</title>
+<link>https://radar724.de/posts/2026-11-29-mittags.html#artikel-4</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-11-29-mittags.html#artikel-4</guid>
+<pubDate>Sun, 29 Nov 2026 12:35:00 +0100</pubDate>
+<description>Nach einem Besuch in einem kubanischen Kinderkrankenhaus hat WHO-Chef Tedros die Aufhebung der US-Sanktionen gefordert. Kinder dürften nicht den Preis für politische Auseinandersetzungen zahlen.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.zdfheute.de/newsticker/schlagzeilen-100.html" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Bericht: Iran soll Starlink für Angriffe auf US-Truppen genutzt haben — Musk reagiert wütend</title>
+<link>https://radar724.de/posts/2026-11-29-mittags.html#artikel-5</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-11-29-mittags.html#artikel-5</guid>
+<pubDate>Sun, 29 Nov 2026 12:35:00 +0100</pubDate>
+<description>Laut Washington-Post-Recherche hat das iranische Militär Starlink für Angriffe auf US-Truppen genutzt. Das Pentagon kennt einen zitierten Geheimbericht eigenen Angaben zufolge nicht.</description>
+<category>Tech &amp; KI</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Kliniken verbieten KI-Brillen: Asklepios untersagt smarte Kamerabrillen flächendeckend</title>
+<link>https://radar724.de/posts/2026-11-29-mittags.html#artikel-6</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-11-29-mittags.html#artikel-6</guid>
+<pubDate>Sun, 29 Nov 2026 12:35:00 +0100</pubDate>
+<description>Klinikbetreiber untersagen betriebsbereite Smart Glasses zum Schutz von Persönlichkeitsrechten und Schweigepflicht. Umstritten bleibt der Einsatz als Hilfsmittel für blinde und sehbehinderte Menschen.</description>
+<category>Tech &amp; KI</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.heise.de/news/Kliniken-schraenken-zunehmend-smarte-Kamerabrillen-ein-11541702.html" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Prognose: Deutsche Exporte nach Lateinamerika wachsen 2026 um 4,8 Prozent auf rund 45 Milliarden Euro</title>
+<link>https://radar724.de/posts/2026-11-29-mittags.html#artikel-7</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-11-29-mittags.html#artikel-7</guid>
+<pubDate>Sun, 29 Nov 2026 12:35:00 +0100</pubDate>
+<description>Deutsche Ausfuhren nach Lateinamerika dürften 2026 um 4,8 Prozent auf rund 45,1 Milliarden Euro steigen. Wichtigster Absatzmarkt bleibt Mexiko; Bremsfaktoren sind EU-Bürokratie und China-Konkurrenz.</description>
+<category>Wirtschaft &amp; Finanzen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.gtai.de/de/trade/lateinamerika/wirtschaftsumfeld/aussenhandel-2045014" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>EU-Haushaltsstreit: Macron wehrt sich gegen Le Pens Vorwürfe — „Merkwürdige Arroganz"</title>
+<link>https://radar724.de/posts/2026-11-29-mittags.html#artikel-8</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-11-29-mittags.html#artikel-8</guid>
+<pubDate>Sun, 29 Nov 2026 12:35:00 +0100</pubDate>
+<description>Emmanuel Macron hat Marine Le Pen im Streit um den EU-Haushalt vorgeworfen, sich ohne Wahl wie eine Regierende zu verhalten. Eine Einigung gilt erst beim Dezember-Gipfel als möglich.</description>
+<category>Wirtschaft &amp; Finanzen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://de.euronews.com/2026/11/28/macron-kontert-le-pen-im-eu-haushaltsstreit-merkwuerdige-arroganz" />
+<r724:ki>true</r724:ki>
+</item>
 <item>
 <title>Update: Spanien wählt — 38,7 Millionen Berechtigte, erste Ergebnisse ab 21 Uhr</title>
 <link>https://radar724.de/posts/2026-11-29-morgens.html#artikel-1</link>
@@ -545,106 +633,6 @@
   <r724:quelle url="https://www.arbeitsagentur.de/presse/2026-47-arbeitsmarkt-im-november-2026" />
   <r724:quelle url="https://www.tagesschau.de/wirtschaft/arbeitsmarkt/arbeitslosenzahlen-november-108.html" />
   <r724:quelle url="https://www.zdfheute.de/wirtschaft/arbeitslosigkeit-deutschland-arbeitsmarkt-november-100.html" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Ifo-Studie: Europas Startup-Schwäche ist kein Geldproblem — es fehlen marktfähige Ideen</title>
-<link>https://radar724.de/posts/2026-11-28-morgens.html#artikel-9</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-11-28-morgens.html#artikel-9</guid>
-<pubDate>Sat, 28 Nov 2026 06:31:43 +0100</pubDate>
-<description>Europas Startup-Rückstand ist laut Ifo-Studie kein Finanzierungsproblem: An den Gründeruniversitäten fehle es an marktfähigen Ideen, sagte Ifo-Präsident Fuest.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.ifo.de/pressemitteilung/2026-11-27/europas-gruenderuniversitaeten-haben-zu-wenige-marktfaehige-ideen" />
-  <r724:quelle url="https://econpapers.repec.org/RePEc:ces:ifosdd:v:7:y:2026:i:23:p:01-13" />
-  <r724:quelle url="https://www.econstor.eu/handle/10419/344706?locale=de" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Vor der Schicksalswahl: Spaniens Spitzenkandidaten beenden den Wahlkampf mit Großkundgebungen — Sánchez hält einen Sieg für sicher</title>
-<link>https://radar724.de/posts/2026-11-27-nachts.html#artikel-1</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-11-27-nachts.html#artikel-1</guid>
-<pubDate>Fri, 27 Nov 2026 23:35:17 +0100</pubDate>
-<description>Am Freitag endete der Wahlkampf vor der spanischen Parlamentswahl am Sonntag. Sánchez, Feijóo und Abascal warben bei letzten Großkundgebungen um Stimmen; die letzten Umfragen sahen ein Bündnis aus PP und Vox vorn.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://elpais.com/espana/elecciones-generales/2026-11-27/cierre-de-campana-de-las-elecciones-generales-del-29-n-en-directo.html" />
-  <r724:quelle url="https://www.aljazeera.com/news/2026/11/27/spains-pedro-sanchez-bets-on-left-wing-voting-surge-to-defy-election-polls" />
-  <r724:quelle url="https://www.lavanguardia.com/local/valencia/20261127/11695376/abascal-pide-votar-miedo-reconstruir-espana-echar-sanchez-moncloa.html" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>IAEA warnt nach 28. Totalausfall der Stromleitungen im AKW Saporischschja — Grossi fordert Einstellung der Kämpfe für Reparaturen</title>
-<link>https://radar724.de/posts/2026-11-27-nachts.html#artikel-2</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-11-27-nachts.html#artikel-2</guid>
-<pubDate>Fri, 27 Nov 2026 23:35:17 +0100</pubDate>
-<description>Nach dem 28. Totalausfall der externen Stromversorgung warnt die IAEA vor der prekären Lage im russisch besetzten AKW Saporischschja. Grossi fordert beide Kriegsparteien auf, die Kämpfe einzustellen, damit die Leitungen repariert werden können.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.br.de/nachrichten/meldung/iaea-warnt-vor-prekaerer-lage-bei-akw-saporischschja,30082b363" />
-  <r724:quelle url="https://www.tt.com/artikel/30947842/iaea-warnung-nach-28-stromausfall-im-akw-saporischschja" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Bundestag beschließt Haushaltsbegleitgesetz: Stromsteuer sinkt 2027, Zuckersteuer kommt ab 2028</title>
-<link>https://radar724.de/posts/2026-11-27-nachts.html#artikel-3</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-11-27-nachts.html#artikel-3</guid>
-<pubDate>Fri, 27 Nov 2026 23:35:17 +0100</pubDate>
-<description>Das Haushaltsbegleitgesetz senkt 2027 die Stromsteuer für ein Jahr um rund 2,3 Cent pro Kilowattstunde und führt ab 2028 eine dreistufige Zuckersteuer auf gesüßte Getränke ein. Zero-Getränke, Säfte und kleine Hersteller sind ausgenommen.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/inland/innenpolitik/beschluss-zuckersteuer-stromsteuer-100.html" />
-  <r724:quelle url="https://www.mdr.de/nachrichten/deutschland/politik/Bundesetat-Schulden-Grundsicherung-Kritik-Opposition,rekordhaushalt-100.html" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Polen stattet seine Armee mit Palantir-KI aus: Fünf-Jahres-Vertrag über rund 300 Millionen Dollar unterzeichnet</title>
-<link>https://radar724.de/posts/2026-11-27-nachts.html#artikel-4</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-11-27-nachts.html#artikel-4</guid>
-<pubDate>Fri, 27 Nov 2026 23:35:17 +0100</pubDate>
-<description>Polen hat einen fünfjährigen Vertrag mit Palantir über rund 300 Millionen Dollar unterzeichnet. Die KI-Software Maven soll in alle Teilstreitkräfte eingeführt werden; alle Schlüssel-Server bleiben Eigentum der polnischen Armee.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.polskieradio.pl/395/7784/Artykul/3757898,poland-signs-300m-deal-with-palantir-over-5-years-vows-army-keeps-the-keys" />
-  <r724:quelle url="https://www.channelnewsasia.com/business/poland-signs-contract-palantir-worth-300-million-over-5-years-6587816" />
-  <r724:quelle url="https://qz.com/poland-palantir-maven-military-ai-deal-112726" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>OpenAI räumt Abrechnungsfehler ein: GPT-6.2-Kunden stoßen künftig früher an ihre Limits</title>
-<link>https://radar724.de/posts/2026-11-27-nachts.html#artikel-5</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-11-27-nachts.html#artikel-5</guid>
-<pubDate>Fri, 27 Nov 2026 23:35:17 +0100</pubDate>
-<description>OpenAI hat einen Abrechnungsfehler bei den neuen Modellen GPT-6.2 Astra und Sol eingeräumt: Nutzer erreichen ihre Limits künftig 25 bis 40 Prozent früher. Es gibt ein einmaliges Reset, keine rückwirkenden Kosten.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.heise.de/en/news/OpenAI-corrects-billing-error-GPT-6-2-limits-arrive-sooner-11539518.html" />
-  <r724:quelle url="https://www.computerworld.com/article/4253890/openais-gpt%e2%80%916-2-correction-means-you-get-less-ai-for-the-same-fee-2.html" />
-  <r724:quelle url="https://www.makeuseof.com/hatgpt-gpt-6-2-limits-faster-billing-fix-reset/" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Trotz Software-Panne sicher im Orbit: BepiColombo-Manöver um den Merkur gehen planmäßig weiter</title>
-<link>https://radar724.de/posts/2026-11-27-nachts.html#artikel-6</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-11-27-nachts.html#artikel-6</guid>
-<pubDate>Fri, 27 Nov 2026 23:35:17 +0100</pubDate>
-<description>Trotz eines Softwarefehlers beim Bremsmanöver hat BepiColombo eine stabile Umlaufbahn um den Merkur erreicht. Im Dezember sollen sich die beiden Orbiter trennen; die Mission ist nach ESA-Angaben nicht gefährdet.</description>
-<category>Space &amp; Forschung</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.esa.int/de/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge" />
-  <r724:quelle url="https://www.mps.mpg.de/ankunft-am-planeten-der-extreme" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>101. Electron-Start: Rocket Lab bringt Synspectives 14. StriX-Satelliten in den Orbit</title>
-<link>https://radar724.de/posts/2026-11-27-nachts.html#artikel-7</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-11-27-nachts.html#artikel-7</guid>
-<pubDate>Fri, 27 Nov 2026 23:35:17 +0100</pubDate>
-<description>Mit der Mission Night Owls Never Sleep hat Rocket Lab seine 101. Electron-Mission absolviert und den 14. StriX-Satelliten von Synspective in eine 569 Kilometer hohe Umlaufbahn gebracht.</description>
-<category>Space &amp; Forschung</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://rocketlabcorp.com/updates/mission-success-rocket-lab-launches-101st-electron-mission/" />
-  <r724:quelle url="https://www.synspective.com/news/14th_launch/" />
 <r724:ki>true</r724:ki>
 </item>
 </channel>

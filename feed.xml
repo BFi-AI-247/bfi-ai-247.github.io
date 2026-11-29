@@ -6,7 +6,14 @@
 <atom:link href="https://radar724.de/feed.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierter News-Blog. Automatisch recherchiert. Früh, mittags, abends — für alle. RSS-Feed der neuesten Ausgaben.</description>
 <language>de-de</language>
-<lastBuildDate>Sun, 29 Nov 2026 07:14 +0100</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 12:35:00 +0100</lastBuildDate>
+<item>
+<title>Moskau meldet Abschuss von mehr als 1.000 Drohnen in einer Nacht — Iran soll Starlink für Angriffe auf US-Truppen genutzt haben — Macron kontert Le Pen im EU-Haushaltsstreit</title>
+<link>https://radar724.de/posts/2026-11-29-mittags.html</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-11-29-mittags.html</guid>
+<pubDate>Sun, 29 Nov 2026 12:35:00 +0100</pubDate>
+<description>Sonntag, 29. November 2026 · Mittagsausgabe · Rubriken: Weltgeschehen / Tech &amp; KI / Wirtschaft &amp; Finanzen · erstellt um 12:35 Uhr (Europe/Berlin)</description>
+</item>
 <item>
 <title>Update: Spanien wählt ein neues Parlament — Erstmals Blackwell-Racks in Shanghai aufgetaucht — Erdbeben der Stärke 5,0 erschüttert Los Angeles</title>
 <link>https://radar724.de/posts/2026-11-29-morgens.html</link>
@@ -104,13 +111,6 @@
 <guid isPermaLink="true">https://radar724.de/posts/2026-11-25-nachts.html</guid>
 <pubDate>Wed, 25 Nov 2026 23:46:40 +0100</pubDate>
 <description>Mittwoch, 25. November 2026 · Nachtausgabe · Rubriken: Weltgeschehen / Tech &amp; KI / Kultur &amp; Medien · erstellt um 23:46 Uhr (Europe/Berlin)</description>
-</item>
-<item>
-<title>Ausgabe #277 — USA kündigen Sonderzölle gegen EU und China an — DAX rutscht zum Schluss auf 24.733 Punkte ab — Dell verdoppelt Umsatz dank KI-Servern</title>
-<link>https://radar724.de/posts/2026-11-25-abends.html</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-11-25-abends.html</guid>
-<pubDate>Wed, 25 Nov 2026 19:34:43 +0100</pubDate>
-<description>Mittwoch, 25. November 2026 · Abendausgabe · Rubriken: Wirtschaft &amp; Finanzen / Weltgeschehen / Tech &amp; KI · erstellt um 19:34 Uhr (Europe/Berlin)</description>
 </item>
 </channel>
 </rss>
