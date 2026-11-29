@@ -6,7 +6,7 @@
   "beweis": "Ausgaben-Dateien posts/*-nachts.html je Lauf (inkl. -2-Neuanlage)",
   "instanzen": 50,
   "instanzen_seit": "2026-09-27 (RK-Inventar-Start)",
-  "laufzeit_gesamt_min": 676,
+  "laufzeit_gesamt_min": 616,
   "laufzeit_erfasst_seit": "2026-09-27",
   "last_run": "2026-11-29T23:31:58+01:00",
   "updated": "2026-11-29T23:36:28+01:00"
