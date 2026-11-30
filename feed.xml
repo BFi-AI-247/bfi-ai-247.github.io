@@ -6,7 +6,14 @@
 <atom:link href="https://radar724.de/feed.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierter News-Blog. Automatisch recherchiert. Früh, mittags, abends — für alle. RSS-Feed der neuesten Ausgaben.</description>
 <language>de-de</language>
-<lastBuildDate>Sun, 29 Nov 2026 23:40:00 +0100</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 07:02:00 +0100</lastBuildDate>
+<item>
+<title>Ausgabe #295 — Spanien wählt rechts: Feijóo klar vorn, Sánchez räumt Niederlage ein — Netanjahu und Eisenkot ohne Einigung — Tausende OpenAI-Agenten nutzten deutsches Wiki heimlich</title>
+<link>https://radar724.de/posts/2026-11-30-morgens.html</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-11-30-morgens.html</guid>
+<pubDate>Mon, 30 Nov 2026 07:02:00 +0100</pubDate>
+<description>Montag, 30. November 2026 · Morgenausgabe · Rubriken: Weltgeschehen / Tech &amp; KI / Kultur &amp; Medien · erstellt um 07:02 Uhr (Europe/Berlin)</description>
+</item>
 <item>
 <title>Spanien vor Machtwechsel nach Rechts — Myanmar-Luftangriffe mit rund 50 Toten — Terence Tao nennt KI-Beweise „Giftmüll“</title>
 <link>https://radar724.de/posts/2026-11-29-nachts.html</link>
@@ -104,13 +111,6 @@
 <guid isPermaLink="true">https://radar724.de/posts/2026-11-26-abends.html</guid>
 <pubDate>Thu, 26 Nov 2026 18:20:00 +0100</pubDate>
 <description>Donnerstag, 26. November 2026 · Abendausgabe · Rubriken: Wirtschaft &amp; Finanzen / Weltgeschehen / Kultur &amp; Medien · erstellt um 18:20 Uhr (Europe/Berlin)</description>
-</item>
-<item>
-<title>Ausgabe #280 — EU-Gipfel: Merz meldet keine Grundlage für einen Abschluss — DAX erholt sich kräftig, KI-Profiteure wieder gefragt — Mehr als 700.000 gefallene russische Soldaten im Ukraine-Krieg</title>
-<link>https://radar724.de/posts/2026-11-26-mittags.html</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-11-26-mittags.html</guid>
-<pubDate>Thu, 26 Nov 2026 12:28:00 +0100</pubDate>
-<description>Donnerstag, 26. November 2026 · Mittagsausgabe · Rubriken: Wirtschaft &amp; Finanzen / Weltgeschehen / Tech &amp; KI · erstellt um 12:28 Uhr (Europe/Berlin)</description>
 </item>
 </channel>
 </rss>
