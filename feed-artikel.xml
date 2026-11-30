@@ -6,7 +6,95 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Mon, 30 Nov 2026 18:57:00 +0100</lastBuildDate>
+<lastBuildDate>Mon,, 30 Nov 2026 23:26:00 +0100</lastBuildDate>
+<item>
+<title>Polens Präsident Nawrocki stoppt Lockerung des Abtreibungsrechts</title>
+<link>https://radar724.de/posts/2026-11-30-nachts.html#artikel-1</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-11-30-nachts.html#artikel-1</guid>
+<pubDate>Mon,, 30 Nov 2026 23:26:00 +0100</pubDate>
+<description>Nawrocki hat per Veto zwei Gesetze gestoppt, die Abtreibungen bei schweren Fehlbildungen erlaubt und die Beihilfe entkriminalisiert hätten. Eine Überstimmlung gilt als unwahrscheinlich.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.tagesschau.de/ausland/europa/polen-abtreibungsrecht-lockerung-veto-100.html" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>UN: Russland erklärt Zehntausende Häuser von Geflohenen für „herrenlos“</title>
+<link>https://radar724.de/posts/2026-11-30-nachts.html#artikel-2</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-11-30-nachts.html#artikel-2</guid>
+<pubDate>Mon,, 30 Nov 2026 23:26:00 +0100</pubDate>
+<description>Die UN-Menschenrechtsmission meldet über 56.400 für herrenlos erklärte Häuser; mindestens 6.500 Immobilien seien bereits übertragen worden. Die Mission spricht von illegaler Konfiszierung.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://news.un.org/en/story/2026/11/1168897" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Erdbeben der Stärke 6,8 erschüttert Südmexiko</title>
+<link>https://radar724.de/posts/2026-11-30-nachts.html#artikel-3</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-11-30-nachts.html#artikel-3</guid>
+<pubDate>Mon,, 30 Nov 2026 23:26:00 +0100</pubDate>
+<description>Ein Beben der Magnitude 6,8 traf Chiapas an der Grenze zu Guatemala. In Mexiko-Stadt liefen Menschen auf die Straßen; Präsidentin Sheinbaum meldete zunächst keine Schäden.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4/shakemap" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Euro fällt auf tiefsten Stand seit April 2025</title>
+<link>https://radar724.de/posts/2026-11-30-nachts.html#artikel-4</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-11-30-nachts.html#artikel-4</guid>
+<pubDate>Mon,, 30 Nov 2026 23:26:00 +0100</pubDate>
+<description>Der Euro kostete zeitweise nur noch 1,0877 US-Dollar. Ein starker Dollar und Fed-Zinserwartungen drücken die Gemeinschaftswährung.</description>
+<category>Wirtschaft &amp; Finanzen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.aktiencheck.de/artikel/euro-dollar-kurs-tiefster-stand-seit-april-2025-was-heisst-das-fuer-ezb-dax-und" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>DAX beendet den November mit Minus — US-Börsen im Plus</title>
+<link>https://radar724.de/posts/2026-11-30-nachts.html#artikel-5</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-11-30-nachts.html#artikel-5</guid>
+<pubDate>Mon,, 30 Nov 2026 23:26:00 +0100</pubDate>
+<description>Der DAX schloss bei 25.373,68 Punkten mit 0,27 Prozent Minus; im November verlor er rund 1,7 Prozent. S&amp;P 500 und Nasdaq schlossen dank Tech-Erholung höher.</description>
+<category>Wirtschaft &amp; Finanzen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.zdfheute.de/newsticker/schlagzeilen-100.html" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Trump-nahes Krypto-Projekt: WLFI-Token stürzt um mehr als die Hälfte</title>
+<link>https://radar724.de/posts/2026-11-30-nachts.html#artikel-6</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-11-30-nachts.html#artikel-6</guid>
+<pubDate>Mon,, 30 Nov 2026 23:26:00 +0100</pubDate>
+<description>World Liberty Financial verlor am Wochenende über die Hälfte des Token-Werts; das Unternehmen verkaufte Ether mit Verlust, um einen Kredit zu stützen.</description>
+<category>Wirtschaft &amp; Finanzen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.cbsnews.com/news/wlfi-world-liberty-financial-usd1-crypto-downturn/" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Anthropic verzögert sein nächstes KI-Modell um mindestens sechs Wochen</title>
+<link>https://radar724.de/posts/2026-11-30-nachts.html#artikel-7</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-11-30-nachts.html#artikel-7</guid>
+<pubDate>Mon,, 30 Nov 2026 23:26:00 +0100</pubDate>
+<description>Chef Dario Amodei begründete die Verschiebung des Vortrainings von November auf Januar mit Sicherheitsbedenken und forderte „Tempolimits“ für die KI-Entwicklung.</description>
+<category>Tech &amp; KI</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Apple schließt Deals mit Nachrichtenmedien für KI-Antworten von Siri</title>
+<link>https://radar724.de/posts/2026-11-30-nachts.html#artikel-8</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-11-30-nachts.html#artikel-8</guid>
+<pubDate>Mon,, 30 Nov 2026 23:26:00 +0100</pubDate>
+<description>Apple hat kommerzielle Vereinbarungen mit Verlagen wie AP, BBC und CNN geschlossen, damit Siri-Antworten auf deren Berichterstattung zugreifen können.</description>
+<category>Tech &amp; KI</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.apple.com/ci/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/" />
+<r724:ki>true</r724:ki>
+</item>
 <item>
 <title>Israel billigt erstmals Einsatz einer internationalen Truppe im Gazastreifen</title>
 <link>https://radar724.de/posts/2026-11-30-abends.html#artikel-1</link>
@@ -534,94 +622,6 @@
 <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
   <r724:quelle url="https://rocketlabcorp.com/updates/mission-success-rocket-lab-launches-101st-electron-mission/" />
   <r724:quelle url="https://spaceflightnow.com/2026/11/28/rocket-lab-electron-launch-marks-new-record-for-small-lift-rocket/" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Drohnen-Nacht im Ukraine-Krieg: Moskau meldet Abschuss von mehr als 1.000 unbemannten Flugkörpern</title>
-<link>https://radar724.de/posts/2026-11-29-mittags.html#artikel-1</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-11-29-mittags.html#artikel-1</guid>
-<pubDate>Sun, 29 Nov 2026 12:35:00 +0100</pubDate>
-<description>Russland meldet die Abwehr von über 1.000 ukrainischen Drohnen in einer Nacht, hunderte davon vor dem Raum Moskau. Ukrainische Behörden melden derweil drei Tote durch russische Angriffe.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://de.euronews.com/2026/11/29/russland-meldet-abschuss-von-uber-1000-ukrainischen-drohnen-in-einer-nacht" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Ärzte ohne Grenzen: Israelischer Drohnenangriff tötet zwei Wachleute einer Klinik in Gaza</title>
-<link>https://radar724.de/posts/2026-11-29-mittags.html#artikel-2</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-11-29-mittags.html#artikel-2</guid>
-<pubDate>Sun, 29 Nov 2026 12:35:00 +0100</pubDate>
-<description>Zwei MSF-Mitarbeiter sind bei einem Drohnenangriff auf eine klar gekennzeichnete Klinik in Gaza-Stadt getötet worden. Die Zahl getöteter MSF-Mitarbeiter seit Oktober 2023 steigt damit auf 17.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.doctorswithoutborders.org/latest/israeli-drone-strike-kills-two-msf-staff-gaza-city" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Update: Georgien — Zehntausende bleiben trotz drohender Parteiverbote auf der Straße</title>
-<link>https://radar724.de/posts/2026-11-29-mittags.html#artikel-3</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-11-29-mittags.html#artikel-3</guid>
-<pubDate>Sun, 29 Nov 2026 12:35:00 +0100</pubDate>
-<description>In Tiflis haben Zehntausende zum Jahrestag der Protestbewegung demonstriert. Fünf Oppositionsparteien fürchten Verbotsverfahren, Regierungschef Kobakhidze betont derweil den EU-Kurs.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.euronews.com/2026/11/29/tens-of-thousands-rally-in-georgia-to-demand-return-to-eu-path" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>WHO-Chef Tedros fordert nach Klinikbesuch Aufhebung der US-Sanktionen gegen Kuba</title>
-<link>https://radar724.de/posts/2026-11-29-mittags.html#artikel-4</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-11-29-mittags.html#artikel-4</guid>
-<pubDate>Sun, 29 Nov 2026 12:35:00 +0100</pubDate>
-<description>Nach einem Besuch in einem kubanischen Kinderkrankenhaus hat WHO-Chef Tedros die Aufhebung der US-Sanktionen gefordert. Kinder dürften nicht den Preis für politische Auseinandersetzungen zahlen.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.zdfheute.de/newsticker/schlagzeilen-100.html" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Bericht: Iran soll Starlink für Angriffe auf US-Truppen genutzt haben — Musk reagiert wütend</title>
-<link>https://radar724.de/posts/2026-11-29-mittags.html#artikel-5</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-11-29-mittags.html#artikel-5</guid>
-<pubDate>Sun, 29 Nov 2026 12:35:00 +0100</pubDate>
-<description>Laut Washington-Post-Recherche hat das iranische Militär Starlink für Angriffe auf US-Truppen genutzt. Das Pentagon kennt einen zitierten Geheimbericht eigenen Angaben zufolge nicht.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Kliniken verbieten KI-Brillen: Asklepios untersagt smarte Kamerabrillen flächendeckend</title>
-<link>https://radar724.de/posts/2026-11-29-mittags.html#artikel-6</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-11-29-mittags.html#artikel-6</guid>
-<pubDate>Sun, 29 Nov 2026 12:35:00 +0100</pubDate>
-<description>Klinikbetreiber untersagen betriebsbereite Smart Glasses zum Schutz von Persönlichkeitsrechten und Schweigepflicht. Umstritten bleibt der Einsatz als Hilfsmittel für blinde und sehbehinderte Menschen.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.heise.de/news/Kliniken-schraenken-zunehmend-smarte-Kamerabrillen-ein-11541702.html" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Prognose: Deutsche Exporte nach Lateinamerika wachsen 2026 um 4,8 Prozent auf rund 45 Milliarden Euro</title>
-<link>https://radar724.de/posts/2026-11-29-mittags.html#artikel-7</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-11-29-mittags.html#artikel-7</guid>
-<pubDate>Sun, 29 Nov 2026 12:35:00 +0100</pubDate>
-<description>Deutsche Ausfuhren nach Lateinamerika dürften 2026 um 4,8 Prozent auf rund 45,1 Milliarden Euro steigen. Wichtigster Absatzmarkt bleibt Mexiko; Bremsfaktoren sind EU-Bürokratie und China-Konkurrenz.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.gtai.de/de/trade/lateinamerika/wirtschaftsumfeld/aussenhandel-2045014" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>EU-Haushaltsstreit: Macron wehrt sich gegen Le Pens Vorwürfe — „Merkwürdige Arroganz"</title>
-<link>https://radar724.de/posts/2026-11-29-mittags.html#artikel-8</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-11-29-mittags.html#artikel-8</guid>
-<pubDate>Sun, 29 Nov 2026 12:35:00 +0100</pubDate>
-<description>Emmanuel Macron hat Marine Le Pen im Streit um den EU-Haushalt vorgeworfen, sich ohne Wahl wie eine Regierende zu verhalten. Eine Einigung gilt erst beim Dezember-Gipfel als möglich.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://de.euronews.com/2026/11/28/macron-kontert-le-pen-im-eu-haushaltsstreit-merkwuerdige-arroganz" />
 <r724:ki>true</r724:ki>
 </item>
 </channel>
