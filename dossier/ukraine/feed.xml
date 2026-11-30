@@ -6,8 +6,126 @@
     <atom:link href="https://radar724.de/dossier/ukraine/feed.xml" rel="self" type="application/rss+xml" />
     <description>KI-generierte Dossier-Beiträge zum Ukraine-Krieg (RADAR 724).</description>
     <language>de-de</language>
-    <lastBuildDate>Sun, 29 Nov 2026 06:18:00 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 06:13:55 +0100</lastBuildDate>
     <item>
+      <title>Selenskyj erklärt Waffenruhe entlang der aktuellen Frontlinie für akzeptabel</title>
+      <link>https://radar724.de/dossier/ukraine/posts/2026-11-30.html#artikel-1</link>
+      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-11-30.html#artikel-1</guid>
+      <pubDate>Mon, 30 Nov 2026 06:13:55 +0100</pubDate>
+      <description>Im Al-Jazeera-Interview erklärte Selenskyj, Kiew sei bereit, die Kämpfe entlang der heutigen Kontaktlinie einzufrieren und in Verhandlungen einzutreten. Er nannte das einen sehr großen Kompromiss und schloss eine Anerkennung von Annexionen aus; Moskau reagierte bislang nicht offen.</description>
+      <category>Politik</category>
+      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://kyivindependent.com/ukraine-ready-for-ceasefire-along-current-front-line-zelensky-says/">Kyiv Independent</r724:quelle>
+      <r724:quelle url="https://www.kyivpost.com/post/91521">Kyiv Post</r724:quelle>
+      <r724:quelle url="https://newsukraine.rbc.ua/news/zelenskyy-offers-major-compromise-ukraine-1795942648.html">RBC-Ukraine</r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+    <item>
+      <title>Russische Tagesangriffe treffen Charkiw und Dnipro — unter den Verletzten Kinder</title>
+      <link>https://radar724.de/dossier/ukraine/posts/2026-11-30.html#artikel-2</link>
+      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-11-30.html#artikel-2</guid>
+      <pubDate>Mon, 30 Nov 2026 06:13:55 +0100</pubDate>
+      <description>Drohnen trafen zwei Stadtteile Charkiws; nach ukrainischen Angaben wurden mindestens elf Menschen verletzt, darunter zwei Kinder. In Dnipro brannte ein Wohnhochhaus, ein sechsjähriger Junge wurde verletzt — allesamt Partei-Angaben aus der Ukraine.</description>
+      <category>Front</category>
+      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.pravda.com.ua/eng/news/2026/11/29/8065240/">Ukrainska Pravda</r724:quelle>
+      <r724:quelle url="https://en.lb.ua/news/2026/11/29/52028_number_injured_russian_attack.html">LB.ua</r724:quelle>
+      <r724:quelle url="https://www.ukrinform.net/rubric-ato/4189855-russian-strike-hits-apartment-building-in-central-dnipro-child-injured.html">Ukrinform</r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+    <item>
+      <title>Wochenbilanz: über 3.500 Drohnen, Bomben und Raketen — Abwehr-Claims beider Seiten</title>
+      <link>https://radar724.de/dossier/ukraine/posts/2026-11-30.html#artikel-3</link>
+      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-11-30.html#artikel-3</guid>
+      <pubDate>Mon, 30 Nov 2026 06:13:55 +0100</pubDate>
+      <description>Selenskyj bezifferte den russischen Einsatz der vergangenen Woche auf mehr als 3.500 Flugkörper; der Generalstab meldet rund 77 Prozent abgefangener Strahlturbinen-Drohnen. Alle Zahlen sind Partei-Angaben und nicht unabhängig verifiziert.</description>
+      <category>Luftangriffe</category>
+      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://kyivindependent.com/russia-attacked-ukraine-with-over-3-500-drones-bombs-missiles-in-past-week-zelensky-says/">Kyiv Independent</r724:quelle>
+      <r724:quelle url="https://www.tagesschau.de/ausland/ukraine-russland-angriffe-210.html">tagesschau</r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+    <item>
+      <title>Ukrainischer Schlag auf Stützpunkt der Elite-Drohneneinheit „Rubikon“ in Saporischschja</title>
+      <link>https://radar724.de/dossier/ukraine/posts/2026-11-30.html#artikel-4</link>
+      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-11-30.html#artikel-4</guid>
+      <pubDate>Mon, 30 Nov 2026 06:13:55 +0100</pubDate>
+      <description>Nach ukrainischen Angaben trafen Verbundkräfte eine Basis der Drohneneinheit Rubikon im besetzten Saporischschja. Bei früheren Vorschlügen in Berdjansk sollen über 30 Angehörige getötet worden sein — Partei-Angabe, nicht unabhängig bestätigt.</description>
+      <category>Luftangriffe</category>
+      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://kyivindependent.com/ukraine-war-latest-ukraine-hits-russias-elite-rubicon-drone-unit-base-in-occupied-zaporizhzhia-oblast/">Kyiv Independent</r724:quelle>
+      <r724:quelle url="https://www.pravda.com.ua/eng/news/2026/11/28/8065149/">Ukrainska Pravda</r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+    <item>
+      <title>Vermutlich ukrainische Drohne in der Türkei abgestürzt</title>
+      <link>https://radar724.de/dossier/ukraine/posts/2026-11-30.html#artikel-5</link>
+      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-11-30.html#artikel-5</guid>
+      <pubDate>Mon, 30 Nov 2026 06:13:55 +0100</pubDate>
+      <description>Medienberichten zufolge stürzte eine offenbar ukrainische Drohne in der Türkei ab und beschädigte in vier Häusern Fensterscheiben — ein Beleg dafür, dass der Drohnenkrieg gelegentlich weit über das Kampfgebiet hinaus wirkt.</description>
+      <category>Luftangriffe</category>
+      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://kyivindependent.com/ukraine-war-latest-ukraine-hits-russias-elite-rubicon-drone-unit-base-in-occupied-zaporizhzhia-oblast/">Kyiv Independent</r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+    <item>
+      <title>Fast die Hälfte der Polen für Abbruch der diplomatischen Beziehungen zu Russland</title>
+      <link>https://radar724.de/dossier/ukraine/posts/2026-11-30.html#artikel-6</link>
+      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-11-30.html#artikel-6</guid>
+      <pubDate>Mon, 30 Nov 2026 06:13:55 +0100</pubDate>
+      <description>Einer Umfrage zufolge will fast die Hälfte der Polen die diplomatischen Beziehungen zu Moskau abbrechen; zugleich wird über lockerere Abschussregeln für russische Raketen über polnischem Gebiet gestritten.</description>
+      <category>Politik</category>
+      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://kyivindependent.com/nearly-half-of-poles-want-to-cut-diplomatic-ties-with-russia/">Kyiv Independent</r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+    <item>
+      <title>Deutschland fürchtet Ausweitung des Krieges auf die Ostsee</title>
+      <link>https://radar724.de/dossier/ukraine/posts/2026-11-30.html#artikel-7</link>
+      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-11-30.html#artikel-7</guid>
+      <pubDate>Mon, 30 Nov 2026 06:13:55 +0100</pubDate>
+      <description>Nach einem Spiegel-Bericht sorgt sich Berlin, dass ukrainische Angriffe auf russische Schiffe den Krieg auf die Ostsee ausweiten könnten; der Ukraine wird Zurückhaltung nahelegt.</description>
+      <category>Politik</category>
+      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.pravda.com.ua/eng/news/2026/11/29/8065187/">Ukrainska Pravda</r724:quelle>
+      <r724:quelle url="https://en.lb.ua/news/2026/11/29/52018_spiegel_germany_fears_war_could.html">LB.ua</r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+    <item>
+      <title>Schweiz lockert Waffenexporte — Lieferungen an Kriegsparteien bleiben verboten</title>
+      <link>https://radar724.de/dossier/ukraine/posts/2026-11-30.html#artikel-8</link>
+      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-11-30.html#artikel-8</guid>
+      <pubDate>Mon, 30 Nov 2026 06:13:55 +0100</pubDate>
+      <description>Die Stimmenden nahmen einfachere Regeln für Rüstungsexporte an. An Kriegsparteien wie die Ukraine darf weiterhin nicht geliefert werden; Beobachter lesen das Votum als Signal an die europäische Rüstungsindustrie.</description>
+      <category>Politik</category>
+      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-100.html">tagesschau</r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+    <item>
+      <title>Moldau: Pro-russische Region Gagauzien wählt EU-offenen Anführer</title>
+      <link>https://radar724.de/dossier/ukraine/posts/2026-11-30.html#artikel-9</link>
+      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-11-30.html#artikel-9</guid>
+      <pubDate>Mon, 30 Nov 2026 06:13:55 +0100</pubDate>
+      <description>In der bisher pro-russisch ausgerichteten autonomen Region Gagauzien wurde ein Anführer gewählt, der einen EU-Beitritt Moldaus nicht ausschließt (Agenturbericht).</description>
+      <category>Politik</category>
+      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.straitstimes.com/world/europe/moldovas-pro-russian-gagauzia-region-elects-new-leader">The Straits Times (Reuters)</r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+    <item>
+      <title>Bundeswehr baut Drohnenregiment nach den Lehren des Ukraine-Krieges</title>
+      <link>https://radar724.de/dossier/ukraine/posts/2026-11-30.html#artikel-10</link>
+      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-11-30.html#artikel-10</guid>
+      <pubDate>Mon, 30 Nov 2026 06:13:55 +0100</pubDate>
+      <description>Deutschland stellt sein erstes Drohnenregiment auf ukrainische Kampferfahrung und US-Technologie ab — nach Fachberichten eine der wichtigsten organisatorischen Konsequenzen aus dem Drohnenkrieg.</description>
+      <category>Politik</category>
+      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.heise.de/news/Drohnenregiment-Bundeswehr-setzt-auf-ukrainische-Kampferfahrung-und-US-Tech-11541810.html">heise online</r724:quelle>
+      <r724:quelle url="https://www.defensenews.com/global/europe/2026/10/05/germany-to-set-up-first-drone-regiment-next-year-modeled-after-ukraine-war-lessons/">Defense News</r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+<item>
       <title>Russische Angriffe töten landesweit mindestens zehn Menschen — Schwerpunkt Nizhyn</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-11-29.html#artikel-1</link>
       <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-11-29.html#artikel-1</guid>
@@ -20,7 +138,7 @@
       <r724:quelle url="https://www.deutschlandfunk.de/mindestens-zehn-tote-bei-russischen-drohnenangriffen-in-der-ukraine-104.html">Deutschlandfunk</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+<item>
       <title>Ukraine meldet Treffer auf Rubikon-Stützpunkt in Berdjansk — nicht unabhängig bestätigt</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-11-29.html#artikel-2</link>
       <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-11-29.html#artikel-2</guid>
@@ -33,7 +151,7 @@
       <r724:quelle url="https://www.ukrinform.net/rubric-ato/4189633-defence-forces-confirm-neutralisation-of-russian-rubicon-group-leadership-in-berdiansk.html">Ukrinform</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+<item>
       <title>Angriffsreihe auf Städte: Tote in Saporischschja, Kremenchuk und Charkiw — Getreide in Odessa zerstört</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-11-29.html#artikel-3</link>
       <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-11-29.html#artikel-3</guid>
@@ -46,7 +164,7 @@
       <r724:quelle url="https://www.pravda.com.ua/eng/news/2026/11/28/8065105/">Ukrainska Pravda</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+<item>
       <title>Kiew am Tag getroffen: Drohnen erreichen kritische Infrastruktur — eine Tote</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-11-29.html#artikel-4</link>
       <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-11-29.html#artikel-4</guid>
@@ -59,7 +177,7 @@
       <r724:quelle url="https://meduza.io/news/2026/11/28/rossiyskie-voyska-atakovali-kiev-bespilotnikami-mer-goroda-predupredil-o-vozmozhnyh-pereboyah-s-vodoy-i-elektrichestvom">Meduza</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+<item>
       <title>Tiefziel Rostow: Treffer auf Raffinerie Nowoschachtinsk und Pipeline-Knoten über 1.300 km hinter der Front</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-11-29.html#artikel-5</link>
       <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-11-29.html#artikel-5</guid>
@@ -72,7 +190,7 @@
       <r724:quelle url="https://www.pravda.com.ua/eng/news/2026/11/28/8065136/">Ukrainska Pravda</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+<item>
       <title>Brücken im Visier: Russland greift so viele Brücken an wie seit Kriegsbeginn nicht</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-11-29.html#artikel-6</link>
       <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-11-29.html#artikel-6</guid>
@@ -84,7 +202,7 @@
       <r724:quelle url="https://www.n-tv.de/politik/CDU-Politiker-will-Kiew-bei-seiner-Kriegsfuehrung-freie-Hand-lassen-id31589568.html">n-tv</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+<item>
       <title>Selenskyj schränkt Medienberichte über Schäden an kritischer Infrastruktur ein</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-11-29.html#artikel-7</link>
       <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-11-29.html#artikel-7</guid>
@@ -97,7 +215,7 @@
       <r724:quelle url="https://www.n-tv.de/politik/Ukrainische-Regierung-will-Berichterstattung-ueber-Folgen-russischer-Angriffe-einschraenken-id31589780.html">n-tv</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+<item>
       <title>Korvetten-Streit: Meloni empört über ukrainischen Angriff vor Libyen — ohne Absprache</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-11-29.html#artikel-8</link>
       <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-11-29.html#artikel-8</guid>
@@ -110,7 +228,7 @@
       <r724:quelle url="https://www.deutschlandfunk.de/selenskyj-angriff-auf-russisches-kriegsschiff-bei-libyschem-hafen-ohne-absprache-mit-europaeischen-p-104.html">Deutschlandfunk</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+<item>
       <title>Selenskyj sanktioniert russische Drohnenhersteller — Gesetz zum Sondertribunal unterzeichnet</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-11-29.html#artikel-9</link>
       <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-11-29.html#artikel-9</guid>
@@ -122,7 +240,7 @@
       <r724:quelle url="https://www.pravda.com.ua/eng/news/2026/11/28/8065141/">Ukrainska Pravda</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+<item>
       <title>Österreich: Zwei Ukrainer erneut in Spionage-Haft — Ungarn hebt Verbot für Drohnen-Kommandeur auf</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-11-29.html#artikel-10</link>
       <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-11-29.html#artikel-10</guid>
@@ -134,7 +252,7 @@
       <r724:quelle url="https://meduza.io/news/2026/11/28/vengriya-otmenila-zapret-na-v-ezd-dlya-komanduyuschego-silami-bespilotnyh-sistem-vsu-roberta-madyara-brovdi-ego-vveli-posle-udarov-dronami-po-nefteprovodu-druzhba">Meduza</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+<item>
       <title>Rekrutierungsfalle: Russische Armee wirbt Meduza-Reportage zufolge massenhaft Brasilianer an</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-11-29.html#artikel-11</link>
       <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-11-29.html#artikel-11</guid>
@@ -146,7 +264,7 @@
       <r724:quelle url="https://www.pravda.com.ua/eng/news/2026/11/28/8065132/">Ukrainska Pravda</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+<item>
       <title>Datenleak belegt Ausmaß der russischen Kriegsverluste — tagesschau wertet Rosstat-Daten aus</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-11-29.html#artikel-12</link>
       <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-11-29.html#artikel-12</guid>
@@ -495,123 +613,6 @@
       <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
       <r724:quelle url="https://kyivindependent.com/us-consortium-announces-deal-to-acquire-sanctioned-russian-oil-company-lukoils-global-subsidiary/">Kyiv Independent</r724:quelle>
       <r724:quelle url="https://www.cnbc.com/2026/11/25/investors-led-by-todd-boehly-to-buy-lukoil-oil-and-gas-assets-outside-russia.html">CNBC</r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Ukraine-Politik im Kurzüberblick: US-Lieferungen, Chemiewaffen-Appell, Tribunal-Ausschuss, Gefangenenaustausch</title>
-      <link>https://radar724.de/dossier/ukraine/posts/2026-11-26.html#artikel-10</link>
-      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-11-26.html#artikel-10</guid>
-      <pubDate>Thu, 26 Nov 2026 05:51:59 +0100</pubDate>
-      <description>Selenskyj meldet keine Beschleunigung der US-Luftverteidigungslieferungen; über 30 Staaten fordern ein Ende des Chemiewaffen-Einsatzes; die Rada stimmt dem Tribunal-Beitritt zu; ein Gefangenenaustausch mit über 1.000 Menschen wird angekündigt.</description>
-      <category>Politik</category>
-      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://kyivindependent.com/no-good-news-from-us-on-accelerating-air-defense-missile-deliveries-zelensky-says/">Kyiv Independent</r724:quelle>
-      <r724:quelle url="https://kyivindependent.com/over-30-countries-demand-russia-stop-using-chemical-agents-as-weapons-of-war-in-ukraine/">Kyiv Independent</r724:quelle>
-      <r724:quelle url="https://kyivindependent.com/parliament-backs-ukraines-joining-management-committee-of-special-tribunal-on-russian-aggression/">Kyiv Independent</r724:quelle>
-      <r724:quelle url="https://www.pravda.com.ua/eng/news/2026/11/25/8064649/">Ukrainska Pravda (EN)</r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Kushner nennt Putin „historische Persönlichkeit“ und „Großmeister der Politik“</title>
-      <link>https://radar724.de/dossier/ukraine/posts/2026-11-26.html#artikel-11</link>
-      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-11-26.html#artikel-11</guid>
-      <pubDate>Thu, 26 Nov 2026 05:51:59 +0100</pubDate>
-      <description>US-Sondergesandter Jared Kushner hat Putin in einem Interview als historische Persönlichkeit und Großmeister der Politik bezeichnet; Kollege Witkoff nannte ihn zuvor einen Humanisten. Einordnungen des US-Vermittlungsteams, keine Faktendarstellung.</description>
-      <category>Politik</category>
-      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://meduza.io/news/2026/11/26/dzhared-kushner-nazval-putina-istoricheskoy-lichnostyu-i-grossmeysterom-politiki-ego-kollega-stiv-uitkoff-nazyval-rossiyskogo-prezidenta-gumanistom">Meduza (RU)</r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Front eingefroren — Brücken werden zum neuen Schlachtfeld</title>
-      <link>https://radar724.de/dossier/ukraine/posts/2026-11-25.html#artikel-1</link>
-      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-11-25.html#artikel-1</guid>
-      <pubDate>Wed, 25 Nov 2026 06:21:00 +0100</pubDate>
-      <description>Mit den eingefrorenen Frontlinien verlagert Russland seine Angriffe auf Brücken — zuerst in Kiew, wo seit Oktober Metro-Verbindungen zerstört sind und Pendler stundenlang zu Fuß gehen. Einen Monat später zerstörte die Ukraine die Krim-Brücke teilweise.</description>
-      <category>Front</category>
-      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://kyivindependent.com/bridges-become-new-battlefield-between-russia-and-ukraine-as-front-line-gains-freeze/">Kyiv Independent</r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Generalstab UA meldet Jahres-Rekord von 432.519 russischen Verlusten seit Jahresbeginn</title>
-      <link>https://radar724.de/dossier/ukraine/posts/2026-11-25.html#artikel-2</link>
-      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-11-25.html#artikel-2</guid>
-      <pubDate>Wed, 25 Nov 2026 06:21:00 +0100</pubDate>
-      <description>Fünf Wochen vor Jahresende meldet der ukrainische Generalstab 432.519 russische Militär-Verluste seit Januar — einseitige Partei-Zählung, nicht unabhängig bestätigt. Zum Vergleich: Meduza und Mediazona zählen nach geleakten Rosstat-Daten mindestens 700.000 Tote im gesamten Krieg.</description>
-      <category>Front</category>
-      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://kyivindependent.com/russia-breaks-yearly-troop-losses-record-in-ukraine-at-432-519-casualties-general-staff-says/">Kyiv Independent</r724:quelle>
-      <r724:quelle url="https://meduza.io/feature/2026/11/24/utechka-bazy-rosstata-pozvolila-otsenit-poteri-rossii-v-voyne-s-ukrainoy-a-chto-stalo-izvestno-esche">Meduza</r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Kinburn-Nehrung: Rund 100 Zivilisten ohne Lebensmittel und Medizin eingeschlossen</title>
-      <link>https://radar724.de/dossier/ukraine/posts/2026-11-25.html#artikel-3</link>
-      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-11-25.html#artikel-3</guid>
-      <pubDate>Wed, 25 Nov 2026 06:21:00 +0100</pubDate>
-      <description>Auf der russisch besetzten Kinburn-Nehrung sitzen nach ukrainischen Angaben rund 100 Zivilisten fest; Verantwortliche rufen zu einer Rettungsmission auf. Eine russische Gegenäußerung liegt nicht vor.</description>
-      <category>Front</category>
-      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://kyivindependent.com/around-100-civilians-trapped-on-russian-occupied-kinburn-spit-face-severe-food-medicine-shortages-ukrainian-officials-say/">Kyiv Independent</r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Ukrainische Drohnen treffen Berichten zufolge Raffinerien in Sysran und Kujbyschew</title>
-      <link>https://radar724.de/dossier/ukraine/posts/2026-11-25.html#artikel-4</link>
-      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-11-25.html#artikel-4</guid>
-      <pubDate>Wed, 25 Nov 2026 06:21:00 +0100</pubDate>
-      <description>In der Nacht zum 25. November brannten Berichten zufolge zwei Raffinerien im russischen Samara-Gebiet nach einem massiven Drohnenangriff — rund 1.000 Kilometer hinter der Front. Meldungen beruhen auf Monitoring-Kanälen und Augenzeugen-Videos, nicht unabhängig bestätigt.</description>
-      <category>Luftangriffe</category>
-      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://kyivindependent.com/ukrainian-drones-reportedly-strike-russian-oil-refineries-in-massive-attack/">Kyiv Independent</r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Widerspruchs-Gegenüberstellung: Putin kündigt Antwort auf Raffinerien-Schläge an — Kiew kontert</title>
-      <link>https://radar724.de/dossier/ukraine/posts/2026-11-25.html#artikel-5</link>
-      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-11-25.html#artikel-5</guid>
-      <pubDate>Wed, 25 Nov 2026 06:21:00 +0100</pubDate>
-      <description>Putin behauptet, die Ukraine ignoriere Trumps Bitte um Schonung von Öl-Anlagen, und kündigt eine unausweichliche Antwort an; Ukraines Außenminister Ssybiha rät ihm, den Krieg zu beenden. Beide Darstellungen sind Partei-Statements.</description>
-      <category>Luftangriffe</category>
-      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.pravda.com.ua/eng/news/2026/11/24/8064477/">Ukrainska Pravda</r724:quelle>
-      <r724:quelle url="https://www.pravda.com.ua/eng/news/2026/11/24/8064490/">Ukrainska Pravda</r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Russische Angriffe auf ukrainische Städte: Tote in Odessa und Sumy, Verletzte in Kiew und Dnipro</title>
-      <link>https://radar724.de/dossier/ukraine/posts/2026-11-25.html#artikel-6</link>
-      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-11-25.html#artikel-6</guid>
-      <pubDate>Wed, 25 Nov 2026 06:21:00 +0100</pubDate>
-      <description>Ein Angriff auf die Oblast Odessa tötete zwei Menschen, darunter einen Jugendlichen; in Sumy tötete eine Glasfaser-FPV-Drohne einen 76-Jährigen im Auto; in Dnipro wurden bei einem Hochhaus-Treffer vier Menschen verletzt. Opferzahlen als Partei-Angaben gekennzeichnet.</description>
-      <category>Luftangriffe</category>
-      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://kyivindependent.com/russian-attacks-kill-2-in-odesa-oblast-including-child-injure-more-in-kyiv/">Kyiv Independent</r724:quelle>
-      <r724:quelle url="https://www.pravda.com.ua/eng/news/2026/11/24/8064493/">Ukrainska Pravda</r724:quelle>
-      <r724:quelle url="https://www.pravda.com.ua/eng/news/2026/11/24/8064444/">Ukrainska Pravda</r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Statuswechsel: Selenskyj bekennt sich zum Drohnenangriff auf die Sparta II im Finnischen Meerbusen</title>
-      <link>https://radar724.de/dossier/ukraine/posts/2026-11-25.html#artikel-7</link>
-      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-11-25.html#artikel-7</guid>
-      <pubDate>Wed, 25 Nov 2026 06:21:00 +0100</pubDate>
-      <description>Von unbestätigt zu bestätigt: Selenskyj bestätigte gegenüber Bloomberg erstmals offiziell, dass die Ukraine am 21. November das sanktionierte russische Frachtschiff Sparta II mit einer Drohne angriff — und räumte Sorgen unter Verbündeten ein.</description>
-      <category>Luftangriffe</category>
-      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://kyivindependent.com/zelensky-confirms-ukrainian-attack-on-russian-ship-in-gulf-of-finland/">Kyiv Independent</r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Naftogaz: Über 800 Angriffe auf ukrainische Öl- und Gas-Anlagen seit Kriegsbeginn</title>
-      <link>https://radar724.de/dossier/ukraine/posts/2026-11-25.html#artikel-8</link>
-      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-11-25.html#artikel-8</guid>
-      <pubDate>Wed, 25 Nov 2026 06:21:00 +0100</pubDate>
-      <description>Der ukrainische Energie-Konzern Naftogaz meldet mehr als 800 Angriffe auf seine Anlagen seit Beginn der Invasion — die Produktion laufe dennoch weiter. Unternehmens-Angabe mit Absender-Kennzeichnung, nicht unabhängig verifiziert.</description>
-      <category>Luftangriffe</category>
-      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.pravda.com.ua/eng/news/2026/11/24/8064489/">Ukrainska Pravda</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
   </channel>
