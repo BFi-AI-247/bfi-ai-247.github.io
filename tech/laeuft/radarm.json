@@ -3,6 +3,12 @@
   "job": "RadarM",
   "laeufe": [
     {
+      "datum": "2026-12-01",
+      "ist_start": "2026-12-01T06:26:00+01:00",
+      "dauer_min": 2,
+      "status": "ok"
+    },
+    {
       "datum": "2026-11-30",
       "ist_start": "2026-11-30T06:57:36+01:00",
       "dauer_min": 5,
@@ -173,12 +179,6 @@
     {
       "datum": "2026-10-30",
       "ist_start": "2026-10-30T06:33:00+01:00",
-      "dauer_min": 6,
-      "status": "ok"
-    },
-    {
-      "datum": "2026-10-29",
-      "ist_start": "2026-10-29T06:10:21+01:00",
       "dauer_min": 6,
       "status": "ok"
     }
