@@ -435,3 +435,4 @@ idstein/posts/2026-12-01-morgens.html
 posts/2026-12-01-mittags.html
 posts/2026-12-01-abends.html
 posts/2026-12-01-nachts.html
+idstein/posts/2026-12-02-morgens.html
