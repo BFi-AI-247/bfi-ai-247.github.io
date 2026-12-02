@@ -6,7 +6,108 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Wed, 02 Dec 2026 12:57:00 +0100</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 19:03:00 +0100</lastBuildDate>
+<item>
+  <title>Russische Drohne schlägt unmittelbar neben deutscher Botschaft in Kiew ein</title>
+  <link>https://radar724.de/posts/2026-12-02-abends.html#artikel-1</link>
+  <guid>https://radar724.de/posts/2026-12-02-abends.html#artikel-1</guid>
+  <pubDate>Wed, 02 Dec 2026 19:03:00 +0100</pubDate>
+  <description>Eine russische Drohne schlug rund 30 Meter vor der deutschen Vertretung ein; in Kiew starben bei der Angriffswelle mindestens acht Menschen. Präsident Selenskyj forderte erneut mehr Flugabwehr.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-114.html"/>
+  <r724:quelle url="https://www.zdfheute.de/politik/ausland/kiew-deutsche-botschaft-drohne-ukraine-krieg-russland-100.html"/>
+  <r724:quelle url="https://www.euronews.com/2026/12/02/russian-drone-crashes-near-german-embassy-in-kyiv-damaging-nearby-opera-house"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>NATO bleibt gespalten: Kein Konsens über Abfang russischer Flugkörper über der Ukraine</title>
+  <link>https://radar724.de/posts/2026-12-02-abends.html#artikel-2</link>
+  <guid>https://radar724.de/posts/2026-12-02-abends.html#artikel-2</guid>
+  <pubDate>Wed, 02 Dec 2026 19:03:00 +0100</pubDate>
+  <description>Generalsekretär Rutte räumt ein, dass es keinen Konsens über ein Abfangen russischer Flugkörper über der Ukraine gibt; beraten wird ein Vorstoß nach Luftraumverletzungen.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/ausland/europa/nato-aussenminister-106.html"/>
+  <r724:quelle url="https://www.zdfheute.de/politik/ausland/nato-treffen-bruessel-ukraine-krieg-russland-100.html"/>
+  <r724:quelle url="https://www.ksta.de/politik/nato-in-bruessel-abschuesse-russischer-flugkoerper-beraten-1430240"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Wintersturm flutet Zeltlager im Gazastreifen — mindestens 20.000 Zelte betroffen</title>
+  <link>https://radar724.de/posts/2026-12-02-abends.html#artikel-3</link>
+  <guid>https://radar724.de/posts/2026-12-02-abends.html#artikel-3</guid>
+  <pubDate>Wed, 02 Dec 2026 19:03:00 +0100</pubDate>
+  <description>Winterstürme fluteten Zeltlager im Gazastreifen; mindestens 20.000 Zelte sind Berichten zufolge betroffen, Hilfsorganisationen warnen vor Seuchen.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/ausland/asien/gaza-unwetter-ueberflutungen-fluechtlingslager-100.html"/>
+  <r724:quelle url="https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak"/>
+  <r724:quelle url="https://www.france24.com/en/live-news/20261202-rain-floods-20-000-tents-for-displaced-gazans-hamas"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>DAX schließt 0,95 Prozent fester — Sprung über die 50-Tage-Linie</title>
+  <link>https://radar724.de/posts/2026-12-02-abends.html#artikel-4</link>
+  <guid>https://radar724.de/posts/2026-12-02-abends.html#artikel-4</guid>
+  <pubDate>Wed, 02 Dec 2026 19:03:00 +0100</pubDate>
+  <description>Der DAX schließt bei 25.801,24 Punkten 0,95 Prozent fester und springt über seine 50-Tage-Linie; Airbus zieht um 6,4 Prozent an.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-nvidia-buffett-100.html"/>
+  <r724:quelle url="https://www.n-tv.de/wirtschaft/der_boersen_tag/Der-Boersen-Tag-Mittwoch-2-Dezember-2026-id31600789.html"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Update: Spritpreisdeckel bringt Autofahrern rechnerisch nur 10 bis 15 Euro im Jahr</title>
+  <link>https://radar724.de/posts/2026-12-02-abends.html#artikel-5</link>
+  <guid>https://radar724.de/posts/2026-12-02-abends.html#artikel-5</guid>
+  <pubDate>Wed, 02 Dec 2026 19:03:00 +0100</pubDate>
+  <description>RWI-Rechnungen zum Kabinettbeschluss: abseits der Autobahnen nur 1,3 bis 1,9 Cent je Liter weniger — rund 10 bis 15 Euro im Jahr bei 800 Litern Verbrauch.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/inland/innenpolitik/spritpreisdeckel-entlastung-100.html"/>
+  <r724:quelle url="https://www.rwi-essen.de/presse/wissenschaftskommunikation/pressemitteilungen/detail/verschaerfter-spritpreisdeckel-wuerde-autofahrer-wenig-entlasten"/>
+  <r724:quelle url="https://www.n-tv.de/ticker/RWI-Spritpreisdeckel-erleichtert-Autofahrer-nur-um-10-15-Euro-jaehrlich-id31602637.html"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Paket-Rekord: DHL sortiert erstmals rund 13 Millionen Sendungen an einem Tag</title>
+  <link>https://radar724.de/posts/2026-12-02-abends.html#artikel-6</link>
+  <guid>https://radar724.de/posts/2026-12-02-abends.html#artikel-6</guid>
+  <pubDate>Wed, 02 Dec 2026 19:03:00 +0100</pubDate>
+  <description>Der Logistiker sortierte von Dienstag auf Mittwoch rund 13 Millionen Pakete in Deutschland — mehr als jemals an einem Tag; Auslöser sind die Black-Week-Rabatte.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://group.dhl.com/en/media-relations/press-releases/2026/black-week-2026-drives-peak-volumes-across-dhl-networks.html"/>
+  <r724:quelle url="https://www.ksta.de/wirtschaft/dhl-paket-rekord-so-viele-pakete-wie-nie-an-einem-tag-1430618"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>ESA veröffentlicht Gaia-Katalog: 400 Terabyte Daten und Rekordfunde bei Schwarzen Löchern</title>
+  <link>https://radar724.de/posts/2026-12-02-abends.html#artikel-7</link>
+  <guid>https://radar724.de/posts/2026-12-02-abends.html#artikel-7</guid>
+  <pubDate>Wed, 02 Dec 2026 19:03:00 +0100</pubDate>
+  <description>Der Gaia-Katalog DR4 umfasst 400 Terabyte: 1,5 Billionen Messungen an 2,8 Milliarden Sternen — mit Rekordfunden bei ruhenden Schwarzen Löchern.</description>
+  <category>Space &amp; Forschung</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"/>
+  <r724:quelle url="https://www.weltderphysik.de/gebiet/universum/nachrichten/2026/gaia-neuer-riesenkatalog-der-milchstrasse"/>
+  <r724:quelle url="https://phys.org/news/2026-12-billions-stars-revealed-latest-milky.html"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Milliarden für deutsche Offensivfähigkeiten im Weltraum geplant</title>
+  <link>https://radar724.de/posts/2026-12-02-abends.html#artikel-8</link>
+  <guid>https://radar724.de/posts/2026-12-02-abends.html#artikel-8</guid>
+  <pubDate>Wed, 02 Dec 2026 19:03:00 +0100</pubDate>
+  <description>Vertraulichen Unterlagen zufolge will das Verteidigungsministerium noch im Dezember ein Paket für Weltraumwaffen- und Störfähigkeiten durch den Bundestag bringen.</description>
+  <category>Space &amp; Forschung</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/investigativ/ndr-wdr/weltraum-waffen-bundesregierung-100.html"/>
+  <r724:quelle url="https://www.br.de/nachrichten/meldung/bundesregierung-plant-fast-7-milliarden-euro-fuer-deutsche-weltraumbewaffnung,30082da6e"/>
+  <r724:ki>true</r724:ki>
+</item>
 <item>
 <title>Sechs Tote bei russischem Angriff auf Busbahnhof in Charkiw</title>
 <link>https://radar724.de/posts/2026-12-02-mittags.html#artikel-1</link>
@@ -525,94 +626,13 @@
   <r724:quelle url="https://www.zeit.de/arbeit/2026-12/umfrage-berufseinsteiger-personaler-jobsuche-deutschland-gxe" />
 <r724:ki>true</r724:ki>
 </item>
-<item><title>DAX schließt 0,73 Prozent fester — auch die Wall Street legt zu</title>
-<link>https://radar724.de/posts/2026-12-01-abends.html#artikel-7</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-01-abends.html#artikel-7</guid>
-<pubDate>Tue, 01 Dec 2026 19:03:00 +0100</pubDate>
-<description>Der DAX beendete den Handelstag mit 25.558,80 Punkten und 0,73 Prozent Plus; bessere Konjunkturdaten und die gesunkene Euroraum-Inflation halfen. Der S&amp;P 500 stand im frühen US-Handel rund 0,8 Prozent höher.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.finanzen.net/nachricht/aktien/heute-im-fokus-01-12-2026-16094984" />
-  <r724:quelle url="https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html" />
-<r724:ki>true</r724:ki>
-</item>
-<item><title>Inflation im Euroraum sinkt stärker als erwartet auf 3,7 Prozent</title>
-<link>https://radar724.de/posts/2026-12-01-abends.html#artikel-8</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-01-abends.html#artikel-8</guid>
-<pubDate>Tue, 01 Dec 2026 19:03:00 +0100</pubDate>
-<description>Nach der Eurostat-Schnellschätzung sank die Jahresteuerung im Euroraum im November auf 3,7 Prozent — der erste Rückgang seit Juni. Der Wert entlastet die Europäische Zentralbank.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap?ref=n3_sticker" />
-  <r724:quelle url="https://www.tagesschau.de/wirtschaft/konjunktur/inflation-eurozone-november-100.html" />
-  <r724:quelle url="https://de.euronews.com/2026/12/01/eurozonen-inflation-fallt-auf-37-prozent-erster-ruckgang-seit-juni" />
-<r724:ki>true</r724:ki>
-</item>
-<item><title>Update: Spritpreisdeckel vor Kabinett-Beschluss — SPD dringt auf Nachbesserungen</title>
-<link>https://radar724.de/posts/2026-12-01-abends.html#artikel-9</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-01-abends.html#artikel-9</guid>
-<pubDate>Tue, 01 Dec 2026 19:03:00 +0100</pubDate>
-<description>Der Entwurf für den Spritpreisdeckel sieht einen werktags berechneten Höchstpreis und Bußgelder bis zu 500.000 Euro vor; Autobahntankstellen bleiben ausgenommen. Die SPD-Fraktion fordert Nachbesserungen, das Kabinett beschließt am Mittwoch.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/inland/innenpolitik/spritpreisdeckel-entwurf-kabinett-100.html" />
-  <r724:quelle url="https://www.allgaeuer-zeitung.de/politik/spritpreis-eher-kommt-das-christkind-als-dass-die-wirtschaftsministerin-was-gegen-die-interessen-der-oelkonzerne-tut-115651291" />
-<r724:ki>true</r724:ki>
-</item>
-<item><title>Kanada meldet KI-gestützten Cyberangriff auf Regierungsnetze</title>
-<link>https://radar724.de/posts/2026-12-01-mittags.html#artikel-1</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-01-mittags.html#artikel-1</guid>
-<pubDate>Tue, 01 Dec 2026 12:19:00 +0100</pubDate>
-<description>Die kanadische Regierung meldet Angriffe mit KI-gestützten Werkzeugen auf ihre Netzwerke und nimmt als Vorsichtsmaßnahme Webseiten vorübergehend offline. Das Cyberzentrum warnt, KI helfe Angreifern, bekannte Schwachstellen schneller auszunutzen.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html" />
-  <r724:quelle url="https://www.cbc.ca/news/canada/federal-government-suspected-ai-cyberattack-9.7442795" />
-<r724:ki>true</r724:ki>
-</item>
-<item><title>US-Demokraten wählen heute ihren Senats-Führer — Schumer gegen Van Hollen</title>
-<link>https://radar724.de/posts/2026-12-01-mittags.html#artikel-2</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-01-mittags.html#artikel-2</guid>
-<pubDate>Tue, 01 Dec 2026 12:19:00 +0100</pubDate>
-<description>Die Demokraten im US-Senat wählen in geheimer Abstimmung ihren neuen Majority Leader: Amtsinhaber Chuck Schumer (76) trifft auf Herausforderer Chris Van Hollen (67). 28 Stimmen sind nötig; 17 Senatoren haben sich öffentlich für Schumer ausgesprochen, sieben für Van Hollen.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.wqln.org/npr-news/2026-12-01/senate-democrats-to-pick-between-schumer-and-van-hollen-for-their-majority-leader" />
-  <r724:quelle url="https://abcnews.com/Politics/senate-majority-leader-election-schumer-van-hollen-test/story?id=138536604" />
-<r724:ki>true</r724:ki>
-</item>
-<item><title>SPD legt 111 Thesen für neues Grundsatzprogramm vor</title>
-<link>https://radar724.de/posts/2026-12-01-mittags.html#artikel-3</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-01-mittags.html#artikel-3</guid>
-<pubDate>Tue, 01 Dec 2026 12:19:00 +0100</pubDate>
-<description>Die SPD stellt ein Arbeitspapier mit 111 Thesen für ihr neues Grundsatzprogramm vor, das 2027 in Leipzig beschlossen werden soll. Das Papier übt scharfe Kapitalismuskritik, stellt die Macht- und Eigentumsfrage und schließt Enteignungen nicht aus.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.n-tv.de/ticker/Neue-geplantes-SPD-Grundsatzprogramm-uebt-starke-Kapitalismuskritik-id31593612.html" />
-  <r724:quelle url="https://www.focus.de/politik/deutschland/spd-warnt-in-neuem-papier-vor-der-macht-von-milliardaeren_844137d5-b0ce-4aa1-849d-59b83f23d8a4.html" />
-<r724:ki>true</r724:ki>
-</item>
-<item><title>Importpreise steigen um 12,2 Prozent — stärkster Anstieg seit vier Jahren</title>
-<link>https://radar724.de/posts/2026-12-01-mittags.html#artikel-4</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-01-mittags.html#artikel-4</guid>
-<pubDate>Tue, 01 Dec 2026 12:19:00 +0100</pubDate>
-<description>Die Importpreise legten im Oktober um 12,2 Prozent gegenüber dem Vorjahr zu — der stärkste Anstieg seit November 2022. Besonders Energieimporte in Primärformen (+21,6 Prozent) und Nichteisenmetalle wie Kupfer (+19,7 Prozent) verteuerten sich.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_414_614.html" />
-  <r724:quelle url="https://statistiken-aktuell.de/importpreise-oktober-2026-datenmonitor/" />
-<r724:ki>true</r724:ki>
-</item>
-<item><title>Einzelhandel wächst im Oktober leicht — Onlinehandel legt deutlich zu</title>
-<link>https://radar724.de/posts/2026-12-01-mittags.html#artikel-5</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-01-mittags.html#artikel-5</guid>
-<pubDate>Tue, 01 Dec 2026 12:19:00 +0100</pubDate>
-<description>Der Einzelhandelsumsatz stieg im Oktober real um 0,5 Prozent zum Vormonat, lag aber 2,1 Prozent unter dem Vorjahresmonat. Der Internet- und Versandhandel wuchs real um 6,1 Prozent gegenüber Oktober 2025.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_415_45212.html" />
-  <r724:quelle url="https://www.gabot.de/ansicht/statistik-einzelhandelsumsatz-im-oktober-hoeher-als-im-vormonat-444146.html" />
-<r724:ki>true</r724:ki>
-</item>
+
+
+
+
+
+
+
+
 </channel>
 </rss>
