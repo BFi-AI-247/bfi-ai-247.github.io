@@ -6,7 +6,127 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Tue, 01 Dec 2026 23:22:00 +0100</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 06:26:00 +0100</lastBuildDate>
+<item>
+<title>US-Investor Warren Buffett ist tot</title>
+<link>https://radar724.de/posts/2026-12-02-morgens.html#artikel-1</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-02-morgens.html#artikel-1</guid>
+<pubDate>Wed, 02 Dec 2026 06:26:00 +0100</pubDate>
+<description>Der Investor starb nach Angaben seiner Gesellschaft Berkshire Hathaway im Alter von 96 Jahren. Er formte aus einer Textilfirma einen Billionen-Konzern und gilt als prägendster Wertanleger seiner Generation.</description>
+<category>Wirtschaft &amp; Finanzen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/ausland/amerika/warren-buffett-tot-100.html" />
+  <r724:quelle url="https://www.n-tv.de/wirtschaft/der_boersen_tag/Der-Boersen-Tag-Mittwoch-2-Dezember-2026-id31600789.html" />
+  <r724:quelle url="https://www.cbsnews.com/news/warren-buffett-berkshire-hathaway-dies-age-96/" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Hessen zeichnet Selenskyj mit der Wilhelm-Leuschner-Medaille aus</title>
+<link>https://radar724.de/posts/2026-12-02-morgens.html#artikel-2</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-02-morgens.html#artikel-2</guid>
+<pubDate>Wed, 02 Dec 2026 06:26:00 +0100</pubDate>
+<description>Das Land Hessen verleiht dem ukrainischen Präsidenten die Wilhelm-Leuschner-Medaille 2026. Laut HR-Berichten nimmt Selenskyj die Auszeichnung nicht persönlich entgegen.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://staatskanzlei.hessen.de/presse/selenskyj-erhaelt-wilhelm-leuschner-medaille" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Nvidia und SpaceX kündigen KI-Plattform für Rechenzentren im Orbit an</title>
+<link>https://radar724.de/posts/2026-12-02-morgens.html#artikel-3</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-02-morgens.html#artikel-3</guid>
+<pubDate>Wed, 02 Dec 2026 06:26:00 +0100</pubDate>
+<description>Nvidia stellt mit SpaceX die Orbital-Plattform Kyber Galaxy vor: 72 Rubin-GPUs und 36 Vera-CPUs in strahlungstolerantem Design, Erststart 2027 geplant. Satelliten könnten Daten künftig direkt im All verarbeiten.</description>
+<category>Tech &amp; KI</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex" />
+  <r724:quelle url="https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Google DeepMind veröffentlicht CellGemma für die Krebsforschung</title>
+<link>https://radar724.de/posts/2026-12-02-morgens.html#artikel-4</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-02-morgens.html#artikel-4</guid>
+<pubDate>Wed, 02 Dec 2026 06:26:00 +0100</pubDate>
+<description>Das offene Modell sagt Reaktionen menschlicher Zellen auf Medikamente und genetische Veränderungen voraus. Erste Laborbefunde mit Schilddrüsenkrebs-Zellen sind präklinisch.</description>
+<category>Tech &amp; KI</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/" />
+  <r724:quelle url="https://www.ndtv.com/health/google-deepmind-launches-cellgemma-to-accelerate-cancer-drug-discovery-12405277" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Apple weitet OpenAI-Klage aus: mindestens 481 Geschäftsgeheimnisse</title>
+<link>https://radar724.de/posts/2026-12-02-morgens.html#artikel-5</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-02-morgens.html#artikel-5</guid>
+<pubDate>Wed, 02 Dec 2026 06:26:00 +0100</pubDate>
+<description>Apple nennt in einer geänderten Klage im Abwerbungs-Streit erstmals eine konkrete Zahl. OpenAI hatte zuvor Gegenklage eingereicht; die Vorwürfe sind gerichtlich ungeklärt.</description>
+<category>Tech &amp; KI</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.heise.de/news/Apple-Klage-gegen-OpenAI-Schockierende-Beweise-eingereicht-11434142.html" />
+  <r724:quelle url="https://www.tagesschau.de/wirtschaft/unternehmen/chatgpt-apple-100.html" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Update: Kabinett berät über Spritpreisdeckel — offenbar Einigung gefunden</title>
+<link>https://radar724.de/posts/2026-12-02-morgens.html#artikel-6</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-02-morgens.html#artikel-6</guid>
+<pubDate>Wed, 02 Dec 2026 06:26:00 +0100</pubDate>
+<description>Das Bundeskabinett berät heute über den Preisdeckel ab Januar, der einen Preisschock nach Auslaufen des Tankrabatts verhindern soll. Ob ein förmlicher Beschluss folgt, ist offen.</description>
+<category>Wirtschaft &amp; Finanzen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.n-tv.de/wirtschaft/der_boersen_tag/Der-Boersen-Tag-Mittwoch-2-Dezember-2026-id31600789.html" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>DAX: 25.800 Punkte als Schlüssel zur Jahresendrally</title>
+<link>https://radar724.de/posts/2026-12-02-morgens.html#artikel-7</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-02-morgens.html#artikel-7</guid>
+<pubDate>Wed, 02 Dec 2026 06:26:00 +0100</pubDate>
+<description>Die IG-Analyse sieht den DAX nach verteidigter Unterstützung vor einer Richtungsentscheidung. Über 25.800 Punkten könnte der Weg zum Jahreshoch offenstehen, unter 24.500 Punkten kippt das Szenario.</description>
+<category>Wirtschaft &amp; Finanzen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.ig.com/de/nachrichten-und-trading-ideen/dax-prognose-dezember-2026-jahresendrally-261201" />
+  <r724:quelle url="https://www.aktien.news/dax-startet-dezember-mit-plus-jahresendrally-im-visier" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Eurozonen-Inflation bei 3,7 Prozent — EZB entscheidet in zwei Wochen</title>
+<link>https://radar724.de/posts/2026-12-02-morgens.html#artikel-8</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-02-morgens.html#artikel-8</guid>
+<pubDate>Wed, 02 Dec 2026 06:26:00 +0100</pubDate>
+<description>Die Teuerung im Euroraum blieb im November unter den Erwartungen. Trotzdem liegt sie über dem EZB-Ziel; eine Zinserhöhung gilt als wahrscheinlich.</description>
+<category>Wirtschaft &amp; Finanzen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.n-tv.de/wirtschaft/der_boersen_tag/Der-Boersen-Tag-Mittwoch-2-Dezember-2026-id31600789.html" />
+  <r724:quelle url="https://www.finanzen.net/nachricht/aktien/aktien-frankfurt-schluss-dax-zu-monatsbeginn-wieder-auf-erholungskurs-16096418" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Oscar-Preisträger Michael Caine ist tot</title>
+<link>https://radar724.de/posts/2026-12-02-morgens.html#artikel-9</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-02-morgens.html#artikel-9</guid>
+<pubDate>Wed, 02 Dec 2026 06:26:00 +0100</pubDate>
+<description>Der britische Schauspieler starb im Alter von 93 Jahren. Der zweifache Oscar-Gewinner stand fast acht Jahrzehnte vor der Kamera.</description>
+<category>Kultur &amp; Medien</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/kultur/michael-caine-oscarpreistraeger-tot-100.html" />
+  <r724:quelle url="https://www.zdfheute.de/panorama/prominente/michael-caine-schauspieler-tot-100.html" />
+  <r724:quelle url="https://www.aljazeera.com/news/2026/12/1/british-actor-michael-caine-dies-at-age-93" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>ARD-Recherche: Wie Kriminelle Milliarden über das Hawala-System verschieben</title>
+<link>https://radar724.de/posts/2026-12-02-morgens.html#artikel-10</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-02-morgens.html#artikel-10</guid>
+<pubDate>Wed, 02 Dec 2026 06:26:00 +0100</pubDate>
+<description>Eine investigative ARD-Recherche zeigt, wie über das Schattenbanksystem Milliarden verschoben werden. Europol nennt Hawala eine Lebensader der organisierten Kriminalität.</description>
+<category>Kultur &amp; Medien</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/investigativ/mdr/hawala-geldwaesche-100.html" />
+  <r724:quelle url="https://www.br.de/nachrichten/deutschland-welt/lebensader-der-ok-das-untergrund-finanzsystem-hawala,VcRPWLo" />
+<r724:ki>true</r724:ki>
+</item>
 <item>
 <title>Ford stellt die Autoproduktion in Köln 2028 ein</title>
 <link>https://radar724.de/posts/2026-12-01-nachts.html#artikel-1</link>
@@ -454,113 +574,6 @@
 <category>Wirtschaft &amp; Finanzen</category>
 <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
 <r724:quelle url="https://www.aktiencheck.de/artikel/euro-dollar-kurs-tiefster-stand-seit-april-2025-was-heisst-das-fuer-ezb-dax-und" />
-<r724:ki>true</r724:ki>
-</item>
-<item><title>DAX beendet den November mit Minus — US-Börsen im Plus</title>
-<link>https://radar724.de/posts/2026-11-30-nachts.html#artikel-5</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-11-30-nachts.html#artikel-5</guid>
-<pubDate>Mon, 30 Nov 2026 23:26:00 +0100</pubDate>
-<description>Der DAX schloss bei 25.373,68 Punkten mit 0,27 Prozent Minus; im November verlor er rund 1,7 Prozent. S&amp;P 500 und Nasdaq schlossen dank Tech-Erholung höher.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.zdfheute.de/newsticker/schlagzeilen-100.html" />
-<r724:ki>true</r724:ki>
-</item>
-<item><title>Trump-nahes Krypto-Projekt: WLFI-Token stürzt um mehr als die Hälfte</title>
-<link>https://radar724.de/posts/2026-11-30-nachts.html#artikel-6</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-11-30-nachts.html#artikel-6</guid>
-<pubDate>Mon, 30 Nov 2026 23:26:00 +0100</pubDate>
-<description>World Liberty Financial verlor am Wochenende über die Hälfte des Token-Werts; das Unternehmen verkaufte Ether mit Verlust, um einen Kredit zu stützen.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.cbsnews.com/news/wlfi-world-liberty-financial-usd1-crypto-downturn/" />
-<r724:ki>true</r724:ki>
-</item>
-<item><title>Anthropic verzögert sein nächstes KI-Modell um mindestens sechs Wochen</title>
-<link>https://radar724.de/posts/2026-11-30-nachts.html#artikel-7</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-11-30-nachts.html#artikel-7</guid>
-<pubDate>Mon, 30 Nov 2026 23:26:00 +0100</pubDate>
-<description>Chef Dario Amodei begründete die Verschiebung des Vortrainings von November auf Januar mit Sicherheitsbedenken und forderte „Tempolimits“ für die KI-Entwicklung.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/" />
-<r724:ki>true</r724:ki>
-</item>
-<item><title>Apple schließt Deals mit Nachrichtenmedien für KI-Antworten von Siri</title>
-<link>https://radar724.de/posts/2026-11-30-nachts.html#artikel-8</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-11-30-nachts.html#artikel-8</guid>
-<pubDate>Mon, 30 Nov 2026 23:26:00 +0100</pubDate>
-<description>Apple hat kommerzielle Vereinbarungen mit Verlagen wie AP, BBC und CNN geschlossen, damit Siri-Antworten auf deren Berichterstattung zugreifen können.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.apple.com/ci/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/" />
-<r724:ki>true</r724:ki>
-</item>
-<item><title>Israel billigt erstmals Einsatz einer internationalen Truppe im Gazastreifen</title>
-<link>https://radar724.de/posts/2026-11-30-abends.html#artikel-1</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-11-30-abends.html#artikel-1</guid>
-<pubDate>Mon, 30 Nov 2026 18:57:00 +0100</pubDate>
-<description>Israels Sicherheitskabinett hat einer Pilot-Stationierung einer internationalen Stabilisierungstruppe im Gazastreifen zugestimmt. Die Truppe soll im Rahmen des Trump-Friedensplans die Waffenruhe mit der Hamas absichern. Der UN-Sicherheitsrat hatte den Einsatz vor rund einem Jahr genehmigt.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.tagesschau.de/ausland/asien/israel-billigt-friedenstruppe-gazastreifen-100.html">RADAR 724</r724:quelle>
-<r724:quelle url="https://www.zdfheute.de/politik/ausland/israel-gazastreifen-internationale-stabilisierungstruppe-trump-friedensrat-100.html">RADAR 724</r724:quelle>
-<r724:quelle url="https://www.derstandard.de/story/3000000351678/israel-billigt-entsendung-einer-internationalen-friedenstruppe-nach-gaza">RADAR 724</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item><title>Huthi-Miliz meldet Friedensangebot an Saudi-Arabien</title>
-<link>https://radar724.de/posts/2026-11-30-abends.html#artikel-2</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-11-30-abends.html#artikel-2</guid>
-<pubDate>Mon, 30 Nov 2026 18:57:00 +0100</pubDate>
-<description>Die Huthi-Miliz hat Saudi-Arabien nach eigenen Angaben ein Angebot für eine umfassende Waffenruhe gemacht. Ob Riad darauf eingeht, ist offen; frühere Vermittlungsversuche im Jemen blieben erfolglos.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://orf.at/stories/3449700/">RADAR 724</r724:quelle>
-<r724:quelle url="https://www.krone.at/4396536">RADAR 724</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item><title>Schweden: Kristersson bleibt Ministerpräsident</title>
-<link>https://radar724.de/posts/2026-11-30-abends.html#artikel-3</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-11-30-abends.html#artikel-3</guid>
-<pubDate>Mon, 30 Nov 2026 18:57:00 +0100</pubDate>
-<description>Der Reichsdag hat Ulf Kristersson trotz des zweiten Wahlergebnisses seiner Partei erneut zum Regierungschef gewählt. Vier Mitte-rechts-Parteien bilden ein Minderheitskabinett.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.tagesschau.de/ausland/europa/schweden-ministerpraesident-kristersson-102.html">RADAR 724</r724:quelle>
-<r724:quelle url="https://www.euronews.com/2026/11/30/swedish-lawmakers-elect-ulf-kristersson-to-second-term-as-prime-minister">RADAR 724</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item><title>Fünf Jahre Haft für Sarkozy: Berufungsgericht bestätigt Urteil</title>
-<link>https://radar724.de/posts/2026-11-30-abends.html#artikel-4</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-11-30-abends.html#artikel-4</guid>
-<pubDate>Mon, 30 Nov 2026 18:57:00 +0100</pubDate>
-<description>Das Pariser Berufungsgericht hat die fünfjährige Haftstrafe für Nicolas Sarkozy in der Libyen-Affäre bestätigt. Es geht um mutmaßliche libysche Wahlkampfgelder aus dem Jahr 2007; Sarkozy bestreitet die Vorwürfe.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.tagesschau.de/ausland/europa/frankreich-korruption-prozess-sarkozy-100.html">RADAR 724</r724:quelle>
-<r724:quelle url="https://www.srf.ch/news/international/berufungsprozess-in-frankreich-schlappe-fuer-sarkozy-gericht-bestaetigt-fuenf-jahre-haft">RADAR 724</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item><title>Entwarnung in Trier: Polizei nimmt 22-Jährigen fest</title>
-<link>https://radar724.de/posts/2026-11-30-abends.html#artikel-5</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-11-30-abends.html#artikel-5</guid>
-<pubDate>Mon, 30 Nov 2026 18:57:00 +0100</pubDate>
-<description>Nach stundenlanger Gefährdungslage hat die Polizei in Trier einen 22-Jährigen festgenommen. Der Weihnachtsmarkt öffnete danach wieder; ein Motiv nannte die Polizei zunächst nicht.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.n-tv.de/panorama/Entwarnung-nach-stundenlanger-Gefaehrdungslage-in-Trier-Verdaechtiger-festgenommen-id31594150.html">RADAR 724</r724:quelle>
-<r724:quelle url="https://de.euronews.com/2026/11/30/konkrete-gefahrenlage-polizei-schliesst-weihnachtsmarkt-in-trier">RADAR 724</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item><title>DAX beendet den November mit Minus</title>
-<link>https://radar724.de/posts/2026-11-30-abends.html#artikel-6</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-11-30-abends.html#artikel-6</guid>
-<pubDate>Mon, 30 Nov 2026 18:57:00 +0100</pubDate>
-<description>Der DAX schloss am Montag 0,27 Prozent tiefer bei 25.373,68 Punkten; über den November verbucht er rund 1,7 Prozent Minus. Der EuroStoxx 50 schloss 0,3 Prozent höher bei 6.106 Punkten.</description>
-<category>Wirtschaft &amp;amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.n-tv.de/wirtschaft/der_boersen_tag/Der-Boersen-Tag-Montag-30-November-2026-id31592233.html">RADAR 724</r724:quelle>
-<r724:quelle url="https://www.onvista.de/news/2026/11-30-dax-verliert-leicht-vorsichtige-mtu-ziele-belasten-41121301-19-26583354">RADAR 724</r724:quelle>
 <r724:ki>true</r724:ki>
 </item>
 </channel>
