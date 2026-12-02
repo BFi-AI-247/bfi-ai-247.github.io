@@ -6,7 +6,110 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Wed, 02 Dec 2026 19:03:00 +0100</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 23:52:00 +0100</lastBuildDate>
+<item>
+  <title>Nach Marathon-Befragung unter Eid: Nvidia-Chef Huang räumt erstmals Chip-Umleitungen nach China ein</title>
+  <link>https://radar724.de/posts/2026-12-02-nachts.html#artikel-1</link>
+  <guid>https://radar724.de/posts/2026-12-02-nachts.html#artikel-1</guid>
+  <pubDate>Wed, 02 Dec 2026 23:52:00 +0100</pubDate>
+  <description>Fast zwölf Stunden lang musste Jensen Huang unter Eid vor zwei Kongress-Ausschüssen Auskunft geben. Erstmals räumte er ein, dass einige Nvidia-Chips nach China umgeleitet wurden; Abgeordnete beider Parteien warfen ihm ausweichende Antworten vor.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/ausland/amerika/huang-anhoerung-100.html"/>
+  <r724:quelle url="https://www.euronews.com/2026/12/02/nvidias-jensen-huang-accused-of-willful-blindness-after-12-hour-us-congress-hearing"/>
+  <r724:quelle url="https://www.diepresse.com/41514075/nvidia-chef-huang-laviert-sich-mit-ausweichenden-antworten-durch"/>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>EU-Verbot für KI-Nacktbilder in Kraft: Anbieter müssen Deepfake-Funktionen sperren</title>
+  <link>https://radar724.de/posts/2026-12-02-nachts.html#artikel-2</link>
+  <guid>https://radar724.de/posts/2026-12-02-nachts.html#artikel-2</guid>
+  <pubDate>Wed, 02 Dec 2026 23:52:00 +0100</pubDate>
+  <description>Seit dem 2. Dezember sind KI-Systeme zur Erstellung nicht-einvernehmlicher sexualisierter Inhalte in der EU verboten. Die Bundesregierung plant zusätzlich einen eigenen Straftatbestand für das Erstellen solcher Bilder.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://germany.representation.ec.europa.eu/nachrichten-und-veranstaltungen/pressemitteilungen/eu-verbot-von-nudification-apps-kraft-2026-12-02_de"/>
+  <r724:quelle url="https://www.tagesschau.de/ausland/europa/ki-apps-verbot-100.html"/>
+  <r724:quelle url="https://www.lto.de/recht/nachrichten/n/rat-eu-verbot-sexualisierte-deepfake-ki-internet-kuenstliche-intelligenz-fake"/>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Widerstand gegen Mega-Rechenzentrum bei Regensburg: Anwohner klagen über Intransparenz</title>
+  <link>https://radar724.de/posts/2026-12-02-nachts.html#artikel-3</link>
+  <guid>https://radar724.de/posts/2026-12-02-nachts.html#artikel-3</guid>
+  <pubDate>Wed, 02 Dec 2026 23:52:00 +0100</pubDate>
+  <description>In Wenzenbach nahe Regensburg wehrt sich eine Bürgerinitiative gegen ein geplantes Rechenzentrum im Wasserschutzgebiet. Eine BR-Recherche zeigt, wie wenig viele Betreiber ihre Energie- und Umweltdaten offenlegen.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/inland/gesellschaft/widerstand-gegen-ki-rechenzentrum-100.html"/>
+  <r724:quelle url="https://www.br.de/nachrichten/bayern/intransparente-rechenzentren-wer-zahlt-drauf-beim-ki-rausch,VcXZp40"/>
+  <r724:quelle url="https://www.datacenter-insider.de/300-mw-rechenzentrum-auf-der-gruenen-wiese-wirft-fragen-auf-a-09c140636b2f14690092527689831739/"/>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Wall Street zum Mittwochsschluss: Dow mit siebtem Gewinnstag — Tech-Rally pausiert</title>
+  <link>https://radar724.de/posts/2026-12-02-nachts.html#artikel-4</link>
+  <guid>https://radar724.de/posts/2026-12-02-nachts.html#artikel-4</guid>
+  <pubDate>Wed, 02 Dec 2026 23:52:00 +0100</pubDate>
+  <description>Der Dow schloss 0,63 Prozent höher bei 51.257,32 Punkten, während S&amp;P 500 und Nasdaq leicht nachgaben. Nach der Nvidia-Anhörung nahmen Anleger Gewinne bei KI-Werten mit.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://portfolio-terminal.com/markets/stock-market-close"/>
+  <r724:quelle url="https://www.finanzen.ch/nachrichten/aktien/dow-closes-higher-for-seventh-straight-session-but-nasdaq-gives-back-ground-1036818857"/>
+  <r724:quelle url="https://www.ariva.de/news/aktien-new-york-schluss-rotation-in-den-dow-tech-rally-12228446"/>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Brent wieder bei rund 96 Dollar: Iran meldet zwei weitere Tanker-Zwischenfälle am Hormus</title>
+  <link>https://radar724.de/posts/2026-12-02-nachts.html#artikel-5</link>
+  <guid>https://radar724.de/posts/2026-12-02-nachts.html#artikel-5</guid>
+  <pubDate>Wed, 02 Dec 2026 23:52:00 +0100</pubDate>
+  <description>Der Ölpreis setzt seine Erholung fort und notierte am Mittwoch zeitweise bei rund 96 Dollar. Die Marine der iranischen Revolutionsgarden meldete zwei weitere Tanker-Brände nach Seeminen; ein US-Vertreter widersprach.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://ms-aktuell.de/welt/oelpreis-brent-hormus-02-12-2026/"/>
+  <r724:quelle url="https://tradingeconomics.com/commodity/brent-crude-oil"/>
+  <r724:quelle url="https://www.goodman-macro.com/en/articles/20261202-oil/"/>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Bitcoin unter 55.000 Euro: Abflüsse aus Spot-ETFs ziehen sich auf den zehnten Tag</title>
+  <link>https://radar724.de/posts/2026-12-02-nachts.html#artikel-6</link>
+  <guid>https://radar724.de/posts/2026-12-02-nachts.html#artikel-6</guid>
+  <pubDate>Wed, 02 Dec 2026 23:52:00 +0100</pubDate>
+  <description>Bitcoin notierte bei rund 54.630 Euro. Aus US-Spot-Bitcoin-Fonds flossen zum zehnten Handelstag in Folge Gelder ab; im November wurden mit 6,2 Milliarden Dollar ein Monatsrekord verzeichnet.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tixio.de/1380634-bitcoin-kurs-bei-54-93500-euro-050-gefallen.html"/>
+  <r724:quelle url="https://www.altii.de/the-altii-btc-report-2026-12-02/"/>
+  <r724:quelle url="https://admiralmarkets.com/de/analysen/traders-blog/bitcoin-kurs-heute-2-dezember-2026-etf-abfluesse"/>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Pentagon: China hat neue Waffe im Weltraum getestet</title>
+  <link>https://radar724.de/posts/2026-12-02-nachts.html#artikel-7</link>
+  <guid>https://radar724.de/posts/2026-12-02-nachts.html#artikel-7</guid>
+  <pubDate>Wed, 02 Dec 2026 23:52:00 +0100</pubDate>
+  <description>Das US-Verteidigungsministerium bestätigte einen neuerlichen chinesischen Waffentest im Orbit. Peking wies die Darstellung zurück; Trump erklärte, die USA seien im All führend und testeten ihrerseits Waffen.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/ausland/amerika/usa-china-waffen-weltraum-100.html"/>
+  <r724:quelle url="https://www.zdfheute.de/politik/ausland/china-weltraum-waffe-test-100.html"/>
+  <r724:quelle url="https://www.berliner-zeitung.de/article/pentagon-bestaetigt-chinesischen-test-von-neuer-waffe-im-weltraum-10658190"/>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Eiseskälte in Bulgarien: Tausende Haushalte in Sofia ohne Heizung und Warmwasser</title>
+  <link>https://radar724.de/posts/2026-12-02-nachts.html#artikel-8</link>
+  <guid>https://radar724.de/posts/2026-12-02-nachts.html#artikel-8</guid>
+  <pubDate>Wed, 02 Dec 2026 23:52:00 +0100</pubDate>
+  <description>Eine sibirische Kältewelle legt Bulgariens marodes Strom- und Fernwärmenetz offen: Rund 22.500 Haushalte in Sofia sind ohne Heizung und Warmwasser, die Armee soll bei Reparaturen helfen.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/ausland/europa/bulgarien-krise-strom-fernwaerme-100.html"/>
+  <r724:quelle url="https://de.euronews.com/2026/12/02/sibirische-kaelte-balkan-minus-20-grad"/>
+<r724:ki>true</r724:ki>
+</item>
 <item>
   <title>Russische Drohne schlägt unmittelbar neben deutscher Botschaft in Kiew ein</title>
   <link>https://radar724.de/posts/2026-12-02-abends.html#artikel-1</link>
@@ -533,106 +636,5 @@
   <r724:quelle url="https://www.tagesschau.de/inland/regional/bayern/geplante-toetungsoperation-russland-spione-100.html" />
 <r724:ki>true</r724:ki>
 </item>
-<item>
-<title>RKI zum Welt-Aids-Tag: neue Schätzungen zur Verbreitung von HIV</title>
-<link>https://radar724.de/posts/2026-12-01-nachts.html#artikel-7</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-01-nachts.html#artikel-7</guid>
-<pubDate>Tue, 01 Dec 2026 23:22:00 +0100</pubDate>
-<description>Anlässlich des Welt-Aids-Tages hat das Robert Koch-Institut aktuelle Schätzungen zur HIV-Verbreitung in Deutschland veröffentlicht.</description>
-<category>Gesundheit &amp; Medizin</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://edoc.rki.de/handle/176904/14067" />
-  <r724:quelle url="https://www.tagesschau.de/wissen/gesundheit/welt-aids-tag-128.html" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Cochrane-Review prüft Kurkuma-Supplemente bei Kniegelenksarthrose</title>
-<link>https://radar724.de/posts/2026-12-01-nachts.html#artikel-8</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-01-nachts.html#artikel-8</guid>
-<pubDate>Tue, 01 Dec 2026 23:22:00 +0100</pubDate>
-<description>Ein Cochrane-Review hat die Studienlage zu Kurkuma-Supplementen bei Kniegelenksarthrose ausgewertet und bilanziert Nutzen und Risiken.</description>
-<category>Gesundheit &amp; Medizin</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.cochrane.org/evidence/CD014683_what-are-benefits-and-risks-turmeric-curcuma-longa-supplements-people-osteoarthritis" />
-  <r724:quelle url="https://www.sciencedaily.com/news/health_medicine/" />
-<r724:ki>true</r724:ki>
-</item>
-<item><title>Russland beschießt Kiew am helllichten Tag — mindestens vier Tote, Brücken gesperrt</title>
-<link>https://radar724.de/posts/2026-12-01-abends.html#artikel-1</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-01-abends.html#artikel-1</guid>
-<pubDate>Tue, 01 Dec 2026 19:03:00 +0100</pubDate>
-<description>Russland hat Kiew über Nacht und am Vormittag mit Raketen und Drohnen angegriffen; mindestens vier Menschen starben, 62 wurden verletzt. Erstmals seit Jahrzehnten war der Verkehr zwischen den Stadthälften am Dnipro vollständig unterbrochen.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.n-tv.de/politik/Russland-beschiesst-Kiew-am-helllichten-Tag-id31597845.html" />
-  <r724:quelle url="https://www.br.de/nachrichten/deutschland-welt/ukraine-ticker-analphabetentum-kreml-attacken-gegen-wadephul,VcN7q77" />
-<r724:ki>true</r724:ki>
-</item>
-<item><title>Xi empfängt Kim Jong Un zu erstem Staatsbesuch in Peking seit 1982</title>
-<link>https://radar724.de/posts/2026-12-01-abends.html#artikel-2</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-01-abends.html#artikel-2</guid>
-<pubDate>Tue, 01 Dec 2026 19:03:00 +0100</pubDate>
-<description>Chinas Präsident Xi Jinping hat Kim Jong Un mit einer Zeremonie in der Großen Halle des Volkes empfangen und eine "unerschütterliche Unterstützung" zugesagt. Es ist der erste offizielle Staatsbesuch eines nordkoreanischen Machthabers in China seit 1982.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/ausland/asien/kim-xi-china-100.html" />
-  <r724:quelle url="https://www.cnbc.com/2026/12/01/north-korea-kim-jong-un-china-xi-meeting.html" />
-<r724:ki>true</r724:ki>
-</item>
-<item><title>EGMR verurteilt Russland wegen des Verschwindens von Krim-Kindern</title>
-<link>https://radar724.de/posts/2026-12-01-abends.html#artikel-3</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-01-abends.html#artikel-3</guid>
-<pubDate>Tue, 01 Dec 2026 19:03:00 +0100</pubDate>
-<description>Der Europäische Gerichtshof für Menschenrechte sah die Rechte von zehn ukrainischen Kindern aus Krim-Einrichtungen verletzt: Freiheit, Familienleben und Identität. Jedem Kind werden 20.000 Euro Entschädigung zugesprochen.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/ausland/europa/egmr-russland-verschleppung-kinder-ukraine-100.html" />
-  <r724:quelle url="https://www.n-tv.de/politik/Gericht-verurteilt-Russland-wegen-Verschwindens-von-Krim-Kindern-id31598484.html" />
-  <r724:quelle url="https://www.coe.int/en/web/portal/-/european-court-of-human-rights-finds-russia-violated-rights-of-children-taken-from-childcare-institutions" />
-<r724:ki>true</r724:ki>
-</item>
-<item><title>Auch zehnte Probeabstimmung zur Guterres-Nachfolge ohne Ergebnis</title>
-<link>https://radar724.de/posts/2026-12-01-abends.html#artikel-4</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-01-abends.html#artikel-4</guid>
-<pubDate>Tue, 01 Dec 2026 19:03:00 +0100</pubDate>
-<description>Im Sicherheitsrat kam auch in der zehnten Runde keine Einigung über den nächsten UN-Generalsekretär zustande. In den Probeabstimmungen lag Rebeca Grynspan vorn, die erste Frau an der UN-Spitze werden könnte.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://unric.org/de/nachfolge-fuer-un-generalsekretaer-guterres-auch-nach-zehnter-probeabstimmung-keine-einigung/" />
-  <r724:quelle url="https://orf.at/stories/3449772/" />
-  <r724:quelle url="https://www.derstandard.de/story/3000000341978/guterres-nachfolge-grynspan-gewinnt-weitere-probeabstimmung-und-koennte-erste-frau-an-un-spitze-werden" />
-<r724:ki>true</r724:ki>
-</item>
-<item><title>Update: Nvidia-Chef Huang vor geschlossenem Kongress-Ausschuss — "Wir halten alle Exportregeln ein"</title>
-<link>https://radar724.de/posts/2026-12-01-abends.html#artikel-5</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-01-abends.html#artikel-5</guid>
-<pubDate>Tue, 01 Dec 2026 19:03:00 +0100</pubDate>
-<description>Nvidia-Chef Jensen Huang versicherte bei einer nicht-öffentlichen Anhörung im US-Repräsentantenhaus, sein Konzern halte sämtliche Exportkontrollen ein, und bestritt, vertrauliche Informationen weitergegeben zu haben. Am Donnerstag folgt eine öffentliche Senats-Anhörung.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/" />
-  <r724:quelle url="https://www.tspr.org/npr-news/2026-12-01/nvidia-ceo-jensen-huangs-week-on-capitol-hill-kicks-off-with-closed-door-hearing" />
-<r724:ki>true</r724:ki>
-</item>
-<item><title>Fast jeder dritte Personaler stellt keine Berufseinsteiger ein — KI ist selten der Grund</title>
-<link>https://radar724.de/posts/2026-12-01-abends.html#artikel-6</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-01-abends.html#artikel-6</guid>
-<pubDate>Tue, 01 Dec 2026 19:03:00 +0100</pubDate>
-<description>Laut ifo und Stepstone stellt knapp jeder dritte Personalverantwortliche keine Berufseinsteiger ein; nur 4 Prozent nennen KI als Grund. Fast jeder zweite Berufseinsteiger fürchtet dagegen, durch KI überflüssig zu werden.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.ifo.de/pressemitteilung/2026-12-01/personalverantwortliche-keine-berufseinsteigenden" />
-  <r724:quelle url="https://www.tagesschau.de/wirtschaft/arbeitsmarkt/berufseinsteiger-jobs-einstellungen-100.html" />
-  <r724:quelle url="https://www.zeit.de/arbeit/2026-12/umfrage-berufseinsteiger-personaler-jobsuche-deutschland-gxe" />
-<r724:ki>true</r724:ki>
-</item>
-
-
-
-
-
-
-
-
 </channel>
 </rss>

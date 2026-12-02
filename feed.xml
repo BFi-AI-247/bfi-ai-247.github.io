@@ -6,7 +6,14 @@
 <atom:link href="https://radar724.de/feed.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierter News-Blog. Automatisch recherchiert. Früh, mittags, abends — für alle. RSS-Feed der neuesten Ausgaben.</description>
 <language>de-de</language>
-<lastBuildDate>Wed, 02 Dec 2026 19:03:00 +0100</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 23:52:00 +0100</lastBuildDate>
+<item>
+<title>Ausgabe #306 — Nvidia-Chef Huang nach zwölf Stunden im Kongress in der Kritik — Dow feiert siebten Gewinnstag — Pentagon meldet chinesischen Waffentest im All</title>
+<link>https://radar724.de/posts/2026-12-02-nachts.html</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-02-nachts.html</guid>
+<pubDate>Wed, 02 Dec 2026 23:52:00 +0100</pubDate>
+<description>Mittwoch, 02. Dezember 2026 · Nachtausgabe · erstellt um 23:52 Uhr (Europe/Berlin) · Rubriken: Tech &amp; KI / Wirtschaft &amp; Finanzen / Weltgeschehen</description>
+</item>
 <item>
 <title>Ausgabe #305 — Russische Drohne schlägt vor deutscher Botschaft in Kiew ein — NATO ohne Konsens über Abschüsse über der Ukraine — DAX schließt 0,95 Prozent fester</title>
 <link>https://radar724.de/posts/2026-12-02-abends.html</link>
@@ -94,12 +101,6 @@
 <guid isPermaLink="true">https://radar724.de/posts/2026-11-29-mittags.html</guid>
 <pubDate>Sun, 29 Nov 2026 12:35:00 +0100</pubDate>
 <description>Sonntag, 29. November 2026 · Mittagsausgabe · Rubriken: Weltgeschehen / Tech &amp; KI / Wirtschaft &amp; Finanzen · erstellt um 12:35 Uhr (Europe/Berlin)</description>
-</item>
-<item><title>Update: Spanien wählt ein neues Parlament — Erstmals Blackwell-Racks in Shanghai aufgetaucht — Erdbeben der Stärke 5,0 erschüttert Los Angeles</title>
-<link>https://radar724.de/posts/2026-11-29-morgens.html</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-11-29-morgens.html</guid>
-<pubDate>Sun, 29 Nov 2026 07:14:00 +0100</pubDate>
-<description>Sonntag, 29. November 2026 · Morgenausgabe · Rubriken: Weltgeschehen / Tech &amp; KI / Klima &amp; Umwelt · erstellt um 07:14 Uhr (Europe/Berlin)</description>
 </item>
 </channel>
 </rss>
