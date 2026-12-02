@@ -6,8 +6,106 @@
     <atom:link href="https://radar724.de/dossier/ukraine/feed.xml" rel="self" type="application/rss+xml" />
     <description>KI-generierte Dossier-Beiträge zum Ukraine-Krieg (RADAR 724).</description>
     <language>de-de</language>
-    <lastBuildDate>Tue, 01 Dec 2026 06:26:02 +0100</lastBuildDate>
-    <item>
+    <lastBuildDate>Wed, 02 Dec 2026 06:05:00 +0100</lastBuildDate>
+  <item>
+      <title>Erste Dnipro-Querung zerstört: Marschflugkörper treffen Brücke bei Tscherkassy</title>
+      <link>https://radar724.de/dossier/ukraine/posts/2026-12-02.html#artikel-1</link>
+      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-02.html#artikel-1</guid>
+      <pubDate>Wed, 02 Dec 2026 06:05:00 +0100</pubDate>
+      <description>Russland hat mit Marschflugkörpern und ballistischen Raketen die Dnipro-Brücke bei Tscherkassy getroffen; ein Trassenteil stürzte ein. In Kiew waren vorübergehend alle Brücken gesperrt — die Hauptstadt war zeitweise geteilt.</description>
+      <category>Front</category>
+      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.tagesschau.de/ausland/europa/ukraine-angriff-kiew-108.html">https://www.tagesschau.de/ausland/europa/ukraine-angriff-kiew-108.html</r724:quelle>
+      <r724:quelle url="https://www.t-online.de/nachrichten/ukraine/id_101555254/russland-zerstoert-ukrainische-tschrkassy-bruecke-ueber-den-dnipro.html">https://www.t-online.de/nachrichten/ukraine/id_101555254/russland-zerstoert-ukrainische-tschrkassy-bruecke-ueber-den-dnipro.html</r724:quelle>
+      <r724:quelle url="https://www.usnews.com/news/world/articles/2026-12-01/kyiv-closes-bridges-to-traffic-as-ukraine-prepares-for-russian-strikes">https://www.usnews.com/news/world/articles/2026-12-01/kyiv-closes-bridges-to-traffic-as-ukraine-prepares-for-russian-strikes</r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+  <item>
+      <title>Update Estland: Grenzschluss bleibt — Premier Michal: „keine Angst vor Eskalation“</title>
+      <link>https://radar724.de/dossier/ukraine/posts/2026-12-02.html#artikel-2</link>
+      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-02.html#artikel-2</guid>
+      <pubDate>Wed, 02 Dec 2026 06:05:00 +0100</pubDate>
+      <description>Estland hält die vollständige Schließung der Straßen-Grenzübergänge zu Russland aufrecht. Premier Michal sagte dem ZDF, er habe keine Angst vor Eskalation.</description>
+      <category>Front</category>
+      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://taz.de/Estland-schliesst-die-Grenze-zu-Russland/!6234803/">https://taz.de/Estland-schliesst-die-Grenze-zu-Russland/!6234803/</r724:quelle>
+      <r724:quelle url="https://www.zdfheute.de/politik/ausland/interview-michal-kristen-estland-grenze-russland-100.html">https://www.zdfheute.de/politik/ausland/interview-michal-kristen-estland-grenze-russland-100.html</r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+  <item>
+      <title>Fünf Tote in Kiew: Angriffswelle trifft Energie- und Verkehrsanlagen in sieben Regionen</title>
+      <link>https://radar724.de/dossier/ukraine/posts/2026-12-02.html#artikel-3</link>
+      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-02.html#artikel-3</guid>
+      <pubDate>Wed, 02 Dec 2026 06:05:00 +0100</pubDate>
+      <description>Laut Kiewer Stadtverwaltung starben bei den russischen Angriffen mindestens fünf Menschen, 13 wurden verletzt. Elf Krankenhäuser liefen auf Generatoren; Energieanlagen in sieben Regionen wurden beschädigt.</description>
+      <category>Luftangriffe</category>
+      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.usnews.com/news/world/articles/2026-12-01/kyiv-closes-bridges-to-traffic-as-ukraine-prepares-for-russian-strikes">https://www.usnews.com/news/world/articles/2026-12-01/kyiv-closes-bridges-to-traffic-as-ukraine-prepares-for-russian-strikes</r724:quelle>
+      <r724:quelle url="https://www.t-online.de/nachrichten/ukraine/id_101555254/russland-zerstoert-ukrainische-tschrkassy-bruecke-ueber-den-dnipro.html">https://www.t-online.de/nachrichten/ukraine/id_101555254/russland-zerstoert-ukrainische-tschrkassy-bruecke-ueber-den-dnipro.html</r724:quelle>
+      <r724:quelle url="https://www.tagesschau.de/ausland/europa/ukraine-angriff-kiew-108.html">https://www.tagesschau.de/ausland/europa/ukraine-angriff-kiew-108.html</r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+  <item>
+      <title>Britische Botschafterresidenz in Kiew beschädigt — Moskau bestreitet Angriff</title>
+      <link>https://radar724.de/dossier/ukraine/posts/2026-12-02.html#artikel-4</link>
+      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-02.html#artikel-4</guid>
+      <pubDate>Wed, 02 Dec 2026 06:05:00 +0100</pubDate>
+      <description>London zufolge wurde die Residenz des britischen Botschafters beschädigt; Moskau bestreitet einen Drohnenangriff. Großbritannien bestellte den russischen Geschäftsträger ein.</description>
+      <category>Luftangriffe</category>
+      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.tagesschau.de/ausland/europa/ukraine-angriff-kiew-108.html">https://www.tagesschau.de/ausland/europa/ukraine-angriff-kiew-108.html</r724:quelle>
+      <r724:quelle url="https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-putin-zelensky-drones-eu-nato-b3094319.html">https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-putin-zelensky-drones-eu-nato-b3094319.html</r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+  <item>
+      <title>EGMR verurteilt Russland: Identitäts-Unterdrückung verschleppter Kinder aus Krim-Heimen</title>
+      <link>https://radar724.de/dossier/ukraine/posts/2026-12-02.html#artikel-5</link>
+      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-02.html#artikel-5</guid>
+      <pubDate>Wed, 02 Dec 2026 06:05:00 +0100</pubDate>
+      <description>Der EGMR entschied einstimmig, dass Russland gegen Artikel 5 und 8 der Menschenrechtskonvention verstieß: Zehn ukrainische Kinder aus Krim-Heimen wurden nach Russland verbracht oder zur Adoption freigegeben, ihre Identität gezielt unterdrückt.</description>
+      <category>Politik</category>
+      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.coe.int/en/web/portal/-/european-court-of-human-rights-finds-russia-violated-rights-of-children-taken-from-childcare-institutions">https://www.coe.int/en/web/portal/-/european-court-of-human-rights-finds-russia-violated-rights-of-children-taken-from-childcare-institutions</r724:quelle>
+      <r724:quelle url="https://www.tagesschau.de/ausland/europa/egmr-russland-verschleppung-kinder-ukraine-100.html">https://www.tagesschau.de/ausland/europa/egmr-russland-verschleppung-kinder-ukraine-100.html</r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+  <item>
+      <title>Washingtons „NATO-lite“: US-Modell für Sicherheitsgarantien beunruhigt Partner</title>
+      <link>https://radar724.de/dossier/ukraine/posts/2026-12-02.html#artikel-6</link>
+      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-02.html#artikel-6</guid>
+      <pubDate>Wed, 02 Dec 2026 06:05:00 +0100</pubDate>
+      <description>Laut Politico drängen die USA auf Sicherheitsgarantien für die Ukraine unterhalb einer NATO-Vollmitgliedschaft. Partner befürchten eine Aushöhlung von Artikel 5; US-Truppen und Basen sind dem Kyiv Independent zufolge ausgeschlossen.</description>
+      <category>Politik</category>
+      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://unionmonitor.org/posts/us-pushes-a-nato-lite-for-ukraine-partners-worry/">https://unionmonitor.org/posts/us-pushes-a-nato-lite-for-ukraine-partners-worry/</r724:quelle>
+      <r724:quelle url="https://kyivindependent.com/exclusive-us-rules-out-troops-military-bases-in-ukraine-under-post-war-security-guarantees-falling-short-of-kyivs-expectations/">https://kyivindependent.com/exclusive-us-rules-out-troops-military-bases-in-ukraine-under-post-war-security-guarantees-falling-short-of-kyivs-expectations/</r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+  <item>
+      <title>Rubio warnt: Krieg könnte sich über beide Länder hinaus ausbreiten</title>
+      <link>https://radar724.de/dossier/ukraine/posts/2026-12-02.html#artikel-7</link>
+      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-02.html#artikel-7</guid>
+      <pubDate>Wed, 02 Dec 2026 06:05:00 +0100</pubDate>
+      <description>US-Außenminister Rubio sagte, Washington befürchte eine Ausweitung des Krieges über die Region hinaus. Jedes Land habe das Recht, Bedrohungen im eigenen Luftraum abzuschießen.</description>
+      <category>Politik</category>
+      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://meduza.io/en/news/2026/12/02/rubio-says-washington-fears-russia-s-war-in-ukraine-could-spread-beyond-the-two-countries">https://meduza.io/en/news/2026/12/02/rubio-says-washington-fears-russia-s-war-in-ukraine-could-spread-beyond-the-two-countries</r724:quelle>
+      <r724:quelle url="https://www.sacbee.com/news/nation-world/world/article318344220.html">https://www.sacbee.com/news/nation-world/world/article318344220.html</r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+  <item>
+      <title>Erstes Boarding: EU-Mission Atalanta entert Tanker der russischen Schattenflotte</title>
+      <link>https://radar724.de/dossier/ukraine/posts/2026-12-02.html#artikel-8</link>
+      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-02.html#artikel-8</guid>
+      <pubDate>Wed, 02 Dec 2026 06:05:00 +0100</pubDate>
+      <description>Die EU-Marineoperation EUNAVFOR Atalanta hat erstmals ein Schiff geentert, das im Verdacht steht, für Russlands Schattenflotte zu fahren: der flaggenlose Tanker SOFIA1 im Arabischen Meer.</description>
+      <category>Politik</category>
+      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://gcaptain.com/eu-takes-russian-shadow-fleet-crackdown-to-indian-ocean-with-first-tanker-boarding/">https://gcaptain.com/eu-takes-russian-shadow-fleet-crackdown-to-indian-ocean-with-first-tanker-boarding/</r724:quelle>
+      <r724:quelle url="https://informedclearly.com/de/geopolitik/66411/eu-atalanta-russische-schattenflotte-tanker-2026">https://informedclearly.com/de/geopolitik/66411/eu-atalanta-russische-schattenflotte-tanker-2026</r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+<item>
       <title>Estland setzt Grenzschluss zu Russland in Kraft — alle vier Straßenübergänge gesperrt</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-12-01.html#artikel-1</link>
       <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-01.html#artikel-1</guid>
@@ -19,7 +117,7 @@
       <r724:quelle url="https://www.n-tv.de/politik/Merz-und-Meloni-senden-scharfe-Ermahnung-an-Selenskyj-id31595455.html">https://www.n-tv.de/politik/Merz-und-Meloni-senden-scharfe-Ermahnung-an-Selenskyj-id31595455.html</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+<item>
       <title>Russisches Frachtschiff vor Ägyptens Küste wohl gesunken — nicht unabhängig bestätigt</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-12-01.html#artikel-2</link>
       <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-01.html#artikel-2</guid>
@@ -30,7 +128,7 @@
       <r724:quelle url="https://www.al-monitor.com/originals/2026/11/exclusive-russian-cargo-ship-possibly-sank-egypts-coast-three-sources-say">https://www.al-monitor.com/originals/2026/11/exclusive-russian-cargo-ship-possibly-sank-egypts-coast-three-sources-say</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+<item>
       <title>Keine neue OSINT-Lageanalyse im Tagesfenster</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-12-01.html#artikel-3</link>
       <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-01.html#artikel-3</guid>
@@ -42,7 +140,7 @@
       <r724:quelle url="https://militaryland.net/feed/">https://militaryland.net/feed/</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+<item>
       <title>Mehr als 30 russische Angriffe auf Dnipropetrovsk — Verletzte auch unter Kindern</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-12-01.html#artikel-4</link>
       <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-01.html#artikel-4</guid>
@@ -53,7 +151,7 @@
       <r724:quelle url="https://www.pravda.com.ua/eng/news/2026/11/30/8065397/">https://www.pravda.com.ua/eng/news/2026/11/30/8065397/</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+<item>
       <title>Selenskyj warnt vor neuen russischen Angriffen in den kommenden Tagen</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-12-01.html#artikel-5</link>
       <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-01.html#artikel-5</guid>
@@ -64,7 +162,7 @@
       <r724:quelle url="https://www.straitstimes.com/world/europe/ukraines-zelenskiy-warns-of-new-russian-attacks">https://www.straitstimes.com/world/europe/ukraines-zelenskiy-warns-of-new-russian-attacks</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+<item>
       <title>Sicherheitsgarantien nehmen „konkretere Form“ an — NATO-Oberbefehlshaber erstmals in Kyjiw</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-12-01.html#artikel-6</link>
       <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-01.html#artikel-6</guid>
@@ -76,7 +174,7 @@
       <r724:quelle url="https://www.zeit.de/politik/ausland/2026-12/wolodymyr-selenskyj-nato-alexus-grynkewich-treffen-ukraine">https://www.zeit.de/politik/ausland/2026-12/wolodymyr-selenskyj-nato-alexus-grynkewich-treffen-ukraine</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+<item>
       <title>Abu Dhabi: Europäer und Russen vor neuer Verhandlungsrunde per Videokonferenz</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-12-01.html#artikel-7</link>
       <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-01.html#artikel-7</guid>
@@ -87,7 +185,7 @@
       <r724:quelle url="https://www.yahoo.com/news/world/articles/ukrainian-negotiator-says-europeans-russians-191100299.html">https://www.yahoo.com/news/world/articles/ukrainian-negotiator-says-europeans-russians-191100299.html</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+<item>
       <title>Neun Staaten gründen globale Verteidigungsbank — Ukraine unter den Unterzeichnern</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-12-01.html#artikel-8</link>
       <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-01.html#artikel-8</guid>
@@ -98,7 +196,7 @@
       <r724:quelle url="https://www.canada.ca/en/department-finance/news/2026/11/joint-declaration-on-the-defence-security-and-resilience-bank.html">https://www.canada.ca/en/department-finance/news/2026/11/joint-declaration-on-the-defence-security-and-resilience-bank.html</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+<item>
       <title>„Keine Ausweitung des Krieges“: Merz und Meloni richten scharfe Ermahnung an Selenskyj</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-12-01.html#artikel-9</link>
       <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-01.html#artikel-9</guid>
@@ -109,7 +207,7 @@
       <r724:quelle url="https://www.n-tv.de/politik/Merz-und-Meloni-senden-scharfe-Ermahnung-an-Selenskyj-id31595455.html">https://www.n-tv.de/politik/Merz-und-Meloni-senden-scharfe-Ermahnung-an-Selenskyj-id31595455.html</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+<item>
       <title>Putin unterzeichnet Haushalt 2027–2029 — Rekord-Militärausgaben von 17,1 Billionen Rubeln</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-12-01.html#artikel-10</link>
       <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-01.html#artikel-10</guid>
@@ -120,7 +218,7 @@
       <r724:quelle url="https://meduza.io/en/news/2026/12/01/putin-signs-russia-s-2027-2029-budget-which-allocates-a-record-17-1-trillion-rubles-for-military-spending-in-2027">https://meduza.io/en/news/2026/12/01/putin-signs-russia-s-2027-2029-budget-which-allocates-a-record-17-1-trillion-rubles-for-military-spending-in-2027</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+<item>
       <title>Deutscher Botschafter besucht Redaktion von Ukrainska Pravda nach Berichten über politischen Druck</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-12-01.html#artikel-11</link>
       <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-01.html#artikel-11</guid>
@@ -131,7 +229,7 @@
       <r724:quelle url="https://www.pravda.com.ua/eng/news/2026/11/30/8065396/">https://www.pravda.com.ua/eng/news/2026/11/30/8065396/</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+<item>
       <title>Wintersport-Verband IBSF lässt „neutrale“ russische Athleten starten — auch Armee-Angehörige</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-12-01.html#artikel-12</link>
       <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-01.html#artikel-12</guid>
@@ -142,7 +240,7 @@
       <r724:quelle url="https://kyivindependent.com/winter-sports-body-approves-neutral-russian-athletes-including-service-member-in-russias-army/">https://kyivindependent.com/winter-sports-body-approves-neutral-russian-athletes-including-service-member-in-russias-army/</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+<item>
       <title>Verlustzahlen: keine neuen Oryx-Belege im Tagesfenster</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-12-01.html#artikel-13</link>
       <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-01.html#artikel-13</guid>
@@ -505,102 +603,6 @@
       <category>Front</category>
       <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
       <r724:quelle url="https://www.pravda.com.ua/eng/news/2026/11/26/8064829/">Ukrainska Pravda</r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Kommandowechsel auf beiden Seiten: Selenskyj ernennt neuen Befehlshaber der Unterstützungsstreitkräfte</title>
-      <link>https://radar724.de/dossier/ukraine/posts/2026-11-27.html#artikel-2</link>
-      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-11-27.html#artikel-2</guid>
-      <pubDate>Fri, 27 Nov 2026 05:57:00 +0100</pubDate>
-      <description>Präsident Selenskyj ernannte einen neuen Befehlshaber der Unterstützungsstreitkräfte; auf der russischen Seite übernahm laut MilitaryLand Oberst Konstantin Filipow das 17. Armeekorps. Personal-Wechsel ohne Gefechtslage-Änderung.</description>
-      <category>Front</category>
-      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://kyivindependent.com/zelensky-appoints-new-commander-of-ukraines-support-forces/">Kyiv Independent</r724:quelle>
-      <r724:quelle url="https://militaryland.net/news/new-commander-appointed-to-lead-17th-army-corps/">MilitaryLand</r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Russischer Angriff auf Odessa: 70-Jähriger getötet — zwei Getreidehaffer beschädigt</title>
-      <link>https://radar724.de/dossier/ukraine/posts/2026-11-27.html#artikel-3</link>
-      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-11-27.html#artikel-3</guid>
-      <pubDate>Fri, 27 Nov 2026 05:57:00 +0100</pubDate>
-      <description>Bei einem russischen Angriff auf Odessa und Vororte wurde nach Behördenangaben ein 70-Jähriger getötet; zwei ausländische Frachtschiffe mit über 100.000 Tonnen Getreide wurden beschädigt. Opfer- und Schadenszahlen sind ukrainische Partei-Angaben.</description>
-      <category>Luftangriffe</category>
-      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.pravda.com.ua/eng/news/2026/11/26/8064800/">Ukrainska Pravda</r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Saporischschja, Dnipropetrowsk, Chmelnyzkyj: Angriffsserie im Landesinneren</title>
-      <link>https://radar724.de/dossier/ukraine/posts/2026-11-27.html#artikel-4</link>
-      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-11-27.html#artikel-4</guid>
-      <pubDate>Fri, 27 Nov 2026 05:57:00 +0100</pubDate>
-      <description>In Saporischschja tötete ein Abendangriff einen Menschen, in der Oblast Dnipropetrowsk griffen Drohnen zwei Bezirke über 50 Mal an, im Bezirk Chmelnyzkyj brannte ein Betriebsgelände. Alle Zahlen sind Partei-Angaben ukrainischer Stellen.</description>
-      <category>Luftangriffe</category>
-      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.pravda.com.ua/eng/news/2026/11/26/8064848/">Ukrainska Pravda</r724:quelle>
-      <r724:quelle url="https://www.pravda.com.ua/eng/news/2026/11/26/8064855/">Ukrainska Pravda</r724:quelle>
-      <r724:quelle url="https://www.pravda.com.ua/eng/news/2026/11/26/8064869/">Ukrainska Pravda</r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Ukraine meldet Treffer auf zwei Öl-Anlagen und ein Flugfeld in der Oblast Wolgograd</title>
-      <link>https://radar724.de/dossier/ukraine/posts/2026-11-27.html#artikel-5</link>
-      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-11-27.html#artikel-5</guid>
-      <pubDate>Fri, 27 Nov 2026 05:57:00 +0100</pubDate>
-      <description>Der ukrainische Generalstab bestätigte Operationen gegen zwei Öl-Industrie-Anlagen und ein Flugfeld in der Oblast Wolgograd; Monitoring-Kanäle zeigten Rauchsäulen. Partei-Bestätigung Kiews, das Schadensausmaß ist nicht unabhängig bestätigt.</description>
-      <category>Luftangriffe</category>
-      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://kyivindependent.com/2-russian-oil-facilities-reportedly-on-fire-in-bashkortostan-and-samara-oblast/">Kyiv Independent</r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Blackout im besetzten Krim: Sewastopol ohne Strom</title>
-      <link>https://radar724.de/dossier/ukraine/posts/2026-11-27.html#artikel-6</link>
-      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-11-27.html#artikel-6</guid>
-      <pubDate>Fri, 27 Nov 2026 05:57:00 +0100</pubDate>
-      <description>Auf der russisch besetzten Krim kam es zu einem großflächigen Stromausfall, Sewastopol ist laut Meldungen komplett ohne Strom. Der Ausfall steht in einer Reihe wochenlanger Stromknappheit; Angaben der Besatzungsverwaltung.</description>
-      <category>Luftangriffe</category>
-      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.pravda.com.ua/eng/news/2026/11/26/8064806/">Ukrainska Pravda</r724:quelle>
-      <r724:quelle url="https://kyivindependent.com/large-scale-power-outage-hits-russian-occupied-crimea-disrupts-transport/">Kyiv Independent</r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Trump ergänzt die Ukraine in die Kriegs-Warnung — Abweichung vom gemeinsamen NATO-Statement</title>
-      <link>https://radar724.de/dossier/ukraine/posts/2026-11-27.html#artikel-7</link>
-      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-11-27.html#artikel-7</guid>
-      <pubDate>Fri, 27 Nov 2026 05:57:00 +0100</pubDate>
-      <description>US-Präsident Trump forderte Putin zum Rückzug sämtlicher militärischer Aggression in Europa auf und ergänzte in seiner Fassung der gemeinsamen Erklärung mit NATO-Generalsekretär Rutte einseitig die Ukraine in die Warnung vor einer Kriegs-Ausweitung. Die Abweichung ist durch unabhängige Berichte belegt.</description>
-      <category>Politik</category>
-      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://kyivindependent.com/trump-tells-putin-to-pull-back-all-military-aggression-across-europe/">Kyiv Independent</r724:quelle>
-      <r724:quelle url="https://kyivindependent.com/trump-adds-ukraine-to-warning-against-expanding-war-diverging-from-joint-nato-statement/">Kyiv Independent</r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Selenskyj warnt vor großem russischen Angriff auf die Energie-Infrastruktur</title>
-      <link>https://radar724.de/dossier/ukraine/posts/2026-11-27.html#artikel-8</link>
-      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-11-27.html#artikel-8</guid>
-      <pubDate>Fri, 27 Nov 2026 05:57:00 +0100</pubDate>
-      <description>Im BBC-Interview sagte Selenskyj, Russland bereite einen Massenangriff auf die Energie-Infrastruktur vor; er beklagte Starshield-Einschränkungen und Patriot-Lieferverzögerungen. Partei-Statement Kiews, die Warnung ist nicht unabhängig verifizierbar.</description>
-      <category>Politik</category>
-      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://kyivindependent.com/starshield-restrictions-still-hampering-ukraines-drone-defenses-zelensky-tells-bbc/">Kyiv Independent</r724:quelle>
-      <r724:quelle url="https://www.bbc.co.uk/news/articles/c820q9wgrpyyo">BBC News</r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Libyen-Angriffe: Kiew versichert Nicht-Ausweitung — Rom und Berlin mahnen Grenzen der Eskalation</title>
-      <link>https://radar724.de/dossier/ukraine/posts/2026-11-27.html#artikel-9</link>
-      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-11-27.html#artikel-9</guid>
-      <pubDate>Fri, 27 Nov 2026 05:57:00 +0100</pubDate>
-      <description>Außenminister Sybyha versicherte, die Ukraine wolle den Krieg nicht auf Libyen ausweiten; Italien und Deutschland warnten gleichwohl vor einer geografischen Ausweitung des Konflikts. Beide Positionen stehen als Widerspruchs-Gegenüberstellung nebeneinander.</description>
-      <category>Politik</category>
-      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.pravda.com.ua/eng/news/2026/11/26/8064810/">Ukrainska Pravda</r724:quelle>
-      <r724:quelle url="https://www.pravda.com.ua/eng/news/2026/11/26/8064832/">Ukrainska Pravda</r724:quelle>
-      <r724:quelle url="https://www.deutschlandfunk.de/ukrainischer-aussenminister-sybiha-wollen-krieg-nicht-auf-libyen-ausweiten-100.html">Deutschlandfunk</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
   </channel>
