@@ -6,7 +6,241 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Wed, 02 Dec 2026 06:26:00 +0100</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 12:57:00 +0100</lastBuildDate>
+<item>
+<title>Sechs Tote bei russischem Angriff auf Busbahnhof in Charkiw</title>
+<link>https://radar724.de/posts/2026-12-02-mittags.html#artikel-1</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-02-mittags.html#artikel-1</guid>
+<pubDate>Wed, 02 Dec 2026 12:57:00 +0100</pubDate>
+<description>Ein Marschflugkörper traf den zentralen Busbahnhof der ukrainischen Millionenstadt; sechs Menschen starben, etwa ein Dutzend wurden verletzt.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/ausland/europa/ukraine-tote-busbahnhof-charkiw-100.html" />
+  <r724:quelle url="https://de.euronews.com/2026/12/02/russischer-angriff-auf-charkiw-sechs-tote-am-zentralen-busbahnhof" />
+  <r724:quelle url="https://www.n-tv.de/politik/Ukraine-meldet-Marschflugkoerper-Angriff-auf-Busbahnhof-in-Charkiw-id31601403.html" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Iran meldet weitere Explosionen an Tankern in der Straße von Hormus</title>
+<link>https://radar724.de/posts/2026-12-02-mittags.html#artikel-2</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-02-mittags.html#artikel-2</guid>
+<pubDate>Wed, 02 Dec 2026 12:57:00 +0100</pubDate>
+<description>Revolutionsgarden sprechen von zwei weiteren Tankern, die in der Nacht auf Minen gelaufen seien; die Angaben sind unabhängig nicht überprüfbar. Brent kostet rund 96 US-Dollar.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.comdirect.de/inf/news/detail.html?ID_NEWS=1170379108" />
+  <r724:quelle url="https://www.al-monitor.com/originals/2026/12/iran-says-tanker-catches-fire-after-hitting-sea-mine-strait-hormuz" />
+  <r724:quelle url="https://www.dawn.com/news/2048532" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Schrapnell trifft Residenz des britischen Botschafters in Kiew</title>
+<link>https://radar724.de/posts/2026-12-02-mittags.html#artikel-3</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-02-mittags.html#artikel-3</guid>
+<pubDate>Wed, 02 Dec 2026 12:57:00 +0100</pubDate>
+<description>London bestellte nach dem Treffer den russischen Geschäftsträger ein; Moskau erneuerte den Aufruf an Diplomaten, Kiew zu verlassen. NATO-Außenminister beraten heute in Brüssel.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.pbs.org/newshour/world/uk-ambassadors-residence-in-kyiv-damaged-as-russia-pounds-ukraine-with-drones-and-missiles" />
+  <r724:quelle url="https://www.france24.com/en/live-news/20261201-shrapnel-hits-uk-ambassador-s-residence-in-kyiv-uk-pm" />
+  <r724:quelle url="https://www.independent.co.uk/news/uk/politics/andy-burnham-ukraine-kyiv-british-ambassador-residency-russia-b3094628.html" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>El-Niño-Sturm flutet Südkalifornien und Tijuana</title>
+<link>https://radar724.de/posts/2026-12-02-mittags.html#artikel-4</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-02-mittags.html#artikel-4</guid>
+<pubDate>Wed, 02 Dec 2026 12:57:00 +0100</pubDate>
+<description>Schwere Überschwemmungen lösten Evakuierungen und Rettungseinsätze aus; die Wetterdienste erwarten weitere Starkregen.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://de.euronews.com/video/2026/12/02/el-nino-sturm-uberflutet-tijuana-und-sudkalifornien-evakuierungen-in-usa" />
+  <r724:quelle url="https://www.aljazeera.com/video/newsfeed/2026/12/2/deadly-floods-across-southern-california-and-northern-mexico" />
+  <r724:quelle url="https://www.kpbs.org/news/environment/2026/12/01/damaging-rain-topples-roofs-and-floods-streets-in-tijuana" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Update: Kabinett beschließt verschärften Spritpreisdeckel</title>
+<link>https://radar724.de/posts/2026-12-02-mittags.html#artikel-5</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-02-mittags.html#artikel-5</guid>
+<pubDate>Wed, 02 Dec 2026 12:57:00 +0100</pubDate>
+<description>Erstmals sollen auch Autobahntankstellen einbezogen werden; der werktägliche Höchstpreis soll ab Januar den Tankrabatt ablösen. Bundestag und Bundesrat stimmen bis zum 18. Dezember ab.</description>
+<category>Wirtschaft &amp; Finanzen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/inland/innenpolitik/beschluss-spritpreisdeckel-100.html" />
+  <r724:quelle url="https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261202-kraftstoffhoechstpreisgesetz.html" />
+  <r724:quelle url="https://www.zdfheute.de/politik/deutschland/spritpreisdeckel-bundesregierung-einigung-100.html" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Arbeitslosigkeit im Euroraum steigt auf 6,6 Prozent</title>
+<link>https://radar724.de/posts/2026-12-02-mittags.html#artikel-6</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-02-mittags.html#artikel-6</guid>
+<pubDate>Wed, 02 Dec 2026 12:57:00 +0100</pubDate>
+<description>Der Oktober-Wert ist laut Fachdiensten der höchste Stand seit rund drei Jahren; mehr als 11,5 Millionen Menschen sind ohne Job.</description>
+<category>Wirtschaft &amp; Finanzen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://ec.europa.eu/eurostat/web/products-euro-indicators/w/3-02122026-ap" />
+  <r724:quelle url="https://www.n-tv.de/ticker/Arbeitslosigkeit-im-Euroraum-Ueber-11-5-Millionen-Menschen-betroffen-id31602007.html" />
+  <r724:quelle url="https://de.marketscreener.com/boerse-nachrichten/arbeitslosigkeit-im-Euroraum-steigt-im-oktober-ce7851dcda8ef620" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Update: DAX zur Mittagszeit bei 25.691 Punkten</title>
+<link>https://radar724.de/posts/2026-12-02-mittags.html#artikel-7</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-02-mittags.html#artikel-7</guid>
+<pubDate>Wed, 02 Dec 2026 12:57:00 +0100</pubDate>
+<description>Der Leitindex lag um 12:09 Uhr 0,52 Prozent im Plus und setzte die Erholung vom Vortag fort; der Ölpreis belastet die Stimmung.</description>
+<category>Wirtschaft &amp; Finanzen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.comdirect.de/inf/news/detail.html?ID_NEWS=1170383667" />
+  <r724:quelle url="https://de.finance.yahoo.com/nachrichten/aktien-frankfurt-moderate-gewinne-erholung-110128656.html" />
+  <r724:quelle url="https://www.onvista.de/news/2026/12-02-inflationssorgen-bremsen-dax-us-arbeitsmarkt-im-blick-0-20-26584698" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Update: Nvidia-Chef Huang räumt Wissen um Chip-Schmuggel ein</title>
+<link>https://radar724.de/posts/2026-12-02-mittags.html#artikel-8</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-02-mittags.html#artikel-8</guid>
+<pubDate>Wed, 02 Dec 2026 12:57:00 +0100</pubDate>
+<description>Nach zwölfstündiger Befragung im Repräsentantenhaus erklärte ein Abgeordneter, Huang habe eingeräumt, vom Schmuggel von KI-Chips nach China gewusst zu haben.</description>
+<category>Tech &amp; KI</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://learngerman.dw.com/de/02122026-langsam-gesprochene-nachrichten/a-80114873" />
+  <r724:quelle url="https://aiweekly.co/ai-news-today" />
+  <r724:quelle url="https://aibriefs.news/briefing/2026-12-02" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>EU-Verbot für sexualisierte KI-Bilder tritt in Kraft</title>
+<link>https://radar724.de/posts/2026-12-02-mittags.html#artikel-9</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-02-mittags.html#artikel-9</guid>
+<pubDate>Wed, 02 Dec 2026 12:57:00 +0100</pubDate>
+<description>Anbieter müssen Funktionen sperren, mit denen sich Nackt-Deepfakes realer Personen ohne Einwilligung erzeugen lassen.</description>
+<category>Tech &amp; KI</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/ausland/europa/ki-apps-verbot-100.html" />
+  <r724:quelle url="https://www.br.de/nachrichten/deutschland-welt/deepfakes-eu-verbietet-ki-nacktbilder-ohne-einwilligung,VcclzG1" />
+  <r724:quelle url="https://www.zeit.de/digital/2026-12/deepfakes-internet-kuenstliche-intelligenz-eu-verbot-gxe" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Sechs Tote bei russischem Angriff auf Busbahnhof in Charkiw</title>
+<link>https://radar724.de/posts/2026-12-02-mittags.html#artikel-1</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-02-mittags.html#artikel-1</guid>
+<pubDate>Wed, 02 Dec 2026 12:57:00 +0100</pubDate>
+<description>Ein Marschflugkörper traf den zentralen Busbahnhof der ukrainischen Millionenstadt; sechs Menschen starben, etwa ein Dutzend wurden verletzt.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/ausland/europa/ukraine-tote-busbahnhof-charkiw-100.html" />
+  <r724:quelle url="https://de.euronews.com/2026/12/02/russischer-angriff-auf-charkiw-sechs-tote-am-zentralen-busbahnhof" />
+  <r724:quelle url="https://www.n-tv.de/politik/Ukraine-meldet-Marschflugkoerper-Angriff-auf-Busbahnhof-in-Charkiw-id31601403.html" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Iran meldet weitere Explosionen an Tankern in der Straße von Hormus</title>
+<link>https://radar724.de/posts/2026-12-02-mittags.html#artikel-2</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-02-mittags.html#artikel-2</guid>
+<pubDate>Wed, 02 Dec 2026 12:57:00 +0100</pubDate>
+<description>Revolutionsgarden sprechen von zwei weiteren Tankern, die in der Nacht auf Minen gelaufen seien; die Angaben sind unabhängig nicht überprüfbar. Brent kostet rund 96 US-Dollar.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.comdirect.de/inf/news/detail.html?ID_NEWS=1170379108" />
+  <r724:quelle url="https://www.al-monitor.com/originals/2026/12/iran-says-tanker-catches-fire-after-hitting-sea-mine-strait-hormuz" />
+  <r724:quelle url="https://www.dawn.com/news/2048532" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Schrapnell trifft Residenz des britischen Botschafters in Kiew</title>
+<link>https://radar724.de/posts/2026-12-02-mittags.html#artikel-3</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-02-mittags.html#artikel-3</guid>
+<pubDate>Wed, 02 Dec 2026 12:57:00 +0100</pubDate>
+<description>London bestellte nach dem Treffer den russischen Geschäftsträger ein; Moskau erneuerte den Aufruf an Diplomaten, Kiew zu verlassen. NATO-Außenminister beraten heute in Brüssel.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.pbs.org/newshour/world/uk-ambassadors-residence-in-kyiv-damaged-as-russia-pounds-ukraine-with-drones-and-missiles" />
+  <r724:quelle url="https://www.france24.com/en/live-news/20261201-shrapnel-hits-uk-ambassador-s-residence-in-kyiv-uk-pm" />
+  <r724:quelle url="https://www.independent.co.uk/news/uk/politics/andy-burnham-ukraine-kyiv-british-ambassador-residency-russia-b3094628.html" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>El-Niño-Sturm flutet Südkalifornien und Tijuana</title>
+<link>https://radar724.de/posts/2026-12-02-mittags.html#artikel-4</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-02-mittags.html#artikel-4</guid>
+<pubDate>Wed, 02 Dec 2026 12:57:00 +0100</pubDate>
+<description>Schwere Überschwemmungen lösten Evakuierungen und Rettungseinsätze aus; die Wetterdienste erwarten weitere Starkregen.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://de.euronews.com/video/2026/12/02/el-nino-sturm-uberflutet-tijuana-und-sudkalifornien-evakuierungen-in-usa" />
+  <r724:quelle url="https://www.aljazeera.com/video/newsfeed/2026/12/2/deadly-floods-across-southern-california-and-northern-mexico" />
+  <r724:quelle url="https://www.kpbs.org/news/environment/2026/12/01/damaging-rain-topples-roofs-and-floods-streets-in-tijuana" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Update: Kabinett beschließt verschärften Spritpreisdeckel</title>
+<link>https://radar724.de/posts/2026-12-02-mittags.html#artikel-5</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-02-mittags.html#artikel-5</guid>
+<pubDate>Wed, 02 Dec 2026 12:57:00 +0100</pubDate>
+<description>Erstmals sollen auch Autobahntankstellen einbezogen werden; der werktägliche Höchstpreis soll ab Januar den Tankrabatt ablösen. Bundestag und Bundesrat stimmen bis zum 18. Dezember ab.</description>
+<category>Wirtschaft &amp; Finanzen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/inland/innenpolitik/beschluss-spritpreisdeckel-100.html" />
+  <r724:quelle url="https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261202-kraftstoffhoechstpreisgesetz.html" />
+  <r724:quelle url="https://www.zdfheute.de/politik/deutschland/spritpreisdeckel-bundesregierung-einigung-100.html" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Arbeitslosigkeit im Euroraum steigt auf 6,6 Prozent</title>
+<link>https://radar724.de/posts/2026-12-02-mittags.html#artikel-6</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-02-mittags.html#artikel-6</guid>
+<pubDate>Wed, 02 Dec 2026 12:57:00 +0100</pubDate>
+<description>Der Oktober-Wert ist laut Fachdiensten der höchste Stand seit rund drei Jahren; mehr als 11,5 Millionen Menschen sind ohne Job.</description>
+<category>Wirtschaft &amp; Finanzen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://ec.europa.eu/eurostat/web/products-euro-indicators/w/3-02122026-ap" />
+  <r724:quelle url="https://www.n-tv.de/ticker/Arbeitslosigkeit-im-Euroraum-Ueber-11-5-Millionen-Menschen-betroffen-id31602007.html" />
+  <r724:quelle url="https://de.marketscreener.com/boerse-nachrichten/arbeitslosigkeit-im-Euroraum-steigt-im-oktober-ce7851dcda8ef620" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Update: DAX zur Mittagszeit bei 25.691 Punkten</title>
+<link>https://radar724.de/posts/2026-12-02-mittags.html#artikel-7</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-02-mittags.html#artikel-7</guid>
+<pubDate>Wed, 02 Dec 2026 12:57:00 +0100</pubDate>
+<description>Der Leitindex lag um 12:09 Uhr 0,52 Prozent im Plus und setzte die Erholung vom Vortag fort; der Ölpreis belastet die Stimmung.</description>
+<category>Wirtschaft &amp; Finanzen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.comdirect.de/inf/news/detail.html?ID_NEWS=1170383667" />
+  <r724:quelle url="https://de.finance.yahoo.com/nachrichten/aktien-frankfurt-moderate-gewinne-erholung-110128656.html" />
+  <r724:quelle url="https://www.onvista.de/news/2026/12-02-inflationssorgen-bremsen-dax-us-arbeitsmarkt-im-blick-0-20-26584698" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Update: Nvidia-Chef Huang räumt Wissen um Chip-Schmuggel ein</title>
+<link>https://radar724.de/posts/2026-12-02-mittags.html#artikel-8</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-02-mittags.html#artikel-8</guid>
+<pubDate>Wed, 02 Dec 2026 12:57:00 +0100</pubDate>
+<description>Nach zwölfstündiger Befragung im Repräsentantenhaus erklärte ein Abgeordneter, Huang habe eingeräumt, vom Schmuggel von KI-Chips nach China gewusst zu haben.</description>
+<category>Tech &amp; KI</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://learngerman.dw.com/de/02122026-langsam-gesprochene-nachrichten/a-80114873" />
+  <r724:quelle url="https://aiweekly.co/ai-news-today" />
+  <r724:quelle url="https://aibriefs.news/briefing/2026-12-02" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>EU-Verbot für sexualisierte KI-Bilder tritt in Kraft</title>
+<link>https://radar724.de/posts/2026-12-02-mittags.html#artikel-9</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-02-mittags.html#artikel-9</guid>
+<pubDate>Wed, 02 Dec 2026 12:57:00 +0100</pubDate>
+<description>Anbieter müssen Funktionen sperren, mit denen sich Nackt-Deepfakes realer Personen ohne Einwilligung erzeugen lassen.</description>
+<category>Tech &amp; KI</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/ausland/europa/ki-apps-verbot-100.html" />
+  <r724:quelle url="https://www.br.de/nachrichten/deutschland-welt/deepfakes-eu-verbietet-ki-nacktbilder-ohne-einwilligung,VcclzG1" />
+  <r724:quelle url="https://www.zeit.de/digital/2026-12/deepfakes-internet-kuenstliche-intelligenz-eu-verbot-gxe" />
+<r724:ki>true</r724:ki>
+</item>
 <item>
 <title>US-Investor Warren Buffett ist tot</title>
 <link>https://radar724.de/posts/2026-12-02-morgens.html#artikel-1</link>
@@ -378,202 +612,6 @@
 <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
   <r724:quelle url="https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_415_45212.html" />
   <r724:quelle url="https://www.gabot.de/ansicht/statistik-einzelhandelsumsatz-im-oktober-hoeher-als-im-vormonat-444146.html" />
-<r724:ki>true</r724:ki>
-</item>
-<item><title>DAX zurückerobert Aufwärtstrendlinie — US-Tech mit gutem Montagsschluss</title>
-<link>https://radar724.de/posts/2026-12-01-mittags.html#artikel-6</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-01-mittags.html#artikel-6</guid>
-<pubDate>Tue, 01 Dec 2026 12:19:00 +0100</pubDate>
-<description>Der DAX notierte am Vormittag über 25.500 Punkten und damit rund 0,7 Prozent im Plus; charttechnisch eroberte er seine Aufwärtstrendlinie zurück. Der Nasdaq Composite schloss am Montag 1,5 Prozent höher bei 24.479 Punkten.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.onvista.de/news/2026/12-01-dax-erobert-die-juengste-aufwaertstrend-linie-zurueck-41123281-19-26583922" />
-  <r724:quelle url="https://www.tagesschau.de/wirtschaft/boersenkurse/de0008469008-204422780/" />
-<r724:ki>true</r724:ki>
-</item>
-<item><title>Pakistans erster Astronaut kehrt von chinesischer Raumstation zurück</title>
-<link>https://radar724.de/posts/2026-12-01-mittags.html#artikel-7</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-01-mittags.html#artikel-7</guid>
-<pubDate>Tue, 01 Dec 2026 12:19:00 +0100</pubDate>
-<description>Der 40-jährige Pilot Muhammad Zeeshan Ali landete am Montag nach fünf Tagen an Bord der chinesischen Raumstation Tiangong als erster ausländischer Teilnehmer einer bemannten chinesischen Mission. Er führte vier gemeinsame pakistanisch-chinesische Experimente durch.</description>
-<category>Space &amp; Forschung</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.aljazeera.com/news/2026/11/30/pakistans-first-astronaut-returns-to-earth-after-historic-space-mission" />
-  <r724:quelle url="https://www.dawn.com/news/2048098" />
-  <r724:quelle url="https://www.straitstimes.com/asia/east-asia/chinas-shenzhou-23-spacecraft-carrying-pakistani-astronaut-begins-journey-back-to-earth" />
-<r724:ki>true</r724:ki>
-</item>
-<item><title>Spanische Wegschnecke verdrängt heimische Art in Berlin</title>
-<link>https://radar724.de/posts/2026-12-01-mittags.html#artikel-8</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-01-mittags.html#artikel-8</guid>
-<pubDate>Tue, 01 Dec 2026 12:19:00 +0100</pubDate>
-<description>Eine Kartierung von Museum für Naturkunde und Leibniz-Institut zeigt: Die heimische Große Wegschnecke ist in Berlin nicht mehr nachweisbar, verdrängt durch die seit den 1950er-Jahren eingeschleppte Spanische Wegschnecke, die erhebliche Schäden an Pflanzen richtet.</description>
-<category>Space &amp; Forschung</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.rbb24.de/panorama/beitrag/2026/11/spanische-wegschnecke-verdraengt-heimische-nacktschnecke.html" />
-  <r724:quelle url="https://www.museumfuernaturkunde.berlin/museum/services/presse/pressemitteilung/invasive-nacktschnecken-art-hat-in-berlin-ihre-einheimische-verwandte-verdraengt/" />
-  <r724:quelle url="https://www.forschung-und-wissen.de/nachrichten/umwelt/spanische-wegschnecke-verdraengt-in-berlin-ihre-heimische-doppelgaengerin-133716494" />
-<r724:ki>true</r724:ki>
-</item>
-<item><title>Isar Aerospace stellt Schwerlastrakete „Spectrum Super Heavy“ vor</title>
-<link>https://radar724.de/posts/2026-12-01-morgens.html#artikel-1</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-01-morgens.html#artikel-1</guid>
-<pubDate>Tue, 01 Dec 2026 06:26:00 +0100</pubDate>
-<description>Isar Aerospace will eine 101 Meter hohe Schwerlastrakete bauen, die rund 50 Tonnen Nutzlast in einen niedrigen Erdorbit bringen soll; der Erststart ist für Anfang der 2030er geplant. Im neuen Hauptsitz bei München sollen künftig bis zu 40 Spectrum-Raketen pro Jahr entstehen.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://isaraerospace.com/press/isar-aerospace-inaugurates-series-production-and-unveils-reusable-super-heavy-launcher" />
-  <r724:quelle url="https://www.zeit.de/wissenschaft/2026-11/isar-aerospace-spectrum-super-heavy-rakete-starship-satelliten-militaer" />
-  <r724:quelle url="https://www.nasaspaceflight.com/2026/11/isar-50-ton-reusable-spectrum-super-heavy" />
-<r724:ki>true</r724:ki>
-</item>
-<item><title>Nvidia verschärft Exportkontrollen vor Kongress-Anhörungen</title>
-<link>https://radar724.de/posts/2026-12-01-morgens.html#artikel-2</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-01-morgens.html#artikel-2</guid>
-<pubDate>Tue, 01 Dec 2026 06:26:00 +0100</pubDate>
-<description>Nvidia weitet seine internen Regeln zur nationalen Sicherheit und Chip-Ausfuhr aus, um Schmuggel und Umleitung von KI-Chips zu unterbinden. Konzernchef Huang sagt diese Woche vor drei Ausschüssen des Repräsentantenhauses und dem Senats-Bankenausschuss aus.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/ausland/amerika/huang-nvidia-anhoerungen-kongress-usa-100.html" />
-  <r724:quelle url="https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html" />
-<r724:ki>true</r724:ki>
-</item>
-<item><title>Snabe übergibt EU-Kommission KI-Blueprint für die Industrie</title>
-<link>https://radar724.de/posts/2026-12-01-morgens.html#artikel-3</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-01-morgens.html#artikel-3</guid>
-<pubDate>Tue, 01 Dec 2026 06:26:00 +0100</pubDate>
-<description>Siemens-Aufsichtsratschef Snabe hat EU-Präsidentin von der Leyen in Brüssel den „Industrial AI blueprint“ übergeben. Europas Chance liege weniger bei den stärksten Modellen als bei der schnellen Nutzung von KI in Krankenhäusern, Fabriken und der Landwirtschaft.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://commission.europa.eu/topics/artificial-intelligence/industrial-ai-blueprint_en" />
-<r724:ki>true</r724:ki>
-</item>
-<item><title>Inflation sinkt im November auf voraussichtlich 2,6 Prozent</title>
-<link>https://radar724.de/posts/2026-12-01-morgens.html#artikel-4</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-01-morgens.html#artikel-4</guid>
-<pubDate>Tue, 01 Dec 2026 06:26:00 +0100</pubDate>
-<description>Die Verbraucherpreise stiegen im November vorläufig gerechnet um 2,6 Prozent zum Vorjahresmonat, gegenüber dem Vormonat sank das Niveau um 0,5 Prozent. Lebensmittel legten um 0,8 Prozent zu, Dienstleistungen um 2,6 Prozent; endgültige Daten folgen Mitte Dezember.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html" />
-  <r724:quelle url="https://www.tagesschau.de/wirtschaft/verbraucher/inflation-november-erste-schaetzung-102.html" />
-<r724:ki>true</r724:ki>
-</item>
-<item><title>Spritpreisdeckel: Kabinett beschließt am Mittwoch</title>
-<link>https://radar724.de/posts/2026-12-01-morgens.html#artikel-5</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-01-morgens.html#artikel-5</guid>
-<pubDate>Tue, 01 Dec 2026 06:26:00 +0100</pubDate>
-<description>Ab Januar soll ein werktäglich berechneter Höchstpreis an deutschen Tankstellen gelten, den die Markttransparenzstelle beim Bundeskartellamt ermittelt. Bußgelder sollen Übertretungen ahnden; Autobahntankstellen sind ausgenommen, Experten-Kritik hält an.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/inland/innenpolitik/spritpreisdeckel-entwurf-kabinett-100.html" />
-  <r724:quelle url="https://www.auto-motor-und-sport.de/verkehr/preisgrenze-statt-tankrabatt-ressorts-beraten-spritpreisdeckel/" />
-<r724:ki>true</r724:ki>
-</item>
-<item><title>RWE-Chef warnt vor niedrigen Gasspeicher-Füllständen</title>
-<link>https://radar724.de/posts/2026-12-01-morgens.html#artikel-6</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-01-morgens.html#artikel-6</guid>
-<pubDate>Tue, 01 Dec 2026 06:26:00 +0100</pubDate>
-<description>RWE-Chef Krebber sieht Deutschland bei einem besonders kalten Winter oder Lieferunterbrechungen gefährdet: Die Preise würden dann stark steigen. Ungerüstete Braunkohlekraftwerke mit Gasumrüstung verbrauchten zudem deutlich mehr Erdgas als effiziente Neubauten.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.n-tv.de/wirtschaft/RWE-Chef-Gasreserven-reichen-bei-kaltem-Winter-womoeglich-nicht-aus-id31592446.html" />
-  <r724:quelle url="https://www.zeit.de/wirtschaft/2026-11/gasspeicher-markus-krebber-rwe-preise-gaskraftwerke" />
-<r724:ki>true</r724:ki>
-</item>
-<item><title>Nach Rentengesprächen im Kanzleramt werben Frei und Miersch um Stabilität</title>
-<link>https://radar724.de/posts/2026-12-01-morgens.html#artikel-7</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-01-morgens.html#artikel-7</guid>
-<pubDate>Tue, 01 Dec 2026 06:26:00 +0100</pubDate>
-<description>Im Kanzleramt verhandelten Regierungsvertreter über die Rentenreform — ein Ergebnis wurde nicht kommuniziert. Unions-Fraktionschef Frei forderte angesichts der geopolitischen Lage ein „Signal der Stabilität“ aus Berlin; Miersch zeigte sich zuversichtlich über eine Einigung.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/inland/innenpolitik/schweigen-nach-rentengespraechen-im-kanzleramt-100.html" />
-  <r724:quelle url="https://www.zeit.de/politik/deutschland/2026-11/rentenreform-alexander-schweitzer-spd-rente-mit-63-cdu-thorsten-frei-gxe" />
-  <r724:quelle url="https://www.n-tv.de/ticker/Spahn-und-Miersch-stellen-umfassende-Reform-des-Rentensystems-in-Aussicht-id30071236.html" />
-<r724:ki>true</r724:ki>
-</item>
-<item><title>Karlsruhe verkündet Mittwoch Urteil im Dünger-Streit</title>
-<link>https://radar724.de/posts/2026-12-01-morgens.html#artikel-8</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-01-morgens.html#artikel-8</guid>
-<pubDate>Tue, 01 Dec 2026 06:26:00 +0100</pubDate>
-<description>Das Bundesverfassungsgericht entscheidet am Mittwoch um 14 Uhr, ob Agrarminister Rainer die Rechte des Bundestags missachtete, als er die Stoffstrombilanzverordnung abschaffte. Hintergrund ist die Nitratbelastung des Grundwassers.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.bundesverfassungsgericht.de/SharedDocs/Pressemitteilungen/DE/2026/bvg26-069.html" />
-  <r724:quelle url="https://www.tagesschau.de/inland/innenpolitik/bundesverfassungsgericht-stoffstrombilanzverordnung-100.html" />
-<r724:ki>true</r724:ki>
-</item>
-<item><title>Mutmaßliche Starlink-Saboteure werden an Polen ausgeliefert</title>
-<link>https://radar724.de/posts/2026-12-01-morgens.html#artikel-9</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-01-morgens.html#artikel-9</guid>
-<pubDate>Tue, 01 Dec 2026 06:26:00 +0100</pubDate>
-<description>Das Oberlandesgericht Stuttgart hat die Auslieferung zweier in Nürtingen festgenommener Männer nach Polen erlaubt. Ihnen wird ein Brandanschlag auf eine Starlink-Bodenstation im Auftrag eines russischen Nachrichtendienstes vorgeworfen.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.swr.de/swraktuell/baden-wuerttemberg/stuttgart/auslieferung-spione-russlen-sabotage-polen-100.html" />
-  <r724:quelle url="https://www.zeit.de/news/2026-11/30/mutmassliche-starlink-saboteure-werden-an-polen-ausgeliefert" />
-<r724:ki>true</r724:ki>
-</item>
-<item><title>Unesco berät über mehr als 60 Kulturerbe-Kandidaturen</title>
-<link>https://radar724.de/posts/2026-12-01-morgens.html#artikel-10</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-01-morgens.html#artikel-10</guid>
-<pubDate>Tue, 01 Dec 2026 06:26:00 +0100</pubDate>
-<description>Das Unesco-Komitee tagt bis Freitag im chinesischen Xiamen und berät über mehr als 60 Kandidaturen für das immaterielle Kulturerbe — darunter Straßentennis auf Barbados und die Wiegenlied-Tradition in Iran, Tadschikistan und Turkmenistan. Ein deutscher Antrag fehlt in diesem Jahr.</description>
-<category>Kultur &amp; Medien</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.unesco.de/aktuelles/unesco-ausschuss-zum-immateriellen-kulturerbe-tagt-vom-30-november-bis-5-dezember/" />
-<r724:ki>true</r724:ki>
-</item>
-<item><title>Meta vereinfacht Meldesystem von Instagram und Facebook</title>
-<link>https://radar724.de/posts/2026-12-01-morgens.html#artikel-11</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-01-morgens.html#artikel-11</guid>
-<pubDate>Tue, 01 Dec 2026 06:26:00 +0100</pubDate>
-<description>Nach Druck der EU-Kommission will Meta das Melde- und Beschwerdesystem auf Instagram und Facebook innerhalb von vier Monaten drastisch vereinfachen — statt bis zu 20 Klicks sollen künftig zwei genügen.</description>
-<category>Kultur &amp; Medien</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://germany.representation.ec.europa.eu/nachrichten-und-veranstaltungen/pressemitteilungen/gesetz-uber-digitale-dienste-meta-sagt-vereinfachung-des-melde-und-beschwerdesystems-bei-instagram-2026-11-30_de" />
-  <r724:quelle url="https://www.tagesschau.de/wirtschaft/digitales/instagram-facebook-aenderungen-strafe-eu-100.html" />
-<r724:ki>true</r724:ki>
-</item>
-<item><title>Polens Präsident Nawrocki stoppt Lockerung des Abtreibungsrechts</title>
-<link>https://radar724.de/posts/2026-11-30-nachts.html#artikel-1</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-11-30-nachts.html#artikel-1</guid>
-<pubDate>Mon, 30 Nov 2026 23:26:00 +0100</pubDate>
-<description>Nawrocki hat per Veto zwei Gesetze gestoppt, die Abtreibungen bei schweren Fehlbildungen erlaubt und die Beihilfe entkriminalisiert hätten. Eine Überstimmlung gilt als unwahrscheinlich.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.tagesschau.de/ausland/europa/polen-abtreibungsrecht-lockerung-veto-100.html" />
-<r724:ki>true</r724:ki>
-</item>
-<item><title>UN: Russland erklärt Zehntausende Häuser von Geflohenen für „herrenlos“</title>
-<link>https://radar724.de/posts/2026-11-30-nachts.html#artikel-2</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-11-30-nachts.html#artikel-2</guid>
-<pubDate>Mon, 30 Nov 2026 23:26:00 +0100</pubDate>
-<description>Die UN-Menschenrechtsmission meldet über 56.400 für herrenlos erklärte Häuser; mindestens 6.500 Immobilien seien bereits übertragen worden. Die Mission spricht von illegaler Konfiszierung.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://news.un.org/en/story/2026/11/1168897" />
-<r724:ki>true</r724:ki>
-</item>
-<item><title>Erdbeben der Stärke 6,8 erschüttert Südmexiko</title>
-<link>https://radar724.de/posts/2026-11-30-nachts.html#artikel-3</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-11-30-nachts.html#artikel-3</guid>
-<pubDate>Mon, 30 Nov 2026 23:26:00 +0100</pubDate>
-<description>Ein Beben der Magnitude 6,8 traf Chiapas an der Grenze zu Guatemala. In Mexiko-Stadt liefen Menschen auf die Straßen; Präsidentin Sheinbaum meldete zunächst keine Schäden.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4/shakemap" />
-<r724:ki>true</r724:ki>
-</item>
-<item><title>Euro fällt auf tiefsten Stand seit April 2025</title>
-<link>https://radar724.de/posts/2026-11-30-nachts.html#artikel-4</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-11-30-nachts.html#artikel-4</guid>
-<pubDate>Mon, 30 Nov 2026 23:26:00 +0100</pubDate>
-<description>Der Euro kostete zeitweise nur noch 1,0877 US-Dollar. Ein starker Dollar und Fed-Zinserwartungen drücken die Gemeinschaftswährung.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.aktiencheck.de/artikel/euro-dollar-kurs-tiefster-stand-seit-april-2025-was-heisst-das-fuer-ezb-dax-und" />
 <r724:ki>true</r724:ki>
 </item>
 </channel>
