@@ -3,6 +3,12 @@
   "job": "Borkum",
   "laeufe": [
     {
+      "datum": "2026-12-03",
+      "ist_start": "2026-12-03T05:51:39+01:00",
+      "dauer_min": 5,
+      "status": "ok"
+    },
+    {
       "datum": "2026-12-02",
       "ist_start": "2026-12-02T06:28:20+01:00",
       "dauer_min": 4,
@@ -174,12 +180,6 @@
       "datum": "2026-11-03",
       "ist_start": "2026-11-03T05:50:45+01:00",
       "dauer_min": 5,
-      "status": "ok"
-    },
-    {
-      "datum": "2026-11-02",
-      "ist_start": "2026-11-02T06:13:15+01:00",
-      "dauer_min": 6,
       "status": "ok"
     }
   ]
