@@ -1,13 +1,13 @@
 {
   "key": "radarn",
   "job": "RADAR Nachtausgabe",
-  "runs_total": 77,
+  "runs_total": 78,
   "runs_beweisbar_seit": "2026-09-16",
   "beweis": "Ausgaben-Dateien posts/*-nachts.html je Lauf (inkl. -2-Neuanlage)",
-  "instanzen": 13,
+  "instanzen": 17,
   "instanzen_seit": "2026-09-27 (RK-Inventar-Start)",
-  "laufzeit_gesamt_min": 645,
+  "laufzeit_gesamt_min": 651,
   "laufzeit_erfasst_seit": "2026-09-27",
-  "last_run": "2026-12-02T23:45:57+01:00",
-  "updated": "2026-12-02T23:54:13.554+01:00"
+  "last_run": "2026-12-03T23:16:31+01:00",
+  "updated": "2026-12-03T23:16:31+01:00"
 }
