@@ -6,7 +6,111 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Thu, 03 Dec 2026 12:38:00 +0100</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 18:41:30 +0100</lastBuildDate>
+<item>
+  <title>Update: Berlin bestellt nach Einschlag nahe deutscher Botschaft russischen Botschafter ein</title>
+  <link>https://radar724.de/posts/2026-12-03-abends.html#artikel-1</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-abends.html#artikel-1</guid>
+  <pubDate>Thu, 03 Dec 2026 18:41:30 +0100</pubDate>
+  <description>Nach dem Drohnen-Einschlag neben der deutschen Botschaft in Kiew hat das Auswärtige Amt den russischen Botschafter Netschajew einbestellt. Außenminister Wadephul kündigte den Schritt vor dem OSZE-Ministerrat in Lugano an; verletzt wurde niemand, es gibt aber Sachschaden. Merz und Pistorius reagierten mit Unterstützungszusagen an die Ukraine und scharfer Kritik an Moskau.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/ausland/europa/angriff-deutsche-botschaft-kiew-100.html"/>
+  <r724:quelle url="https://www.n-tv.de/politik/Berlin-bestellt-russischen-Botschafter-nach-Drohnenangriff-ein-id31605590.html"/>
+  <r724:quelle url="https://www.zdfheute.de/politik/ausland/botschafter-einbestellung-ukraine-krieg-russland-100.html"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Sibirische Kältewelle: Auf dem Balkan sinken die Temperaturen auf bis zu minus 20 Grad</title>
+  <link>https://radar724.de/posts/2026-12-03-abends.html#artikel-2</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-abends.html#artikel-2</guid>
+  <pubDate>Thu, 03 Dec 2026 18:41:30 +0100</pubDate>
+  <description>Eine sibirische Kältewelle lässt die Temperaturen auf dem Balkan auf bis zu rund minus 20 Grad fallen; Kroatien, Serbien, Slowenien, Bulgarien, Rumänien und Griechenland sind betroffen. Behörden warnen und raten zur Vorsorge. Es ist der erste markante Kälteeinbruch des Winters in der Region.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://de.euronews.com/2026/12/02/sibirische-kaelte-balkan-minus-20-grad"/>
+  <r724:quelle url="https://www.meteoweb.eu/2026/12/gelo-estremo-nei-balcani-temperature-fino-a-208c-croazia-e-serbia-piombano-nel-grande-freddo-valori-rigidissimi-anche-in-slovenia-bulgaria-romania-e-grecia/100201103/"/>
+  <r724:quelle url="https://uk.news.yahoo.com/siberian-cold-grips-balkans-temperatures-170038724.html"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Fregatte gegen Tanker ohne Herkunft: EU jagt Russlands Schattenflotte im Mittelmeer</title>
+  <link>https://radar724.de/posts/2026-12-03-abends.html#artikel-3</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-abends.html#artikel-3</guid>
+  <pubDate>Thu, 03 Dec 2026 18:41:30 +0100</pubDate>
+  <description>Die griechische Fregatte „Navarinon“ jagt im Rahmen einer EU-Initiative russische Schattenflotten-Tanker im Mittelmeer. Die Schiffe löschen oft ihre Positionsdaten, um Sanktionen zu umgehen. Brüssel fordert laut tagesschau mehr griechischen Einsatz.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://de.euronews.com/2026/12/02/fregatte-patrouilliert-mittelmeer-russische-schattenflotte"/>
+  <r724:quelle url="https://www.tagesschau.de/ausland/europa/schattenflotte-russland-griechenland-100.html"/>
+  <r724:quelle url="https://www.france24.com/en/live-news/20261202-inside-europe-s-efforts-to-tackle-russia-s-shadow-fleet"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>DAX schließt praktisch unverändert: Erholung stockt, Cybersicherheit rückt für Anleger in den Fokus</title>
+  <link>https://radar724.de/posts/2026-12-03-abends.html#artikel-4</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-abends.html#artikel-4</guid>
+  <pubDate>Thu, 03 Dec 2026 18:41:30 +0100</pubDate>
+  <description>Der DAX schloss am Donnerstag mit 25.812,68 Punkten kaum verändert, 0,04 Prozent im Plus. Cybersicherheitsthemen belasteten Bankenwerte, während Secunet stark zulegte. Vor Arbeitsmarktbericht und Fed-Entscheid agierten Anleger vorsichtig.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-erholung-stockt-12229834"/>
+  <r724:quelle url="https://www.finanzen.net/nachricht/aktien/boerse-frankfurt-dax-zum-ende-des-donnerstagshandels-mit-zuschlaegen-16101019"/>
+  <r724:quelle url="https://unternehmen-heute.de/news.php?newsid=6719919"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Update: Bitcoin fällt bis auf 52.000 Dollar — Tiefster Stand seit August 2024, dann leichte Erholung</title>
+  <link>https://radar724.de/posts/2026-12-03-abends.html#artikel-5</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-abends.html#artikel-5</guid>
+  <pubDate>Thu, 03 Dec 2026 18:41:30 +0100</pubDate>
+  <description>Der Bitcoin rutschte am Donnerstag zeitweise auf 52.000 US-Dollar, den tiefsten Stand seit August 2024, und erholte sich dann auf rund 53.100 Dollar. Analysten nennen Zinssorgen, KI-Zweifel und Sicherheitsbedenken als Gründe. In Euro notierte er um die 49.300 Euro.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.onvista.de/news/2026/12-03-bitcoin-sackt-auf-52-000-us-dollar-tiefster-stand-seit-august-2024-0-10-26585787"/>
+  <r724:quelle url="https://www.finanzen.net/nachricht/devisen/ki-aktien-im-fokus-tiefster-stand-seit-august-2024-was-steckt-hinter-dem-bitcoin-crash-16099614"/>
+  <r724:quelle url="https://www.coindesk.com/de/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Update: Öl-Rallye pausiert — Brent verliert nach drei Gewinntagen rund zwei Prozent</title>
+  <link>https://radar724.de/posts/2026-12-03-abends.html#artikel-6</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-abends.html#artikel-6</guid>
+  <pubDate>Thu, 03 Dec 2026 18:41:30 +0100</pubDate>
+  <description>Nach drei Gewinntagen gab der Ölpreis nach: Brent verlor rund 2,1 Prozent auf etwa 93,7 US-Dollar. Gold stieg dagegen um gut 2,5 Prozent auf rund 3.750 Dollar, Silber um rund 4,2 Prozent. Beobachter sprechen von einer Flucht in sichere Anlagen.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.wallstreet-online.de/nachricht/21788378-rohstoffpreise-ueberblick-goldpreis-silberpreis-oelpreis-aktuell-rohstoffe-03-12-2026"/>
+  <r724:quelle url="https://www.onvista.de/news/2026/12-03-bitcoin-sackt-auf-52-000-us-dollar-tiefster-stand-seit-august-2024-0-10-26585787"/>
+  <r724:quelle url="https://globaloilshock.com/de/oelpreis-heute/"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>KI gegen Kryptografie: Anthropics Claude-Modelle finden Schwächen in Post-Quanten-Verfahren</title>
+  <link>https://radar724.de/posts/2026-12-03-abends.html#artikel-7</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-abends.html#artikel-7</guid>
+  <pubDate>Thu, 03 Dec 2026 18:41:30 +0100</pubDate>
+  <description>Anthropic ließ seine Claude-Modelle Kryptografie angreifen: „Claude Mythos Preview“ fand einen verbesserten Angriff auf das Post-Quanten-Signaturschema HAWK und beschleunigte Angriffe auf eine abgespeckte AES-Variante um den Faktor 200 bis 800. Für die vollständige AES-Verschlüsselung sieht der Anbieter keine neue Gefahr.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.heise.de/news/Anthropics-Claude-entdeckt-Schwachstelle-in-Krypto-Algorithmus-11384965.html"/>
+  <r724:quelle url="https://www.zdfheute.de/wirtschaft/unternehmen/anthropic-schwachstellen-verschluesselung-kuenstliche-intelligenz-100.html"/>
+  <r724:quelle url="https://www.srf.ch/news/wirtschaft/e-banking-mails-passwoerter-durchbricht-die-ki-die-sicherheitsschranken-im-netz"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Update: Seltene Allianz — Acht Tech-Konzerne und US-Regierung drängen auf Post-Quanten-Kryptografie</title>
+  <link>https://radar724.de/posts/2026-12-03-abends.html#artikel-8</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-abends.html#artikel-8</guid>
+  <pubDate>Thu, 03 Dec 2026 18:41:30 +0100</pubDate>
+  <description>Acht Tech-Konzerne inklusive Google, Apple, Microsoft und OpenAI unterstützen gemeinsam mit US-Behörden den raschen Umstieg auf Post-Quanten-Kryptografie. CISA, NSA und das Büro des Nationalen Cyber-Direktors sehen KI-Modelle zunehmend in der Lage, heutigen Verschlüsselungen zugrundeliegende Probleme zu lösen. Eine unmittelbare weitverbreitete Bedrohung bestehe aber nicht.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://de.euronews.com/2026/12/03/us-regierung-und-big-tech-drangen-auf-post-quanten-kryptografie"/>
+  <r724:quelle url="https://www.heise.de/news/NSA-warnt-vor-KI-Entdeckungen-Militaer-soll-sofort-auf-Post-Quanten-umsteigen-11547147.html"/>
+  <r724:quelle url="https://www.tagesschau.de/wirtschaft/finanzen/tech-konzerne-verschluesselung-risiken-ki-marktbericht-100.html"/>
+  <r724:ki>true</r724:ki>
+</item>
 <item>
   <title>Bitcoin stürzt nach Warnung US-amerikanischer Sicherheitsbehörden zweistellig ab</title>
   <link>https://radar724.de/posts/2026-12-03-mittags.html#artikel-1</link>
@@ -530,101 +634,6 @@
   <r724:quelle url="https://www.tagesschau.de/ausland/europa/ki-apps-verbot-100.html" />
   <r724:quelle url="https://www.br.de/nachrichten/deutschland-welt/deepfakes-eu-verbietet-ki-nacktbilder-ohne-einwilligung,VcclzG1" />
   <r724:quelle url="https://www.zeit.de/digital/2026-12/deepfakes-internet-kuenstliche-intelligenz-eu-verbot-gxe" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>US-Investor Warren Buffett ist tot</title>
-<link>https://radar724.de/posts/2026-12-02-morgens.html#artikel-1</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-02-morgens.html#artikel-1</guid>
-<pubDate>Wed, 02 Dec 2026 06:26:00 +0100</pubDate>
-<description>Der Investor starb nach Angaben seiner Gesellschaft Berkshire Hathaway im Alter von 96 Jahren. Er formte aus einer Textilfirma einen Billionen-Konzern und gilt als prägendster Wertanleger seiner Generation.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/ausland/amerika/warren-buffett-tot-100.html" />
-  <r724:quelle url="https://www.n-tv.de/wirtschaft/der_boersen_tag/Der-Boersen-Tag-Mittwoch-2-Dezember-2026-id31600789.html" />
-  <r724:quelle url="https://www.cbsnews.com/news/warren-buffett-berkshire-hathaway-dies-age-96/" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Hessen zeichnet Selenskyj mit der Wilhelm-Leuschner-Medaille aus</title>
-<link>https://radar724.de/posts/2026-12-02-morgens.html#artikel-2</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-02-morgens.html#artikel-2</guid>
-<pubDate>Wed, 02 Dec 2026 06:26:00 +0100</pubDate>
-<description>Das Land Hessen verleiht dem ukrainischen Präsidenten die Wilhelm-Leuschner-Medaille 2026. Laut HR-Berichten nimmt Selenskyj die Auszeichnung nicht persönlich entgegen.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://staatskanzlei.hessen.de/presse/selenskyj-erhaelt-wilhelm-leuschner-medaille" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Nvidia und SpaceX kündigen KI-Plattform für Rechenzentren im Orbit an</title>
-<link>https://radar724.de/posts/2026-12-02-morgens.html#artikel-3</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-02-morgens.html#artikel-3</guid>
-<pubDate>Wed, 02 Dec 2026 06:26:00 +0100</pubDate>
-<description>Nvidia stellt mit SpaceX die Orbital-Plattform Kyber Galaxy vor: 72 Rubin-GPUs und 36 Vera-CPUs in strahlungstolerantem Design, Erststart 2027 geplant. Satelliten könnten Daten künftig direkt im All verarbeiten.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex" />
-  <r724:quelle url="https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Google DeepMind veröffentlicht CellGemma für die Krebsforschung</title>
-<link>https://radar724.de/posts/2026-12-02-morgens.html#artikel-4</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-02-morgens.html#artikel-4</guid>
-<pubDate>Wed, 02 Dec 2026 06:26:00 +0100</pubDate>
-<description>Das offene Modell sagt Reaktionen menschlicher Zellen auf Medikamente und genetische Veränderungen voraus. Erste Laborbefunde mit Schilddrüsenkrebs-Zellen sind präklinisch.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/" />
-  <r724:quelle url="https://www.ndtv.com/health/google-deepmind-launches-cellgemma-to-accelerate-cancer-drug-discovery-12405277" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Apple weitet OpenAI-Klage aus: mindestens 481 Geschäftsgeheimnisse</title>
-<link>https://radar724.de/posts/2026-12-02-morgens.html#artikel-5</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-02-morgens.html#artikel-5</guid>
-<pubDate>Wed, 02 Dec 2026 06:26:00 +0100</pubDate>
-<description>Apple nennt in einer geänderten Klage im Abwerbungs-Streit erstmals eine konkrete Zahl. OpenAI hatte zuvor Gegenklage eingereicht; die Vorwürfe sind gerichtlich ungeklärt.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.heise.de/news/Apple-Klage-gegen-OpenAI-Schockierende-Beweise-eingereicht-11434142.html" />
-  <r724:quelle url="https://www.tagesschau.de/wirtschaft/unternehmen/chatgpt-apple-100.html" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Update: Kabinett berät über Spritpreisdeckel — offenbar Einigung gefunden</title>
-<link>https://radar724.de/posts/2026-12-02-morgens.html#artikel-6</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-02-morgens.html#artikel-6</guid>
-<pubDate>Wed, 02 Dec 2026 06:26:00 +0100</pubDate>
-<description>Das Bundeskabinett berät heute über den Preisdeckel ab Januar, der einen Preisschock nach Auslaufen des Tankrabatts verhindern soll. Ob ein förmlicher Beschluss folgt, ist offen.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.n-tv.de/wirtschaft/der_boersen_tag/Der-Boersen-Tag-Mittwoch-2-Dezember-2026-id31600789.html" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>DAX: 25.800 Punkte als Schlüssel zur Jahresendrally</title>
-<link>https://radar724.de/posts/2026-12-02-morgens.html#artikel-7</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-02-morgens.html#artikel-7</guid>
-<pubDate>Wed, 02 Dec 2026 06:26:00 +0100</pubDate>
-<description>Die IG-Analyse sieht den DAX nach verteidigter Unterstützung vor einer Richtungsentscheidung. Über 25.800 Punkten könnte der Weg zum Jahreshoch offenstehen, unter 24.500 Punkten kippt das Szenario.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.ig.com/de/nachrichten-und-trading-ideen/dax-prognose-dezember-2026-jahresendrally-261201" />
-  <r724:quelle url="https://www.aktien.news/dax-startet-dezember-mit-plus-jahresendrally-im-visier" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Eurozonen-Inflation bei 3,7 Prozent — EZB entscheidet in zwei Wochen</title>
-<link>https://radar724.de/posts/2026-12-02-morgens.html#artikel-8</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-02-morgens.html#artikel-8</guid>
-<pubDate>Wed, 02 Dec 2026 06:26:00 +0100</pubDate>
-<description>Die Teuerung im Euroraum blieb im November unter den Erwartungen. Trotzdem liegt sie über dem EZB-Ziel; eine Zinserhöhung gilt als wahrscheinlich.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.n-tv.de/wirtschaft/der_boersen_tag/Der-Boersen-Tag-Mittwoch-2-Dezember-2026-id31600789.html" />
-  <r724:quelle url="https://www.finanzen.net/nachricht/aktien/aktien-frankfurt-schluss-dax-zu-monatsbeginn-wieder-auf-erholungskurs-16096418" />
 <r724:ki>true</r724:ki>
 </item>
   </channel>
