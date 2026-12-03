@@ -6,7 +6,14 @@
 <atom:link href="https://radar724.de/feed.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierter News-Blog. Automatisch recherchiert. Früh, mittags, abends — für alle. RSS-Feed der neuesten Ausgaben.</description>
 <language>de-de</language>
-<lastBuildDate>Thu, 03 Dec 2026 06:23:00 +0100</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 12:38:00 +0100</lastBuildDate>
+<item>
+<title>Ausgabe #308 — Bitcoin stürzt nach US-Krypto-Warnung zweistellig ab — Gaia legt größten Sternenkatalog vor — Huang vor dem Senat</title>
+<link>https://radar724.de/posts/2026-12-03-mittags.html</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-03-mittags.html</guid>
+<pubDate>Thu, 03 Dec 2026 12:38:00 +0100</pubDate>
+<description>Donnerstag, 3. Dezember 2026 · Mittagsausgabe · erstellt um 12:38 Uhr (Europe/Berlin) · Rubriken: Tech &amp; KI / Wirtschaft &amp; Finanzen / Space &amp; Forschung</description>
+</item>
 <item>
 <title>Ausgabe #307 — Update: Nvidia-Chef Huang sagt vor dem Senat aus — Destatis: 42 Prozent nutzen generative KI — OSZE berät in Lugano über Ukraine</title>
 <link>https://radar724.de/posts/2026-12-03-morgens.html</link>
@@ -96,12 +103,6 @@
 <guid isPermaLink="true">https://radar724.de/posts/2026-11-29-nachts.html</guid>
 <pubDate>Sun, 29 Nov 2026 23:31:00 +0100</pubDate>
 <description>Sonntag, 29. November 2026 · Nachtausgabe · Rubriken: Weltgeschehen / Tech &amp; KI / Wirtschaft &amp; Finanzen · erstellt um 23:31 Uhr (Europe/Berlin)</description>
-</item>
-<item><title>Spanien wählt mit Rekordbeteiligung — Russland meldet erneut Massenabschuss von Drohnen — Schweiz beschließt Böllerverbot</title>
-<link>https://radar724.de/posts/2026-11-29-abends.html</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-11-29-abends.html</guid>
-<pubDate>Sun, 29 Nov 2026 18:30:00 +0100</pubDate>
-<description>Sonntag, 29. November 2026 · Abendausgabe · Rubriken: Weltgeschehen / Wirtschaft &amp; Finanzen / Space &amp; Forschung · erstellt um 18:30 Uhr (Europe/Berlin)</description>
 </item>
   </channel>
 </rss>

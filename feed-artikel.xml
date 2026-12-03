@@ -6,7 +6,103 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Thu, 03 Dec 2026 06:23:00 +0100</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 12:38:00 +0100</lastBuildDate>
+<item>
+  <title>Bitcoin stürzt nach Warnung US-amerikanischer Sicherheitsbehörden zweistellig ab</title>
+  <link>https://radar724.de/posts/2026-12-03-mittags.html#artikel-1</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-mittags.html#artikel-1</guid>
+  <pubDate>Thu, 03 Dec 2026 12:38:00 +0100</pubDate>
+  <description>Der Bitcoin fiel zeitweise unter 53.000 US-Dollar, so tief wie seit August 2024 nicht mehr; in Euro notierte er mittags um 48.700 Euro. NSA, CISA und das Büro des Nationalen Cyber-Direktors hatten wegen KI-Fortschritten zum schnelleren Umstieg auf quantenresistente Verschlüsselung aufgerufen.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.coindesk.com/de/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto"/>
+  <r724:quelle url="https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"/>
+  <r724:quelle url="https://www.onvista.de/news/2026/12-03-bitcoin-sackt-auf-52-000-us-dollar-tiefster-stand-seit-august-2024-0-10-26585787"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Update: Huang sagt heute vor dem Senats-Bankenausschuss aus</title>
+  <link>https://radar724.de/posts/2026-12-03-mittags.html#artikel-2</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-mittags.html#artikel-2</guid>
+  <pubDate>Thu, 03 Dec 2026 12:38:00 +0100</pubDate>
+  <description>Nach zwölf Stunden im Repräsentantenhaus befragt der Bankenausschuss des US-Senats den Nvidia-Chef ab 16 Uhr MEZ live über Chinas Umgehungen der Chip-Ausfuhrkontrollen.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.euronews.com/2026/12/03/nvidia-ceo-jensen-huang-to-testify-publicly-as-us-chip-inquiry-widens"/>
+  <r724:quelle url="https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"/>
+  <r724:quelle url="https://www.forbes.com/sites/siladityaray/2026/12/03/read-jensen-huangs-opening-statement-to-the-senate-banking-committee-in-full/"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>EU-Verbot für KI-Anwendungen zu sexualisierten Deepfakes ist in Kraft</title>
+  <link>https://radar724.de/posts/2026-12-03-mittags.html#artikel-3</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-mittags.html#artikel-3</guid>
+  <pubDate>Thu, 03 Dec 2026 12:38:00 +0100</pubDate>
+  <description>Seit Mittwoch sind in der EU KI-Systeme verboten, mit denen Nutzer sexualisierte Deepfakes erstellen können; Deutschland will das Erstellen selbst strafbar stellen.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/ausland/europa/ki-apps-verbot-100.html"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Google stellt Gemini 4 Live vor: Sprach-KI mit Antwortzeiten unter einer halben Sekunde</title>
+  <link>https://radar724.de/posts/2026-12-03-mittags.html#artikel-4</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-mittags.html#artikel-4</guid>
+  <pubDate>Thu, 03 Dec 2026 12:38:00 +0100</pubDate>
+  <description>Google kündigt Gemini 4 Live und Live Translate an: 0,39 Sekunden bis zur ersten Audio-Antwort, Übersetzung in mehr als 70 Sprachen und über 2.000 Stimmen.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Ölpreis-Rallye am Hormus: Brent steigt zum dritten Handelstag in Folge</title>
+  <link>https://radar724.de/posts/2026-12-03-mittags.html#artikel-5</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-mittags.html#artikel-5</guid>
+  <pubDate>Thu, 03 Dec 2026 12:38:00 +0100</pubDate>
+  <description>Brent kostete rund 95,50 Dollar; Tanker-Zwischenfälle an der Straße von Hormus und historisch niedrige US-Vorräte stützen den Preis.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.aktiencheck.de/artikel/oelpreis-brent-steigt-den-dritten-tag-in-folge-auf-9553-dollar-us-oelreserve-auf"/>
+  <r724:quelle url="https://de.investing.com/news/commodities-news/olpreise-setzen-dreitagerally-fort-zuspitzung-im-konflikt-um-strase-von-hormus-schurt-versorgungsangste-3795505"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Acht Konzerne wollen Europas KI-Wettbewerbsfähigkeit mit Gemeinschaftsprojekten stärken</title>
+  <link>https://radar724.de/posts/2026-12-03-mittags.html#artikel-6</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-mittags.html#artikel-6</guid>
+  <pubDate>Thu, 03 Dec 2026 12:38:00 +0100</pubDate>
+  <description>Airbus, ASML, BMW, Ericsson, Mistral, Nokia, SAP und Siemens verständigen sich beim Pariser Tech Creators Summit auf Chip-Design-Zentren und KI-Rechenkapazität; bis zu 150 Milliarden Euro Jahreswirkung bis 2035.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.euronews.com/2026/12/03/eight-european-groups-join-forces-at-paris-tech-creators-summit-to-win-the-ai-race"/>
+  <r724:quelle url="https://www.elysee.fr/emmanuel-macron/2026/12/02/tech-creators-summit-in-paris"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Gaia veröffentlicht größten Sternenkatalog aller Zeiten</title>
+  <link>https://radar724.de/posts/2026-12-03-mittags.html#artikel-7</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-mittags.html#artikel-7</guid>
+  <pubDate>Thu, 03 Dec 2026 12:38:00 +0100</pubDate>
+  <description>Die ESA publiziert Gaia Data Release 4: 400 Terabyte mit 1,5 Billionen Beobachtungen von 2,8 Milliarden Objekten, tausenden Exoplaneten-Kandidaten und mehr als 20 ruhenden Schwarzen Löchern.</description>
+  <category>Space &amp; Forschung</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"/>
+  <r724:quelle url="https://www.dlr.de/de/aktuelles/nachrichten/2026/weltraumteleskop-gaia-ermoeglicht-bislang-groessten-sternenkatalog"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>NASA-Sonde Europa Clipper nutzt die Erde als Antriebsschleuder</title>
+  <link>https://radar724.de/posts/2026-12-03-mittags.html#artikel-8</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-mittags.html#artikel-8</guid>
+  <pubDate>Thu, 03 Dec 2026 12:38:00 +0100</pubDate>
+  <description>Die Sonde absolviert heute ihren letzten Swing-by an der Erde auf dem Weg zum Jupitermond Europa und kalibriert dabei ihre Instrumente.</description>
+  <category>Space &amp; Forschung</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.spektrum.de/news/auf-zu-jupiter-europa-clipper-holt-schwung-an-der-erde/2357066"/>
+  <r724:quelle url="https://t3n.de/news/europa-clipper-erde-vorbeiflug-jupiter-1775875/"/>
+  <r724:ki>true</r724:ki>
+</item>
 <item>
   <title>Update: Nvidia-Chef Huang sagt nach Kongress-Marathon vor dem Senat aus</title>
   <link>https://radar724.de/posts/2026-12-03-morgens.html#artikel-1</link>
@@ -531,101 +627,5 @@
   <r724:quelle url="https://www.finanzen.net/nachricht/aktien/aktien-frankfurt-schluss-dax-zu-monatsbeginn-wieder-auf-erholungskurs-16096418" />
 <r724:ki>true</r724:ki>
 </item>
-<item>
-<title>Oscar-Preisträger Michael Caine ist tot</title>
-<link>https://radar724.de/posts/2026-12-02-morgens.html#artikel-9</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-02-morgens.html#artikel-9</guid>
-<pubDate>Wed, 02 Dec 2026 06:26:00 +0100</pubDate>
-<description>Der britische Schauspieler starb im Alter von 93 Jahren. Der zweifache Oscar-Gewinner stand fast acht Jahrzehnte vor der Kamera.</description>
-<category>Kultur &amp; Medien</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/kultur/michael-caine-oscarpreistraeger-tot-100.html" />
-  <r724:quelle url="https://www.zdfheute.de/panorama/prominente/michael-caine-schauspieler-tot-100.html" />
-  <r724:quelle url="https://www.aljazeera.com/news/2026/12/1/british-actor-michael-caine-dies-at-age-93" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>ARD-Recherche: Wie Kriminelle Milliarden über das Hawala-System verschieben</title>
-<link>https://radar724.de/posts/2026-12-02-morgens.html#artikel-10</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-02-morgens.html#artikel-10</guid>
-<pubDate>Wed, 02 Dec 2026 06:26:00 +0100</pubDate>
-<description>Eine investigative ARD-Recherche zeigt, wie über das Schattenbanksystem Milliarden verschoben werden. Europol nennt Hawala eine Lebensader der organisierten Kriminalität.</description>
-<category>Kultur &amp; Medien</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/investigativ/mdr/hawala-geldwaesche-100.html" />
-  <r724:quelle url="https://www.br.de/nachrichten/deutschland-welt/lebensader-der-ok-das-untergrund-finanzsystem-hawala,VcRPWLo" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Ford stellt die Autoproduktion in Köln 2028 ein</title>
-<link>https://radar724.de/posts/2026-12-01-nachts.html#artikel-1</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-01-nachts.html#artikel-1</guid>
-<pubDate>Tue, 01 Dec 2026 23:22:00 +0100</pubDate>
-<description>Ford hat angekündigt, die Autoproduktion im Kölner Werk im Jahr 2028 einzustellen. Der Schritt betrifft eine der größten industriellen Arbeitsstätten der Region.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/wirtschaft/unternehmen/ford-einstellung-produktion-koeln-100.html" />
-  <r724:quelle url="https://www.n-tv.de/wirtschaft/Ford-stellt-seine-Produktion-in-Koeln-2028-ein-id31597391.html" />
-  <r724:quelle url="https://www.tagesschau.de/wirtschaft/unternehmen/ford-koeln-autoproduktion-stopp-100.html" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Europäische Initiative bringt schwerkranke Kinder aus dem Gazastreifen in Sicherheit</title>
-<link>https://radar724.de/posts/2026-12-01-nachts.html#artikel-2</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-01-nachts.html#artikel-2</guid>
-<pubDate>Tue, 01 Dec 2026 23:22:00 +0100</pubDate>
-<description>Mehrere europäische Regierungen haben gemeinsam angekündigt, schwerkranke und verletzte Kinder aus dem Gazastreifen zur medizinischen Behandlung ins Ausland zu bringen.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/ausland/asien/europaeische-initiative-kinder-gazastreifen-100.html" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Wall Street startet mit Plus in den Dezember</title>
-<link>https://radar724.de/posts/2026-12-01-nachts.html#artikel-3</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-01-nachts.html#artikel-3</guid>
-<pubDate>Tue, 01 Dec 2026 23:22:00 +0100</pubDate>
-<description>Der S&amp;P 500 stieg um 0,81 Prozent auf 7.404,20 Punkte, der Dow Jones gewann 0,22 Prozent, der Nasdaq legte um 1,31 Prozent zu.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://portfolio-terminal.com/markets/stock-market-close" />
-  <r724:quelle url="https://www.stl.news/stock-market-closing-report-december-1-2026/" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Brent notiert knapp unter der Marke von 95 Dollar</title>
-<link>https://radar724.de/posts/2026-12-01-nachts.html#artikel-4</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-01-nachts.html#artikel-4</guid>
-<pubDate>Tue, 01 Dec 2026 23:22:00 +0100</pubDate>
-<description>Ein Barrel der Nordsee-Sorte Brent kostete am Abend rund 94,7 US-Dollar; zur Tagesveränderung liefern die Kursdienste uneinheitliche Angaben.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.finanzen.net/nachricht/rohstoffe/rohstoffkurse-am-abend-16096768" />
-  <r724:quelle url="https://tradingeconomics.com/commodity/brent-crude-oil" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>UN-Bericht sieht Anhaltspunkte für Kriegsverbrechen im Libanon-Konflikt</title>
-<link>https://radar724.de/posts/2026-12-01-nachts.html#artikel-5</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-01-nachts.html#artikel-5</guid>
-<pubDate>Tue, 01 Dec 2026 23:22:00 +0100</pubDate>
-<description>Das UN-Hochkommissariat für Menschenrechte sieht in seinem Bericht zum Libanon-Konflikt Anhaltspunkte für Kriegsverbrechen.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.ohchr.org/en/press-releases/2026/12/lebanon-un-human-rights-report-charges-war-crimes-and-crimes-against" />
-  <r724:quelle url="https://www.tagesschau.de/ausland/nahost/un-bericht-libanon-kriegsverbrechen-100.html" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Geplante Tötungsoperation: Ermittlungen gegen mutmäßliche russische Spione in München</title>
-<link>https://radar724.de/posts/2026-12-01-nachts.html#artikel-6</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-01-nachts.html#artikel-6</guid>
-<pubDate>Tue, 01 Dec 2026 23:22:00 +0100</pubDate>
-<description>In München werden Ermittlungen gegen mutmaßliche russische Geheimdienstangehörige geführt; ihnen wird die Planung einer Tötungsoperation zur Last gelegt.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/inland/regional/bayern/geplante-toetungsoperation-russland-spione-100.html" />
-<r724:ki>true</r724:ki>
-</item>
-</channel>
+  </channel>
 </rss>
