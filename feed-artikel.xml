@@ -6,7 +6,108 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Thu, 03 Dec 2026 23:15:00 +0100</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 06:53:00 +0100</lastBuildDate>
+<item>
+  <title>Update: Bitcoin rutscht nach Kryptografie-Warnungen auf tiefsten Stand seit zwei Jahren</title>
+  <link>https://radar724.de/posts/2026-12-04-morgens.html#artikel-1</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-morgens.html#artikel-1</guid>
+  <pubDate>Fri, 04 Dec 2026 06:53:00 +0100</pubDate>
+  <description>Nach Warnungen von NSA und Cloudflare vor Risiken für gängige Verschlüsselung ist Bitcoin auf den tiefsten Stand seit zwei Jahren gefallen. Branchenvertreter sprechen von einer Überreaktion, Zwangsliquidationen beschleunigten den Abverkauf.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.coindesk.com/de/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears"></r724:quelle>
+  <r724:quelle url="https://de.euronews.com/2026/12/03/bitcoin-sturzt-nach-nsa-warnung-vor-ki-gefahr-fur-kryptografie-auf-zwei-jahres-tief"></r724:quelle>
+  <r724:quelle url="https://www.tagesschau.de/wirtschaft/finanzen/tech-konzerne-verschluesselung-risiken-ki-marktbericht-100.html"></r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Greenpeace-Check: Geplante KI-Rechenzentren in Deutschland schneiden schlecht ab</title>
+  <link>https://radar724.de/posts/2026-12-04-morgens.html#artikel-2</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-morgens.html#artikel-2</guid>
+  <pubDate>Fri, 04 Dec 2026 06:53:00 +0100</pubDate>
+  <description>Greenpeace hat 33 geplante KI-Rechenzentren in Deutschland nach ökologischen und sozialen Kriterien bewertet. Das Ergebnis: Viele Planungen weisen erhebliche Defizite auf und müssen dringend nachgebessert werden.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.greenpeace.de/publikationen/20261125_Ranking_Rechenzentren_08.pdf"></r724:quelle>
+  <r724:quelle url="https://www.tagesschau.de/wirtschaft/greenpeace-kritik-rechenzentren-100.html"></r724:quelle>
+  <r724:quelle url="https://www.heise.de/news/KI-Rechenzentren-in-Deutschland-Greenpeace-Liste-schreckt-Betreiber-auf-11548495.html"></r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Widerstand gegen „Match Act“: EU wehrt sich gegen US-„Zwang“ bei Chip-Exporten</title>
+  <link>https://radar724.de/posts/2026-12-04-morgens.html#artikel-3</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-morgens.html#artikel-3</guid>
+  <pubDate>Fri, 04 Dec 2026 06:53:00 +0100</pubDate>
+  <description>Ein US-Gesetz soll Export und Wartung auch europäischer Chip-Produkte wie der ASML-Maschinen kontrollieren. Die EU fordert nach einem Handelsministertreffen: Kontrollen zwischen Verbündeten müssen vereinbart, nicht aufgezwungen werden.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/ausland/europa/eu-chiphersteller-usa-100.html"></r724:quelle>
+  <r724:quelle url="https://www.heise.de/news/EU-warnt-USA-vor-Zwangsmassnahmen-gegen-Chipausruester-11543599.html"></r724:quelle>
+  <r724:quelle url="https://at.marketscreener.com/boerse-nachrichten/eu-schliesst-sich-den-niederlanden-an-und-fordert-die-usa-auf-kein-gesetz-zu-exportkontrollen-er-ce7851ded18bff2c"></r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Nepal erklärt fast 4.000 nach Sturzflut Vermisste offiziell für tot</title>
+  <link>https://radar724.de/posts/2026-12-04-morgens.html#artikel-4</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-morgens.html#artikel-4</guid>
+  <pubDate>Fri, 04 Dec 2026 06:53:00 +0100</pubDate>
+  <description>Drei Monate nach der Sturzflut im Himalaya erklärt Nepal mehr als 3.900 Vermisste offiziell für tot, darunter über 600 Ausländer. Die Regierung hatte dafür Gesetze geändert, nachdem Hinterbliebene den Schritt gefordert hatten.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/ausland/asien/nepal-sturzflut-vermisste-fuer-tot-erklaert-100.html"></r724:quelle>
+  <r724:quelle url="https://www.br.de/nachrichten/deutschland-welt/nepal-fast-4-000-vermisste-nach-flutkatastrophe-fuer-tot-erklaert,VcjYl91"></r724:quelle>
+  <r724:quelle url="https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/sturzflut-nepal-gletscherabbruch-langtang-lirung-vermisste-erderwaermung-gxe"></r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Dobrindt erwartet kein generelles Böllerverbot — Innenminister beraten in Hamburg</title>
+  <link>https://radar724.de/posts/2026-12-04-morgens.html#artikel-5</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-morgens.html#artikel-5</guid>
+  <pubDate>Fri, 04 Dec 2026 06:53:00 +0100</pubDate>
+  <description>Auf der Innenministerkonferenz in Hamburg steht auch ein mögliches Silvester-Böllerverbot auf der Agenda. Bundesinnenminister Dobrindt rechnet nicht mit einem generellen Verbot, die Grünen drängen auf einen Kurswechsel.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/inland/boellerverbot-diskussion-100.html"></r724:quelle>
+  <r724:quelle url="https://www.zdfheute.de/politik/deutschland/innenminister-dobrindt-boellerverbot-feuerwerk-silvester-innenministerkonferenz-100.html"></r724:quelle>
+  <r724:quelle url="https://www.zeit.de/news/2026-12/03/gruene-wollen-von-dobrindt-kurswechsel-beim-boellerverbot"></r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Grünen-Parteitag startet in Berlin: Satzung und Parteispitze im Fokus</title>
+  <link>https://radar724.de/posts/2026-12-04-morgens.html#artikel-6</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-morgens.html#artikel-6</guid>
+  <pubDate>Fri, 04 Dec 2026 06:53:00 +0100</pubDate>
+  <description>Die Bundesdelegiertenkonferenz der Grünen beginnt um 15 Uhr im Berliner CityCube. Im Fokus stehen die Neuordnung der Parteispitze und eine neue Satzung nach einem Gerichtsurteil.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.gruene.de/artikel/52-bdk-berlin"></r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>DAX vor zweitem Wochenplus in Folge — ruhiger Freitag erwartet</title>
+  <link>https://radar724.de/posts/2026-12-04-morgens.html#artikel-7</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-morgens.html#artikel-7</guid>
+  <pubDate>Fri, 04 Dec 2026 06:53:00 +0100</pubDate>
+  <description>Der Broker IG taxiert den DAX vorbörslich 0,1 Prozent höher auf 25.777 Punkte. Nach der Erholung vom Novembertief zeichnet sich die zweite positive Wochenbilanz in Folge ab.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.finanzen.net/nachricht/aktien/dax-flash-wenig-bewegung-nach-weiterer-erholungswoche-16101802"></r724:quelle>
+  <r724:quelle url="https://www.ig.com/en-ch/news-and-trade-ideas/dax-forecast-december-2026-year-end-rally-261201"></r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>S&amp;P 500 schließt Donnerstag kaum verändert — Woche bislang im Plus</title>
+  <link>https://radar724.de/posts/2026-12-04-morgens.html#artikel-8</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-morgens.html#artikel-8</guid>
+  <pubDate>Fri, 04 Dec 2026 06:53:00 +0100</pubDate>
+  <description>Der S&amp;P 500 hat einen schwachen Start am Donnerstag aufgeholt und mit 0,06 Prozent im Plus bei 7.405,98 Punkten geschlossen. Seit Wochenbeginn steht der Index rund ein Prozent im Plus.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.finanz.at/nachrichten/aktien/optimismus-in-new-york-s&amp;p-500-notiert-zum-ende-des-donnerstagshandels-im-plus-1036823105"></r724:quelle>
+  <r724:quelle url="https://apnews.com/article/stocks-markets-bitcoin-rates-oil-241e864d287230b0b68d809d508db46d"></r724:quelle>
+  <r724:quelle url="https://de.euronews.com/2026/12/03/bitcoin-sturzt-nach-nsa-warnung-vor-ki-gefahr-fur-kryptografie-auf-zwei-jahres-tief"></r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
 <item>
   <title>Update: Nvidia-Chef Huang räumt vor US-Senat ein: Chips werden nach China geschmuggelt</title>
   <link>https://radar724.de/posts/2026-12-03-nachts.html#artikel-1</link>
@@ -531,107 +632,6 @@
   <r724:quelle url="https://www.zdfheute.de/politik/ausland/kiew-deutsche-botschaft-drohne-ukraine-krieg-russland-100.html"/>
   <r724:quelle url="https://www.euronews.com/2026/12/02/russian-drone-crashes-near-german-embassy-in-kyiv-damaging-nearby-opera-house"/>
   <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>NATO bleibt gespalten: Kein Konsens über Abfang russischer Flugkörper über der Ukraine</title>
-  <link>https://radar724.de/posts/2026-12-02-abends.html#artikel-2</link>
-  <guid>https://radar724.de/posts/2026-12-02-abends.html#artikel-2</guid>
-  <pubDate>Wed, 02 Dec 2026 19:03:00 +0100</pubDate>
-  <description>Generalsekretär Rutte räumt ein, dass es keinen Konsens über ein Abfangen russischer Flugkörper über der Ukraine gibt; beraten wird ein Vorstoß nach Luftraumverletzungen.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/ausland/europa/nato-aussenminister-106.html"/>
-  <r724:quelle url="https://www.zdfheute.de/politik/ausland/nato-treffen-bruessel-ukraine-krieg-russland-100.html"/>
-  <r724:quelle url="https://www.ksta.de/politik/nato-in-bruessel-abschuesse-russischer-flugkoerper-beraten-1430240"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Wintersturm flutet Zeltlager im Gazastreifen — mindestens 20.000 Zelte betroffen</title>
-  <link>https://radar724.de/posts/2026-12-02-abends.html#artikel-3</link>
-  <guid>https://radar724.de/posts/2026-12-02-abends.html#artikel-3</guid>
-  <pubDate>Wed, 02 Dec 2026 19:03:00 +0100</pubDate>
-  <description>Winterstürme fluteten Zeltlager im Gazastreifen; mindestens 20.000 Zelte sind Berichten zufolge betroffen, Hilfsorganisationen warnen vor Seuchen.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/ausland/asien/gaza-unwetter-ueberflutungen-fluechtlingslager-100.html"/>
-  <r724:quelle url="https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak"/>
-  <r724:quelle url="https://www.france24.com/en/live-news/20261202-rain-floods-20-000-tents-for-displaced-gazans-hamas"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>DAX schließt 0,95 Prozent fester — Sprung über die 50-Tage-Linie</title>
-  <link>https://radar724.de/posts/2026-12-02-abends.html#artikel-4</link>
-  <guid>https://radar724.de/posts/2026-12-02-abends.html#artikel-4</guid>
-  <pubDate>Wed, 02 Dec 2026 19:03:00 +0100</pubDate>
-  <description>Der DAX schließt bei 25.801,24 Punkten 0,95 Prozent fester und springt über seine 50-Tage-Linie; Airbus zieht um 6,4 Prozent an.</description>
-  <category>Wirtschaft &amp; Finanzen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-nvidia-buffett-100.html"/>
-  <r724:quelle url="https://www.n-tv.de/wirtschaft/der_boersen_tag/Der-Boersen-Tag-Mittwoch-2-Dezember-2026-id31600789.html"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Update: Spritpreisdeckel bringt Autofahrern rechnerisch nur 10 bis 15 Euro im Jahr</title>
-  <link>https://radar724.de/posts/2026-12-02-abends.html#artikel-5</link>
-  <guid>https://radar724.de/posts/2026-12-02-abends.html#artikel-5</guid>
-  <pubDate>Wed, 02 Dec 2026 19:03:00 +0100</pubDate>
-  <description>RWI-Rechnungen zum Kabinettbeschluss: abseits der Autobahnen nur 1,3 bis 1,9 Cent je Liter weniger — rund 10 bis 15 Euro im Jahr bei 800 Litern Verbrauch.</description>
-  <category>Wirtschaft &amp; Finanzen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/inland/innenpolitik/spritpreisdeckel-entlastung-100.html"/>
-  <r724:quelle url="https://www.rwi-essen.de/presse/wissenschaftskommunikation/pressemitteilungen/detail/verschaerfter-spritpreisdeckel-wuerde-autofahrer-wenig-entlasten"/>
-  <r724:quelle url="https://www.n-tv.de/ticker/RWI-Spritpreisdeckel-erleichtert-Autofahrer-nur-um-10-15-Euro-jaehrlich-id31602637.html"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Paket-Rekord: DHL sortiert erstmals rund 13 Millionen Sendungen an einem Tag</title>
-  <link>https://radar724.de/posts/2026-12-02-abends.html#artikel-6</link>
-  <guid>https://radar724.de/posts/2026-12-02-abends.html#artikel-6</guid>
-  <pubDate>Wed, 02 Dec 2026 19:03:00 +0100</pubDate>
-  <description>Der Logistiker sortierte von Dienstag auf Mittwoch rund 13 Millionen Pakete in Deutschland — mehr als jemals an einem Tag; Auslöser sind die Black-Week-Rabatte.</description>
-  <category>Wirtschaft &amp; Finanzen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://group.dhl.com/en/media-relations/press-releases/2026/black-week-2026-drives-peak-volumes-across-dhl-networks.html"/>
-  <r724:quelle url="https://www.ksta.de/wirtschaft/dhl-paket-rekord-so-viele-pakete-wie-nie-an-einem-tag-1430618"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>ESA veröffentlicht Gaia-Katalog: 400 Terabyte Daten und Rekordfunde bei Schwarzen Löchern</title>
-  <link>https://radar724.de/posts/2026-12-02-abends.html#artikel-7</link>
-  <guid>https://radar724.de/posts/2026-12-02-abends.html#artikel-7</guid>
-  <pubDate>Wed, 02 Dec 2026 19:03:00 +0100</pubDate>
-  <description>Der Gaia-Katalog DR4 umfasst 400 Terabyte: 1,5 Billionen Messungen an 2,8 Milliarden Sternen — mit Rekordfunden bei ruhenden Schwarzen Löchern.</description>
-  <category>Space &amp; Forschung</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"/>
-  <r724:quelle url="https://www.weltderphysik.de/gebiet/universum/nachrichten/2026/gaia-neuer-riesenkatalog-der-milchstrasse"/>
-  <r724:quelle url="https://phys.org/news/2026-12-billions-stars-revealed-latest-milky.html"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Milliarden für deutsche Offensivfähigkeiten im Weltraum geplant</title>
-  <link>https://radar724.de/posts/2026-12-02-abends.html#artikel-8</link>
-  <guid>https://radar724.de/posts/2026-12-02-abends.html#artikel-8</guid>
-  <pubDate>Wed, 02 Dec 2026 19:03:00 +0100</pubDate>
-  <description>Vertraulichen Unterlagen zufolge will das Verteidigungsministerium noch im Dezember ein Paket für Weltraumwaffen- und Störfähigkeiten durch den Bundestag bringen.</description>
-  <category>Space &amp; Forschung</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/investigativ/ndr-wdr/weltraum-waffen-bundesregierung-100.html"/>
-  <r724:quelle url="https://www.br.de/nachrichten/meldung/bundesregierung-plant-fast-7-milliarden-euro-fuer-deutsche-weltraumbewaffnung,30082da6e"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Sechs Tote bei russischem Angriff auf Busbahnhof in Charkiw</title>
-<link>https://radar724.de/posts/2026-12-02-mittags.html#artikel-1</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-02-mittags.html#artikel-1</guid>
-<pubDate>Wed, 02 Dec 2026 12:57:00 +0100</pubDate>
-<description>Ein Marschflugkörper traf den zentralen Busbahnhof der ukrainischen Millionenstadt; sechs Menschen starben, etwa ein Dutzend wurden verletzt.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/ausland/europa/ukraine-tote-busbahnhof-charkiw-100.html" />
-  <r724:quelle url="https://de.euronews.com/2026/12/02/russischer-angriff-auf-charkiw-sechs-tote-am-zentralen-busbahnhof" />
-  <r724:quelle url="https://www.n-tv.de/politik/Ukraine-meldet-Marschflugkoerper-Angriff-auf-Busbahnhof-in-Charkiw-id31601403.html" />
-<r724:ki>true</r724:ki>
 </item>
   </channel>
 </rss>

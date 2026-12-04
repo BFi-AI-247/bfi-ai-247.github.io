@@ -6,7 +6,14 @@
 <atom:link href="https://radar724.de/feed.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierter News-Blog. Automatisch recherchiert. Früh, mittags, abends — für alle. RSS-Feed der neuesten Ausgaben.</description>
 <language>de-de</language>
-<lastBuildDate>Thu, 03 Dec 2026 23:15:00 +0100</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 06:53:00 +0100</lastBuildDate>
+<item>
+<title>Ausgabe #311 — Bitcoin auf Zweijahrestief — Greenpeace attestiert KI-Rechenzentren schlechte Bilanz — DAX vor zweitem Wochenplus</title>
+<link>https://radar724.de/posts/2026-12-04-morgens.html</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-04-morgens.html</guid>
+<pubDate>Fri, 04 Dec 2026 06:53:00 +0100</pubDate>
+<description>Freitag, 04. Dezember 2026 · Morgenausgabe · Rubriken: Tech &amp; KI / Wirtschaft &amp; Finanzen / Weltgeschehen · erstellt um 06:53 Uhr (Europe/Berlin)</description>
+</item>
 <item>
 <title>Ausgabe #310 — Huang räumt Chip-Schmuggel vor dem Senat ein — Drohne zerstört Einkaufszentrum in Kiew — Rekord-El-Niño hält bis in den Frühling</title>
 <link>https://radar724.de/posts/2026-12-03-nachts.html</link>
@@ -99,12 +106,6 @@
 <guid isPermaLink="true">https://radar724.de/posts/2026-11-30-abends.html</guid>
 <pubDate>Mon, 30 Nov 2026 18:57:00 +0100</pubDate>
 <description>Montag, 30. November 2026 · Abendausgabe · Rubriken: Weltgeschehen / Wirtschaft &amp; Finanzen / Gesundheit &amp; Medizin · erstellt um 18:57 Uhr (Europe/Berlin)</description>
-</item>
-<item><title>Ausgabe #296 — Merz beim Papst und bei Meloni in Rom — Duterte-Prozess beginnt in Den Haag — DAX freundlich vor den Inflationsdaten</title>
-<link>https://radar724.de/posts/2026-11-30-mittags.html</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-11-30-mittags.html</guid>
-<pubDate>Mon, 30 Nov 2026 12:34:00 +0100</pubDate>
-<description>Montag, 30. November 2026 · Mittagsausgabe · Rubriken: Weltgeschehen / Wirtschaft &amp; Finanzen / Tech &amp; KI · erstellt um 12:34 Uhr (Europe/Berlin)</description>
 </item>
   </channel>
 </rss>
