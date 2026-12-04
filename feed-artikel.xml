@@ -6,7 +6,117 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Fri, 04 Dec 2026 12:33:09 +0100</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 18:44:23 +0100</lastBuildDate>
+<item>
+  <title>Moskau bestellt Botschafter ein — Streit um angebliches Macron-Burnham-Protokoll eskaliert</title>
+  <link>https://radar724.de/posts/2026-12-04-abends.html#artikel-1</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-abends.html#artikel-1</guid>
+  <pubDate>Fri, 04 Dec 2026 18:44:23 +0100</pubDate>
+  <description>Ein angebliches Telefonat-Protokoll zwischen Macron und Burnham verschärft den Streit zwischen Moskau und europäischen Hauptstädten. London und Paris stufen das Papier als Fälschung ein, der Kreml beharrt auf dessen Echtheit.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/ausland/europa/eu-telefonat-propaganda-100.html"/>
+  <r724:quelle url="https://www.zdfheute.de/politik/ausland/faktencheck-macron-burnham-gespraech-transkript-ukraine-100.html"/>
+  <r724:quelle url="https://de.euronews.com/2026/12/04/moskau-versus-paris-london-streit-um-angebliches-telefonat-verscharft-sich"/>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Ukraine und Polen heben Sabotagenetzwerk mit 42 Mitgliedern aus</title>
+  <link>https://radar724.de/posts/2026-12-04-abends.html#artikel-2</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-abends.html#artikel-2</guid>
+  <pubDate>Fri, 04 Dec 2026 18:44:23 +0100</pubDate>
+  <description>Der ukrainische Geheimdienst SBU meldet gemeinsam mit Polen die Aufdeckung eines russisch gesteuerten Sabotagenetzwerks. Mindestens 42 Mitglieder sollen in der Ukraine identifiziert worden sein, das Netzwerk sei auch in der EU aktiv.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.n-tv.de/ticker/Russisches-Sabotagenetzwerk-in-der-Ukraine-und-EU-aufgedeckt-id31610751.html"/>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Paris: Rund 40 Staaten beraten härteres Vorgehen gegen russische Schattenflotte</title>
+  <link>https://radar724.de/posts/2026-12-04-abends.html#artikel-3</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-abends.html#artikel-3</guid>
+  <pubDate>Fri, 04 Dec 2026 18:44:23 +0100</pubDate>
+  <description>Auf einer Pariser Konferenz beraten rund 40 Staaten über ein schärferes Vorgehen gegen die russische Schattenflotte. Frankreich, Deutschland und 17 weitere Staaten einigten sich demnach auf gemeinsame Schritte.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.sn.at/politik/weltpolitik/pariser-konferenz-kampf-gegen-russische-schattenflotte-art-687686"/>
+  <r724:quelle url="https://de.nachrichten.yahoo.com/konferenz-russischer-schattenflotte-paris-europa-102122848.html"/>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Update: DAX schließt fester — zweite Gewinnwoche in Folge</title>
+  <link>https://radar724.de/posts/2026-12-04-abends.html#artikel-4</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-abends.html#artikel-4</guid>
+  <pubDate>Fri, 04 Dec 2026 18:44:23 +0100</pubDate>
+  <description>Der DAX beendet die Woche bei 25.917 Punkten, 0,40 Prozent im Plus. Über die Woche lag er rund 1,3 Prozent im Plus — der zweite Wochengewinn in Folge.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.onvista.de/news/2026/12-04-roundup-aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-zinsaengste-schwinden-0-10-26587062"/>
+  <r724:quelle url="https://www.finanzen.net/nachricht/aktien/xetra-handel-dax-beendet-die-sitzung-im-plus-16103236"/>
+  <r724:quelle url="https://www.ariva.de/news/wdh-roundup-aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-12231200"/>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>US-Jobsreport: Beschäftigung sinkt überraschend — Arbeitslosenquote fällt auf 4,0 Prozent</title>
+  <link>https://radar724.de/posts/2026-12-04-abends.html#artikel-5</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-abends.html#artikel-5</guid>
+  <pubDate>Fri, 04 Dec 2026 18:44:23 +0100</pubDate>
+  <description>Die US-Wirtschaft verlor im November überraschend 6.000 Beschäftigte, die Arbeitslosenquote fiel auf 4,0 Prozent. Die Daten dämpften die Zinssorgen, die Fed-Sitzung folgt kommende Woche.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.bls.gov/news.release/archives/empsit_12042026.htm"/>
+  <r724:quelle url="https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"/>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Update: Bitcoin testet 50.000-Dollar-Marke und erholt sich im Tagesverlauf</title>
+  <link>https://radar724.de/posts/2026-12-04-abends.html#artikel-6</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-abends.html#artikel-6</guid>
+  <pubDate>Fri, 04 Dec 2026 18:44:23 +0100</pubDate>
+  <description>Der Bitcoin rutschte im Zuge des KI-Aktien-Ausverkaufs zeitweise auf rund 50.400 Dollar, erholte sich später auf etwa 52.200 Dollar. In Euro notierte er zuletzt bei rund 47.300 Euro.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.coindesk.com/de/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally"/>
+  <r724:quelle url="https://www.finanzen.net/nachricht/devisen/so-entwickeln-sich-bitcoin-co-am-freitagnachmittag-16103112"/>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Wall Street unter Druck: Nasdaq 100 verliert zweieinhalb Prozent</title>
+  <link>https://radar724.de/posts/2026-12-04-abends.html#artikel-7</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-abends.html#artikel-7</guid>
+  <pubDate>Fri, 04 Dec 2026 18:44:23 +0100</pubDate>
+  <description>Neue KI-Sorgen belasten die US-Börsen: Der Nasdaq 100 verlor 2,5 Prozent und rutschte unter 27.000 Punkte, der S&amp;P 500 gab 1,2 Prozent ab. Als Auslöser gelten Berichte über OpenAI und eine Nvidia-Führungskrise.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.onvista.de/news/2026/12-04-roundup-aktien-new-york-neue-ki-sorgen-belasten-nasdaq-jobdaten-im-fokus-0-10-26587036"/>
+  <r724:quelle url="https://www.ariva.de/news/aktien-new-york-neue-ki-sorgen-belasten-nasdaq-jobdaten-12231063"/>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Update: Nach NSA-Warnung beschleunigen Projekte die Post-Quanten-Migration</title>
+  <link>https://radar724.de/posts/2026-12-04-abends.html#artikel-8</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-abends.html#artikel-8</guid>
+  <pubDate>Fri, 04 Dec 2026 18:44:23 +0100</pubDate>
+  <description>Nach der NSA-Warnung vor „Store now, decrypt later“-Angriffen beschleunigen zahlreiche Projekte die Migration auf quantenresistente Kryptografie. Betroffen sind besonders Vorhaben mit langen Vertraulichkeitsfristen.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.heise.de/news/Nach-NSA-Warnung-Zahlreiche-Projekte-beschleunigen-PQC-Migration-erheblich-11549890.html"/>
+  <r724:quelle url="https://www.all-about-security.de/nsa-fordert-schnellere-umstellung-auf-post-quanten-kryptografie/"/>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Google-Suche soll nach interner Roadmap zum persönlichen Wissensagenten werden</title>
+  <link>https://radar724.de/posts/2026-12-04-abends.html#artikel-9</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-abends.html#artikel-9</guid>
+  <pubDate>Fri, 04 Dec 2026 18:44:23 +0100</pubDate>
+  <description>Ein internes Strategiepapier zeigt Pläne für den wohl größten Umbau der Google-Suche: Suche, Chatbot und Agenten-Plattform sollen zu einem persönlichen Wissensagenten verschmolzen werden. Auch Discover soll stärker KI-gesteuert laufen.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.businessinsider.de/wirtschaft/google-plant-radikalen-umbau-seiner-suche-geheime-roadmap-zeigt-das-ziel/7rtfpcn/"/>
+  <r724:quelle url="https://www.heise.de/news/Google-Suche-soll-zum-persoenlichen-Wissensagenten-werden-11544773.html"/>
+  <r724:quelle url="https://www.merkur.de/wirtschaft/google-search-als-ki-agent-was-die-interne-roadmap-vorsieht-zr-94617068.html"/>
+<r724:ki>true</r724:ki>
+</item>
 <item>
   <title>Update: NSA soll OpenAI und Anthropic um Pause der KI-Kryptografie-Forschung gebeten haben</title>
   <link>https://radar724.de/posts/2026-12-04-mittags.html#artikel-1</link>
@@ -514,114 +624,6 @@
   <r724:quelle url="https://www.spektrum.de/news/auf-zu-jupiter-europa-clipper-holt-schwung-an-der-erde/2357066"/>
   <r724:quelle url="https://t3n.de/news/europa-clipper-erde-vorbeiflug-jupiter-1775875/"/>
   <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Update: Nvidia-Chef Huang sagt nach Kongress-Marathon vor dem Senat aus</title>
-  <link>https://radar724.de/posts/2026-12-03-morgens.html#artikel-1</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-morgens.html#artikel-1</guid>
-  <pubDate>Thu, 03 Dec 2026 06:23:00 +0100</pubDate>
-  <description>Nach der zwölfstündigen Befragung im Repräsentantenhaus ist Jensen Huang heute vom Bankenausschuss des US-Senats vorgeladen; auch Handelsminister Lutnick wird erwartet.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.n-tv.de/wirtschaft/der_boersen_tag/Der-Boersen-Tag-Donnerstag-3-Dezember-2026-id31604991.html"/>
-  <r724:quelle url="https://www.deutschlandfunk.de/nachrichten-100.html"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>FC Augsburg dreht Pokalspiel in Bochum und steht im Viertelfinale</title>
-  <link>https://radar724.de/posts/2026-12-03-morgens.html#artikel-2</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-morgens.html#artikel-2</guid>
-  <pubDate>Thu, 03 Dec 2026 06:23:00 +0100</pubDate>
-  <description>Trotz frühem Rückstand gewann der FCA das DFB-Pokal-Achtelfinale beim VfL Bochum mit 2:1; Gregoritsch glich aus, Rieder verwandelte in der 88. Minute einen Foulelfmeter.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.br.de/nachrichten/meldungen/nachrichten-bayerischer-rundfunk100.html"/>
-  <r724:quelle url="https://www.sportschau.de/fussball/dfbpokal/augsburg-dreht-spiel-in-bochum,spielbericht-dfb-pokal-bochum-augsburg-100.html"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Destatis: 42 Prozent der 16- bis 74-Jährigen nutzen generative KI</title>
-  <link>https://radar724.de/posts/2026-12-03-morgens.html#artikel-3</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-morgens.html#artikel-3</guid>
-  <pubDate>Thu, 03 Dec 2026 06:23:00 +0100</pubDate>
-  <description>Laut Statistischem Bundesamt haben 42 Prozent der 16- bis 74-Jährigen in Deutschland generative KI genutzt, rund 10 Prozentpunkte mehr als im Vorjahr.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_418_63.html"/>
-  <r724:quelle url="https://www.zdfheute.de/digitales/wie-viele-ki-nutzen-statistik-100.html"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Bericht: Meta kurz vor Milliarden-Deal um Googles KI-Chips</title>
-  <link>https://radar724.de/posts/2026-12-03-morgens.html#artikel-4</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-morgens.html#artikel-4</guid>
-  <pubDate>Thu, 03 Dec 2026 06:23:00 +0100</pubDate>
-  <description>Meta will Bloomberg zufolge über das Blackstone- und Alphabet-Unternehmen Crux AI rund 375 Megawatt Rechenleistung auf Google-TPUs anmieten; ein weiteres Geschäft mit Google Cloud ist im Gespräch.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.bloomberglinea.com/negocios/meta-alquilaria-los-chips-de-ia-con-los-que-google-desafia-a-nvidia-por-decenas-de-miles-de-millones/"/>
-  <r724:quelle url="https://finance.yahoo.com/technology/ai/articles/meta-eyes-massive-google-tpu-202612570.html"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Börsen-Ausblick: DAX vor dem wichtigsten Datentag der Woche</title>
-  <link>https://radar724.de/posts/2026-12-03-morgens.html#artikel-5</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-morgens.html#artikel-5</guid>
-  <pubDate>Thu, 03 Dec 2026 06:23:00 +0100</pubDate>
-  <description>Erzeugerpreise im Euroraum, US-Erstanträge und ISM-Dienstleisterindex stehen an; am Abend wird zudem über die DAX-Zusammensetzung entschieden, Tesla hält Hauptversammlung.</description>
-  <category>Wirtschaft &amp; Finanzen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://aktiencheck.de/artikel/boerse-heute-asien-fest-oel-steigt-den-dritten-tag-dax-umbau-am-abend-das-morgen"/>
-  <r724:quelle url="https://www.boersennews.de/"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Klingbeil stößt Debatte über Deutschland 2035 an</title>
-  <link>https://radar724.de/posts/2026-12-03-morgens.html#artikel-6</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-morgens.html#artikel-6</guid>
-  <pubDate>Thu, 03 Dec 2026 06:23:00 +0100</pubDate>
-  <description>Der Bundesfinanzminister regt eine Debatte über Investitionen in Infrastruktur und Wirtschaftskraft für das Jahrzehnt bis 2035 an.</description>
-  <category>Wirtschaft &amp; Finanzen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.deutschlandfunk.de/nachrichten-100.html"/>
-  <r724:quelle url="https://www.zdfheute.de/newsticker/schlagzeilen-100.html"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Drohnenangriff auf die Nationaloper in Kiew: Orchestermitglied getötet</title>
-  <link>https://radar724.de/posts/2026-12-03-morgens.html#artikel-7</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-morgens.html#artikel-7</guid>
-  <pubDate>Thu, 03 Dec 2026 06:23:00 +0100</pubDate>
-  <description>Ein russischer Drohnenangriff traf die Nationaloper in Kiew; ein Orchestermitglied kam ums Leben, der Spielbetrieb wurde eingestellt.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.mdr.de/nachrichten/welt/osteuropa/politik/krieg-russland-kiew-nationaloper-drohnenangriff-,ukraine-news-kw-49-100.html"/>
-  <r724:quelle url="https://www.n-tv.de/ticker/"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>OSZE-Ministerrat berät in Lugano über Ukraine und Friedensbemühungen</title>
-  <link>https://radar724.de/posts/2026-12-03-morgens.html#artikel-8</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-morgens.html#artikel-8</guid>
-  <pubDate>Thu, 03 Dec 2026 06:23:00 +0100</pubDate>
-  <description>57 Staaten beraten in der Schweiz über den Krieg gegen die Ukraine; Lawrow und Rubio reisen nicht an, Deutschland schickt Außenminister Wadephul.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.swissvox.news/facts-briefing-3-dezember-2026/"/>
-  <r724:quelle url="https://www.ariva.de/news/osze-beraet-in-lugano-ueber-ukraine-und-friedensbemuehungen-12228595"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Innenministerkonferenz in Hamburg berät über hybride Bedrohungen</title>
-  <link>https://radar724.de/posts/2026-12-03-morgens.html#artikel-9</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-morgens.html#artikel-9</guid>
-  <pubDate>Thu, 03 Dec 2026 06:23:00 +0100</pubDate>
-  <description>Bund und Länder beraten über Schutz kritischer Infrastruktur, ein Böllerverbot und die strittige Frage eines AfD-Verbotsverfahrens.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://taz.de/Bundeslaenderkonferenz-ab-Mittwochabend/!6234795/"/>
-  <r724:quelle url="https://www.zdfheute.de/newsticker/schlagzeilen-100.html"/>
-<r724:ki>true</r724:ki>
 </item>
 </channel>
 </rss>
