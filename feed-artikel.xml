@@ -6,7 +6,105 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Fri, 04 Dec 2026 18:44:23 +0100</lastBuildDate>
+<lastBuildDate>Sat, 04 Dec 2026 00:15:13 +0100</lastBuildDate>
+<item>
+  <title>Fünf Tote bei Feuer auf dem Gelände des russischen Atomforschungszentrums Sarow</title>
+  <link>https://radar724.de/posts/2026-12-04-nachts.html#artikel-1</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-nachts.html#artikel-1</guid>
+  <pubDate>Fri, 04 Dec 2026 23:11:00 +0100</pubDate>
+  <description>Bei einem Feuer im russischen Atomforschungszentrum Sarow sind fünf Menschen getötet worden. Nach Behördenangaben geschah das Unglück in einem Bereich ohne nukleare Produktion.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/tagesschau/ts-82438.html"/>
+  <r724:quelle url="https://de.euronews.com/bulletin"/>
+  <r724:quelle url="https://www.mdr.de/video/mdr-videos/a/video-1695392.html"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Bund und Länder verständigen sich auf engere Zusammenarbeit bei der Drohnenabwehr</title>
+  <link>https://radar724.de/posts/2026-12-04-nachts.html#artikel-2</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-nachts.html#artikel-2</guid>
+  <pubDate>Fri, 04 Dec 2026 23:11:00 +0100</pubDate>
+  <description>Die Innenministerkonferenz einigte sich auf engere Zusammenarbeit bei der Drohnenabwehr und besseren Schutz kritischer Infrastruktur.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/tagesschau/ts-82438.html"/>
+  <r724:quelle url="https://www.mdr.de/video/mdr-videos/a/video-1695392.html"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Sieben EU-Staaten drängen auf sofortiges Visaverbot für russische und belarussische Athleten</title>
+  <link>https://radar724.de/posts/2026-12-04-nachts.html#artikel-3</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-nachts.html#artikel-3</guid>
+  <pubDate>Fri, 04 Dec 2026 23:11:00 +0100</pubDate>
+  <description>Sieben EU-Staaten wollen Athleten aus Russland und Belarus sofort die Visa verweigern und halten den Zeitplan der EU-Kommission für zu langsam.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://de.euronews.com/2026/12/04/sieben-eu-lander-drangen-auf-visa-bann-fur-russische-und-belarussische-athleten"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Apple und OpenAI tauschen im Streit um Geschäftsgeheimnisse Klageschläge aus</title>
+  <link>https://radar724.de/posts/2026-12-04-nachts.html#artikel-4</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-nachts.html#artikel-4</guid>
+  <pubDate>Fri, 04 Dec 2026 23:11:00 +0100</pubDate>
+  <description>Apple verklagt OpenAI wegen angeblicher Geschäftsgeheimnisse aus abgeworbenen Mitarbeitern; OpenAI kontert mit einer Gegenklage.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.heise.de/news/OpenAI-vs-Apple-Gegenklage-eingereicht-Vorwuerfe-gegen-Apple-Mitarbeiter-11544534.html"/>
+  <r724:quelle url="https://www.distillintelligence.com/briefings/ai-leaders-2026-12-04"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>OpenAI-Umsatz stockt Bericht zufolge bei rund 50 Milliarden Dollar</title>
+  <link>https://radar724.de/posts/2026-12-04-nachts.html#artikel-5</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-nachts.html#artikel-5</guid>
+  <pubDate>Fri, 04 Dec 2026 23:11:00 +0100</pubDate>
+  <description>Laut Wall Street Journal stagniert OpenAIs annualisierter Umsatz bei rund 50 Milliarden Dollar; Finanzierungsziel und Börsengang wurden Berichten zufolge nachjustiert.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.explainx.ai/catch-up-on-ai/2026-12-04"/>
+  <r724:quelle url="https://www.distillintelligence.com/briefings/ai-leaders-2026-12-04"/>
+  <r724:quelle url="https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Anthropic: Internes Claude-Modell liefert Gegenbeispiel zu altem Mathe-Problem</title>
+  <link>https://radar724.de/posts/2026-12-04-nachts.html#artikel-6</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-nachts.html#artikel-6</guid>
+  <pubDate>Fri, 04 Dec 2026 23:11:00 +0100</pubDate>
+  <description>Ein internes Claude-Modell hat laut Anthropic ein Gegenbeispiel zum invarianten Unterraum-Problem auf dem Hilbertraum l2 konstruiert und in Lean 4 formalisiert.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces"/>
+  <r724:quelle url="https://extrapolator.ai/2026/12/02/claude-invariant-subspace-problem-l2/"/>
+  <r724:quelle url="https://cellcog.ai/blog/claude-invariant-subspace-problem/"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Starship V3: SpaceX verdichtet die Produktion in Starbase</title>
+  <link>https://radar724.de/posts/2026-12-04-nachts.html#artikel-7</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-nachts.html#artikel-7</guid>
+  <pubDate>Fri, 04 Dec 2026 23:11:00 +0100</pubDate>
+  <description>SpaceX baut Starship-V3-Schiffe in unter drei Wochen; die Booster-Bauzeit sank auf gut einen Monat.</description>
+  <category>Space &amp; Forschung</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.raumfahrt-aktuell.de/raumfahrt/3019/starship-v3-produktion-und-tests-zeigen-hohe-kadenz/"/>
+  <r724:quelle url="https://www.spacelaunchschedule.com/news/spacex-starship-program-status/"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Nächster Starship-Testflug Planungsangaben zufolge Mitte Dezember</title>
+  <link>https://radar724.de/posts/2026-12-04-nachts.html#artikel-8</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-nachts.html#artikel-8</guid>
+  <pubDate>Fri, 04 Dec 2026 23:11:00 +0100</pubDate>
+  <description>SpaceX plant den nächsten Starship-Testflug für Mitte Dezember, nachdem erstmals die obere Stufe gefangen wurde.</description>
+  <category>Space &amp; Forschung</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.raumfahrt-aktuell.de/raumfahrt/3083/spacex-plant-naechsten-starship-start-fuer-mitte-dezember/"/>
+  <r724:quelle url="https://www.spacelaunchschedule.com/news/spacex-starship-program-status/"/>
+  <r724:ki>true</r724:ki>
+</item>
 <item>
   <title>Moskau bestellt Botschafter ein — Streit um angebliches Macron-Burnham-Protokoll eskaliert</title>
   <link>https://radar724.de/posts/2026-12-04-abends.html#artikel-1</link>
@@ -527,102 +625,6 @@
   <r724:quelle url="https://de.euronews.com/2026/12/03/us-regierung-und-big-tech-drangen-auf-post-quanten-kryptografie"/>
   <r724:quelle url="https://www.heise.de/news/NSA-warnt-vor-KI-Entdeckungen-Militaer-soll-sofort-auf-Post-Quanten-umsteigen-11547147.html"/>
   <r724:quelle url="https://www.tagesschau.de/wirtschaft/finanzen/tech-konzerne-verschluesselung-risiken-ki-marktbericht-100.html"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Bitcoin stürzt nach Warnung US-amerikanischer Sicherheitsbehörden zweistellig ab</title>
-  <link>https://radar724.de/posts/2026-12-03-mittags.html#artikel-1</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-mittags.html#artikel-1</guid>
-  <pubDate>Thu, 03 Dec 2026 12:38:00 +0100</pubDate>
-  <description>Der Bitcoin fiel zeitweise unter 53.000 US-Dollar, so tief wie seit August 2024 nicht mehr; in Euro notierte er mittags um 48.700 Euro. NSA, CISA und das Büro des Nationalen Cyber-Direktors hatten wegen KI-Fortschritten zum schnelleren Umstieg auf quantenresistente Verschlüsselung aufgerufen.</description>
-  <category>Wirtschaft &amp; Finanzen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.coindesk.com/de/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto"/>
-  <r724:quelle url="https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"/>
-  <r724:quelle url="https://www.onvista.de/news/2026/12-03-bitcoin-sackt-auf-52-000-us-dollar-tiefster-stand-seit-august-2024-0-10-26585787"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Update: Huang sagt heute vor dem Senats-Bankenausschuss aus</title>
-  <link>https://radar724.de/posts/2026-12-03-mittags.html#artikel-2</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-mittags.html#artikel-2</guid>
-  <pubDate>Thu, 03 Dec 2026 12:38:00 +0100</pubDate>
-  <description>Nach zwölf Stunden im Repräsentantenhaus befragt der Bankenausschuss des US-Senats den Nvidia-Chef ab 16 Uhr MEZ live über Chinas Umgehungen der Chip-Ausfuhrkontrollen.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.euronews.com/2026/12/03/nvidia-ceo-jensen-huang-to-testify-publicly-as-us-chip-inquiry-widens"/>
-  <r724:quelle url="https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"/>
-  <r724:quelle url="https://www.forbes.com/sites/siladityaray/2026/12/03/read-jensen-huangs-opening-statement-to-the-senate-banking-committee-in-full/"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>EU-Verbot für KI-Anwendungen zu sexualisierten Deepfakes ist in Kraft</title>
-  <link>https://radar724.de/posts/2026-12-03-mittags.html#artikel-3</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-mittags.html#artikel-3</guid>
-  <pubDate>Thu, 03 Dec 2026 12:38:00 +0100</pubDate>
-  <description>Seit Mittwoch sind in der EU KI-Systeme verboten, mit denen Nutzer sexualisierte Deepfakes erstellen können; Deutschland will das Erstellen selbst strafbar stellen.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/ausland/europa/ki-apps-verbot-100.html"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Google stellt Gemini 4 Live vor: Sprach-KI mit Antwortzeiten unter einer halben Sekunde</title>
-  <link>https://radar724.de/posts/2026-12-03-mittags.html#artikel-4</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-mittags.html#artikel-4</guid>
-  <pubDate>Thu, 03 Dec 2026 12:38:00 +0100</pubDate>
-  <description>Google kündigt Gemini 4 Live und Live Translate an: 0,39 Sekunden bis zur ersten Audio-Antwort, Übersetzung in mehr als 70 Sprachen und über 2.000 Stimmen.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Ölpreis-Rallye am Hormus: Brent steigt zum dritten Handelstag in Folge</title>
-  <link>https://radar724.de/posts/2026-12-03-mittags.html#artikel-5</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-mittags.html#artikel-5</guid>
-  <pubDate>Thu, 03 Dec 2026 12:38:00 +0100</pubDate>
-  <description>Brent kostete rund 95,50 Dollar; Tanker-Zwischenfälle an der Straße von Hormus und historisch niedrige US-Vorräte stützen den Preis.</description>
-  <category>Wirtschaft &amp; Finanzen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.aktiencheck.de/artikel/oelpreis-brent-steigt-den-dritten-tag-in-folge-auf-9553-dollar-us-oelreserve-auf"/>
-  <r724:quelle url="https://de.investing.com/news/commodities-news/olpreise-setzen-dreitagerally-fort-zuspitzung-im-konflikt-um-strase-von-hormus-schurt-versorgungsangste-3795505"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Acht Konzerne wollen Europas KI-Wettbewerbsfähigkeit mit Gemeinschaftsprojekten stärken</title>
-  <link>https://radar724.de/posts/2026-12-03-mittags.html#artikel-6</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-mittags.html#artikel-6</guid>
-  <pubDate>Thu, 03 Dec 2026 12:38:00 +0100</pubDate>
-  <description>Airbus, ASML, BMW, Ericsson, Mistral, Nokia, SAP und Siemens verständigen sich beim Pariser Tech Creators Summit auf Chip-Design-Zentren und KI-Rechenkapazität; bis zu 150 Milliarden Euro Jahreswirkung bis 2035.</description>
-  <category>Wirtschaft &amp; Finanzen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.euronews.com/2026/12/03/eight-european-groups-join-forces-at-paris-tech-creators-summit-to-win-the-ai-race"/>
-  <r724:quelle url="https://www.elysee.fr/emmanuel-macron/2026/12/02/tech-creators-summit-in-paris"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Gaia veröffentlicht größten Sternenkatalog aller Zeiten</title>
-  <link>https://radar724.de/posts/2026-12-03-mittags.html#artikel-7</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-mittags.html#artikel-7</guid>
-  <pubDate>Thu, 03 Dec 2026 12:38:00 +0100</pubDate>
-  <description>Die ESA publiziert Gaia Data Release 4: 400 Terabyte mit 1,5 Billionen Beobachtungen von 2,8 Milliarden Objekten, tausenden Exoplaneten-Kandidaten und mehr als 20 ruhenden Schwarzen Löchern.</description>
-  <category>Space &amp; Forschung</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"/>
-  <r724:quelle url="https://www.dlr.de/de/aktuelles/nachrichten/2026/weltraumteleskop-gaia-ermoeglicht-bislang-groessten-sternenkatalog"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>NASA-Sonde Europa Clipper nutzt die Erde als Antriebsschleuder</title>
-  <link>https://radar724.de/posts/2026-12-03-mittags.html#artikel-8</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-mittags.html#artikel-8</guid>
-  <pubDate>Thu, 03 Dec 2026 12:38:00 +0100</pubDate>
-  <description>Die Sonde absolviert heute ihren letzten Swing-by an der Erde auf dem Weg zum Jupitermond Europa und kalibriert dabei ihre Instrumente.</description>
-  <category>Space &amp; Forschung</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.spektrum.de/news/auf-zu-jupiter-europa-clipper-holt-schwung-an-der-erde/2357066"/>
-  <r724:quelle url="https://t3n.de/news/europa-clipper-erde-vorbeiflug-jupiter-1775875/"/>
   <r724:ki>true</r724:ki>
 </item>
 </channel>
