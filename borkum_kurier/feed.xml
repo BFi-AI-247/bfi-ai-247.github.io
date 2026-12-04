@@ -6,8 +6,119 @@
     <atom:link href="https://radar724.de/borkum_kurier/feed.xml" rel="self" type="application/rss+xml" />
     <description>KI-generierte Lokalnachrichten für die Nordsee-Insel Borkum (Ableger von RADAR 724).</description>
     <language>de-de</language>
-        <lastBuildDate>Thu, 03 Dec 2026 05:55:00 +0100</lastBuildDate>
-        <item>
+    <lastBuildDate>Fri, 04 Dec 2026 06:20:37 +0100</lastBuildDate>
+    <item>
+      <title>Ostwind-Lage: NWZ meldet Einschränkungen beim Fährbetrieb</title>
+      <link>https://radar724.de/borkum_kurier/posts/2026-12-04-morgens.html#artikel-1</link>
+      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-04-morgens.html#artikel-1</guid>
+      <pubDate>Fri, 04 Dec 2026 06:20:37 +0100</pubDate>
+      <description>Kräftiger Ostwind bringt die Fährschifffahrt zu den Ostfriesischen Inseln durcheinander — auch die Borkum-Anbindung ist laut NWZ betroffen. Für heute listet die AG-Ems-Auskunft planmäßige Abfahrten; Reisende sollten vor Fahrtantritt prüfen.</description>
+      <category>Meldung des Tages</category>
+      <category>Borkum</category>
+      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
+      <r724:quelle url="https://www.ag-ems.de/fahrplan/"></r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+    <item>
+      <title>Stadt Borkum stellt Verwaltungs-Software Anfang 2027 um</title>
+      <link>https://radar724.de/borkum_kurier/posts/2026-12-04-morgens.html#artikel-2</link>
+      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-04-morgens.html#artikel-2</guid>
+      <pubDate>Fri, 04 Dec 2026 06:20:37 +0100</pubDate>
+      <description>Die Stadtverwaltung Borkum wechselt Anfang 2027 ihre Software. Damit stehen Veränderungen in den Verwaltungsprozessen der Insel an.</description>
+      <category>Aus dem Rathaus</category>
+      <category>Borkum</category>
+      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+    <item>
+      <title>Hotel beschädigt und Fahrradunfall: Polizei meldet Vorkommnisse</title>
+      <link>https://radar724.de/borkum_kurier/posts/2026-12-04-morgens.html#artikel-3</link>
+      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-04-morgens.html#artikel-3</guid>
+      <pubDate>Fri, 04 Dec 2026 06:20:37 +0100</pubDate>
+      <description>Die Polizei hat auf Borkum ein beschädigtes Hotel und einen Fahrradunfall zu bearbeiten. Nähere Angaben macht die Zusammenfassung nicht.</description>
+      <category>Blaulicht</category>
+      <category>Borkum</category>
+      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+    <item>
+      <title>Kirchengemeinde „Maria Meeresstern“ erstattet Anzeige</title>
+      <link>https://radar724.de/borkum_kurier/posts/2026-12-04-morgens.html#artikel-4</link>
+      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-04-morgens.html#artikel-4</guid>
+      <pubDate>Fri, 04 Dec 2026 06:20:37 +0100</pubDate>
+      <description>Die katholische Kirchengemeinde Maria Meeresstern hat nach eigenen Angaben Anzeige bei der Polizei erstattet. borkum-news führt die Meldung im Kontext von Vandalismus und Sachbeschädigung.</description>
+      <category>Blaulicht</category>
+      <category>Borkum</category>
+      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+    <item>
+      <title>AG Ems: Winterfahrplan 2026/27 — Busfahrplan-Downloads online</title>
+      <link>https://radar724.de/borkum_kurier/posts/2026-12-04-morgens.html#artikel-5</link>
+      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-04-morgens.html#artikel-5</guid>
+      <pubDate>Fri, 04 Dec 2026 06:20:37 +0100</pubDate>
+      <description>Die AG Ems fährt im Winterfahrplan 2026/27; der Busfahrplan Winter für den Borkumer ÖPNV steht zum Download. Heute sind je vier Abfahrten und Rückfahrten gelistet.</description>
+      <category>Fähre &amp; Schifffahrt</category>
+      <category>Borkum</category>
+      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.ag-ems.de/fahrplan/"></r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+    <item>
+      <title>Spielinsel öffnet künftig auch sonntags</title>
+      <link>https://radar724.de/borkum_kurier/posts/2026-12-04-morgens.html#artikel-6</link>
+      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-04-morgens.html#artikel-6</guid>
+      <pubDate>Fri, 04 Dec 2026 06:20:37 +0100</pubDate>
+      <description>Die Freizeiteinrichtung Spielinsel erweitert ihre Öffnungszeiten und ist künftig auch sonntags offen. Anlass ist die dunkle Jahreszeit.</description>
+      <category>Termine heute</category>
+      <category>Borkum</category>
+      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+    <item>
+      <title>Leony-Vorverkauf läuft — Beach Days 2027 vom 12. bis 15. August</title>
+      <link>https://radar724.de/borkum_kurier/posts/2026-12-04-morgens.html#artikel-7</link>
+      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-04-morgens.html#artikel-7</guid>
+      <pubDate>Fri, 04 Dec 2026 06:20:37 +0100</pubDate>
+      <description>Der Ticketvorverkauf für das Leony-Open-Air am Strand läuft weiter. Die Beach Days Borkum 2027 stehen für den 12. bis 15. August angesetzt.</description>
+      <category>Termine heute</category>
+      <category>Borkum</category>
+      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
+      <r724:quelle url="https://www.borkum.de/aktuelles/"></r724:quelle>
+      <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+    <item>
+      <title>Silvesterparty an der Promenade: Musik und Laser-Effekte im Plan</title>
+      <link>https://radar724.de/borkum_kurier/posts/2026-12-04-morgens.html#artikel-8</link>
+      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-04-morgens.html#artikel-8</guid>
+      <pubDate>Fri, 04 Dec 2026 06:20:37 +0100</pubDate>
+      <description>Die Silvesterparty mit Musik und Laser-Effekten an der Promenade bleibt im Plan. Die Insel geht damit leise ins Jahr 2027.</description>
+      <category>Termine heute</category>
+      <category>Borkum</category>
+      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+    <item>
+      <title>Wochenend-Vorschau: Grauer Samstag, mildere Luft am Sonntag</title>
+      <link>https://radar724.de/borkum_kurier/posts/2026-12-04-morgens.html#artikel-9</link>
+      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-04-morgens.html#artikel-9</guid>
+      <pubDate>Fri, 04 Dec 2026 06:20:37 +0100</pubDate>
+      <description>Am Samstag bleibt es bei 4 Grad bewölkt, am Sonntag wird es mit 8 Grad milder, aber schaueranfällig. Die Spielinsel bietet Familien eine Sonntag-Alternative.</description>
+      <category>Wochenend-Vorschau</category>
+      <category>Borkum</category>
+      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.tide-forecast.com/locations/Borkum-Germany/tides/latest"></r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+<item>
       <title>Neue Hausarztpraxis auf Borkum eröffnet</title>
       <link>https://radar724.de/borkum_kurier/posts/2026-12-03-morgens.html#artikel-1</link>
       <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-03-morgens.html#artikel-1</guid>
@@ -516,121 +627,6 @@
       <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
       <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
       <r724:quelle url="https://www.nationalpark-wattenmeer.de/feed/"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Polizei warnt vor gefälschten Ferienwohnungsanzeigen auf Borkum</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-11-28-morgens.html#artikel-1</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-11-28-morgens.html#artikel-1</guid>
-      <pubDate>Sat, 28 Nov 2026 06:38:00 +0100</pubDate>
-      <description>Die Polizei warnt Urlauber vor Fake-Anzeigen für Borkumer Ferienwohnungen, die zur Vorkasse-Zahlung animieren sollen. Gebucht werden sollte nur über verifizierte Kanäle. Borkum News und die Borkumer Zeitung berichten unabhängig voneinander.</description>
-      <category>Meldung des Tages</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
-      <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Stadt Borkum berät mit Investoren über das Kaiserhof-Areal</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-11-28-morgens.html#artikel-2</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-11-28-morgens.html#artikel-2</guid>
-      <pubDate>Sat, 28 Nov 2026 06:38:00 +0100</pubDate>
-      <description>Die Gespräche um die Zukunft des Kaiserhof-Areals gehen weiter: Die Stadt Borkum verhandelt mit Investoren. Details liegen hinter der Bezahlschranke der Borkumer Zeitung.</description>
-      <category>Aus dem Rathaus</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Stadt kündigt Schließzeiten über die Feiertage an</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-11-28-morgens.html#artikel-3</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-11-28-morgens.html#artikel-3</guid>
-      <pubDate>Sat, 28 Nov 2026 06:38:00 +0100</pubDate>
-      <description>Die Stadt Borkum hat Schließzeiten städtischer Einrichtungen über die Feiertage angekündigt. Behördenwege sollten früh geplant werden.</description>
-      <category>Aus dem Rathaus</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
-      <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Brandstiftung auf Borkum: Ermittlungen vorerst beendet</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-11-28-morgens.html#artikel-4</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-11-28-morgens.html#artikel-4</guid>
-      <pubDate>Sat, 28 Nov 2026 06:38:00 +0100</pubDate>
-      <description>Die polizeilichen Ermittlungen zur Brandstiftung auf Borkum sind vorerst beendet. Ein Wiederaufgreifen bleibt bei neuen Spuren möglich.</description>
-      <category>Blaulicht</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Lautlose Flitzer: Elektro-Quads für die Inselreviere Norderney und Borkum</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-11-28-morgens.html#artikel-5</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-11-28-morgens.html#artikel-5</guid>
-      <pubDate>Sat, 28 Nov 2026 06:38:00 +0100</pubDate>
-      <description>Die Polizei beschafft Elektro-Quads für die Inselreviere Norderney und Borkum. Die leisen Fahrzeuge verstärken künftig die Streifen auf der Insel.</description>
-      <category>Blaulicht</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
-      <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Silvester auf Borkum: Lasershow an der Promenade statt Böller</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-11-28-morgens.html#artikel-6</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-11-28-morgens.html#artikel-6</guid>
-      <pubDate>Sat, 28 Nov 2026 06:38:00 +0100</pubDate>
-      <description>Borkum geht ohne Böller ins neue Jahr: An der Promenade ist eine Lasershow als zentrale Silvester-Attraktion geplant. Details zum Ablauf folgen mit der Stadt.</description>
-      <category>Termine</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
-      <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Leony-Tickets sind im Verkauf: Vorverkauf zum Start gelaufen</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-11-28-morgens.html#artikel-7</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-11-28-morgens.html#artikel-7</guid>
-      <pubDate>Sat, 28 Nov 2026 06:38:00 +0100</pubDate>
-      <description>Der Vorverkauf für das Leony-Open-Air der BEACH DAYS BORKUM 2027 läuft: Tickets ab sofort erhältlich. Das Konzert steht für den 13. August 2027 am Nordbad.</description>
-      <category>Termine</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.borkum.de/aktuelles/"></r724:quelle>
-      <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Steffen Bekaan: „Ich habe mich nicht vermisst!“</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-11-28-morgens.html#artikel-8</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-11-28-morgens.html#artikel-8</guid>
-      <pubDate>Sat, 28 Nov 2026 06:38:00 +0100</pubDate>
-      <description>Der Surfer Steffen Bekaan erzählt in Borkum News von der Nacht auf der Nordsee, die eine große Suche ausgelöst hatte. Seine Geschichte schildert die Nacht aus eigener Perspektive.</description>
-      <category>Insel &amp; Vereine</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
-      <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>420 Stimmen für Borkums Einsatz: Ana Maria Andrei beim Engagementpreis</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-11-28-morgens.html#artikel-9</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-11-28-morgens.html#artikel-9</guid>
-      <pubDate>Sat, 28 Nov 2026 06:38:00 +0100</pubDate>
-      <description>Ana Maria Andrei ist für den Deutschen Engagementpreis nominiert und hat 420 Stimmen gesammelt. Unterstützen lässt sich die Nominierung über die Abstimmung.</description>
-      <category>Insel &amp; Vereine</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
-      <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
   </channel>
