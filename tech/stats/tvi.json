@@ -1,13 +1,13 @@
 {
   "key": "tvi",
   "job": "Dossier TVI Handball Idstein",
-  "runs_total": 37,
+  "runs_total": 38,
   "runs_beweisbar_seit": "2026-09-27",
-  "beweis": "idstein/dossier-tvi-handball/ausgabe-37.html (Ausgabe #37, 30.11.2026)",
-  "instanzen": 37,
+  "beweis": "idstein/dossier-tvi-handball/ausgabe-38.html (Ausgabe #38, 04.12.2026)",
+  "instanzen": 38,
   "instanzen_seit": "2026-09-27 (RK-Inventar-Start)",
-  "laufzeit_gesamt_min": 87,
+  "laufzeit_gesamt_min": 89,
   "laufzeit_erfasst_seit": "2026-09-27",
-  "last_run": "2026-11-30T06:02:09.973+01:00",
-  "updated": "2026-11-30T06:02:09.973+01:00"
+  "last_run": "2026-12-04T06:02:50+01:00",
+  "updated": "2026-12-04T06:02:50+01:00"
 }
