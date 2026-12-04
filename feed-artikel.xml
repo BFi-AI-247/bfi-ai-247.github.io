@@ -6,7 +6,113 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Fri, 04 Dec 2026 06:53:00 +0100</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 12:33:09 +0100</lastBuildDate>
+<item>
+  <title>Update: NSA soll OpenAI und Anthropic um Pause der KI-Kryptografie-Forschung gebeten haben</title>
+  <link>https://radar724.de/posts/2026-12-04-mittags.html#artikel-1</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-mittags.html#artikel-1</guid>
+  <pubDate>Fri, 04 Dec 2026 12:33:09 +0100</pubDate>
+  <description>Berichten zufolge hat die NSA OpenAI und Anthropic gebeten, Forschung zu KI-Angriffen auf Verschlüsselung vorerst zu stoppen und künftig nur in abgegrenzten Teams abzustimmen. Britische Experten bestätigen unabhängig eine „stichhaltige“ Entdeckung – sehen aber keine unmittelbare Gefahr.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.heise.de/news/KI-Forschung-an-Kryptografie-NSA-hat-OpenAI-und-Anthropic-um-Pause-gebeten-11548772.html"></r724:quelle>
+  <r724:quelle url="https://www.tagesschau.de/wirtschaft/finanzen/tech-konzerne-verschluesselung-risiken-ki-marktbericht-100.html"></r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>KI-Nutzung springt: 42 Prozent der Erwachsenen in Deutschland setzen generative KI ein</title>
+  <link>https://radar724.de/posts/2026-12-04-mittags.html#artikel-2</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-mittags.html#artikel-2</guid>
+  <pubDate>Fri, 04 Dec 2026 12:33:09 +0100</pubDate>
+  <description>42 Prozent der 16- bis 74-Jährigen in Deutschland haben generative KI-Tools genutzt – rund 10 Prozentpunkte mehr als im Vorjahr. Bei den unter 45-Jährigen liegt der Anteil bei fast 60 Prozent.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_418_63.html"></r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Bankenverband warnt: KI macht Betrüger schneller</title>
+  <link>https://radar724.de/posts/2026-12-04-mittags.html#artikel-3</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-mittags.html#artikel-3</guid>
+  <pubDate>Fri, 04 Dec 2026 12:33:09 +0100</pubDate>
+  <description>Laut einer BdB-Umfrage waren 37 Prozent der Befragten in den vergangenen ein bis zwei Jahren mit Online-Betrug konfrontiert. Der Verband warnt: Mit KI entwickelten Kriminelle ihre Angriffe deutlich schneller.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.heise.de/news/Bankenverband-warnt-KI-macht-Betrueger-schneller-11548782.html"></r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Bericht: OpenAI verfehlt interne Umsatzziele um rund 20 Prozent</title>
+  <link>https://radar724.de/posts/2026-12-04-mittags.html#artikel-4</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-mittags.html#artikel-4</guid>
+  <pubDate>Fri, 04 Dec 2026 12:33:09 +0100</pubDate>
+  <description>OpenAIs Umsatz lag einem Bericht zufolge Ende November rund 20 Prozent unter der internen Zielvorgabe. Die Meldung löste weltweit Druck auf KI-Aktien aus, Nasdaq-100-Futures gaben zeitweise über zwei Prozent nach.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.heise.de/news/OpenAI-waechst-offenbar-deutlich-langsamer-als-erwartet-11549441.html"></r724:quelle>
+  <r724:quelle url="https://www.coindesk.com/de/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff"></r724:quelle>
+  <r724:quelle url="https://www.derstandard.de/story/3000000352598/openai-schafft-interne-umsatzziele-nicht-bericht"></r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>DAX zum Freitagmittag kaum verändert — Erholung nach Cyber-Warnungen stockt</title>
+  <link>https://radar724.de/posts/2026-12-04-mittags.html#artikel-5</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-mittags.html#artikel-5</guid>
+  <pubDate>Fri, 04 Dec 2026 12:33:09 +0100</pubDate>
+  <description>Zum Freitagmittag stand der DAX bei rund 25.906 Punkten kaum verändert; die Wochenbilanz bleibt mit rund einem Prozent im Plus. Zalando, Infineon und Siemens Energy verloren, Rheinmetall setzte sich an die Spitze.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/wirtschaft/boersenkurse/de0008467440-57588/"></r724:quelle>
+  <r724:quelle url="https://live.deutsche-boerse.com/index/dax?mic=ARIVA"></r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Update: Brent steuert auf stärksten Wochengewinn seit Oktober zu</title>
+  <link>https://radar724.de/posts/2026-12-04-mittags.html#artikel-6</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-mittags.html#artikel-6</guid>
+  <pubDate>Fri, 04 Dec 2026 12:33:09 +0100</pubDate>
+  <description>Angriffe auf die Handelsschifffahrt an der Straße von Hormus treiben die Ölpreise auf den stärksten Wochengewinn seit Oktober. Brent notierte zum Mittag rund zwei Prozent im Plus.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://de.investing.com/news/commodities-news/olpreise-steuern-auf-starksten-wochengewinn-seit-oktober-zu--spannungen-an-der-strase-von-hormus-stutzen-3797597"></r724:quelle>
+  <r724:quelle url="https://www.tagesschau.de/wirtschaft/boersenkurse/de0008467440-57588/"></r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Analyse: Drohendes Öl-Überangebot könnte 2027 Russlands Schattenflotte treffen</title>
+  <link>https://radar724.de/posts/2026-12-04-mittags.html#artikel-7</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-mittags.html#artikel-7</guid>
+  <pubDate>Fri, 04 Dec 2026 12:33:09 +0100</pubDate>
+  <description>Ein für 2027 drohendes Öl-Überangebot könnte die Preise sinken lassen und Moskaus Erlöse aus der Schattenflotte schmälern. Verbraucher in Deutschland könnte das bei Kraftstoff und Heizöl entlasten.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/wirtschaft/weltwirtschaft/oelpreis-prognose-2027-russland-schattenflotte-100.html"></r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Pentagon: China hat neue Waffe im Weltraum getestet</title>
+  <link>https://radar724.de/posts/2026-12-04-mittags.html#artikel-8</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-mittags.html#artikel-8</guid>
+  <pubDate>Fri, 04 Dec 2026 12:33:09 +0100</pubDate>
+  <description>Das Pentagon meldet einen neuen chinesischen Waffentest im All; Peking wies die Vorwürfe zurück, Präsident Trump nennt die USA im All weiter führend.</description>
+  <category>Space &amp; Forschung</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/ausland/amerika/usa-china-waffen-weltraum-100.html"></r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>„Speedy“ auf der Flucht: Rarer Pulsar rast aus seiner Geburtsstätte</title>
+  <link>https://radar724.de/posts/2026-12-04-mittags.html#artikel-9</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-mittags.html#artikel-9</guid>
+  <pubDate>Fri, 04 Dec 2026 12:33:09 +0100</pubDate>
+  <description>Ein seltener Runaway-Pulsar hat die expandierende Schale seiner Supernova verlassen. Der Fall könnte zeigen, wie asymmetrische Explosionen Neutronensterne beschleunigen.</description>
+  <category>Space &amp; Forschung</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.nature.com/articles/d41586-026-03915-1"></r724:quelle>
+  <r724:quelle url="https://phys.org/news/2026-11-runaway-pulsar-remnant-supernova.html"></r724:quelle>
+  <r724:quelle url="https://www.techexplorist.com/pulsar-racing-space-scientists-found-launched/110005/"></r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
 <item>
   <title>Update: Bitcoin rutscht nach Kryptografie-Warnungen auf tiefsten Stand seit zwei Jahren</title>
   <link>https://radar724.de/posts/2026-12-04-morgens.html#artikel-1</link>
@@ -517,121 +623,5 @@
   <r724:quelle url="https://www.zdfheute.de/newsticker/schlagzeilen-100.html"/>
 <r724:ki>true</r724:ki>
 </item>
-<item>
-  <title>Nach Marathon-Befragung unter Eid: Nvidia-Chef Huang räumt erstmals Chip-Umleitungen nach China ein</title>
-  <link>https://radar724.de/posts/2026-12-02-nachts.html#artikel-1</link>
-  <guid>https://radar724.de/posts/2026-12-02-nachts.html#artikel-1</guid>
-  <pubDate>Wed, 02 Dec 2026 23:52:00 +0100</pubDate>
-  <description>Fast zwölf Stunden lang musste Jensen Huang unter Eid vor zwei Kongress-Ausschüssen Auskunft geben. Erstmals räumte er ein, dass einige Nvidia-Chips nach China umgeleitet wurden; Abgeordnete beider Parteien warfen ihm ausweichende Antworten vor.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/ausland/amerika/huang-anhoerung-100.html"/>
-  <r724:quelle url="https://www.euronews.com/2026/12/02/nvidias-jensen-huang-accused-of-willful-blindness-after-12-hour-us-congress-hearing"/>
-  <r724:quelle url="https://www.diepresse.com/41514075/nvidia-chef-huang-laviert-sich-mit-ausweichenden-antworten-durch"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>EU-Verbot für KI-Nacktbilder in Kraft: Anbieter müssen Deepfake-Funktionen sperren</title>
-  <link>https://radar724.de/posts/2026-12-02-nachts.html#artikel-2</link>
-  <guid>https://radar724.de/posts/2026-12-02-nachts.html#artikel-2</guid>
-  <pubDate>Wed, 02 Dec 2026 23:52:00 +0100</pubDate>
-  <description>Seit dem 2. Dezember sind KI-Systeme zur Erstellung nicht-einvernehmlicher sexualisierter Inhalte in der EU verboten. Die Bundesregierung plant zusätzlich einen eigenen Straftatbestand für das Erstellen solcher Bilder.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://germany.representation.ec.europa.eu/nachrichten-und-veranstaltungen/pressemitteilungen/eu-verbot-von-nudification-apps-kraft-2026-12-02_de"/>
-  <r724:quelle url="https://www.tagesschau.de/ausland/europa/ki-apps-verbot-100.html"/>
-  <r724:quelle url="https://www.lto.de/recht/nachrichten/n/rat-eu-verbot-sexualisierte-deepfake-ki-internet-kuenstliche-intelligenz-fake"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Widerstand gegen Mega-Rechenzentrum bei Regensburg: Anwohner klagen über Intransparenz</title>
-  <link>https://radar724.de/posts/2026-12-02-nachts.html#artikel-3</link>
-  <guid>https://radar724.de/posts/2026-12-02-nachts.html#artikel-3</guid>
-  <pubDate>Wed, 02 Dec 2026 23:52:00 +0100</pubDate>
-  <description>In Wenzenbach nahe Regensburg wehrt sich eine Bürgerinitiative gegen ein geplantes Rechenzentrum im Wasserschutzgebiet. Eine BR-Recherche zeigt, wie wenig viele Betreiber ihre Energie- und Umweltdaten offenlegen.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/inland/gesellschaft/widerstand-gegen-ki-rechenzentrum-100.html"/>
-  <r724:quelle url="https://www.br.de/nachrichten/bayern/intransparente-rechenzentren-wer-zahlt-drauf-beim-ki-rausch,VcXZp40"/>
-  <r724:quelle url="https://www.datacenter-insider.de/300-mw-rechenzentrum-auf-der-gruenen-wiese-wirft-fragen-auf-a-09c140636b2f14690092527689831739/"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Wall Street zum Mittwochsschluss: Dow mit siebtem Gewinnstag — Tech-Rally pausiert</title>
-  <link>https://radar724.de/posts/2026-12-02-nachts.html#artikel-4</link>
-  <guid>https://radar724.de/posts/2026-12-02-nachts.html#artikel-4</guid>
-  <pubDate>Wed, 02 Dec 2026 23:52:00 +0100</pubDate>
-  <description>Der Dow schloss 0,63 Prozent höher bei 51.257,32 Punkten, während S&amp;P 500 und Nasdaq leicht nachgaben. Nach der Nvidia-Anhörung nahmen Anleger Gewinne bei KI-Werten mit.</description>
-  <category>Wirtschaft &amp; Finanzen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://portfolio-terminal.com/markets/stock-market-close"/>
-  <r724:quelle url="https://www.finanzen.ch/nachrichten/aktien/dow-closes-higher-for-seventh-straight-session-but-nasdaq-gives-back-ground-1036818857"/>
-  <r724:quelle url="https://www.ariva.de/news/aktien-new-york-schluss-rotation-in-den-dow-tech-rally-12228446"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Brent wieder bei rund 96 Dollar: Iran meldet zwei weitere Tanker-Zwischenfälle am Hormus</title>
-  <link>https://radar724.de/posts/2026-12-02-nachts.html#artikel-5</link>
-  <guid>https://radar724.de/posts/2026-12-02-nachts.html#artikel-5</guid>
-  <pubDate>Wed, 02 Dec 2026 23:52:00 +0100</pubDate>
-  <description>Der Ölpreis setzt seine Erholung fort und notierte am Mittwoch zeitweise bei rund 96 Dollar. Die Marine der iranischen Revolutionsgarden meldete zwei weitere Tanker-Brände nach Seeminen; ein US-Vertreter widersprach.</description>
-  <category>Wirtschaft &amp; Finanzen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://ms-aktuell.de/welt/oelpreis-brent-hormus-02-12-2026/"/>
-  <r724:quelle url="https://tradingeconomics.com/commodity/brent-crude-oil"/>
-  <r724:quelle url="https://www.goodman-macro.com/en/articles/20261202-oil/"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Bitcoin unter 55.000 Euro: Abflüsse aus Spot-ETFs ziehen sich auf den zehnten Tag</title>
-  <link>https://radar724.de/posts/2026-12-02-nachts.html#artikel-6</link>
-  <guid>https://radar724.de/posts/2026-12-02-nachts.html#artikel-6</guid>
-  <pubDate>Wed, 02 Dec 2026 23:52:00 +0100</pubDate>
-  <description>Bitcoin notierte bei rund 54.630 Euro. Aus US-Spot-Bitcoin-Fonds flossen zum zehnten Handelstag in Folge Gelder ab; im November wurden mit 6,2 Milliarden Dollar ein Monatsrekord verzeichnet.</description>
-  <category>Wirtschaft &amp; Finanzen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tixio.de/1380634-bitcoin-kurs-bei-54-93500-euro-050-gefallen.html"/>
-  <r724:quelle url="https://www.altii.de/the-altii-btc-report-2026-12-02/"/>
-  <r724:quelle url="https://admiralmarkets.com/de/analysen/traders-blog/bitcoin-kurs-heute-2-dezember-2026-etf-abfluesse"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Pentagon: China hat neue Waffe im Weltraum getestet</title>
-  <link>https://radar724.de/posts/2026-12-02-nachts.html#artikel-7</link>
-  <guid>https://radar724.de/posts/2026-12-02-nachts.html#artikel-7</guid>
-  <pubDate>Wed, 02 Dec 2026 23:52:00 +0100</pubDate>
-  <description>Das US-Verteidigungsministerium bestätigte einen neuerlichen chinesischen Waffentest im Orbit. Peking wies die Darstellung zurück; Trump erklärte, die USA seien im All führend und testeten ihrerseits Waffen.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/ausland/amerika/usa-china-waffen-weltraum-100.html"/>
-  <r724:quelle url="https://www.zdfheute.de/politik/ausland/china-weltraum-waffe-test-100.html"/>
-  <r724:quelle url="https://www.berliner-zeitung.de/article/pentagon-bestaetigt-chinesischen-test-von-neuer-waffe-im-weltraum-10658190"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Eiseskälte in Bulgarien: Tausende Haushalte in Sofia ohne Heizung und Warmwasser</title>
-  <link>https://radar724.de/posts/2026-12-02-nachts.html#artikel-8</link>
-  <guid>https://radar724.de/posts/2026-12-02-nachts.html#artikel-8</guid>
-  <pubDate>Wed, 02 Dec 2026 23:52:00 +0100</pubDate>
-  <description>Eine sibirische Kältewelle legt Bulgariens marodes Strom- und Fernwärmenetz offen: Rund 22.500 Haushalte in Sofia sind ohne Heizung und Warmwasser, die Armee soll bei Reparaturen helfen.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/ausland/europa/bulgarien-krise-strom-fernwaerme-100.html"/>
-  <r724:quelle url="https://de.euronews.com/2026/12/02/sibirische-kaelte-balkan-minus-20-grad"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Russische Drohne schlägt unmittelbar neben deutscher Botschaft in Kiew ein</title>
-  <link>https://radar724.de/posts/2026-12-02-abends.html#artikel-1</link>
-  <guid>https://radar724.de/posts/2026-12-02-abends.html#artikel-1</guid>
-  <pubDate>Wed, 02 Dec 2026 19:03:00 +0100</pubDate>
-  <description>Eine russische Drohne schlug rund 30 Meter vor der deutschen Vertretung ein; in Kiew starben bei der Angriffswelle mindestens acht Menschen. Präsident Selenskyj forderte erneut mehr Flugabwehr.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-114.html"/>
-  <r724:quelle url="https://www.zdfheute.de/politik/ausland/kiew-deutsche-botschaft-drohne-ukraine-krieg-russland-100.html"/>
-  <r724:quelle url="https://www.euronews.com/2026/12/02/russian-drone-crashes-near-german-embassy-in-kyiv-damaging-nearby-opera-house"/>
-  <r724:ki>true</r724:ki>
-</item>
-  </channel>
+</channel>
 </rss>
