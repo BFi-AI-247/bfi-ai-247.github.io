@@ -6,7 +6,116 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Sat, 05 Dec 2026 06:13:57 +0100</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 12:36:12 +0100</lastBuildDate>
+<item>
+  <title>Angriff auf Kupfer- und Goldmine in Pakistan: Sicherheitskräfte befreien rund 950 Menschen</title>
+  <link>https://radar724.de/posts/2026-12-05-mittags.html#artikel-1</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-05-mittags.html#artikel-1</guid>
+  <pubDate>Sat, 05 Dec 2026 12:36:12 +0100</pubDate>
+  <description>Bewaffnete haben ein Camp der Bergbaugruppe Barrick in Belutschistan überfallen. Sicherheitskräfte befreiten nach Regierungsangaben rund 950 Menschen; etwa zwei Dutzend Geiseln werden noch festgehalten. Die Balochistan Liberation Front bekannte sich zu dem Angriff.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine"/>
+  <r724:quelle url="https://www.zdfheute.de/newsticker/schlagzeilen-100.html"/>
+  <r724:quelle url="https://www.deutschlandfunk.de/nachrichten-100.rss?paged=1"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>OECD warnt: KI-Systeme können „realen Schaden“ anrichten</title>
+  <link>https://radar724.de/posts/2026-12-05-mittags.html#artikel-2</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-05-mittags.html#artikel-2</guid>
+  <pubDate>Sat, 05 Dec 2026 12:36:12 +0100</pubDate>
+  <description>Im Wirtschaftsausblick warnt die OECD, KI-gestützte Cyberangriffe auf kritische Infrastruktur könnten Milliardenverluste auslösen. Zugleich kritisiert der Bericht die Konzentration der KI-Investitionen bei wenigen verflochtenen Großkonzernen.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.oecd.org/de/about/news/press-releases/2026/12/oecd-economic-outlook-growth-holds-but-buffers-are-wearing-thin.html"/>
+  <r724:quelle url="https://www.tagesschau.de/wirtschaft/konjunktur/oecd-konjunkturprognose-ki-gefahr-weltwirtschaft-100.html"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Anthropic steigt in den Nasdaq 100 auf</title>
+  <link>https://radar724.de/posts/2026-12-05-mittags.html#artikel-3</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-05-mittags.html#artikel-3</guid>
+  <pubDate>Sat, 05 Dec 2026 12:36:12 +0100</pubDate>
+  <description>Der KI-Konzern Anthropic rückt zum 21. Dezember in den US-Technologieindex Nasdaq 100 auf und könnte Milliarden von Indexfonds anziehen. OpenAI steht Berichten zufolge kurz vor einem Sprung in den Index.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-anthropic-100.html"/>
+  <r724:quelle url="https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Erste harmonisierte Norm für Hochrisiko-KI in der EU anerkannt</title>
+  <link>https://radar724.de/posts/2026-12-05-mittags.html#artikel-4</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-05-mittags.html#artikel-4</guid>
+  <pubDate>Sat, 05 Dec 2026 12:36:12 +0100</pubDate>
+  <description>Mit der EN 18286 gibt es erstmals eine harmonisierte Norm zur EU-KI-Verordnung. Sie hilft Anbietern beim Qualitätsmanagement; die Hochrisikoregeln gelten für Anhang-III-Bereiche erst ab dem 2. Dezember 2027.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.heise.de/select/ix/2026/12/2621708001469241151"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Internationaler Karlspreis 2027 geht an Kanadas Premierminister Mark Carney</title>
+  <link>https://radar724.de/posts/2026-12-05-mittags.html#artikel-5</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-05-mittags.html#artikel-5</guid>
+  <pubDate>Sat, 05 Dec 2026 12:36:12 +0100</pubDate>
+  <description>Das Karlspreisdirektorium in Aachen zeichnet Mark Carney für die vertiefte Partnerschaft zwischen Kanada und Europa aus. Die Verleihung soll am 6. Mai 2027 stattfinden; Carney ist der erste Kanadier unter den Preisträgern.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www1.wdr.de/politik/aachener-karlspreis-2027-fuer-mark-carney-100.amp"/>
+  <r724:quelle url="https://www.derstandard.de/story/3000000352753/kanadischer-regierungschef-carney-erhaelt-karlpreis-2027"/>
+  <r724:quelle url="https://www.deutschlandfunk.de/nachrichten-100.rss?paged=1"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Nach Annäherung an die AfD: Zwei Großspender treten aus dem BSW aus</title>
+  <link>https://radar724.de/posts/2026-12-05-mittags.html#artikel-6</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-05-mittags.html#artikel-6</guid>
+  <pubDate>Sat, 05 Dec 2026 12:36:12 +0100</pubDate>
+  <description>Lotte Salingré und Thomas Stanger, die dem BSW mehr als acht Millionen Euro gespendet haben, verlassen die Partei. Im Panorama-Interview kritisieren sie die Öffnung nach rechts; der Parteitag hatte eine stärkere AfD-Abgrenzung abgelehnt.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/inland/innenpolitik/bsw-grossspender-treten-aus-100.html"/>
+  <r724:quelle url="https://www.ndr.de/der_ndr/presse/mitteilungen/wegen-annaeherung-an-afd-grossspender-treten-aus-dem-bsw-aus,pressemeldungndr-852.html"/>
+  <r724:quelle url="https://www.zdfheute.de/newsticker/schlagzeilen-100.html"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Nach Wahlniederlage: CDU Sachsen-Anhalt wählt auf Parteitag in Zerbst neuen Landesvorsitzenden</title>
+  <link>https://radar724.de/posts/2026-12-05-mittags.html#artikel-7</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-05-mittags.html#artikel-7</guid>
+  <pubDate>Sat, 05 Dec 2026 12:36:12 +0100</pubDate>
+  <description>Der CDU-Landesverband Sachsen-Anhalt stellt sich nach der Landtagswahl-Niederlage neu auf. Um den Vorsitz bewerben sich Sepp Müller mit strikter AfD-Abgrenzung und Artjom Pusch, der den Kurs für zu streng hält.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/cdu-landesparteitag-vorsitz-ministerpreasidentenwahl,entscheidungen-zukunft-partei-100.html"/>
+  <r724:quelle url="https://www.deutschlandfunk.de/nachrichten-100.rss?paged=1"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>RKI: Rund 1,2 Millionen neue grippeähnliche Erkrankungen in Kalenderwoche 47</title>
+  <link>https://radar724.de/posts/2026-12-05-mittags.html#artikel-8</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-05-mittags.html#artikel-8</guid>
+  <pubDate>Sat, 05 Dec 2026 12:36:12 +0100</pubDate>
+  <description>Schätzungen des Robert Koch-Instituts zufolge erkrankten in Kalenderwoche 47 rund 1,2 Millionen Menschen neu an einer grippeähnlichen Infektion. Die Werte des GrippeWeb-Monitorings liegen teils deutlich unter dem Vorjahresniveau.</description>
+  <category>Gesundheit &amp; Medizin</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.rki.de/DE/Themen/Forschung-und-Forschungsdaten/Sentinels-Surveillance-Panel/GrippeWeb/Aktueller-Wochenbericht/Wochenbericht_aktuell.html"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Nature Medicine bilanziert: KI-Boom, Fortschritte bei Bauchspeicheldrüsenkrebs und Impfstoffen prägen 2026</title>
+  <link>https://radar724.de/posts/2026-12-05-mittags.html#artikel-9</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-05-mittags.html#artikel-9</guid>
+  <pubDate>Sat, 05 Dec 2026 12:36:12 +0100</pubDate>
+  <description>Zum Jahresende hebt Nature Medicine KI in der Medizin, Durchbrüche bei Bauchspeicheldrüsenkrebs und Impfstoff-Erfolge als prägende Entwicklungen 2026 hervor, darunter eine Phase-2-Studie zu einem KRAS-gerichteten Impfstoff.</description>
+  <category>Gesundheit &amp; Medizin</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.nature.com/articles/s41591-026-04790-z"/>
+  <r724:quelle url="https://www.nature.com/articles/s41591-026-04734-7"/>
+  <r724:ki>true</r724:ki>
+</item>
 <item>
   <title>Update: Bitcoin steuert auf neunte Verlustwoche in Folge zu</title>
   <link>https://radar724.de/posts/2026-12-05-morgens.html#artikel-1</link>
@@ -500,120 +609,6 @@
   <r724:quelle url="https://www.finanzen.net/nachricht/aktien/dax-flash-wenig-bewegung-nach-weiterer-erholungswoche-16101802"></r724:quelle>
   <r724:quelle url="https://www.ig.com/en-ch/news-and-trade-ideas/dax-forecast-december-2026-year-end-rally-261201"></r724:quelle>
   <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>S&amp;P 500 schließt Donnerstag kaum verändert — Woche bislang im Plus</title>
-  <link>https://radar724.de/posts/2026-12-04-morgens.html#artikel-8</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-morgens.html#artikel-8</guid>
-  <pubDate>Fri, 04 Dec 2026 06:53:00 +0100</pubDate>
-  <description>Der S&amp;P 500 hat einen schwachen Start am Donnerstag aufgeholt und mit 0,06 Prozent im Plus bei 7.405,98 Punkten geschlossen. Seit Wochenbeginn steht der Index rund ein Prozent im Plus.</description>
-  <category>Wirtschaft &amp; Finanzen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.finanz.at/nachrichten/aktien/optimismus-in-new-york-s&amp;p-500-notiert-zum-ende-des-donnerstagshandels-im-plus-1036823105"></r724:quelle>
-  <r724:quelle url="https://apnews.com/article/stocks-markets-bitcoin-rates-oil-241e864d287230b0b68d809d508db46d"></r724:quelle>
-  <r724:quelle url="https://de.euronews.com/2026/12/03/bitcoin-sturzt-nach-nsa-warnung-vor-ki-gefahr-fur-kryptografie-auf-zwei-jahres-tief"></r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Update: Nvidia-Chef Huang räumt vor US-Senat ein: Chips werden nach China geschmuggelt</title>
-  <link>https://radar724.de/posts/2026-12-03-nachts.html#artikel-1</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-nachts.html#artikel-1</guid>
-  <pubDate>Thu, 03 Dec 2026 23:15:00 +0100</pubDate>
-  <description>Nach der closed-door-Befragung im Repräsentantenhaus räumte Nvidia-Chef Jensen Huang vor dem Senats-Bankenausschuss erstmals öffentlich ein, dass Nvidia-Chips nach China geschmuggelt werden. Senatorin Warren sprach von einem gewaltigen Sicherheits- und Korruptionsskandal; zu seiner Beziehung mit einer mutmaßlichen chinesischen Spionin sagte Huang, er hätte vorsichtiger sein müssen.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chef-anhoerung-us-senat-100.html" />
-  <r724:quelle url="https://www.zdfheute.de/politik/ausland/huang-trump-nvidia-aussage-kongress-100.html" />
-  <r724:quelle url="https://www.nprillinois.org/2026-12-03/nvidia-ceo-jensen-huang-testifies-to-senate-committee" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Happy Birthday, Bauhaus: Dessau feiert 100 Jahre ikonisches Gebäude</title>
-  <link>https://radar724.de/posts/2026-12-03-nachts.html#artikel-2</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-nachts.html#artikel-2</guid>
-  <pubDate>Thu, 03 Dec 2026 23:15:00 +0100</pubDate>
-  <description>Das von Walter Gropius entworfene Bauhaus-Gebäude in Dessau wird am Freitag exakt 100 Jahre alt. Stadt und Stiftung feiern mit Aufführungen, Podiumsdiskussionen, Musik und einem großen Festwochenende.</description>
-  <category>Kultur &amp; Medien</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.epd.de/regional/ost/schwerpunkt/kultur/das-bauhaus-feiert-100-jahre-bauhaus-gebaeude-dessau" />
-  <r724:quelle url="https://www.visitdessau.com/blog/das-bauhaus-feiert-geburtstag/" />
-  <r724:quelle url="https://www.zeit.de/news/2026-12/01/bauhausgebaeude-in-dessau-wird-100-grosses-festwochenende" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>EU-Kommission sieht Meta im DSA-Verstoß: Nutzer nicht vor Betrugsanzeigen geschützt</title>
-  <link>https://radar724.de/posts/2026-12-03-nachts.html#artikel-3</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-nachts.html#artikel-3</guid>
-  <pubDate>Thu, 03 Dec 2026 23:15:00 +0100</pubDate>
-  <description>Die EU-Kommission hat vorläufig festgestellt, dass Meta Nutzer von Facebook und Instagram nicht ausreichend vor betrügerischen Werbeanzeigen schützt. Millionen Betrugsanzeigen erreichten demnach Milliarden Impressionen; Meta wies die Vorwürfe zurück.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and" />
-  <r724:quelle url="https://www.tagesschau.de/wirtschaft/digitales/eu-strafandrohung-meta-100.html" />
-  <r724:quelle url="https://www.heise.de/news/Fake-Werbung-EU-Kommission-sieht-Instagram-und-Facebook-in-der-Pflicht-11547963.html" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Update: EU-Verbot für Nudifier-Apps gilt — doch neun von zehn Seiten weiter erreichbar</title>
-  <link>https://radar724.de/posts/2026-12-03-nachts.html#artikel-4</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-nachts.html#artikel-4</guid>
-  <pubDate>Thu, 03 Dec 2026 23:15:00 +0100</pubDate>
-  <description>Das EU-Verbot für Nudifier-KI-Apps ist in Kraft, doch neun von zehn populärsten Seiten waren zum Stichtag weiter erreichbar. Der Vollzug stockt: In mehreren EU-Staaten fehlen Aufseher, 81 EU-Abgeordnete fordern Konsequenzen.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://heise.de/-11546809" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Update: Russische Drohne zerstört Einkaufszentrum in Kiew — mindestens fünf Tote</title>
-  <link>https://radar724.de/posts/2026-12-03-nachts.html#artikel-5</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-nachts.html#artikel-5</guid>
-  <pubDate>Thu, 03 Dec 2026 23:15:00 +0100</pubDate>
-  <description>Eine russische Drohne hat am Donnerstagmorgen ein Einkaufszentrum im Kiewer Stadtteil Obolon zerstört. Mindestens fünf Menschen starben, Dutzende wurden verletzt; die Angriffe hielten den ganzen Vormittag an.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://orf.at/stories/3449997/" />
-  <r724:quelle url="https://de.euronews.com/2026/12/03/angriff-auf-einkaufszentrum-in-kyjiw-mindestens-vier-tote" />
-  <r724:quelle url="https://www.sn.at/politik/weltpolitik/tote-bei-drohnenangriff-auf-einkaufszentrum-in-kiew-art-687413" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Russland meldet Abschuss von 918 ukrainischen Drohnen in einer Nacht</title>
-  <link>https://radar724.de/posts/2026-12-03-nachts.html#artikel-6</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-nachts.html#artikel-6</guid>
-  <pubDate>Thu, 03 Dec 2026 23:15:00 +0100</pubDate>
-  <description>Russland meldet den Abschuss von 918 ukrainischen Drohnen über rund 20 Regionen und der Krim — eine der größten gemeldeten Wellen des Krieges. Unabhängig überprüfen lässt sich die Angabe nicht.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://orf.at/stories/3449997/" />
-  <r724:quelle url="https://www.n-tv.de/politik/21-36-Ukrainische-Drohnen-treffen-zehn-Umspannwerke-auf-der-Krim-id30859357.html" />
-  <r724:quelle url="https://de.euronews.com/2026/12/03/angriff-auf-einkaufszentrum-in-kyjiw-mindestens-vier-tote" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>WMO: Stärkster El Niño seit Messbeginn — und er hält noch Monate an</title>
-  <link>https://radar724.de/posts/2026-12-03-nachts.html#artikel-7</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-nachts.html#artikel-7</guid>
-  <pubDate>Thu, 03 Dec 2026 23:15:00 +0100</pubDate>
-  <description>Der aktuelle El Niño ist laut WMO der stärkste seit Messbeginn 1950 und dürfte bis mindestens März 2027 anhalten. WMO-Chefin Saulo: „Uns gehen die Superlative für dieses Ereignis aus.“</description>
-  <category>Klima &amp; Umwelt</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://wmo.int/media/news/record-breaking-el-nino-set-continue-until-least-march-2027" />
-  <r724:quelle url="https://www.tagesschau.de/wissen/klima/wmo-el-nino-100.html" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Update: Dunkelflaute treibt Börsenstrompreis auf Rekordhoch</title>
-  <link>https://radar724.de/posts/2026-12-03-nachts.html#artikel-8</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-nachts.html#artikel-8</guid>
-  <pubDate>Thu, 03 Dec 2026 23:15:00 +0100</pubDate>
-  <description>Die Dunkelflaute hat den Börsenstrompreis auf bis zu 994,19 Euro pro Megawattstunde getrieben — ein Rekord. Ursachen sind fehlende Sonne, zu wenig Wind und teure Gaskraftwerke; Debatten über Gaskraftwerke vs. Speicher laufen.</description>
-  <category>Klima &amp; Umwelt</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/wirtschaft/energie/strompreis-sportmarkt-deutschland-rekord-2026-100.html" />
-  <r724:quelle url="https://www.n-tv.de/wirtschaft/Dunkelflaute-treibt-Boersenstrompreis-auf-historisches-Hoch-id31605800.html" />
-  <r724:quelle url="https://www.pv-magazine.de/2026/12/03/dunkelflaute-laesst-strompreis-auf-hoechstwert-von-99419-euro-pro-megawattstunde-steigen/" />
-<r724:ki>true</r724:ki>
 </item>
 </channel>
 </rss>
