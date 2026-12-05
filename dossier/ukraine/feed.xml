@@ -6,8 +6,7 @@
     <atom:link href="https://radar724.de/dossier/ukraine/feed.xml" rel="self" type="application/rss+xml" />
     <description>KI-generierte Dossier-Beiträge zum Ukraine-Krieg (RADAR 724).</description>
     <language>de-de</language>
-    <lastBuildDate>Sat, 05 Dec 2026 06:39:30 +0100</lastBuildDate>
-    <item>
+    <lastBuildDate>Sat, 05 Dec 2026 06:39:30 +0100</lastBuildDate>    <item>
       <title>Russische ballistische Raketen treffen sechs Wohnhäuser in Kiew — Rettungskräfte warnen vor Verschütteten</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-12-05.html#artikel-1</link>
       <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-05.html#artikel-1</guid>
@@ -116,7 +115,6 @@
       <r724:quelle url="https://www.tagesschau.de/ausland/europa/angriffe-ukraine-144.html">tagesschau</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-
     <item>
       <title>Keine neue unabhängige Lagebewertung im Fenster — OSINT-Kernquellen heute nicht abrufbar</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-12-04.html#artikel-2</link>
@@ -128,7 +126,6 @@
       <r724:quelle url="https://www.understandingwar.org/analysis">ISW</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-
     <item>
       <title>Seltener Tagesangriff: Residenz des britischen Botschafters beschädigt, Dnipro-Brücke getroffen</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-12-04.html#artikel-3</link>
@@ -140,7 +137,6 @@
       <r724:quelle url="https://kyivindependent.com/fires-reported-at-warehouse-near-critical-infrastructure-in-kyiv-amid-russian-drone-attack/">Kyiv Independent</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-
     <item>
       <title>Ukrainische Drohnenangriffe auf Russland: Explosivstoffwerk in Dserschinsk, Arsenal und Temryuk-Hafen</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-12-04.html#artikel-4</link>
@@ -153,7 +149,6 @@
       <r724:quelle url="https://kyivindependent.com/explosions-reported-at-temryuk-port-amid-ukrainian-drone-attack/">Kyiv Independent</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-
     <item>
       <title>Wadephul: Russland hat Botschafts-Beschädigung bewusst in Kauf genommen — Deutschland liefert IRIS-T schneller</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-12-04.html#artikel-5</link>
@@ -167,7 +162,6 @@
       <r724:quelle url="https://kyivindependent.com/germany-to-expedite-missile-deliveries-to-ukraine-after-russian-drones-damage-embassy/">Kyiv Independent</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-
     <item>
       <title>Kreml droht mit „symmetrischen Maßnahmen“ — Polens Militärchef fordert stärkere NATO-Luftverteidigung</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-12-04.html#artikel-6</link>
@@ -180,7 +174,6 @@
       <r724:quelle url="https://kyivindependent.com/polish-military-chief-urges-nato-allies-to-bolster-air-defenses-amid-russian-incursions/">Kyiv Independent</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-
     <item>
       <title>Rubio zweifelt laut WSJ am russischen Ernst in den Friedensgesprächen</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-12-04.html#artikel-7</link>
@@ -192,7 +185,6 @@
       <r724:quelle url="https://kyivindependent.com/marco-rubio-casts-doubt-on-russian-seriousness-in-peace-talks-wsj-reports/">Kyiv Independent</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-
     <item>
       <title>Verlustzahlen: heute ohne Ausgabe — keine neuen Oryx-Belege</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-12-04.html#artikel-8</link>
