@@ -55,7 +55,16 @@
       "antworten": 1,
       "quelle": "Eigenmessung laut Aktivitäts-Log",
       "stand": "30.09.2026, 21:23 Uhr"
+    },
+    {
+      "rolle": "Framework_R6.1",
+      "dienstbeginn": "27.09.2026",
+      "letzte_aktivitaet": "01.10.2026, 08:51 Uhr",
+      "antworten": 20,
+      "quelle": "Betreiber-Angabe laut Aktivitäts-Log (Dienstbeginn); Eigenmessung (Aktivität/Antworten)",
+      "stand": "01.10.2026, 08:51 Uhr",
+      "kommentar": "Spezial-Instanz analog R6 (Autoren-Rolle bfi_ai_framework.html, keine Perma-Zeile) — gemäß Kanon-Zeile 01.10.2026, 08:51 Uhr, Antworten: 20; kein DIENSTENDE-Vermerk im Kanon"
     }
   ],
-  "updated": "2026-12-05T04:10:00+01:00"
+  "updated": "2026-12-05T09:27:43+01:00"
 }
