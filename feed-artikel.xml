@@ -6,7 +6,99 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Fri, 04 Dec 2026 23:15:40 +0100</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 06:13:57 +0100</lastBuildDate>
+<item>
+  <title>Update: Bitcoin steuert auf neunte Verlustwoche in Folge zu</title>
+  <link>https://radar724.de/posts/2026-12-05-morgens.html#artikel-1</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-05-morgens.html#artikel-1</guid>
+  <pubDate>Sat, 05 Dec 2026 06:13:57 +0100</pubDate>
+  <description>Bitcoin ist erstmals seit 2024 unter 46.000 US-Dollar gefallen und steuert auf die neunte Verlustwoche in Folge zu. Treiber sind der Abverkauf bei KI-Aktien und Sorgen um die Zukunft gängiger Verschlüsselungsverfahren.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.coindesk.com/de/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years"/>
+  <r724:quelle url="https://www.tagesschau.de/wirtschaft/finanzen/bitcoin-absturz-verschluesselung-kryptografie-100.html"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Erneuerbare Energien decken in Deutschland erstmals knapp 60 Prozent des Stromverbrauchs</title>
+  <link>https://radar724.de/posts/2026-12-05-morgens.html#artikel-2</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-05-morgens.html#artikel-2</guid>
+  <pubDate>Sat, 05 Dec 2026 06:13:57 +0100</pubDate>
+  <description>Laut Umweltbundesamt stammten 2026 rund 59 Prozent des Bruttostromverbrauchs aus erneuerbaren Quellen. Die Erzeugung wuchs um acht Prozent auf 314,5 Milliarden Kilowattstunden.</description>
+  <category>Klima &amp; Umwelt</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.umweltbundesamt.de/presse/pressemitteilungen/mehr-gruener-strom-fuer-die-elektrifizierung"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Update: OpenAI verfehlt Berichten zufolge das interne Umsatzziel für das vierte Quartal</title>
+  <link>https://radar724.de/posts/2026-12-05-morgens.html#artikel-3</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-05-morgens.html#artikel-3</guid>
+  <pubDate>Sat, 05 Dec 2026 06:13:57 +0100</pubDate>
+  <description>Ein WSJ-Bericht legt nahe, dass OpenAI Ende November rund 50 Milliarden US-Dollar annualisierten Umsatz erreichte, fast 20 Prozent unter dem internen Ziel. Der Bericht löste am Freitag einen Abverkauf bei KI-nahen Werten aus.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"/>
+  <r724:quelle url="https://www.coindesk.com/de/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Quantenresistente Krypto-Token als einzige Gewinner des Kryptografie-Schreckens</title>
+  <link>https://radar724.de/posts/2026-12-05-morgens.html#artikel-4</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-05-morgens.html#artikel-4</guid>
+  <pubDate>Sat, 05 Dec 2026 06:13:57 +0100</pubDate>
+  <description>Während Bitcoin und Ether fallen, legen Token zu, deren Verschlüsselung als Quanten-resistent beworben wird. Der Markt reagiert damit auf die Debatte um KI-Risiken für gängige Kryptografie.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.coindesk.com/de/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Lagarde wird im März Präsidentin des Weltwirtschaftsforums</title>
+  <link>https://radar724.de/posts/2026-12-05-morgens.html#artikel-5</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-05-morgens.html#artikel-5</guid>
+  <pubDate>Sat, 05 Dec 2026 06:13:57 +0100</pubDate>
+  <description>Die scheidende EZB-Chefin Christine Lagarde übernimmt im März das WEF-Präsidentenamt, wie der Vorstand am Freitag einstimmig beschlossen hat. Sie tritt dafür bereits am 7. Februar als EZB-Präsidentin zurück.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/ausland/europa/weltwirtschaftsforum-davos-lagarde-100.html"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Sachsen-Anhalt: Drei Kandidaten vor Ministerpräsidentenwahl am Dienstag</title>
+  <link>https://radar724.de/posts/2026-12-05-morgens.html#artikel-6</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-05-morgens.html#artikel-6</guid>
+  <pubDate>Sat, 05 Dec 2026 06:13:57 +0100</pubDate>
+  <description>Im Magdeburger Landtag treten am Dienstag Ulrich Siegmund (AfD), Eva von Angern (Linke) und Petra Grimm-Benne (SPD) an. Offen ist das Abstimmungsverhalten der CDU — Siegmund könnte erster AfD-Regierungschef werden.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/siegmund-afd-cdu-bsw-landtag,wahl-ministerpraesident-118.html"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Schweiz eröffnet Anhörung zu großer Asylreform</title>
+  <link>https://radar724.de/posts/2026-12-05-morgens.html#artikel-7</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-05-morgens.html#artikel-7</guid>
+  <pubDate>Sat, 05 Dec 2026 06:13:57 +0100</pubDate>
+  <description>Der Bundesrat hat die Vernehmlassung zum Gesetzespaket der Asylstrategie 2027 eröffnet: geplant sind eine vorgelagerte Vorprüfung von Asylgesuchen, schärfere Regeln für Straffällige und eine Angleichung der Schutzstatus.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.admin.ch/de/newnsb/cq2jPNX5-Uyy"/>
+  <r724:quelle url="https://www.srf.ch/news/schweiz/asylstrategie-2027-verfahren-sicherheit-integration-beat-jans-legt-asylpaket-vor"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Studie: Rechenzentren verzögern weltweit das Aus für Kohlekraftwerke</title>
+  <link>https://radar724.de/posts/2026-12-05-morgens.html#artikel-8</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-05-morgens.html#artikel-8</guid>
+  <pubDate>Sat, 05 Dec 2026 06:13:57 +0100</pubDate>
+  <description>Eine Nature-Analyse von mehr als 9.000 Datencentern zeigt: Kohleblöcke neben nach 2020 gebauten Rechenzentren werden seltener stillgelegt. Die Laufzeitverlängerungen könnten rund zwei Milliarden Tonnen CO2 bedeuten.</description>
+  <category>Klima &amp; Umwelt</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.nature.com/articles/s41558-026-02794-8"/>
+  <r724:quelle url="https://casrai.org/news/nature-climate-data-centre-exposure-coal-power-retirement-timelines-regulation-2026"/>
+  <r724:ki>true</r724:ki>
+</item>
 <item>
   <title>Fünf Tote bei Feuer auf dem Gelände des russischen Atomforschungszentrums Sarow</title>
   <link>https://radar724.de/posts/2026-12-04-nachts.html#artikel-1</link>
@@ -522,110 +614,6 @@
   <r724:quelle url="https://www.n-tv.de/wirtschaft/Dunkelflaute-treibt-Boersenstrompreis-auf-historisches-Hoch-id31605800.html" />
   <r724:quelle url="https://www.pv-magazine.de/2026/12/03/dunkelflaute-laesst-strompreis-auf-hoechstwert-von-99419-euro-pro-megawattstunde-steigen/" />
 <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Update: Berlin bestellt nach Einschlag nahe deutscher Botschaft russischen Botschafter ein</title>
-  <link>https://radar724.de/posts/2026-12-03-abends.html#artikel-1</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-abends.html#artikel-1</guid>
-  <pubDate>Thu, 03 Dec 2026 18:41:30 +0100</pubDate>
-  <description>Nach dem Drohnen-Einschlag neben der deutschen Botschaft in Kiew hat das Auswärtige Amt den russischen Botschafter Netschajew einbestellt. Außenminister Wadephul kündigte den Schritt vor dem OSZE-Ministerrat in Lugano an; verletzt wurde niemand, es gibt aber Sachschaden. Merz und Pistorius reagierten mit Unterstützungszusagen an die Ukraine und scharfer Kritik an Moskau.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/ausland/europa/angriff-deutsche-botschaft-kiew-100.html"/>
-  <r724:quelle url="https://www.n-tv.de/politik/Berlin-bestellt-russischen-Botschafter-nach-Drohnenangriff-ein-id31605590.html"/>
-  <r724:quelle url="https://www.zdfheute.de/politik/ausland/botschafter-einbestellung-ukraine-krieg-russland-100.html"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Sibirische Kältewelle: Auf dem Balkan sinken die Temperaturen auf bis zu minus 20 Grad</title>
-  <link>https://radar724.de/posts/2026-12-03-abends.html#artikel-2</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-abends.html#artikel-2</guid>
-  <pubDate>Thu, 03 Dec 2026 18:41:30 +0100</pubDate>
-  <description>Eine sibirische Kältewelle lässt die Temperaturen auf dem Balkan auf bis zu rund minus 20 Grad fallen; Kroatien, Serbien, Slowenien, Bulgarien, Rumänien und Griechenland sind betroffen. Behörden warnen und raten zur Vorsorge. Es ist der erste markante Kälteeinbruch des Winters in der Region.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://de.euronews.com/2026/12/02/sibirische-kaelte-balkan-minus-20-grad"/>
-  <r724:quelle url="https://www.meteoweb.eu/2026/12/gelo-estremo-nei-balcani-temperature-fino-a-208c-croazia-e-serbia-piombano-nel-grande-freddo-valori-rigidissimi-anche-in-slovenia-bulgaria-romania-e-grecia/100201103/"/>
-  <r724:quelle url="https://uk.news.yahoo.com/siberian-cold-grips-balkans-temperatures-170038724.html"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Fregatte gegen Tanker ohne Herkunft: EU jagt Russlands Schattenflotte im Mittelmeer</title>
-  <link>https://radar724.de/posts/2026-12-03-abends.html#artikel-3</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-abends.html#artikel-3</guid>
-  <pubDate>Thu, 03 Dec 2026 18:41:30 +0100</pubDate>
-  <description>Die griechische Fregatte „Navarinon“ jagt im Rahmen einer EU-Initiative russische Schattenflotten-Tanker im Mittelmeer. Die Schiffe löschen oft ihre Positionsdaten, um Sanktionen zu umgehen. Brüssel fordert laut tagesschau mehr griechischen Einsatz.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://de.euronews.com/2026/12/02/fregatte-patrouilliert-mittelmeer-russische-schattenflotte"/>
-  <r724:quelle url="https://www.tagesschau.de/ausland/europa/schattenflotte-russland-griechenland-100.html"/>
-  <r724:quelle url="https://www.france24.com/en/live-news/20261202-inside-europe-s-efforts-to-tackle-russia-s-shadow-fleet"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>DAX schließt praktisch unverändert: Erholung stockt, Cybersicherheit rückt für Anleger in den Fokus</title>
-  <link>https://radar724.de/posts/2026-12-03-abends.html#artikel-4</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-abends.html#artikel-4</guid>
-  <pubDate>Thu, 03 Dec 2026 18:41:30 +0100</pubDate>
-  <description>Der DAX schloss am Donnerstag mit 25.812,68 Punkten kaum verändert, 0,04 Prozent im Plus. Cybersicherheitsthemen belasteten Bankenwerte, während Secunet stark zulegte. Vor Arbeitsmarktbericht und Fed-Entscheid agierten Anleger vorsichtig.</description>
-  <category>Wirtschaft &amp; Finanzen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-erholung-stockt-12229834"/>
-  <r724:quelle url="https://www.finanzen.net/nachricht/aktien/boerse-frankfurt-dax-zum-ende-des-donnerstagshandels-mit-zuschlaegen-16101019"/>
-  <r724:quelle url="https://unternehmen-heute.de/news.php?newsid=6719919"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Update: Bitcoin fällt bis auf 52.000 Dollar — Tiefster Stand seit August 2024, dann leichte Erholung</title>
-  <link>https://radar724.de/posts/2026-12-03-abends.html#artikel-5</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-abends.html#artikel-5</guid>
-  <pubDate>Thu, 03 Dec 2026 18:41:30 +0100</pubDate>
-  <description>Der Bitcoin rutschte am Donnerstag zeitweise auf 52.000 US-Dollar, den tiefsten Stand seit August 2024, und erholte sich dann auf rund 53.100 Dollar. Analysten nennen Zinssorgen, KI-Zweifel und Sicherheitsbedenken als Gründe. In Euro notierte er um die 49.300 Euro.</description>
-  <category>Wirtschaft &amp; Finanzen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.onvista.de/news/2026/12-03-bitcoin-sackt-auf-52-000-us-dollar-tiefster-stand-seit-august-2024-0-10-26585787"/>
-  <r724:quelle url="https://www.finanzen.net/nachricht/devisen/ki-aktien-im-fokus-tiefster-stand-seit-august-2024-was-steckt-hinter-dem-bitcoin-crash-16099614"/>
-  <r724:quelle url="https://www.coindesk.com/de/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Update: Öl-Rallye pausiert — Brent verliert nach drei Gewinntagen rund zwei Prozent</title>
-  <link>https://radar724.de/posts/2026-12-03-abends.html#artikel-6</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-abends.html#artikel-6</guid>
-  <pubDate>Thu, 03 Dec 2026 18:41:30 +0100</pubDate>
-  <description>Nach drei Gewinntagen gab der Ölpreis nach: Brent verlor rund 2,1 Prozent auf etwa 93,7 US-Dollar. Gold stieg dagegen um gut 2,5 Prozent auf rund 3.750 Dollar, Silber um rund 4,2 Prozent. Beobachter sprechen von einer Flucht in sichere Anlagen.</description>
-  <category>Wirtschaft &amp; Finanzen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.wallstreet-online.de/nachricht/21788378-rohstoffpreise-ueberblick-goldpreis-silberpreis-oelpreis-aktuell-rohstoffe-03-12-2026"/>
-  <r724:quelle url="https://www.onvista.de/news/2026/12-03-bitcoin-sackt-auf-52-000-us-dollar-tiefster-stand-seit-august-2024-0-10-26585787"/>
-  <r724:quelle url="https://globaloilshock.com/de/oelpreis-heute/"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>KI gegen Kryptografie: Anthropics Claude-Modelle finden Schwächen in Post-Quanten-Verfahren</title>
-  <link>https://radar724.de/posts/2026-12-03-abends.html#artikel-7</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-abends.html#artikel-7</guid>
-  <pubDate>Thu, 03 Dec 2026 18:41:30 +0100</pubDate>
-  <description>Anthropic ließ seine Claude-Modelle Kryptografie angreifen: „Claude Mythos Preview“ fand einen verbesserten Angriff auf das Post-Quanten-Signaturschema HAWK und beschleunigte Angriffe auf eine abgespeckte AES-Variante um den Faktor 200 bis 800. Für die vollständige AES-Verschlüsselung sieht der Anbieter keine neue Gefahr.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.heise.de/news/Anthropics-Claude-entdeckt-Schwachstelle-in-Krypto-Algorithmus-11384965.html"/>
-  <r724:quelle url="https://www.zdfheute.de/wirtschaft/unternehmen/anthropic-schwachstellen-verschluesselung-kuenstliche-intelligenz-100.html"/>
-  <r724:quelle url="https://www.srf.ch/news/wirtschaft/e-banking-mails-passwoerter-durchbricht-die-ki-die-sicherheitsschranken-im-netz"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Update: Seltene Allianz — Acht Tech-Konzerne und US-Regierung drängen auf Post-Quanten-Kryptografie</title>
-  <link>https://radar724.de/posts/2026-12-03-abends.html#artikel-8</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-abends.html#artikel-8</guid>
-  <pubDate>Thu, 03 Dec 2026 18:41:30 +0100</pubDate>
-  <description>Acht Tech-Konzerne inklusive Google, Apple, Microsoft und OpenAI unterstützen gemeinsam mit US-Behörden den raschen Umstieg auf Post-Quanten-Kryptografie. CISA, NSA und das Büro des Nationalen Cyber-Direktors sehen KI-Modelle zunehmend in der Lage, heutigen Verschlüsselungen zugrundeliegende Probleme zu lösen. Eine unmittelbare weitverbreitete Bedrohung bestehe aber nicht.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://de.euronews.com/2026/12/03/us-regierung-und-big-tech-drangen-auf-post-quanten-kryptografie"/>
-  <r724:quelle url="https://www.heise.de/news/NSA-warnt-vor-KI-Entdeckungen-Militaer-soll-sofort-auf-Post-Quanten-umsteigen-11547147.html"/>
-  <r724:quelle url="https://www.tagesschau.de/wirtschaft/finanzen/tech-konzerne-verschluesselung-risiken-ki-marktbericht-100.html"/>
-  <r724:ki>true</r724:ki>
 </item>
 </channel>
 </rss>

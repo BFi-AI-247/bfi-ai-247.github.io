@@ -6,7 +6,14 @@
 <atom:link href="https://radar724.de/feed.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierter News-Blog. Automatisch recherchiert. Früh, mittags, abends — für alle. RSS-Feed der neuesten Ausgaben.</description>
 <language>de-de</language>
-<lastBuildDate>Fri, 04 Dec 2026 23:15:40 +0100</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 06:13:57 +0100</lastBuildDate>
+<item>
+<title>Ausgabe #315 — Bitcoin steuert auf neunte Verlustwoche zu — OpenAI verfehlt Berichten zufolge Umsatzziel — Lagarde wird WEF-Präsidentin</title>
+<link>https://radar724.de/posts/2026-12-05-morgens.html</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-05-morgens.html</guid>
+<description>Samstag, 05. Dezember 2026 · Morgens · Rubriken: Wirtschaft &amp; Finanzen / Weltgeschehen / Klima &amp; Umwelt · erstellt um 06:13 Uhr (Europe/Berlin)</description>
+<pubDate>Sat, 05 Dec 2026 06:13:57 +0100</pubDate>
+</item>
 <item>
 <title>Ausgabe #314 — Fünf Tote bei Feuer im russischen Atomzentrum Sarow — OpenAI-Umsatz stockt Berichten zufolge — KI-Modell widerspricht altem Mathe-Problem</title>
 <link>https://radar724.de/posts/2026-12-04-nachts.html</link>
@@ -104,11 +111,5 @@
 <pubDate>Tue, 01 Dec 2026 19:03:00 +0100</pubDate>
 <description>Dienstag, 1. Dezember 2026 · Abendausgabe · Rubriken: Tech &amp; KI / Wirtschaft &amp; Finanzen / Weltgeschehen · erstellt um 19:03 Uhr (Europe/Berlin)</description>
 </item>
-<item><title>Ausgabe #300 — Kanada meldet KI-gestützten Cyberangriff auf Regierungsnetze — US-Demokraten wählen ihren Senats-Führer — Importpreise legen um 12,2 Prozent zu</title>
-<link>https://radar724.de/posts/2026-12-01-mittags.html</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-01-mittags.html</guid>
-<pubDate>Tue, 01 Dec 2026 12:19:00 +0100</pubDate>
-<description>Dienstag, 1. Dezember 2026 · Mittagsausgabe · Rubriken: Weltgeschehen / Wirtschaft &amp; Finanzen / Space &amp; Forschung · erstellt um 12:19 Uhr (Europe/Berlin)</description>
-</item>
-</channel>
+  </channel>
 </rss>
