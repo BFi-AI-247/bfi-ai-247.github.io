@@ -6,7 +6,121 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Sat, 05 Dec 2026 18:45:18 +0100</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 23:59:04 +0100</lastBuildDate>
+<item>
+  <title>Feuer in Autobahntunnel in Südchina: 26 Tote — die meisten Opfer saßen in einem eingeschlossenen Bus</title>
+  <link>https://radar724.de/posts/2026-12-05-nachts.html#artikel-1</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-05-nachts.html#artikel-1</guid>
+  <pubDate>Sat, 05 Dec 2026 23:59:04 +0100</pubDate>
+  <description>In der Provinz Fujian sind bei einem Tunnelbrand 26 Menschen getötet worden, zehn weitere verletzt. Ausgelöst hatte das Unglück ein brennender Lkw-Reifen; der Fahrer koppelte den Auflieger ab und fuhr davon, wodurch ein Bus mit den meisten Opfern eingeschlossen wurde. Fünf Personen wurden in Gewahrsam genommen.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/ausland/asien/feuer-autobahntunnel-china-102.html"></r724:quelle>
+  <r724:quelle url="https://de.euronews.com/2026/12/05/26-menschen-verbrennen-feuer-tunnel-china"></r724:quelle>
+  <r724:quelle url="https://www.france24.com/en/live-news/20261205-china-tunnel-fire-kills-26-world-s-deadliest-in-years"></r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Mercedes-Benz und Belegschaft einigen sich: Alle deutschen Werke bleiben erhalten</title>
+  <link>https://radar724.de/posts/2026-12-05-nachts.html#artikel-9</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-05-nachts.html#artikel-9</guid>
+  <pubDate>Sat, 05 Dec 2026 23:59:04 +0100</pubDate>
+  <description>Mercedes-Benz und die Arbeitnehmerseite beenden ihren Streit über Arbeitskosten: Kein Werk schließt, sieben Milliarden Euro fließen in deutsche Standorte. Dafür arbeitet die Belegschaft 2,5 Stunden mehr pro Woche ohne Lohnausgleich, die Vereinbarung läuft bis Ende 2031.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/wirtschaft/unternehmen/mercedes-benz-werke-100.html"></r724:quelle>
+  <r724:quelle url="https://www.swr.de/swraktuell/baden-wuerttemberg/mercedes-benz-alle-werke-erhalten-100.html"></r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Devin-Macher Cognition sammelt mehr als drei Milliarden Dollar ein — Bewertung steigt auf 78 Milliarden</title>
+  <link>https://radar724.de/posts/2026-12-05-nachts.html#artikel-2</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-05-nachts.html#artikel-2</guid>
+  <pubDate>Sat, 05 Dec 2026 23:59:04 +0100</pubDate>
+  <description>Das KI-Coding-Startup Cognition hat über drei Milliarden Dollar frisches Kapital eingesammelt und wird mit 78 Milliarden Dollar bewertet. Erst im September hatte das Unternehmen bei 48 Milliarden gelegen; der annualisierte Umsatz wuchs auf über 1,4 Milliarden Dollar.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/"></r724:quelle>
+  <r724:quelle url="https://thenextweb.com/news/cognition-3b-round-78b-valuation-devin"></r724:quelle>
+  <r724:quelle url="https://www.channelnewsasia.com/business/ai-startup-cognition-valued-78-billion-in-3-billion-funding-round-6603351"></r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Alibaba veröffentlicht offenes Qwen-4-Modell — 35 Milliarden Parameter, nur drei Milliarden aktiv</title>
+  <link>https://radar724.de/posts/2026-12-05-nachts.html#artikel-3</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-05-nachts.html#artikel-3</guid>
+  <pubDate>Sat, 05 Dec 2026 23:59:04 +0100</pubDate>
+  <description>Alis Qwen-Team hat Qwen4-35B-A3B als offenes Modell freigegeben: 35 Milliarden Parameter mit nur drei Milliarden aktiven, Kontextfenster von einer Million Token. Eine Agenten-Aufgabe kostet rund 0,55 Dollar, etwa sechsmal weniger als beim Vorgänger; die Gewichte stehen unter Apache 2.0 bereit.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/"></r724:quelle>
+  <r724:quelle url="https://huggingface.co/blog/qwen4"></r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Neues US-Gesetz: Rechenzentren müssen künftig selbst für Stromerzeugung und Netz-Ausbau zahlen</title>
+  <link>https://radar724.de/posts/2026-12-05-nachts.html#artikel-4</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-05-nachts.html#artikel-4</guid>
+  <pubDate>Sat, 05 Dec 2026 23:59:04 +0100</pubDate>
+  <description>Trump hat den Bipartisan American Affordability and Jobs Act unterzeichnet. Rechenzentren tragen künftig ihren Anteil an Leitungs- und Netzausbaukosten, Versorger brauchen Finanzierungsnachweise; Umweltprüfungen werden beschleunigt, Klagefenster auf 150 Tage begrenzt.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.landgate.com/news/baaja-act-explained-what-the-new-permitting-law-means-for-data-centers"></r724:quelle>
+  <r724:quelle url="https://www.premierenergymanagement.com/post/baaja-is-law-data-centers-now-pay-their-full-grid-costs-ferc-has-90-days-to-write-the-rules"></r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>US-Kampfjet stürzt nahe der Straße von Hormus ab — Teheran spricht von versehentlichem Beschuss durch US-Seite</title>
+  <link>https://radar724.de/posts/2026-12-05-nachts.html#artikel-5</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-05-nachts.html#artikel-5</guid>
+  <pubDate>Sat, 05 Dec 2026 23:59:04 +0100</pubDate>
+  <description>Ein US-F-16 ist über der Straße von Hormus abgestürzt; der Pilot wurde laut Centcom vor der Küste Omans gerettet. Iranische Stellen sprechen von versehentlichem Beschuss durch eine zweite US-Maschine, während das Pentagon Berichten zufolge von einem Abschuss durch eine Boden-Luft-Rakete ausgeht.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/ausland/asien/us-kampfflugzeug-hormus-100.html"></r724:quelle>
+  <r724:quelle url="https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how"></r724:quelle>
+  <r724:quelle url="https://www.zeit.de/politik/ausland/2026-12/f-16-absturz-usa-strasse-von-hormus-donald-trump-gxe"></r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Mike Waltz wird zum 1. Januar Pressesprecher des Weißen Hauses</title>
+  <link>https://radar724.de/posts/2026-12-05-nachts.html#artikel-6</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-05-nachts.html#artikel-6</guid>
+  <pubDate>Sat, 05 Dec 2026 23:59:04 +0100</pubDate>
+  <description>Trump hat den UN-Botschafter Mike Waltz zum neuen Pressesprecher des Weißen Hauses ernannt; das Amt war seit Oktober vakant. Waltz war zuvor Sicherheitsberater und war 2025 über die Signal-Gate-Affäre gestolpert.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/ausland/amerika/trump-neuer-pressesprecher-100.html"></r724:quelle>
+  <r724:quelle url="https://www.zdfheute.de/politik/ausland/usa-mike-waltz-pressesprecher-weisses-haus-trump-un-100.html"></r724:quelle>
+  <r724:quelle url="https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html"></r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>SpaceX startet Spionagesatelliten für das NRO — Erststufe zum 685. Mal auf dem Drohnenschiff gelandet</title>
+  <link>https://radar724.de/posts/2026-12-05-nachts.html#artikel-7</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-05-nachts.html#artikel-7</guid>
+  <pubDate>Sat, 05 Dec 2026 23:59:04 +0100</pubDate>
+  <description>Eine Falcon 9 hat die NRO-Mission NROL-132 von Vandenberg gestartet; die Erststufe landete auf dem Drohnenschiff, die 685. Falcon-Booster-Landung insgesamt. Es ist der fünfte Start des Jahres für die NRO-Konstellation, der dritte über das NSSL-Phase-3-Verfahren.</description>
+  <category>Space &amp; Forschung</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/"></r724:quelle>
+  <r724:quelle url="https://thecircuitry.to/article/spacex-launches-nrol-132-for-the-nro-and-lands-its-booster-mxawz08x"></r724:quelle>
+  <r724:quelle url="https://www.spacex.com/launches/nrol132"></r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Amazon ordert 120 weitere New-Glenn-Starts bei Blue Origin — Beginn ab 2029</title>
+  <link>https://radar724.de/posts/2026-12-05-nachts.html#artikel-8</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-05-nachts.html#artikel-8</guid>
+  <pubDate>Sat, 05 Dec 2026 23:59:04 +0100</pubDate>
+  <description>Amazon Leo hat 120 weitere New-Glenn-Starts ab 2029 fest bestellt und ist damit erster Kunde der Superheavy-Konfiguration 9x4. Die Rakete liefert rund 6,4 Millionen Pfund Schub, die Nutzlastverkleidung fasst fast 29.000 Kubikfuß.</description>
+  <category>Space &amp; Forschung</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.blueorigin.com/news/amazon-leo-secures-120-incremental-new-glenn-launches"></r724:quelle>
+  <r724:quelle url="https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html"></r724:quelle>
+  <r724:quelle url="https://www.channelnewsasia.com/business/amazon-buy-120-blue-origin-rocket-launches-upgraded-internet-satellites-6602166"></r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
 <item>
   <title>Russland fliegt Großangriff auf zahlreiche Ziele — Selenskyj meldet mindestens vier Tote</title>
   <link>https://radar724.de/posts/2026-12-05-abends.html#artikel-1</link>
@@ -501,113 +615,6 @@
   <r724:quelle url="https://www.onvista.de/news/2026/12-04-roundup-aktien-new-york-neue-ki-sorgen-belasten-nasdaq-jobdaten-im-fokus-0-10-26587036"/>
   <r724:quelle url="https://www.ariva.de/news/aktien-new-york-neue-ki-sorgen-belasten-nasdaq-jobdaten-12231063"/>
 <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Update: Nach NSA-Warnung beschleunigen Projekte die Post-Quanten-Migration</title>
-  <link>https://radar724.de/posts/2026-12-04-abends.html#artikel-8</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-abends.html#artikel-8</guid>
-  <pubDate>Fri, 04 Dec 2026 18:44:23 +0100</pubDate>
-  <description>Nach der NSA-Warnung vor „Store now, decrypt later“-Angriffen beschleunigen zahlreiche Projekte die Migration auf quantenresistente Kryptografie. Betroffen sind besonders Vorhaben mit langen Vertraulichkeitsfristen.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.heise.de/news/Nach-NSA-Warnung-Zahlreiche-Projekte-beschleunigen-PQC-Migration-erheblich-11549890.html"/>
-  <r724:quelle url="https://www.all-about-security.de/nsa-fordert-schnellere-umstellung-auf-post-quanten-kryptografie/"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Google-Suche soll nach interner Roadmap zum persönlichen Wissensagenten werden</title>
-  <link>https://radar724.de/posts/2026-12-04-abends.html#artikel-9</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-abends.html#artikel-9</guid>
-  <pubDate>Fri, 04 Dec 2026 18:44:23 +0100</pubDate>
-  <description>Ein internes Strategiepapier zeigt Pläne für den wohl größten Umbau der Google-Suche: Suche, Chatbot und Agenten-Plattform sollen zu einem persönlichen Wissensagenten verschmolzen werden. Auch Discover soll stärker KI-gesteuert laufen.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.businessinsider.de/wirtschaft/google-plant-radikalen-umbau-seiner-suche-geheime-roadmap-zeigt-das-ziel/7rtfpcn/"/>
-  <r724:quelle url="https://www.heise.de/news/Google-Suche-soll-zum-persoenlichen-Wissensagenten-werden-11544773.html"/>
-  <r724:quelle url="https://www.merkur.de/wirtschaft/google-search-als-ki-agent-was-die-interne-roadmap-vorsieht-zr-94617068.html"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Update: NSA soll OpenAI und Anthropic um Pause der KI-Kryptografie-Forschung gebeten haben</title>
-  <link>https://radar724.de/posts/2026-12-04-mittags.html#artikel-1</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-mittags.html#artikel-1</guid>
-  <pubDate>Fri, 04 Dec 2026 12:33:09 +0100</pubDate>
-  <description>Berichten zufolge hat die NSA OpenAI und Anthropic gebeten, Forschung zu KI-Angriffen auf Verschlüsselung vorerst zu stoppen und künftig nur in abgegrenzten Teams abzustimmen. Britische Experten bestätigen unabhängig eine „stichhaltige“ Entdeckung – sehen aber keine unmittelbare Gefahr.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.heise.de/news/KI-Forschung-an-Kryptografie-NSA-hat-OpenAI-und-Anthropic-um-Pause-gebeten-11548772.html"></r724:quelle>
-  <r724:quelle url="https://www.tagesschau.de/wirtschaft/finanzen/tech-konzerne-verschluesselung-risiken-ki-marktbericht-100.html"></r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>KI-Nutzung springt: 42 Prozent der Erwachsenen in Deutschland setzen generative KI ein</title>
-  <link>https://radar724.de/posts/2026-12-04-mittags.html#artikel-2</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-mittags.html#artikel-2</guid>
-  <pubDate>Fri, 04 Dec 2026 12:33:09 +0100</pubDate>
-  <description>42 Prozent der 16- bis 74-Jährigen in Deutschland haben generative KI-Tools genutzt – rund 10 Prozentpunkte mehr als im Vorjahr. Bei den unter 45-Jährigen liegt der Anteil bei fast 60 Prozent.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_418_63.html"></r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Bankenverband warnt: KI macht Betrüger schneller</title>
-  <link>https://radar724.de/posts/2026-12-04-mittags.html#artikel-3</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-mittags.html#artikel-3</guid>
-  <pubDate>Fri, 04 Dec 2026 12:33:09 +0100</pubDate>
-  <description>Laut einer BdB-Umfrage waren 37 Prozent der Befragten in den vergangenen ein bis zwei Jahren mit Online-Betrug konfrontiert. Der Verband warnt: Mit KI entwickelten Kriminelle ihre Angriffe deutlich schneller.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.heise.de/news/Bankenverband-warnt-KI-macht-Betrueger-schneller-11548782.html"></r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Bericht: OpenAI verfehlt interne Umsatzziele um rund 20 Prozent</title>
-  <link>https://radar724.de/posts/2026-12-04-mittags.html#artikel-4</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-mittags.html#artikel-4</guid>
-  <pubDate>Fri, 04 Dec 2026 12:33:09 +0100</pubDate>
-  <description>OpenAIs Umsatz lag einem Bericht zufolge Ende November rund 20 Prozent unter der internen Zielvorgabe. Die Meldung löste weltweit Druck auf KI-Aktien aus, Nasdaq-100-Futures gaben zeitweise über zwei Prozent nach.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.heise.de/news/OpenAI-waechst-offenbar-deutlich-langsamer-als-erwartet-11549441.html"></r724:quelle>
-  <r724:quelle url="https://www.coindesk.com/de/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff"></r724:quelle>
-  <r724:quelle url="https://www.derstandard.de/story/3000000352598/openai-schafft-interne-umsatzziele-nicht-bericht"></r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>DAX zum Freitagmittag kaum verändert — Erholung nach Cyber-Warnungen stockt</title>
-  <link>https://radar724.de/posts/2026-12-04-mittags.html#artikel-5</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-mittags.html#artikel-5</guid>
-  <pubDate>Fri, 04 Dec 2026 12:33:09 +0100</pubDate>
-  <description>Zum Freitagmittag stand der DAX bei rund 25.906 Punkten kaum verändert; die Wochenbilanz bleibt mit rund einem Prozent im Plus. Zalando, Infineon und Siemens Energy verloren, Rheinmetall setzte sich an die Spitze.</description>
-  <category>Wirtschaft &amp; Finanzen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/wirtschaft/boersenkurse/de0008467440-57588/"></r724:quelle>
-  <r724:quelle url="https://live.deutsche-boerse.com/index/dax?mic=ARIVA"></r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Update: Brent steuert auf stärksten Wochengewinn seit Oktober zu</title>
-  <link>https://radar724.de/posts/2026-12-04-mittags.html#artikel-6</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-mittags.html#artikel-6</guid>
-  <pubDate>Fri, 04 Dec 2026 12:33:09 +0100</pubDate>
-  <description>Angriffe auf die Handelsschifffahrt an der Straße von Hormus treiben die Ölpreise auf den stärksten Wochengewinn seit Oktober. Brent notierte zum Mittag rund zwei Prozent im Plus.</description>
-  <category>Wirtschaft &amp; Finanzen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://de.investing.com/news/commodities-news/olpreise-steuern-auf-starksten-wochengewinn-seit-oktober-zu--spannungen-an-der-strase-von-hormus-stutzen-3797597"></r724:quelle>
-  <r724:quelle url="https://www.tagesschau.de/wirtschaft/boersenkurse/de0008467440-57588/"></r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Analyse: Drohendes Öl-Überangebot könnte 2027 Russlands Schattenflotte treffen</title>
-  <link>https://radar724.de/posts/2026-12-04-mittags.html#artikel-7</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-mittags.html#artikel-7</guid>
-  <pubDate>Fri, 04 Dec 2026 12:33:09 +0100</pubDate>
-  <description>Ein für 2027 drohendes Öl-Überangebot könnte die Preise sinken lassen und Moskaus Erlöse aus der Schattenflotte schmälern. Verbraucher in Deutschland könnte das bei Kraftstoff und Heizöl entlasten.</description>
-  <category>Wirtschaft &amp; Finanzen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/wirtschaft/weltwirtschaft/oelpreis-prognose-2027-russland-schattenflotte-100.html"></r724:quelle>
-  <r724:ki>true</r724:ki>
 </item>
 </channel>
 </rss>
