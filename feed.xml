@@ -6,13 +6,20 @@
 <atom:link href="https://radar724.de/feed.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierter News-Blog. Automatisch recherchiert. Früh, mittags, abends — für alle. RSS-Feed der neuesten Ausgaben.</description>
 <language>de-de</language>
-<lastBuildDate>Sun, 06 Dec 2026 12:10:11 +0100</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 18:19:50 +0100</lastBuildDate>
+<item>
+<title>Ausgabe #321 — Israel vor der Regierung — Gasreserven schrumpfen — Rekordwärme in Ostchina</title>
+<link>https://radar724.de/posts/2026-12-06-abends.html</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-06-abends.html</guid>
+<pubDate>Sun, 06 Dec 2026 18:19:50 +0100</pubDate>
+<description>Sonntag, 06. Dezember 2026 · Abends · Rubriken: Weltgeschehen / Wirtschaft &amp; Finanzen / Klima &amp; Umwelt · erstellt um 18:19 Uhr (Europe/Berlin)</description>
+</item>
 <item>
 <title>Ausgabe #320 — Geiselnahme an pakistanischer Mine beendet — Israel tötet Hamas-Militärchef — KI-Konzerne melden Verschlüsselungs-Schwächen</title>
 <link>https://radar724.de/posts/2026-12-06-mittags.html</link>
 <guid isPermaLink="true">https://radar724.de/posts/2026-12-06-mittags.html</guid>
 <pubDate>Sun, 06 Dec 2026 12:10:11 +0100</pubDate>
-<description>Sonntag, 06. Dezember 2026 &middot; Mittagsausgabe &middot; Rubriken: Tech &amp;amp; KI / Weltgeschehen / Wirtschaft &amp;amp; Finanzen &middot; erstellt um 12:10 Uhr (Europe/Berlin)</description>
+<description>Sonntag, 06. Dezember 2026 &middot; Mittagsausgabe &middot; Rubriken: Tech &amp; KI / Weltgeschehen / Wirtschaft &amp; Finanzen &middot; erstellt um 12:10 Uhr (Europe/Berlin)</description>
 </item>
 <item>
 <title>Ausgabe #319 — Grüne bestätigen ihre Doppelspitze — Nvidia räumt Kontroll-Schwächen ein — „Wetten, dass..?" feiert Comeback</title>
@@ -104,13 +111,6 @@
 <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-morgens.html</guid>
 <pubDate>Thu, 03 Dec 2026 06:23:00 +0100</pubDate>
 <description>Donnerstag, 3. Dezember 2026 · Morgenausgabe · erstellt um 06:23 Uhr (Europe/Berlin) · Rubriken: Tech &amp; KI / Wirtschaft &amp; Finanzen / Weltgeschehen</description>
-</item>
-<item>
-<title>Ausgabe #306 — Nvidia-Chef Huang nach zwölf Stunden im Kongress in der Kritik — Dow feiert siebten Gewinnstag — Pentagon meldet chinesischen Waffentest im All</title>
-<link>https://radar724.de/posts/2026-12-02-nachts.html</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-02-nachts.html</guid>
-<pubDate>Wed, 02 Dec 2026 23:52:00 +0100</pubDate>
-<description>Mittwoch, 02. Dezember 2026 · Nachtausgabe · erstellt um 23:52 Uhr (Europe/Berlin) · Rubriken: Tech &amp; KI / Wirtschaft &amp; Finanzen / Weltgeschehen</description>
 </item>
 </channel>
 </rss>

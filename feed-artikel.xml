@@ -6,7 +6,98 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Sun, 06 Dec 2026 12:10:11 +0100</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 18:19:50 +0100</lastBuildDate>
+<item>
+  <title>Israel: Eisenkot will neue Regierung kommende Woche vorstellen</title>
+  <link>https://radar724.de/posts/2026-12-06-abends.html#artikel-1</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-06-abends.html#artikel-1</guid>
+  <pubDate>Sun, 06 Dec 2026 18:19:50 +0100</pubDate>
+  <description>In Israel läuft die Frist zur Regierungsbildung ab. Benny Eisenkot kündigt die Präsentation eines Bündnisses für kommende Woche an, andernfalls strebt er eine nationale Notstandsregierung an. Sein Bündnis käme auf 48 der 120 Knesset-Sitze.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.zeit.de/news/2026-12/04/eisenkot-plant-neue-regierung-in-israel-erst-kommende-woche"/>
+  <r724:quelle url="https://www.zdfheute.de/politik/ausland/israel-regierungsbildung-eisenkot-netanjahu-100.html"/>
+  <r724:quelle url="https://www.swissinfo.ch/ger/eisenkot-plant-neue-regierung-in-israel-erst-kommende-woche/92489477"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Update: Grünen-Parteitag bestätigt Doppelspitze — Giegold wird Generalsekretär</title>
+  <link>https://radar724.de/posts/2026-12-06-abends.html#artikel-2</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-06-abends.html#artikel-2</guid>
+  <pubDate>Sun, 06 Dec 2026 18:19:50 +0100</pubDate>
+  <description>Der Grünen-Bundesparteitag bestätigt Franziska Brantner und Felix Banaszak im Amt, Sven Giegold wird neuer Generalsekretär. In der KI-Debatte fordern die Grünen eine europäisch souveräne KI.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.zeit.de/politik/deutschland/2026-12/franziska-brantner-gruene-parteivorsitzende-bundesparteitag-berlin-gxe"/>
+  <r724:quelle url="https://www.tagesschau.de/inland/innenpolitik/gruene-parteivorsitz-wahl-100.html"/>
+  <r724:quelle url="https://www.zdfheute.de/politik/deutschland/gruene-bundesparteitag-satzung-diskussion-mitglieder-100.html"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Steinmeier zu Abschiedsbesuch in Israel eingetroffen</title>
+  <link>https://radar724.de/posts/2026-12-06-abends.html#artikel-3</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-06-abends.html#artikel-3</guid>
+  <pubDate>Sun, 06 Dec 2026 18:19:50 +0100</pubDate>
+  <description>Bundespräsident Steinmeier ist zu seinem voraussichtlich letzten Israel-Besuch seiner Amtszeit eingetroffen. Zuvor kritisierte er beim Doha-Forum die Kriegs-Entscheidung der USA und Israels gegen den Iran. Mit Präsident Herzog besucht er Yad Vashem.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.n-tv.de/ticker/Steinmeier-zu-Abschiedsbesuch-in-Israel-eingetroffen-id31615746.html"/>
+  <r724:quelle url="https://www.br.de/nachrichten/meldung/steinmeier-auf-letzter-nahost-reise-zu-besuch-in-katar-eingetroffen,30082f34a"/>
+  <r724:quelle url="https://www.juedische-allgemeine.de/israel/bundespraesident-reist-nach-israel-abschied-von-herzog/"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Deutsche Gasspeicher nur noch zu 48 Prozent gefüllt</title>
+  <link>https://radar724.de/posts/2026-12-06-abends.html#artikel-4</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-06-abends.html#artikel-4</guid>
+  <pubDate>Sun, 06 Dec 2026 18:19:50 +0100</pubDate>
+  <description>Die deutschen Gasspeicher sind unter die 50-Prozent-Marke gefallen: Zuletzt lag der Füllstand bei 48,4 Prozent, im Vorjahr waren es über 65 Prozent. Grund sind die hohen Gaspreise infolge des Iran-Kriegs. Die Bundesnetzagentur sieht die Versorgung als stabil.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.mdr.de/nachrichten/deutschland/wirtschaft/speicher-fuellstand-heizkosten-preis,gas-234.html"/>
+  <r724:quelle url="https://www.ndr.de/nachrichten/info/Gasspeicher-in-Deutschland-So-steht-es-um-die-Fuellstaende,gasspeicher120.html"/>
+  <r724:quelle url="https://www.bundesnetzagentur.de/DE/Gasversorgung/aktuelle_gasversorgung/start.html"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Bitcoin erholt sich nach Kapitulations-Woche — 26 Prozent unter Wochenbeginn</title>
+  <link>https://radar724.de/posts/2026-12-06-abends.html#artikel-5</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-06-abends.html#artikel-5</guid>
+  <pubDate>Sun, 06 Dec 2026 18:19:50 +0100</pubDate>
+  <description>Bitcoin hat sich vom Tief der vergangenen Tage teilweise erholt und notierte am Sonntagvormittag bei rund 43.900 Dollar. Rund 26 Prozent fehlen zum Stand vom 1. Dezember. Laut Bitwise liegen 89 Prozent des investierten Kapitals im Verlust.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://ms-aktuell.de/welt/bitcoin-erholung-06-12-2026/"/>
+  <r724:quelle url="https://www.coinglass.com/de/currencies/BTC/historical-data/2026"/>
+  <r724:quelle url="https://bitwiseinvestments.eu/de/blog/regular-updates/from-ai-stress-to-monetary-relief-12-2026/"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Shanghai meldet Dezember-Rekord: 26,6 Grad</title>
+  <link>https://radar724.de/posts/2026-12-06-abends.html#artikel-6</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-06-abends.html#artikel-6</guid>
+  <pubDate>Sun, 06 Dec 2026 18:19:50 +0100</pubDate>
+  <description>Shanghai verzeichnet mit 26,6 Grad einen Dezember-Temperaturrekord, bereits der zweite in Folge. In Hongkong wurde der heißeste Dezembertag seit über 100 Jahren gemessen. Als Ursachen gelten Erwärmung und ein sehr starker El Niño.</description>
+  <category>Klima &amp; Umwelt</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.zeit.de/wissenschaft/umwelt/2026-12/temperaturrekord-shanghai-dezember-wetter-gxe"/>
+  <r724:quelle url="https://www.n-tv.de/panorama/Shanghai-schwitzt-mitten-im-Dezember-bei-26-6-Grad-id31615566.html"/>
+  <r724:quelle url="https://www.derstandard.de/story/3000000352824/266-grad-celsius-shanghai-mit-neuer-rekordtemperatur-im-dezember"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Greenpeace: Nur zwei von 33 geplanten Mega-Rechenzentren vertretbar</title>
+  <link>https://radar724.de/posts/2026-12-06-abends.html#artikel-7</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-06-abends.html#artikel-7</guid>
+  <pubDate>Sun, 06 Dec 2026 18:19:50 +0100</pubDate>
+  <description>Greenpeace bewertet 33 geplante Mega-Rechenzentren in Deutschland: Nur zwei sind demnach gerade noch vertretbar, sechs gelten als untragbar. Kritisiert werden Standorte in wasserarmen Regionen und fehlende Klimakonzepte.</description>
+  <category>Klima &amp; Umwelt</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/wirtschaft/greenpeace-kritik-rechenzentren-100.html"/>
+  <r724:quelle url="https://presseportal.greenpeace.de/277360-greenpeace-bewertet-die-umweltfolgen-geplanter-mega-rechenzentren-in-deutschland/"/>
+  <r724:quelle url="https://www.tagesschau.de/inland/regional/brandenburg/rbb-brandenburg-greenpeace-kritisiert-geplante-rechenzentren-100.html"/>
+  <r724:ki>true</r724:ki>
+</item>
 <item>
   <title>Update: Pakistanische Armee beendet Geiselnahme an Mine Reko Diq — acht Geiseln getötet</title>
   <link>https://radar724.de/posts/2026-12-06-mittags.html#artikel-1</link>
@@ -542,86 +633,6 @@
   <category>Gesundheit &amp; Medizin</category>
   <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
   <r724:quelle url="https://www.rki.de/DE/Themen/Forschung-und-Forschungsdaten/Sentinels-Surveillance-Panel/GrippeWeb/Aktueller-Wochenbericht/Wochenbericht_aktuell.html"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Nature Medicine bilanziert: KI-Boom, Fortschritte bei Bauchspeicheldrüsenkrebs und Impfstoffen prägen 2026</title>
-  <link>https://radar724.de/posts/2026-12-05-mittags.html#artikel-9</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-05-mittags.html#artikel-9</guid>
-  <pubDate>Sat, 05 Dec 2026 12:36:12 +0100</pubDate>
-  <description>Zum Jahresende hebt Nature Medicine KI in der Medizin, Durchbrüche bei Bauchspeicheldrüsenkrebs und Impfstoff-Erfolge als prägende Entwicklungen 2026 hervor, darunter eine Phase-2-Studie zu einem KRAS-gerichteten Impfstoff.</description>
-  <category>Gesundheit &amp; Medizin</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.nature.com/articles/s41591-026-04790-z"/>
-  <r724:quelle url="https://www.nature.com/articles/s41591-026-04734-7"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Update: Bitcoin steuert auf neunte Verlustwoche in Folge zu</title>
-  <link>https://radar724.de/posts/2026-12-05-morgens.html#artikel-1</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-05-morgens.html#artikel-1</guid>
-  <pubDate>Sat, 05 Dec 2026 06:13:57 +0100</pubDate>
-  <description>Bitcoin ist erstmals seit 2024 unter 46.000 US-Dollar gefallen und steuert auf die neunte Verlustwoche in Folge zu. Treiber sind der Abverkauf bei KI-Aktien und Sorgen um die Zukunft gängiger Verschlüsselungsverfahren.</description>
-  <category>Wirtschaft &amp; Finanzen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.coindesk.com/de/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years"/>
-  <r724:quelle url="https://www.tagesschau.de/wirtschaft/finanzen/bitcoin-absturz-verschluesselung-kryptografie-100.html"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Erneuerbare Energien decken in Deutschland erstmals knapp 60 Prozent des Stromverbrauchs</title>
-  <link>https://radar724.de/posts/2026-12-05-morgens.html#artikel-2</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-05-morgens.html#artikel-2</guid>
-  <pubDate>Sat, 05 Dec 2026 06:13:57 +0100</pubDate>
-  <description>Laut Umweltbundesamt stammten 2026 rund 59 Prozent des Bruttostromverbrauchs aus erneuerbaren Quellen. Die Erzeugung wuchs um acht Prozent auf 314,5 Milliarden Kilowattstunden.</description>
-  <category>Klima &amp; Umwelt</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.umweltbundesamt.de/presse/pressemitteilungen/mehr-gruener-strom-fuer-die-elektrifizierung"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Update: OpenAI verfehlt Berichten zufolge das interne Umsatzziel für das vierte Quartal</title>
-  <link>https://radar724.de/posts/2026-12-05-morgens.html#artikel-3</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-05-morgens.html#artikel-3</guid>
-  <pubDate>Sat, 05 Dec 2026 06:13:57 +0100</pubDate>
-  <description>Ein WSJ-Bericht legt nahe, dass OpenAI Ende November rund 50 Milliarden US-Dollar annualisierten Umsatz erreichte, fast 20 Prozent unter dem internen Ziel. Der Bericht löste am Freitag einen Abverkauf bei KI-nahen Werten aus.</description>
-  <category>Wirtschaft &amp; Finanzen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"/>
-  <r724:quelle url="https://www.coindesk.com/de/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Quantenresistente Krypto-Token als einzige Gewinner des Kryptografie-Schreckens</title>
-  <link>https://radar724.de/posts/2026-12-05-morgens.html#artikel-4</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-05-morgens.html#artikel-4</guid>
-  <pubDate>Sat, 05 Dec 2026 06:13:57 +0100</pubDate>
-  <description>Während Bitcoin und Ether fallen, legen Token zu, deren Verschlüsselung als Quanten-resistent beworben wird. Der Markt reagiert damit auf die Debatte um KI-Risiken für gängige Kryptografie.</description>
-  <category>Wirtschaft &amp; Finanzen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.coindesk.com/de/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Lagarde wird im März Präsidentin des Weltwirtschaftsforums</title>
-  <link>https://radar724.de/posts/2026-12-05-morgens.html#artikel-5</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-05-morgens.html#artikel-5</guid>
-  <pubDate>Sat, 05 Dec 2026 06:13:57 +0100</pubDate>
-  <description>Die scheidende EZB-Chefin Christine Lagarde übernimmt im März das WEF-Präsidentenamt, wie der Vorstand am Freitag einstimmig beschlossen hat. Sie tritt dafür bereits am 7. Februar als EZB-Präsidentin zurück.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/ausland/europa/weltwirtschaftsforum-davos-lagarde-100.html"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Sachsen-Anhalt: Drei Kandidaten vor Ministerpräsidentenwahl am Dienstag</title>
-  <link>https://radar724.de/posts/2026-12-05-morgens.html#artikel-6</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-05-morgens.html#artikel-6</guid>
-  <pubDate>Sat, 05 Dec 2026 06:13:57 +0100</pubDate>
-  <description>Im Magdeburger Landtag treten am Dienstag Ulrich Siegmund (AfD), Eva von Angern (Linke) und Petra Grimm-Benne (SPD) an. Offen ist das Abstimmungsverhalten der CDU — Siegmund könnte erster AfD-Regierungschef werden.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/siegmund-afd-cdu-bsw-landtag,wahl-ministerpraesident-118.html"/>
   <r724:ki>true</r724:ki>
 </item>
 </channel>
