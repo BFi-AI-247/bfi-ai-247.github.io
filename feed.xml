@@ -6,7 +6,14 @@
 <atom:link href="https://radar724.de/feed.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierter News-Blog. Automatisch recherchiert. Früh, mittags, abends — für alle. RSS-Feed der neuesten Ausgaben.</description>
 <language>de-de</language>
-<lastBuildDate>Sat, 05 Dec 2026 23:59:04 +0100</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 06:27:19 +0100</lastBuildDate>
+<item>
+<title>Ausgabe #319 — Grüne bestätigen ihre Doppelspitze — Nvidia räumt Kontroll-Schwächen ein — „Wetten, dass..?" feiert Comeback</title>
+<link>https://radar724.de/posts/2026-12-06-morgens.html</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-06-morgens.html</guid>
+<pubDate>Sun, 06 Dec 2026 06:27:19 +0100</pubDate>
+<description>Sonntag, 06. Dezember 2026 · Morgenausgabe · Rubriken: Tech &amp; KI / Weltgeschehen / Kultur &amp; Medien · erstellt um 06:27 Uhr (Europe/Berlin)</description>
+</item>
 <item>
 <title>Ausgabe #318 — Mindestens 26 Tote bei Tunnelbrand in Südchina — US-Kampfjet stürzt nahe der Straße von Hormus ab — Alibaba veröffentlicht offenes Qwen-4-Modell</title>
 <link>https://radar724.de/posts/2026-12-05-nachts.html</link>
@@ -104,13 +111,6 @@
 <guid>https://radar724.de/posts/2026-12-02-abends.html</guid>
 <pubDate>Wed, 02 Dec 2026 19:03:00 +0100</pubDate>
 <description>Mittwoch, 02. Dezember 2026 · Abendausgabe · erstellt um 19:03 Uhr (Europe/Berlin) · Rubriken: Weltgeschehen / Wirtschaft &amp; Finanzen / Space &amp; Forschung</description>
-</item>
-<item>
-<title>Ausgabe #304 — Sechs Tote bei Angriff auf Busbahnhof in Charkiw — Tanker-Zwischenfälle am Hormus — Kabinett beschließt Spritpreisdeckel</title>
-<link>https://radar724.de/posts/2026-12-02-mittags.html</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-02-mittags.html</guid>
-<pubDate>Wed, 02 Dec 2026 12:57:00 +0100</pubDate>
-<description>Mittwoch, 2. Dezember 2026 · Mittagsausgabe · Rubriken: Weltgeschehen / Wirtschaft &amp; Finanzen / Tech &amp; KI · erstellt um 12:57 Uhr (Europe/Berlin)</description>
 </item>
   </channel>
 </rss>
