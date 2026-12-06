@@ -3,6 +3,12 @@
   "job": "RadarMi",
   "laeufe": [
     {
+      "datum": "2026-12-06",
+      "ist_start": "2026-12-06T12:04:00+01:00",
+      "dauer_min": 8,
+      "status": "ok"
+    },
+    {
       "datum": "2026-12-05",
       "ist_start": "2026-12-05T12:31:40+01:00",
       "dauer_min": 5,
@@ -174,12 +180,6 @@
       "datum": "2026-11-06",
       "ist_start": "2026-11-06T13:03:51+01:00",
       "dauer_min": 4,
-      "status": "ok"
-    },
-    {
-      "datum": "2026-11-04",
-      "ist_start": "2026-11-04T12:35:02+01:00",
-      "dauer_min": 7,
       "status": "ok"
     }
   ]
