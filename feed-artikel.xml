@@ -6,7 +6,110 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Sun, 06 Dec 2026 06:27:19 +0100</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 12:10:11 +0100</lastBuildDate>
+<item>
+  <title>Update: Pakistanische Armee beendet Geiselnahme an Mine Reko Diq — acht Geiseln getötet</title>
+  <link>https://radar724.de/posts/2026-12-06-mittags.html#artikel-1</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-06-mittags.html#artikel-1</guid>
+  <pubDate>Sun, 06 Dec 2026 12:10:11 +0100</pubDate>
+  <description>Die pakistanische Armee hat die Geiselnahme in der Mine Reko Diq beendet. Acht Geiseln kamen ums Leben, alle sieben Angreifer wurden getötet. Islamabad beschuldigt Indien der Förderung der Angreifer.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/ausland/asien/geiselnahme-mine-pakistan-100.html"/>
+  <r724:quelle url="https://www.swissinfo.ch/ger/armee-beendet-geiselnahme-in-pakistan%3a-acht-arbeiter-get%c3%b6tet/92490656"/>
+  <r724:quelle url="https://www.dawn.com/news/2049360"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Tarif-Einigung bei Mercedes-Benz: Alle deutschen Werke bleiben erhalten</title>
+  <link>https://radar724.de/posts/2026-12-06-mittags.html#artikel-2</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-06-mittags.html#artikel-2</guid>
+  <pubDate>Sun, 06 Dec 2026 12:10:11 +0100</pubDate>
+  <description>Mercedes-Benz und IG Metall einigen sich: Alle deutschen Werke bleiben erhalten, mehr als sieben Milliarden Euro werden investiert. Die Wochenarbeitszeit steigt um 2,5 auf 37,5 Stunden.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/wirtschaft/unternehmen/mercedes-benz-werke-100.html"/>
+  <r724:quelle url="https://www.zdfheute.de/wirtschaft/unternehmen/einigung-tarifstreik-mercedes-werke-erhalten-100.html"/>
+  <r724:quelle url="https://www.br.de/nachrichten/wirtschaft/einigung-bei-mercedes-benz-mehr-arbeit-bei-gleichem-lohn,VcwoiZt"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>OpenAI und Anthropic melden Verschlüsselungs-Schwächen — Umstieg auf Post-Quanten-Kryptografie vorgezogen</title>
+  <link>https://radar724.de/posts/2026-12-06-mittags.html#artikel-3</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-06-mittags.html#artikel-3</guid>
+  <pubDate>Sun, 06 Dec 2026 12:10:11 +0100</pubDate>
+  <description>OpenAI und Anthropic haben Schwachstellen in der Mathematik gängiger Verschlüsselung gemeldet. Die NSA hatte um eine Forschungs-Pause gebeten, die Migration auf Post-Quanten-Kryptografie wird vorgezogen.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.heise.de/news/KI-Forschung-an-Kryptografie-NSA-hat-OpenAI-und-Anthropic-um-Pause-gebeten-11548772.html"/>
+  <r724:quelle url="https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html"/>
+  <r724:quelle url="https://www.anthropic.com/news/joint-statement-cryptography"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>„React2Keys“: KI-gestützte Kampagne erbeutet mehr als 50.000 Zugangsdaten</title>
+  <link>https://radar724.de/posts/2026-12-06-mittags.html#artikel-4</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-06-mittags.html#artikel-4</guid>
+  <pubDate>Sun, 06 Dec 2026 12:10:11 +0100</pubDate>
+  <description>Laut Sicherheitsfirma CloudSEK erbeutete eine weitgehend automatisierte Kampagne über die React2Shell-Lücke mehr als 50.000 Zugangsdaten bei rund 400 Organisationen.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.cloudsek.com/blog/react2keys-react2shell-ai-powered-credential-theft"/>
+  <r724:quelle url="https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/"/>
+  <r724:quelle url="https://www.cyberdeutsch.com/posts/1453-react2keys-ki-gestuetzte-kampagne-erbeutet-zugangsdaten-von-400-organisationen/"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Israel tötet Hamas-Militärchef Nafez Sabih in Gaza-Stadt</title>
+  <link>https://radar724.de/posts/2026-12-06-mittags.html#artikel-5</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-06-mittags.html#artikel-5</guid>
+  <pubDate>Sun, 06 Dec 2026 12:10:11 +0100</pubDate>
+  <description>Israels Militär hat nach eigenen Angaben den Hamas-Militärchef Nafez Sabih bei einem Luftangriff in Gaza-Stadt getötet. Es wäre der fünfte Hamas-Militärchef seit 2023.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/ausland/asien/hamas-militaerchef-tot-100.html"/>
+  <r724:quelle url="https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack"/>
+  <r724:quelle url="https://de.euronews.com/2026/12/06/israel-greift-erneut-hamas-militarchef-an-nafez-sabih-offenbar-in-gaza-getotet"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>CIA-Chef Ratcliffe: Verhandlungsfenster für Ukraine frühestens im Frühjahr</title>
+  <link>https://radar724.de/posts/2026-12-06-mittags.html#artikel-6</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-06-mittags.html#artikel-6</guid>
+  <pubDate>Sun, 06 Dec 2026 12:10:11 +0100</pubDate>
+  <description>CIA-Direktor Ratcliffe erwartet Verhandlungen über den Ukraine-Krieg frühestens im Frühjahr. Voraussetzung sei, dass die Ukraine den Winter übersteht.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.n-tv.de/politik/CIA-Putin-erst-im-Fruehjahr-zu-Diplomatie-bereit-id31614954.html"/>
+  <r724:quelle url="https://www.tagesschau.de/ausland/amerika/russland-ukraine-cia-100.html"/>
+  <r724:quelle url="https://www.rferl.org/a/cia-ratcliffe-ukraine-putin-war-negotiations-iran/33914191.html"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Deutsche Autobauer verlieren laut EY-Analyse weiter den Anschluss</title>
+  <link>https://radar724.de/posts/2026-12-06-mittags.html#artikel-7</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-06-mittags.html#artikel-7</guid>
+  <pubDate>Sun, 06 Dec 2026 12:10:11 +0100</pubDate>
+  <description>Laut einer EY-Analyse ist Deutschland die einzige große Herstellernation mit sinkendem Auto-Umsatz; mehrere deutsche Hersteller schreiben rote Zahlen.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.ey.com/de_de/newsroom/2026/12/ey-analyse-automotive-bilanzen-q2-2026"/>
+  <r724:quelle url="https://www.tagesschau.de/wirtschaft/unternehmen/ey-studie-autobauer-100.html"/>
+  <r724:quelle url="https://www.zeit.de/news/2026-12/06/deutsche-autobauer-verlieren-weiter-den-anschluss"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Bitcoin setzt Erholung fort: Rund 41.400 Euro am Sonntagmittag</title>
+  <link>https://radar724.de/posts/2026-12-06-mittags.html#artikel-8</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-06-mittags.html#artikel-8</guid>
+  <pubDate>Sun, 06 Dec 2026 12:10:11 +0100</pubDate>
+  <description>Bitcoin notierte am Sonntagmittag bei rund 41.400 Euro und hat sich damit weiter vom Zweijahrestief entfernt. Gegenüber der Morgenausgabe ergibt sich ein Plus von 2,3 Prozent.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://coinmarketcap.com/currencies/bitcoin/"/>
+  <r724:quelle url="https://www.coingecko.com/en/coins/bitcoin"/>
+  <r724:ki>true</r724:ki>
+</item>
 <item>
   <title>Grüne bestätigen Brantner und Banaszak an der Parteispitze</title>
   <link>https://radar724.de/posts/2026-12-06-morgens.html#artikel-1</link>
@@ -519,104 +622,6 @@
   <category>Weltgeschehen</category>
   <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
   <r724:quelle url="https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/siegmund-afd-cdu-bsw-landtag,wahl-ministerpraesident-118.html"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Schweiz eröffnet Anhörung zu großer Asylreform</title>
-  <link>https://radar724.de/posts/2026-12-05-morgens.html#artikel-7</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-05-morgens.html#artikel-7</guid>
-  <pubDate>Sat, 05 Dec 2026 06:13:57 +0100</pubDate>
-  <description>Der Bundesrat hat die Vernehmlassung zum Gesetzespaket der Asylstrategie 2027 eröffnet: geplant sind eine vorgelagerte Vorprüfung von Asylgesuchen, schärfere Regeln für Straffällige und eine Angleichung der Schutzstatus.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.admin.ch/de/newnsb/cq2jPNX5-Uyy"/>
-  <r724:quelle url="https://www.srf.ch/news/schweiz/asylstrategie-2027-verfahren-sicherheit-integration-beat-jans-legt-asylpaket-vor"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Studie: Rechenzentren verzögern weltweit das Aus für Kohlekraftwerke</title>
-  <link>https://radar724.de/posts/2026-12-05-morgens.html#artikel-8</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-05-morgens.html#artikel-8</guid>
-  <pubDate>Sat, 05 Dec 2026 06:13:57 +0100</pubDate>
-  <description>Eine Nature-Analyse von mehr als 9.000 Datencentern zeigt: Kohleblöcke neben nach 2020 gebauten Rechenzentren werden seltener stillgelegt. Die Laufzeitverlängerungen könnten rund zwei Milliarden Tonnen CO2 bedeuten.</description>
-  <category>Klima &amp; Umwelt</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.nature.com/articles/s41558-026-02794-8"/>
-  <r724:quelle url="https://casrai.org/news/nature-climate-data-centre-exposure-coal-power-retirement-timelines-regulation-2026"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Fünf Tote bei Feuer auf dem Gelände des russischen Atomforschungszentrums Sarow</title>
-  <link>https://radar724.de/posts/2026-12-04-nachts.html#artikel-1</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-nachts.html#artikel-1</guid>
-  <pubDate>Fri, 04 Dec 2026 23:11:00 +0100</pubDate>
-  <description>Bei einem Feuer im russischen Atomforschungszentrum Sarow sind fünf Menschen getötet worden. Nach Behördenangaben geschah das Unglück in einem Bereich ohne nukleare Produktion.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/tagesschau/ts-82438.html"/>
-  <r724:quelle url="https://de.euronews.com/bulletin"/>
-  <r724:quelle url="https://www.mdr.de/video/mdr-videos/a/video-1695392.html"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Bund und Länder verständigen sich auf engere Zusammenarbeit bei der Drohnenabwehr</title>
-  <link>https://radar724.de/posts/2026-12-04-nachts.html#artikel-2</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-nachts.html#artikel-2</guid>
-  <pubDate>Fri, 04 Dec 2026 23:11:00 +0100</pubDate>
-  <description>Die Innenministerkonferenz einigte sich auf engere Zusammenarbeit bei der Drohnenabwehr und besseren Schutz kritischer Infrastruktur.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/tagesschau/ts-82438.html"/>
-  <r724:quelle url="https://www.mdr.de/video/mdr-videos/a/video-1695392.html"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Sieben EU-Staaten drängen auf sofortiges Visaverbot für russische und belarussische Athleten</title>
-  <link>https://radar724.de/posts/2026-12-04-nachts.html#artikel-3</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-nachts.html#artikel-3</guid>
-  <pubDate>Fri, 04 Dec 2026 23:11:00 +0100</pubDate>
-  <description>Sieben EU-Staaten wollen Athleten aus Russland und Belarus sofort die Visa verweigern und halten den Zeitplan der EU-Kommission für zu langsam.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://de.euronews.com/2026/12/04/sieben-eu-lander-drangen-auf-visa-bann-fur-russische-und-belarussische-athleten"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Apple und OpenAI tauschen im Streit um Geschäftsgeheimnisse Klageschläge aus</title>
-  <link>https://radar724.de/posts/2026-12-04-nachts.html#artikel-4</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-nachts.html#artikel-4</guid>
-  <pubDate>Fri, 04 Dec 2026 23:11:00 +0100</pubDate>
-  <description>Apple verklagt OpenAI wegen angeblicher Geschäftsgeheimnisse aus abgeworbenen Mitarbeitern; OpenAI kontert mit einer Gegenklage.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.heise.de/news/OpenAI-vs-Apple-Gegenklage-eingereicht-Vorwuerfe-gegen-Apple-Mitarbeiter-11544534.html"/>
-  <r724:quelle url="https://www.distillintelligence.com/briefings/ai-leaders-2026-12-04"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>OpenAI-Umsatz stockt Bericht zufolge bei rund 50 Milliarden Dollar</title>
-  <link>https://radar724.de/posts/2026-12-04-nachts.html#artikel-5</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-nachts.html#artikel-5</guid>
-  <pubDate>Fri, 04 Dec 2026 23:11:00 +0100</pubDate>
-  <description>Laut Wall Street Journal stagniert OpenAIs annualisierter Umsatz bei rund 50 Milliarden Dollar; Finanzierungsziel und Börsengang wurden Berichten zufolge nachjustiert.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.explainx.ai/catch-up-on-ai/2026-12-04"/>
-  <r724:quelle url="https://www.distillintelligence.com/briefings/ai-leaders-2026-12-04"/>
-  <r724:quelle url="https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Anthropic: Internes Claude-Modell liefert Gegenbeispiel zu altem Mathe-Problem</title>
-  <link>https://radar724.de/posts/2026-12-04-nachts.html#artikel-6</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-04-nachts.html#artikel-6</guid>
-  <pubDate>Fri, 04 Dec 2026 23:11:00 +0100</pubDate>
-  <description>Ein internes Claude-Modell hat laut Anthropic ein Gegenbeispiel zum invarianten Unterraum-Problem auf dem Hilbertraum l2 konstruiert und in Lean 4 formalisiert.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces"/>
-  <r724:quelle url="https://extrapolator.ai/2026/12/02/claude-invariant-subspace-problem-l2/"/>
-  <r724:quelle url="https://cellcog.ai/blog/claude-invariant-subspace-problem/"/>
   <r724:ki>true</r724:ki>
 </item>
 </channel>
