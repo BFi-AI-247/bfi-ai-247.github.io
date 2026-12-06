@@ -1,12 +1,127 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:r724="https://radar724.de/ns/r724/">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:r724="https://radar724.de/ns/r724/" xmlns:media="http://search.yahoo.com/mrss/">
 <channel>
 <title>RADAR 724 — Artikel</title>
 <link>https://radar724.de/</link>
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Sun, 06 Dec 2026 18:19:50 +0100</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 23:37:16 +0100</lastBuildDate>
+<item>
+<title>Update: Eisenkot meldet Herzog Regierungsbildung — 38. Regierung soll der Knesset vorgelegt werden</title>
+<link>https://radar724.de/posts/2026-12-06-nachts.html#artikel-1</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-06-nachts.html#artikel-1</guid>
+<pubDate>Sun, 06 Dec 2026 23:37:16 +0100</pubDate>
+<description>Ex-Militärchef Gadi Eisenkot hat Israels Staatspräsident Herzog kurz vor Fristablauf die Bildung einer Koalition gemeldet. Die als Notstandsregierung geplante 38. Regierung soll Netanjahus Führung per Vertrauensvotum ablösen.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/ausland/asien/eisenkot-israel-regierungsbildung-100.html">tagesschau</r724:quelle>
+  <r724:quelle url="https://www.jpost.com/israel-news/politics-and-diplomacy/article-917230">The Jerusalem Post</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Formel-1-Finale: Antonelli erster italienischer Weltmeister seit 1953 — Verstappen holt Rekordsieg in Abu Dhabi</title>
+<link>https://radar724.de/posts/2026-12-06-nachts.html#artikel-2</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-06-nachts.html#artikel-2</guid>
+<pubDate>Sun, 06 Dec 2026 23:37:16 +0100</pubDate>
+<description>Beim Saisonfinale in Abu Dhabi gewann Max Verstappen zum sechsten Mal und übertraf Hamiltons Rekord. Kimi Antonelli krönte seine zweite Saison mit dem Titel — als erster Italiener seit Ascari 1953; Mercedes holte auch die Konstrukteurs-Wertung.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.formula1.com/en/latest/article/from-surviving-setbacks-to-making-history-antonellis-incredible-journey-to-his-f1-title.7as9Pn0nJF9dFsCv2F6Uis">formula1.com</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Gambia: Barrow gewinnt dritte Amtszeit — knapp vor Herausforderer Darboe</title>
+<link>https://radar724.de/posts/2026-12-06-nachts.html#artikel-3</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-06-nachts.html#artikel-3</guid>
+<pubDate>Sun, 06 Dec 2026 23:37:16 +0100</pubDate>
+<description>Amtsinhaber Adama Barrow hat die gambische Präsidentschaftswahl mit rund 39 Prozent vor Ousainou Darboe (rund 34,5 Prozent) gewonnen. Seine dritte Amtszeit war umstritten, eine rückwirkende Amtszeit-Begrenzung war an der Verfassungsreform gescheitert.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/multimedia/audio/audio-3638944.html">tagesschau</r724:quelle>
+  <r724:quelle url="https://apnews.com/article/gambia-election-bb0f65c7554772af2c37189d6b6f079f">AP</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Nordzypern wählt: Opposition in Umfragen vorn — erste Ergebnisse in der Nacht erwartet</title>
+<link>https://radar724.de/posts/2026-12-06-nachts.html#artikel-4</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-06-nachts.html#artikel-4</guid>
+<pubDate>Sun, 06 Dec 2026 23:37:16 +0100</pubDate>
+<description>Im international nicht anerkannten Nordzypern wurde ein neues Parlament gewählt. In Umfragen lag die wiedervereinigungsfreundliche Oppositions-CTP vorn; ein Machtwechsel könnte den Gesprächen über die Insel am 10. Dezember in New York Schub geben.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/ausland/europa/nordzypern-wahl-104.html">tagesschau</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+<title>FBI weitet KI-Warnung aus: Autonome Angriffs-Frameworks seit Oktober im Einsatz</title>
+<link>https://radar724.de/posts/2026-12-06-nachts.html#artikel-5</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-06-nachts.html#artikel-5</guid>
+<pubDate>Sun, 06 Dec 2026 23:37:16 +0100</pubDate>
+<description>Das FBI beschreibt in einer Warnung vom 5. Dezember KI-gesteuerte Kampagnen seit mindestens Oktober 2026: Mit Frameworks wie ARTEX automatisieren Angreifer Angriffe von der Aufklärung bis zum Datendiebstahl, weltweit gegen Behörden und kritische Infrastruktur.</description>
+<category>Tech &amp; KI</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.ic3.gov/PSA/2026/PSA261205">FBI/IC3</r724:quelle>
+  <r724:quelle url="https://timesof.ai/2026/12/cisa-says-ai-attack-frameworks-hit-federal-agencies-fbi-launches-countershift">timesof.ai</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+<title>OpenAI stellt GPT-6.2 Astra und Sol vor — sparsames Modell knapp hinter dem Frontier-Bruder</title>
+<link>https://radar724.de/posts/2026-12-06-nachts.html#artikel-6</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-06-nachts.html#artikel-6</guid>
+<pubDate>Sun, 06 Dec 2026 23:37:16 +0100</pubDate>
+<description>OpenAI kündigt das Frontier-Modell GPT-6.2 Astra und das effiziente Alltagsmodell GPT-6.2 Sol an. Beide sollen mehr Leistung bei weniger Tokens liefern; Sol liege im FrontierCode-2.0-Test nur 0,5 Punkte hinter Astra — bei einem Fünftel der Kosten.</description>
+<category>Tech &amp; KI</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://openai.com/index/introducing-gpt-6-2-astra-sol/">OpenAI</r724:quelle>
+  <r724:quelle url="https://aibriefs.news/briefing/2026-12-06">AIBriefs</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Berkeley-Benchmark FantasticML: KI-Agenten schlagen auf 45 von 48 Aufgaben die beste publizierte Methode</title>
+<link>https://radar724.de/posts/2026-12-06-nachts.html#artikel-7</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-06-nachts.html#artikel-7</guid>
+<pubDate>Sun, 06 Dec 2026 23:37:16 +0100</pubDate>
+<description>Ein Berkeley-geleitetes Team hat den expertengeprüften Benchmark FantasticML vorgelegt: 48 Aufgaben an der Forschungsfront des Machine Learning. Auf 45 davon schlug mindestens ein KI-Agent die beste publizierte Methode des jeweiligen Feldes.</description>
+<category>Tech &amp; KI</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://bair.berkeley.edu/blog/2026/12/05/fantasticml/">BAIR Blog</r724:quelle>
+  <r724:quelle url="https://ai.info/daily/2026-12-06">AI.info</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+<title>BepiColombo vor Premieren-Schritt: Erstmals sollen zwei Orbiter gleichzeitig den Merkur umkreisen</title>
+<link>https://radar724.de/posts/2026-12-06-nachts.html#artikel-8</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-06-nachts.html#artikel-8</guid>
+<pubDate>Sun, 06 Dec 2026 23:37:16 +0100</pubDate>
+<description>Die ESA-JAXA-Mission BepiColombo will sich in der Nacht auf den 10. Dezember erstmals in zwei Orbiter trennen. Danach umkreiste erstmals eine Mission den Merkur mit zwei Raumfahrzeugen gleichzeitig.</description>
+<category>Space &amp; Forschung</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december">ESA</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+<title>ESA strebt eigenes bemanntes Raumschiff an — Entscheid beim Ministerrat Mitte Dezember</title>
+<link>https://radar724.de/posts/2026-12-06-nachts.html#artikel-9</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-06-nachts.html#artikel-9</guid>
+<pubDate>Sun, 06 Dec 2026 23:37:16 +0100</pubDate>
+<description>Beim ESA-Ministerrat am 15. Dezember in Rom sollen rund 100 Millionen Euro für Studien und frühe Technologie eines europäischen Crew-Fahrzeugs umgeleitet werden. Eine gleiche Summe ist eine Partnerschaft für robotische Mondlandungen.</description>
+<category>Space &amp; Forschung</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/">Ars Technica</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+<title>ICEYE startet drei neue Radar-Satelliten — Produktion soll sich bis 2027 verdoppeln</title>
+<link>https://radar724.de/posts/2026-12-06-nachts.html#artikel-10</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-06-nachts.html#artikel-10</guid>
+<pubDate>Sun, 06 Dec 2026 23:37:16 +0100</pubDate>
+<description>ICEYE hat drei neue Radar-Satelliten gestartet, darunter einen für Kanadas MDA-CHORUS-Konstellation. Mit nun 87 gestarteten SAR-Satelliten will das Unternehmen die Produktion von 50 auf 100 Stück pro Jahr bis 2027 steigern.</description>
+<category>Space &amp; Forschung</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.iceye.com/newsroom/press-releases/three-new-iceye-satellites-including-one-for-mda-chorus-successfully-launched">ICEYE</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
 <item>
   <title>Israel: Eisenkot will neue Regierung kommende Woche vorstellen</title>
   <link>https://radar724.de/posts/2026-12-06-abends.html#artikel-1</link>
@@ -513,126 +628,6 @@
   <r724:quelle url="https://www.tagesschau.de/wirtschaft/verbraucher/eu-verbrenner-klima-100.html"/>
   <r724:quelle url="https://www.br.de/nachrichten/deutschland-welt/eu-lockert-verbrenner-aus-ab-2035-was-heisst-das-konkret,V5YyxsM"/>
   <r724:quelle url="https://www.srf.ch/news/international/eu-parlament-eu-abgeordnete-stimmen-fuer-aufweichung-des-verbrenner-aus"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Vor 100 Jahren starb Claude Monet — Museen erinnern an den Impressionisten</title>
-  <link>https://radar724.de/posts/2026-12-05-abends.html#artikel-8</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-05-abends.html#artikel-8</guid>
-  <pubDate>Sat, 05 Dec 2026 18:45:18 +0100</pubDate>
-  <description>Am 5. Dezember 1926 starb Claude Monet in Giverny. Der Mitbegründer des Impressionismus prägt mit Serien wie den Wasserlilien die Kunst bis heute. Museen in Paris und die Region um Giverny erinnern an den 100. Todestag.</description>
-  <category>Kultur &amp; Medien</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.france24.com/en/france/20261205-paris-museums-celebrate-french-impressionist-monet-100-years-after-his-death"/>
-  <r724:quelle url="https://de.normandie-tourisme.fr/event/hundertjaehriger-todestag-claude-monet/"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>„Wetten, dass..?“ kehrt ins ZDF zurück — Kaulitz-Zwillinge moderieren aus Halle</title>
-  <link>https://radar724.de/posts/2026-12-05-abends.html#artikel-9</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-05-abends.html#artikel-9</guid>
-  <pubDate>Sat, 05 Dec 2026 18:45:18 +0100</pubDate>
-  <description>Nach gut drei Jahren Pause ist die Show am Samstagabend zurück: Bill und Tom Kaulitz moderieren aus der Messehalle in Halle an der Saale, zunächst für eine Folge. Zu Gast sind unter anderem Dwayne Johnson, Kevin Hart, Herbert Grönemeyer und Nina Chuba. Show-Erfinder Frank Elstner nannte die Moderatoren-Wahl eine mutige Entscheidung.</description>
-  <category>Kultur &amp; Medien</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.zdfheute.de/panorama/wetten-dass-zdf-tom-kaulitz-bill-kaulitz-liveticker-100.html"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Angriff auf Kupfer- und Goldmine in Pakistan: Sicherheitskräfte befreien rund 950 Menschen</title>
-  <link>https://radar724.de/posts/2026-12-05-mittags.html#artikel-1</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-05-mittags.html#artikel-1</guid>
-  <pubDate>Sat, 05 Dec 2026 12:36:12 +0100</pubDate>
-  <description>Bewaffnete haben ein Camp der Bergbaugruppe Barrick in Belutschistan überfallen. Sicherheitskräfte befreiten nach Regierungsangaben rund 950 Menschen; etwa zwei Dutzend Geiseln werden noch festgehalten. Die Balochistan Liberation Front bekannte sich zu dem Angriff.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine"/>
-  <r724:quelle url="https://www.zdfheute.de/newsticker/schlagzeilen-100.html"/>
-  <r724:quelle url="https://www.deutschlandfunk.de/nachrichten-100.rss?paged=1"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>OECD warnt: KI-Systeme können „realen Schaden“ anrichten</title>
-  <link>https://radar724.de/posts/2026-12-05-mittags.html#artikel-2</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-05-mittags.html#artikel-2</guid>
-  <pubDate>Sat, 05 Dec 2026 12:36:12 +0100</pubDate>
-  <description>Im Wirtschaftsausblick warnt die OECD, KI-gestützte Cyberangriffe auf kritische Infrastruktur könnten Milliardenverluste auslösen. Zugleich kritisiert der Bericht die Konzentration der KI-Investitionen bei wenigen verflochtenen Großkonzernen.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.oecd.org/de/about/news/press-releases/2026/12/oecd-economic-outlook-growth-holds-but-buffers-are-wearing-thin.html"/>
-  <r724:quelle url="https://www.tagesschau.de/wirtschaft/konjunktur/oecd-konjunkturprognose-ki-gefahr-weltwirtschaft-100.html"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Anthropic steigt in den Nasdaq 100 auf</title>
-  <link>https://radar724.de/posts/2026-12-05-mittags.html#artikel-3</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-05-mittags.html#artikel-3</guid>
-  <pubDate>Sat, 05 Dec 2026 12:36:12 +0100</pubDate>
-  <description>Der KI-Konzern Anthropic rückt zum 21. Dezember in den US-Technologieindex Nasdaq 100 auf und könnte Milliarden von Indexfonds anziehen. OpenAI steht Berichten zufolge kurz vor einem Sprung in den Index.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-anthropic-100.html"/>
-  <r724:quelle url="https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Erste harmonisierte Norm für Hochrisiko-KI in der EU anerkannt</title>
-  <link>https://radar724.de/posts/2026-12-05-mittags.html#artikel-4</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-05-mittags.html#artikel-4</guid>
-  <pubDate>Sat, 05 Dec 2026 12:36:12 +0100</pubDate>
-  <description>Mit der EN 18286 gibt es erstmals eine harmonisierte Norm zur EU-KI-Verordnung. Sie hilft Anbietern beim Qualitätsmanagement; die Hochrisikoregeln gelten für Anhang-III-Bereiche erst ab dem 2. Dezember 2027.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.heise.de/select/ix/2026/12/2621708001469241151"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Internationaler Karlspreis 2027 geht an Kanadas Premierminister Mark Carney</title>
-  <link>https://radar724.de/posts/2026-12-05-mittags.html#artikel-5</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-05-mittags.html#artikel-5</guid>
-  <pubDate>Sat, 05 Dec 2026 12:36:12 +0100</pubDate>
-  <description>Das Karlspreisdirektorium in Aachen zeichnet Mark Carney für die vertiefte Partnerschaft zwischen Kanada und Europa aus. Die Verleihung soll am 6. Mai 2027 stattfinden; Carney ist der erste Kanadier unter den Preisträgern.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www1.wdr.de/politik/aachener-karlspreis-2027-fuer-mark-carney-100.amp"/>
-  <r724:quelle url="https://www.derstandard.de/story/3000000352753/kanadischer-regierungschef-carney-erhaelt-karlpreis-2027"/>
-  <r724:quelle url="https://www.deutschlandfunk.de/nachrichten-100.rss?paged=1"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Nach Annäherung an die AfD: Zwei Großspender treten aus dem BSW aus</title>
-  <link>https://radar724.de/posts/2026-12-05-mittags.html#artikel-6</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-05-mittags.html#artikel-6</guid>
-  <pubDate>Sat, 05 Dec 2026 12:36:12 +0100</pubDate>
-  <description>Lotte Salingré und Thomas Stanger, die dem BSW mehr als acht Millionen Euro gespendet haben, verlassen die Partei. Im Panorama-Interview kritisieren sie die Öffnung nach rechts; der Parteitag hatte eine stärkere AfD-Abgrenzung abgelehnt.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/inland/innenpolitik/bsw-grossspender-treten-aus-100.html"/>
-  <r724:quelle url="https://www.ndr.de/der_ndr/presse/mitteilungen/wegen-annaeherung-an-afd-grossspender-treten-aus-dem-bsw-aus,pressemeldungndr-852.html"/>
-  <r724:quelle url="https://www.zdfheute.de/newsticker/schlagzeilen-100.html"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Nach Wahlniederlage: CDU Sachsen-Anhalt wählt auf Parteitag in Zerbst neuen Landesvorsitzenden</title>
-  <link>https://radar724.de/posts/2026-12-05-mittags.html#artikel-7</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-05-mittags.html#artikel-7</guid>
-  <pubDate>Sat, 05 Dec 2026 12:36:12 +0100</pubDate>
-  <description>Der CDU-Landesverband Sachsen-Anhalt stellt sich nach der Landtagswahl-Niederlage neu auf. Um den Vorsitz bewerben sich Sepp Müller mit strikter AfD-Abgrenzung und Artjom Pusch, der den Kurs für zu streng hält.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/cdu-landesparteitag-vorsitz-ministerpreasidentenwahl,entscheidungen-zukunft-partei-100.html"/>
-  <r724:quelle url="https://www.deutschlandfunk.de/nachrichten-100.rss?paged=1"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>RKI: Rund 1,2 Millionen neue grippeähnliche Erkrankungen in Kalenderwoche 47</title>
-  <link>https://radar724.de/posts/2026-12-05-mittags.html#artikel-8</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-05-mittags.html#artikel-8</guid>
-  <pubDate>Sat, 05 Dec 2026 12:36:12 +0100</pubDate>
-  <description>Schätzungen des Robert Koch-Instituts zufolge erkrankten in Kalenderwoche 47 rund 1,2 Millionen Menschen neu an einer grippeähnlichen Infektion. Die Werte des GrippeWeb-Monitorings liegen teils deutlich unter dem Vorjahresniveau.</description>
-  <category>Gesundheit &amp; Medizin</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.rki.de/DE/Themen/Forschung-und-Forschungsdaten/Sentinels-Surveillance-Panel/GrippeWeb/Aktueller-Wochenbericht/Wochenbericht_aktuell.html"/>
   <r724:ki>true</r724:ki>
 </item>
 </channel>

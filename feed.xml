@@ -6,7 +6,14 @@
 <atom:link href="https://radar724.de/feed.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierter News-Blog. Automatisch recherchiert. Früh, mittags, abends — für alle. RSS-Feed der neuesten Ausgaben.</description>
 <language>de-de</language>
-<lastBuildDate>Sun, 06 Dec 2026 18:19:50 +0100</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 23:37:16 +0100</lastBuildDate>
+<item>
+<title>Ausgabe #322 — Eisenkot meldet Regierungsbildung — FBI warnt vor autonomen KI-Angriffen — Merkur-Mission vor Premieren-Schritt</title>
+<link>https://radar724.de/posts/2026-12-06-nachts.html</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-06-nachts.html</guid>
+<pubDate>Sun, 06 Dec 2026 23:37:16 +0100</pubDate>
+<description>Sonntag, 06. Dezember 2026 · Nachts · Rubriken: Tech &amp; KI / Weltgeschehen / Space &amp; Forschung · erstellt um 23:37 Uhr (Europe/Berlin)</description>
+</item>
 <item>
 <title>Ausgabe #321 — Israel vor der Regierung — Gasreserven schrumpfen — Rekordwärme in Ostchina</title>
 <link>https://radar724.de/posts/2026-12-06-abends.html</link>
@@ -19,7 +26,7 @@
 <link>https://radar724.de/posts/2026-12-06-mittags.html</link>
 <guid isPermaLink="true">https://radar724.de/posts/2026-12-06-mittags.html</guid>
 <pubDate>Sun, 06 Dec 2026 12:10:11 +0100</pubDate>
-<description>Sonntag, 06. Dezember 2026 &middot; Mittagsausgabe &middot; Rubriken: Tech &amp; KI / Weltgeschehen / Wirtschaft &amp; Finanzen &middot; erstellt um 12:10 Uhr (Europe/Berlin)</description>
+<description>Sonntag, 06. Dezember 2026 · Mittagsausgabe · Rubriken: Tech &amp; KI / Weltgeschehen / Wirtschaft &amp; Finanzen · erstellt um 12:10 Uhr (Europe/Berlin)</description>
 </item>
 <item>
 <title>Ausgabe #319 — Grüne bestätigen ihre Doppelspitze — Nvidia räumt Kontroll-Schwächen ein — „Wetten, dass..?" feiert Comeback</title>
@@ -104,13 +111,6 @@
 <guid isPermaLink="true">https://radar724.de/posts/2026-12-03-mittags.html</guid>
 <pubDate>Thu, 03 Dec 2026 12:38:00 +0100</pubDate>
 <description>Donnerstag, 3. Dezember 2026 · Mittagsausgabe · erstellt um 12:38 Uhr (Europe/Berlin) · Rubriken: Tech &amp; KI / Wirtschaft &amp; Finanzen / Space &amp; Forschung</description>
-</item>
-<item>
-<title>Ausgabe #307 — Update: Nvidia-Chef Huang sagt vor dem Senat aus — Destatis: 42 Prozent nutzen generative KI — OSZE berät in Lugano über Ukraine</title>
-<link>https://radar724.de/posts/2026-12-03-morgens.html</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-03-morgens.html</guid>
-<pubDate>Thu, 03 Dec 2026 06:23:00 +0100</pubDate>
-<description>Donnerstag, 3. Dezember 2026 · Morgenausgabe · erstellt um 06:23 Uhr (Europe/Berlin) · Rubriken: Tech &amp; KI / Wirtschaft &amp; Finanzen / Weltgeschehen</description>
 </item>
 </channel>
 </rss>
