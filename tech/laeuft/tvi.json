@@ -3,6 +3,12 @@
   "job": "DosTVI",
   "laeufe": [
     {
+      "datum": "2026-12-06",
+      "ist_start": "2026-12-06T06:02:33.191+01:00",
+      "dauer_min": 1,
+      "status": "ok"
+    },
+    {
       "datum": "2026-12-05",
       "ist_start": "2026-12-05T05:24:42+01:00",
       "dauer_min": 25,
