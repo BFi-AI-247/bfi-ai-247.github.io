@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ausgabe #323 — Montag, 07.12.2026 — RADAR 724</title>
+<link rel="stylesheet" href="../styles/v2.css">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon-dark.svg">
+<style>
+/* Ausgaben-Standard (23.09.2026, Design_R3): Support-Zeile + Änderungs-Einzeiler */
+.support-slim{margin:14px 0 4px;padding:8px 14px;border:1px solid var(--line);border-radius:8px;background:var(--bg-raised);font-size:14.5px;line-height:1.5;color:inherit}
+.support-slim a{color:var(--accent)}
+.change-notice{color:var(--accent);font-size:10.5px}
+.change-notice a{color:var(--accent);text-decoration:underline}
+/* KI-Banner (27.09.2026, Betreiber-Vorgabe, Design_R3): WZG-Stil (nüchtern-dunkel #2c3440), kompakt, ZENTRIERT im Header zwischen Kicker und Menü */
+.ki-banner{display:block;width:fit-content;margin:0 auto 4px auto;padding:2px 8px;background:#2c3440;color:#e8ebee;font-size:11px;letter-spacing:1px;border-radius:2px;font-weight:600;text-align:center}
+/* Quellen-Design (24.09.2026, Betreiber-Entscheidung): Primärquelle unter der Überschrift, Zweitquellen unten */
+.source.credit{display:block;margin:2px 0 8px;font-size:11px;letter-spacing:.04em;color:inherit;opacity:.75}
+.source.credit a{font-weight:700}
+.source.secondary{display:block;margin-top:6px;font-size:11px;letter-spacing:.04em;color:inherit;opacity:.75;border-top:1px dotted var(--line);padding-top:4px}
+.source.secondary a{font-weight:700}
+/* Grüner Blink (24.09.2026, Betreiber-Vorgabe Roadmap P.60, Design_R3): statisches
+   Signal-Symbol (eigenes SVG, kein Emoji — font/plattform-unabhängig), 10px,
+   inline DIREKT VOR der "Auch berichtet durch:"-Zeile; Tooltip erklärt A/B. */
+.blink{display:inline-block;width:10px;height:10px;margin-right:5px;vertical-align:baseline;line-height:0}
+.blink svg{display:block}
+/* Ausgaben-Struktur (24.09.2026, Freigabe Björn_0; Design_R3, Testansicht ausgabe34_test.html):
+   1. TOP NEWS (stärkste Meldung, nur oben, Rubrik-Label)
+   2. BuyMeACoffee (GENAU EINMAL, feste Position)
+   3. GOOD NEWS (optional, positiv, Rubrik-Label)
+   4. INFOBOX "AUF EINEN BLICK" — einspaltige Liste, 9 Themen. "Heute ist ...":
+      Tages-Namen OHNE Link (Quelle welcher-tag-ist-heute.org nur in der
+      Quellenzeile unten genannt). ZEITUMSTELLUNG: Hinweis erst ab 7 Tagen
+      vor dem Termin als Zusatz in dieser Zeile.
+   5. Die drei Rubriken */
+.rubrik-ref{display:inline-block;margin:0 0 4px;font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);opacity:.85}
+#topnews .item h3{margin-top:2px}
+#goodnews .item h3{margin-top:2px}
+#goodnews{border-left:3px solid var(--accent);padding-left:14px;margin-left:-17px}
+#goodnews h2{color:var(--accent)}
+/* Infobox "Auf einen Blick" — EINSPALTIGE LISTE (Betreiber-Vorgabe 24.09.):
+   je Thema EINE ZEILE mit Label, Wert (+/-Veränderung) und kurzer Begründung;
+   auf Mobil bricht die Zeile um, max. 3 Zeilen je Thema durch kurze Texte. */
+.glance{margin:18px 0 22px;border:1px solid var(--line);border-radius:8px;background:var(--bg-raised);padding:12px 16px 10px}
+.glance h2{margin:0 0 8px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.glance ul{list-style:none;margin:0;padding:0}
+.glance li{font-size:13px;line-height:1.45;padding:4px 0;border-top:1px dotted var(--line)}
+.glance li:first-child{border-top:none}
+.glance li b{font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:11px;margin-right:6px}
+.glance .pos{color:#2f9e44;font-weight:700}
+.glance .neg{color:#c92a2a;font-weight:700}
+.glance-src{display:block;margin-top:8px;font-size:10px;opacity:.6}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site-header">
+<p class="kicker">RADAR 724 &middot; Ausgabe #323</p>
+<span class="ki-banner">KI-GENERIERT</span>
+<nav>
+<a href="../index.html">&laquo; Übersicht</a>
+<a href="../archive.html">Archiv</a>
+<a href="../about.html">Über diese Seite</a>
+</nav>
+</header>
+<main>
+<p class="meta">Montag, 07. Dezember 2026 &middot; Morgenausgabe &middot; erstellt um 06:27 Uhr (Europe/Berlin)</p>
+<p class="meta">Rubriken: Tech &amp; KI / Wirtschaft &amp; Finanzen / Weltgeschehen</p>
+<h1 class="post-title">LG stoppt weltweite Batterieproduktion — Eisenkot strebt Minderheitsregierung an — Nordzypern beendet nationalistische Ära</h1>
+
+<h2 class="section" id="topnews">TOP NEWS</h2>
+<div class="item" id="artikel-1">
+<span class="rubrik-ref">Rubrik: Wirtschaft &amp; Finanzen</span>
+<h3>LG Energy Solution stoppt nach Cyberangriff alle Werke weltweit</h3>
+<span class="source credit">Grundlage dieses Beitrags: <a href="https://www.channelnewsasia.com/business/battery-maker-lg-energy-solution-suspends-global-production-after-cyberattack-6608521" rel="noopener">Original lesen</a> — Channel News Asia, Auslandsberichterstattung (Reuters-Material).</span>
+<p>Der südkoreanische Batteriehersteller LG Energy Solution hat nach einem Cyberangriff vorsorglich die Produktion in sämtlichen Werken im In- und Ausland ausgesetzt. Das Unternehmen hatte am frühen Sonntagmorgen einen externen Angriff auf seine Systeme festgestellt und fuhr die Netzwerke nach eigenen Angaben herunter, um eine Ausbreitung zu verhindern; die Fertigung soll wieder anlaufen, sobald die Sicherheitsprüfungen abgeschlossen sind. Zu den Abnehmern des Konzerns gehören Tesla, General Motors und Hyundai. Im Morgenhandel in Seoul gab die Aktie zeitweise um bis zu 5,5 Prozent nach. Analysten rechnen vor allem beim Geschäft mit Batterien für stationäre Energiespeicher mit spürbaren Auswirkungen, weil dort die Lagerbestände gering sind. (Datenstand: Montag, 07.12.2026.)</p>
+<span class="source secondary">Auch berichtet durch: <a href="https://www.straitstimes.com/business/battery-maker-lg-energy-solution-suspends-plants-globally-over-cyberattack" rel="noopener">The Straits Times</a> — <a href="https://www.zdfheute.de/newsticker/schlagzeilen-100.html" rel="noopener">ZDFheute</a>.</span>
+</div>
+
+<p class="support-slim">&#9749; Gefällt Dir RADAR 724? Du kannst den Blog unkompliziert unterstützen: <a href="https://buymeacoffee.com/radar724" rel="noopener">buymeacoffee.com/radar724</a></p>
+
+<div class="glance" id="aufeinenblick">
+<h2>Auf einen Blick</h2>
+<ul>
+<li><b>WETTER FRANKFURT</b>&minus;4 bis 1 Grad — sehr kalt, teils bewölkt, später heiter; kein Niederschlag.</li>
+<li><b>Sonne</b>auf 08:10, unter 16:24 Uhr — kurzer, frostiger Adventsmontag.</li>
+<li><b>DAX</b>25.917 Punkte — Freitagsschluss (Referenz 04.12.); Woche im Zeichen des Fed-Entscheids am Mittwoch.</li>
+<li><b>S&amp;P 500</b>7.297 Punkte — Freitagsschluss (Referenz 04.12.), <span class="neg">&minus;1,5 %</span>; nervöser Wochenauftakt in Asien.</li>
+<li><b>Öl (Brent)</b>93,08 USD <span class="pos">+1,6 %</span> — Nahost-Spannungen stützen den Preis.</li>
+<li><b>EUR / USD</b>1,0821 — kaum verändert zum Freitagsschluss.</li>
+<li><b>Gold</b>3.768 USD/Unze — leicht unter dem Wochenend-Niveau.</li>
+<li><b>Bitcoin</b>rund 44.100 EUR (6h <span class="pos">+3,0 %</span> &middot; 24h <span class="pos">+9,0 %</span>) — Erholung vom Zwei-Jahres-Tief setzt sich fort; Deltas gegen RADAR #322/#319.</li>
+<li><b>Heute ist ...</b>Montag — 341. Tag des Jahres.</li>
+</ul>
+<span class="glance-src">Datenstand 07.12.2026, ca. 06:27 Uhr · Wetter: meteoatlas.de · Kurse: tagesschau.de · Öl: tradingeconomics.com · Bitcoin: CoinMarketCap · Bitcoin-Deltas aus RADAR-Ausgaben #322/#319 · Heute ist .../Sonne: welcher-tag-ist-heute.org</span>
+</div>
+
+<h2 class="section">Tech &amp; KI</h2>
+<div class="item" id="artikel-2">
+<h3>Update: China-gebundene Hacker sollen KI-Werkzeug „Artex“ gegen CIA und FBI eingesetzt haben</h3>
+<span class="source credit">Grundlage dieses Beitrags: <a href="https://thenextweb.com/news/artex-hackers-china-cia-fbi-breaches-nyt" rel="noopener">Original lesen</a> — The Next Web, eigene Einordnung eines Berichts der New York Times.</span>
+<p>US-Behörden ordnen mehrere Einbrüche in Regierungsnetze nach Medienberichten inzwischen mit größerer Sicherheit Hackern mit Verbindungen zu China zu; betroffen sind dem Bericht zufolge auch Systeme, die von CIA und FBI genutzt werden. Als Angriffswerkzeug soll dabei „Artex“ gedient haben, ein KI-gestütztes Programm, das Einbrüche automatisiert und Ziele in rascher Folge attackieren kann. Schon im vergangenen Monat hatte es Hinweise auf eine Ausspähung von Geheimdienstsystemen gegeben, die ebenfalls in Richtung China deuteten. Analysten halten die Geschwindigkeit solcher KI-unterstützter Angriffe für besorgniserregend, ihre Tarnung und Tiefe aber bislang noch für begrenzt. (Datenstand: Montag, 07.12.2026.)</p>
+<span class="source secondary">Auch berichtet durch: <a href="https://finance.yahoo.com/technology/ai/articles/china-linked-hackers-suspected-using-113000170.html" rel="noopener">Yahoo Finance (Reuters)</a>.</span>
+</div>
+<div class="item" id="artikel-3">
+<h3>Anthropic-Frühinvestor Tallinn warnt: Ohne Regulierung drohe „Auslöschung in den nächsten Jahren“</h3>
+<span class="source credit">Grundlage dieses Beitrags: <a href="https://qz.com/anthropic-investor-tallinn-warns-ai-extinction-risk-120526" rel="noopener">Original lesen</a> — Quartz, Auswertung eines BBC-Interviews.</span>
+<p>Jaan Tallinn, Mitgründer von Skype und einer der frühesten Investoren des KI-Unternehmens Anthropic, hat Regierungen vorgeworfen, die Tragweite der künstlichen Intelligenz noch nicht verstanden zu haben. Gegenüber der BBC sagte er, er erwarte „Auslöschung in den nächsten Jahren“, falls die Entwicklung nicht durch harte Regulierung gebremst werde. Tallinn gehört seit Jahren zu den prominenten Warnern vor unkontrollierter KI. Unabhängig davon hat die Chefin des britischen Auslandsgeheimdienstes MI6 die Risiken der Technologie als potenziell katastrophal bezeichnet und eine Zusammenarbeit mit China für nötig erklärt, um den Menschen die Kontrolle zu erhalten. (Datenstand: Montag, 07.12.2026.)</p>
+<span class="source secondary">Auch berichtet durch: <a href="https://www.youtube.com/watch?v=mj8bAWEsiHc" rel="noopener">BBC News</a>.</span>
+</div>
+<div class="item" id="artikel-4">
+<h3>Bill Gates nennt KI einen „Ersatz für menschliche Kognition“</h3>
+<span class="source credit">Grundlage dieses Beitrags: <a href="https://economictimes.indiatimes.com/tech/artificial-intelligence/bill-gates-calls-ai-replacement-for-human-cognition-warns-us-china-firms-crossing-dangerous-thresholds/articleshow/136472269.cms" rel="noopener">Original lesen</a> — Economic Times, Auslandsberichterstattung (ANI) über den Axios AI Summit.</span>
+<p>Microsoft-Mitgründer Bill Gates hat auf dem Axios AI Summit vor den Risiken des weltweiten KI-Wettlaufs gewarnt. Unternehmen in den USA und in China überschritten demnach gefährliche technologische Schwellen; Gates beschrieb künstliche Intelligenz als möglichen „Ersatz für menschliche Kognition“ und damit als grundsätzlich andere Kategorie als frühere Technik-Revolutionen. Zugleich betonte er die Chancen der Technologie, forderte aber eine Entwicklung, die sich besser steuern lässt. (Datenstand: Montag, 07.12.2026.)</p>
+<span class="source secondary">Auch berichtet durch: <a href="https://aiuniversejournal.org/issues/2026-12-07/" rel="noopener">Journal of the AI Universe</a>.</span>
+</div>
+
+<h2 class="section">Wirtschaft &amp; Finanzen</h2>
+<div class="item" id="artikel-5">
+<h3>Fed-Woche: Zinsschritt am Mittwoch gilt als sicher — die Frage ist der Kurs danach</h3>
+<span class="source credit">Grundlage dieses Beitrags: <a href="https://www.n-tv.de/wirtschaft/der_boersen_tag/Der-Boersen-Tag-Montag-7-Dezember-2026-id31616686.html" rel="noopener">Original lesen</a> — n-tv, Börsen-Tag (Markt-Kolumne).</span>
+<p>Die Börsenwoche steht im Zeichen der US-Notenbank: Am Mittwochabend (20:00 Uhr MEZ) entscheidet die Federal Reserve über den Leitzins, eine Erhöhung um einen Viertelpunkt gilt bei Marktteilnehmern als weitgehend ausgemacht. Offen ist, welche Signale Fed-Chef Kevin Warsh für die Folgemonate sendet; nach hartnäckiger US-Inflation rechnen Beobachter mit einer restriktiven Grundhaltung. Der DAX hatte sich am Freitag mit 25.917 Punkten und einem Wochenplus von gut zwei Prozent ins Wochenende verabschiedet, was Analysten vor allem als technische Erholung nach den KI-Sorgen der Vorwoche werten. Heute um 8 Uhr werden die Industrieaufträge für Oktober erwartet, im Wochenverlauf dazu Zahlen von TKMS und die Airbus-Auslieferungen. (Datenstand: Montag, 07.12.2026.)</p>
+<span class="source secondary">Auch berichtet durch: <a href="https://aktiencheck.de/artikel/boersentermine-montag-7-dezember-2026-auftragseingang-tkms-airbus-sentix" rel="noopener">AktienCheck</a>.</span>
+</div>
+<div class="item" id="artikel-6">
+<h3>Vor Merz-Gipfel: Kommunen warnen vor „Finanzkollaps“</h3>
+<span class="source credit">Grundlage dieses Beitrags: <a href="https://www.zdfheute.de/newsticker/schlagzeilen-100.html" rel="noopener">Original lesen</a> — ZDFheute, Newsticker.</span>
+<p>Kurz vor einem Spitzentreffen mit Bundeskanzler Friedrich Merz am Dienstag verschärfen die kommunalen Spitzenverbände ihre Warnungen. „Wenn sich jetzt nicht sehr schnell etwas tut, sind die Städte in Kürze handlungsunfähig“, sagte Städtetags-Präsident Burkhard Jung (SPD) der Rheinischen Post. Der Präsident des Landkreistags, Achim Brötel (CDU), verwies gegenüber dem RND auf historische Rekorddefizite von rund 30 Milliarden Euro pro Jahr, die die Handlungsfähigkeit der Kommunen zunehmend gefährdeten; selbst das Streichen aller freiwilligen Leistungen vom ÖPNV bis zur Musikschulförderung reiche für keinen Ausgleich. Vielerorts würden bereits Angebote für Bürger und Wirtschaft gekürzt. (Datenstand: Montag, 07.12.2026.)</p>
+<span class="source secondary">Auch berichtet durch: <a href="https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101564314/deutsche-kommunen-es-ist-bereits-fuenf-nach-zwoelf.html" rel="noopener">t-online</a>.</span>
+</div>
+<div class="item" id="artikel-7">
+<h3>Rüstungsbranche meldet Rekordumsatz von 766 Milliarden Dollar</h3>
+<span class="source credit">Grundlage dieses Beitrags: <a href="https://www.sipri.org/media/press-release/2026/global-arms-industry-revenues-reach-record-high-85-top-100-arms-companies-report-growth" rel="noopener">Original lesen</a> — SIPRI, Pressemitteilung (institutionelle Primärquelle, eigene Datenerhebung).</span>
+<p>Die 100 größten Rüstungsunternehmen der Welt haben im Jahr 2025 so viel umgesetzt wie nie zuvor: 766 Milliarden US-Dollar, 7,7 Prozent mehr als im Vorjahr, wie das Stockholmer Friedensforschungsinstitut SIPRI am Montag mitteilte. 85 der 100 Konzerne steigerten demnach ihren Rüstungsumsatz; getrieben wird das Wachstum laut Institut von anhaltender Nachfrage infolge von Kriegen und Konflikten in mehreren Weltregionen. Die Veröffentlichung ist der Auftakt von drei großen SIPRI-Datenreleases, Mitte 2027 folgt das Jahrbuch des Instituts. (Datenstand: Montag, 07.12.2026.)<span class="blink" title="Geprüft: mindestens zwei unabhängige Zweitquellen oder Absolute Primärquelle"><svg width="10" height="10" viewBox="0 0 10 10" role="img" aria-label="Geprüfte Quelle"><circle cx="5" cy="5" r="4.4" fill="#2f9e44" stroke="#1e6b2e" stroke-width="1"/></svg></span></p>
+
+</div>
+
+<h2 class="section">Weltgeschehen</h2>
+<div class="item" id="artikel-8">
+<h3>Update: Eisenkot strebt Minderheitsregierung gegen Netanjahu an</h3>
+<span class="source credit">Grundlage dieses Beitrags: <a href="https://www.tagesschau.de/ausland/asien/eisenkot-israel-regierungsbildung-100.html" rel="noopener">Original lesen</a> — tagesschau.de.</span>
+<p>Nach der gemeldeten Regierungsbildung zeichnet sich in Israel eine Minderheitslösung ab: Ex-Militärchef Gadi Eisenkot will Staatspräsident Izchak Herzog zufolge die 38. Regierung der Knesset zur Billigung vorlegen, gestützt auf nur 47 der 120 Sitze. Zu seiner Mitte-Partei Jaschar waren sechs Abgeordnete des bisherigen Bündnisses Bejachad übergelaufen, die sich im Streit um die Regierungsbildung von ihrem Parteichef Naftali Bennett losgesagt hatten; für eine Mehrheit bräuchte Eisenkot 61 Sitze. Die als Notstandsregierung geplante Regierung müsste die Ablösung des Kabinetts Netanjahu per Vertrauensvotum durchsetzen; als mögliches Zünglein an der Waage gelten die Abgeordneten der arabischen Parteien. Offen bleibt nach Angaben seiner Partei unter anderem der Streit über Wehrdienst-Ausnahmen für ultraorthodoxe Männer. (Datenstand: Montag, 07.12.2026.)</p>
+<span class="source secondary">Auch berichtet durch: <a href="https://www.zdfheute.de/newsticker/schlagzeilen-100.html" rel="noopener">ZDFheute</a>.</span>
+</div>
+<div class="item" id="artikel-9">
+<h3>Nordzypern: Wiedervereinigungs-Partei CTP gewinnt vorgezogene Parlamentswahl</h3>
+<span class="source credit">Grundlage dieses Beitrags: <a href="https://qncnews.com/2026/12/07/ctp-wins-northern-cyprus-election-one-seat-short-of-a-majority/" rel="noopener">Original lesen</a> — QNC News, Lokalberichterstattung aus Nikosia.</span>
+<p>In der international nur von der Türkei anerkannten Türkischen Republik Nordzypern zeichnet nach vorläufigen Ergebnissen ein Regierungswechsel ab: Die für eine föderale Wiedervereinigung eintretende Republikanische Türkische Partei (CTP) kommt dem Wahlleiter zufolge auf 25 der 50 Sitze, ein Mandat weniger als die absolute Mehrheit, und liegt mit 40,18 Prozent deutlich vor der nationalistischen Nationalen Einheitspartei (31,65 Prozent). Ausgezählt waren 874 von 998 Urnen. Das Ergebnis beendet dem Bericht zufolge sieben Jahre nationalistischer Regierung: Die bisherige Regierung setzte auf einen Zwei-Staaten-Kurs im Sinne Ankaras, die siegreiche CTP tritt für die von den Vereinten Nationen lange gestützte föderale Lösung der Zypern-Frage ein. (Datenstand: Montag, 07.12.2026.)</p>
+
+</div>
+<div class="item" id="artikel-10">
+<h3>Jordanien berät über besseren Schutz humanitärer Helfer</h3>
+<span class="source credit">Grundlage dieses Beitrags: <a href="https://www.tagesschau.de/ausland/asien/jordanien-konferenz-voelkerrecht-100.html" rel="noopener">Original lesen</a> — tagesschau.de, Reportage von Moritz Behrendt (ARD-Studio Kairo).</span>
+<p>In Amman beginnt eine hochrangig besetzte Konferenz zum Schutz von Helfern in bewaffneten Konflikten. Anlass ist die wachsende Zahl getöteter Mitarbeiter von Rotkreuz- und Rothalbmond-Gesellschaften, von Zivilschutz und Hilfsorganisationen: Der Respekt vor den Schutzzeichen schwindet den Organisatoren zufolge rasant, Angriffe auf Sanitäter und Rettungskräfte häufen sich in mehreren Krisenregionen. Jordanien, das selbst stark von den Krisen der Nachbarschaft betroffen ist, will mit der Konferenz an die Grundsätze des humanitären Völkerrechts erinnern, dessen Wurzeln bis zum ersten Genfer Abkommen von 1864 zurückreichen. (Datenstand: Montag, 07.12.2026.)</p>
+
+</div>
+
+<p class="note">&#9749; Gefällt Dir RADAR 724? Du kannst den Blog unkompliziert unterstützen: <a href="https://buymeacoffee.com/radar724" rel="noopener">buymeacoffee.com/radar724</a></p>
+</main>
+<footer class="site-footer">
+<p>RADAR 724 &middot; Ausgabe #323 &middot; <a href="../index.html">Übersicht</a> &middot; <a href="../archive.html">Archiv</a> &middot; <a href="../about.html">Über diese Seite</a></p>
+</footer>
+</div>
+
+<script data-goatcounter="https://bfi-ai-vibe.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
