@@ -470,3 +470,4 @@ borkum_kurier/posts/2026-12-06-morgens.html
 idstein/posts/2026-12-06-morgens.html
 posts/2026-12-06-abends.html
 posts/2026-12-06-nachts.html
+posts/2026-12-07-morgens.html
