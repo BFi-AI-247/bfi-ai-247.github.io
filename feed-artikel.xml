@@ -6,7 +6,107 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Mon, 07 Dec 2026 13:02:04 +0100</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 18:49:00 +0100</lastBuildDate>
+<item>
+<title>Tesla und SpaceX beenden Fusionsgespräche — Mega-Fusion geplatzt</title>
+<link>https://radar724.de/posts/2026-12-07-abends.html#artikel-1</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-07-abends.html#artikel-1</guid>
+<pubDate>Mon, 07 Dec 2026 18:49:00 +0100</pubDate>
+<description>Tesla und SpaceX haben ihre Fusionsverhandlungen ohne Einigung beendet. Die Tesla-Aktie gab im Montagshandel zeitweise rund zehn Prozent nach.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://de.euronews.com/2026/12/07/spacex-und-tesla-stoppen-geplante-fusion-uber-34-bis-36-billionen-dollar"></r724:quelle>
+  <r724:quelle url="https://www.zeit.de/news/2026-12/07/tesla-fusion-mit-spacex-vorerst-gescheitert"></r724:quelle>
+  <r724:quelle url="https://www.onvista.de/news/2026/12-07-mega-deal-scheitert-tesla-und-spacex-beenden-fusionsgespraeche-0-20-26588118"></r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Update: Nvidia-Sorgen ziehen Halbleiter-Aktien weltweit nach unten</title>
+<link>https://radar724.de/posts/2026-12-07-abends.html#artikel-2</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-07-abends.html#artikel-2</guid>
+<pubDate>Mon, 07 Dec 2026 18:49:00 +0100</pubDate>
+<description>Die Nvidia-Unruhe erfasst den globalen Halbleitersektor: Taiwans Taiex verlor rund 4,5 Prozent, Infineon gab im DAX 3,5 Prozent ab. Nvidias Quartalsbericht ist spätestens am Mittwoch fällig.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.finanzen.net/nachricht/aktien/montagshandel-in-frankfurt-dax-liegt-zum-handelsende-im-minus-16106314"></r724:quelle>
+  <r724:quelle url="https://www.onvista.de/news/2026/12-07-aktien-frankfurt-schluss-dax-kann-starken-lauf-nicht-fortsetzen-0-10-26588263"></r724:quelle>
+  <r724:quelle url="https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-slides-as-nvidia-s-troubles-deepen-and-tesla-plunges-10-on-spacex-merger-fallout/"></r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Danfoss schließt Alfagomma-Übernahme ab — Ausbau des Kühlgeschäfts für Rechenzentren</title>
+<link>https://radar724.de/posts/2026-12-07-abends.html#artikel-3</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-07-abends.html#artikel-3</guid>
+<pubDate>Mon, 07 Dec 2026 18:49:00 +0100</pubDate>
+<description>Danfoss hat die Übernahme von Alfagomma abgeschlossen. Der neue Bereich Fluid Conveyance umfasst mehr als 10.000 Mitarbeitende; mitgewachsen ist auch das Kühlgeschäft für Rechenzentren.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.danfoss.com/de-de/about-danfoss/news/cf/danfoss-schliesst-uebernahme-von-alfagomma/"></r724:quelle>
+  <r724:quelle url="https://de.euronews.com/2026/12/07/danfoss-schliesst-alfagomma-ubernahme-ab-und-starkt-geschaft-mit-rechenzentren"></r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+<title>DAX beendet Erholungsserie: 0,45 Prozent Minus zum Wochenauftakt</title>
+<link>https://radar724.de/posts/2026-12-07-abends.html#artikel-4</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-07-abends.html#artikel-4</guid>
+<pubDate>Mon, 07 Dec 2026 18:49:00 +0100</pubDate>
+<description>Der DAX verlor am Montag 0,45 Prozent auf 25.799,36 Punkte. Halbleiter- und Rüstungstitel belasteten; der S&amp;P 500 notierte rund ein Prozent im Minus, bevor am Mittwoch die Fed entscheidet.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.aktiencheck.de/artikel/dax-analyse-des-tages-gewinner-verlierer-2026-12-07"></r724:quelle>
+  <r724:quelle url="https://www.finanzen.net/nachricht/aktien/montagshandel-in-frankfurt-dax-liegt-zum-handelsende-im-minus-16106314"></r724:quelle>
+  <r724:quelle url="https://www.onvista.de/news/2026/12-07-aktien-frankfurt-schluss-dax-kann-starken-lauf-nicht-fortsetzen-0-10-26588263"></r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+<title>TKMS meldet Rekordjahr — Auftragsbestand steigt auf 24,6 Milliarden Euro</title>
+<link>https://radar724.de/posts/2026-12-07-abends.html#artikel-5</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-07-abends.html#artikel-5</guid>
+<pubDate>Mon, 07 Dec 2026 18:49:00 +0100</pubDate>
+<description>TKMS verzeichnete das erfolgreichste Geschäftsjahr seiner Geschichte: Auftritsrekord von 24,6 Milliarden Euro, Umsatz plus 24 Prozent, erstmals Dividende. Die Aktie fiel dennoch wegen des Ausblicks.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tkmsgroup.com/news/article/tkms-reports-its-most-successful-fiscal-year-order-backlog-sales-and-profitability-rise-significantly-further-profitability-increase-expected"></r724:quelle>
+  <r724:quelle url="https://www.produktion.de/ruestung-aerospace/tkms-uebertrifft-erwartungen-zahlt-erstmals-dividende-und-erreicht-mittelfristziel-frueher/2779662"></r724:quelle>
+  <r724:quelle url="https://ms-aktuell.de/welt/tkms-aktie-jahreszahlen-07-12-2026/"></r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Update: Eisenkots Minderheitsregierung — Knesset-Votum frühestens am Mittwoch</title>
+<link>https://radar724.de/posts/2026-12-07-abends.html#artikel-6</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-07-abends.html#artikel-6</guid>
+<pubDate>Mon, 07 Dec 2026 18:49:00 +0100</pubDate>
+<description>Eisenkots Block kommt auf 47 von 120 Knesset-Sitzen. Das Vertrauensvotum könnte schon am Mittwoch anstehen; bis dahin laufen die Verhandlungen mit den Ultraorthodoxen weiter.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/ausland/asien/israel-eisenkot-regierungsbildung-108.html"></r724:quelle>
+  <r724:quelle url="https://www.derstandard.at/story/3000000352886/eisenkot-will-israel-mit-minderheitsregierung-fuehren"></r724:quelle>
+  <r724:quelle url="https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next"></r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Russische Drohne schlägt vor deutscher Botschaft in Kiew ein</title>
+<link>https://radar724.de/posts/2026-12-07-abends.html#artikel-7</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-07-abends.html#artikel-7</guid>
+<pubDate>Mon, 07 Dec 2026 18:49:00 +0100</pubDate>
+<description>Russland griff die Ukraine in der Nacht mit 114 Kampfdrohnen an; 88 wurden nach ukrainischen Angaben abgefangen. In Kiew schlug eine Drohne vor der deutschen Botschaft ein.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-114.html"></r724:quelle>
+  <r724:quelle url="https://de.h.ua/2026/12/07/russland-greift-ukraine-mit-114-drohnen-an"></r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Rüstungsbranche meldet Rekordumsätze — 85 der Top-100-Konzerne wachsen</title>
+<link>https://radar724.de/posts/2026-12-07-abends.html#artikel-8</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-07-abends.html#artikel-8</guid>
+<pubDate>Mon, 07 Dec 2026 18:49:00 +0100</pubDate>
+<description>SIPRI meldet für 2025 Rekordumsätze der 100 größten Rüstungsfirmen; 85 von ihnen wuchsen. Die deutschen Konzerne im Ranking legten Berichten zufolge um rund 20 Prozent zu.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.sipri.org/media/press-release/2026/global-arms-industry-revenues-reach-record-high-85-top-100-arms-companies-report-growth"></r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
 <item>
 <title>Nvidia verschiebt Quartalsbericht: „materielle Schwächen“ in internen Kontrollen</title>
 <link>https://radar724.de/posts/2026-12-07-mittags.html#artikel-1</link>
@@ -19,6 +119,7 @@
   <r724:quelle url="https://apnews.com/article/nvidia-jensen-huang-sec-deadline-missed-0c915a08f80750566fd90d8086f9e270"></r724:quelle>
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>YouTube nimmt komplett KI-generierte Songs aus den Abo-Ausschüttungen heraus</title>
 <link>https://radar724.de/posts/2026-12-07-mittags.html#artikel-2</link>
@@ -31,6 +132,7 @@
   <r724:quelle url="https://www.musicbusinessworldwide.com/youtube-is-cutting-fully-ai-generated-tracks-out-of-its-subscription-payouts-and-launching-a-tool-to-detect-ai-clones-of-artists-singing-voices/"></r724:quelle>
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>MiniMax M4: Chinesischer KI-Anbieter öffnet Modell mit 2,74 Billionen Parametern</title>
 <link>https://radar724.de/posts/2026-12-07-mittags.html#artikel-3</link>
@@ -43,6 +145,7 @@
   <r724:quelle url="https://theairankings.com/daily/2026-12-07/"></r724:quelle>
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>DAX am Mittag kaum verändert — Halbleiter-Aktien belasten den Wochenauftakt</title>
 <link>https://radar724.de/posts/2026-12-07-mittags.html#artikel-4</link>
@@ -55,6 +158,7 @@
   <r724:quelle url="https://www.finanzen.net/nachricht/aktien/dax-aktuell-dax-im-aufwind-16105519"></r724:quelle>
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Eurozonen-Wirtschaft trotzt Energiepreisen: BIP wächst um 0,4 Prozent</title>
 <link>https://radar724.de/posts/2026-12-07-mittags.html#artikel-5</link>
@@ -67,6 +171,7 @@
   <r724:quelle url="https://www.rte.ie/news/business/2026/1207/1601966-gdp-eurozone-estimate/"></r724:quelle>
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Sentix: Konjunktur-Stimmung in Deutschland trübt sich erneut ein</title>
 <link>https://radar724.de/posts/2026-12-07-mittags.html#artikel-6</link>
@@ -79,6 +184,7 @@
   <r724:quelle url="https://ch.marketscreener.com/boerse-nachrichten/sentix-konjunkturindex-deutschland-im-dezember-wieder-schwaecher-ce7851d3db89ff27"></r724:quelle>
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>BepiColombo vor historischer Separation: In der Nacht zum 10. Dezember wird aus einer Mission eine Doppel-Mission</title>
 <link>https://radar724.de/posts/2026-12-07-mittags.html#artikel-7</link>
@@ -91,6 +197,7 @@
   <r724:quelle url="https://www.dlr.de/en/latest/news/2026/bepicolombo-arrives-at-mercury-next-the-two-orbiters-separate"></r724:quelle>
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>KI klärt nach OpenAI-Angaben den letzten offenen Fall der Poincaré-Vermutung — Fachwelt prüft</title>
 <link>https://radar724.de/posts/2026-12-07-mittags.html#artikel-8</link>
@@ -103,6 +210,7 @@
   <r724:quelle url="https://extrapolator.ai/2026/12/06/openai-smooth-4d-poincare-disproof/"></r724:quelle>
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>LG Energy Solution stoppt nach Cyberangriff alle Werke weltweit</title>
 <link>https://radar724.de/posts/2026-12-07-morgens.html#artikel-1</link>
@@ -115,6 +223,7 @@
 <r724:quelle url="https://www.straitstimes.com/business/battery-maker-lg-energy-solution-suspends-plants-globally-over-cyberattack"/>
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Update: China-gebundene Hacker sollen KI-Werkzeug „Artex“ gegen CIA und FBI eingesetzt haben</title>
 <link>https://radar724.de/posts/2026-12-07-morgens.html#artikel-2</link>
@@ -127,6 +236,7 @@
 <r724:quelle url="https://finance.yahoo.com/technology/ai/articles/china-linked-hackers-suspected-using-113000170.html"/>
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Anthropic-Frühinvestor Tallinn warnt vor „Auslöschung in den nächsten Jahren“</title>
 <link>https://radar724.de/posts/2026-12-07-morgens.html#artikel-3</link>
@@ -139,6 +249,7 @@
 <r724:quelle url="https://www.youtube.com/watch?v=mj8bAWEsiHc"/>
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Bill Gates nennt KI einen „Ersatz für menschliche Kognition“</title>
 <link>https://radar724.de/posts/2026-12-07-morgens.html#artikel-4</link>
@@ -151,6 +262,7 @@
 <r724:quelle url="https://aiuniversejournal.org/issues/2026-12-07/"/>
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Fed-Woche: Zinsschritt am Mittwoch gilt als sicher</title>
 <link>https://radar724.de/posts/2026-12-07-morgens.html#artikel-5</link>
@@ -163,6 +275,7 @@
 <r724:quelle url="https://aktiencheck.de/artikel/boersentermine-montag-7-dezember-2026-auftragseingang-tkms-airbus-sentix"/>
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Vor Merz-Gipfel: Kommunen warnen vor „Finanzkollaps“</title>
 <link>https://radar724.de/posts/2026-12-07-morgens.html#artikel-6</link>
@@ -175,6 +288,7 @@
 <r724:quelle url="https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101564314/deutsche-kommunen-es-ist-bereits-fuenf-nach-zwoelf.html"/>
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Rüstungsbranche meldet Rekordumsatz von 766 Milliarden Dollar</title>
 <link>https://radar724.de/posts/2026-12-07-morgens.html#artikel-7</link>
@@ -186,6 +300,7 @@
 <r724:quelle url="https://www.sipri.org/media/press-release/2026/global-arms-industry-revenues-reach-record-high-85-top-100-arms-companies-report-growth"/>
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Update: Eisenkot strebt Minderheitsregierung gegen Netanjahu an</title>
 <link>https://radar724.de/posts/2026-12-07-morgens.html#artikel-8</link>
@@ -198,6 +313,7 @@
 <r724:quelle url="https://www.zdfheute.de/newsticker/schlagzeilen-100.html"/>
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Nordzypern: Wiedervereinigungs-Partei CTP gewinnt vorgezogene Parlamentswahl</title>
 <link>https://radar724.de/posts/2026-12-07-morgens.html#artikel-9</link>
@@ -209,6 +325,7 @@
 <r724:quelle url="https://qncnews.com/2026/12/07/ctp-wins-northern-cyprus-election-one-seat-short-of-a-majority/"/>
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Jordanien berät über besseren Schutz humanitärer Helfer</title>
 <link>https://radar724.de/posts/2026-12-07-morgens.html#artikel-10</link>
@@ -220,6 +337,7 @@
 <r724:quelle url="https://www.tagesschau.de/ausland/asien/jordanien-konferenz-voelkerrecht-100.html"/>
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Update: Eisenkot meldet Herzog Regierungsbildung — 38. Regierung soll der Knesset vorgelegt werden</title>
 <link>https://radar724.de/posts/2026-12-06-nachts.html#artikel-1</link>
@@ -232,6 +350,7 @@
   <r724:quelle url="https://www.jpost.com/israel-news/politics-and-diplomacy/article-917230">The Jerusalem Post</r724:quelle>
   <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Formel-1-Finale: Antonelli erster italienischer Weltmeister seit 1953 — Verstappen holt Rekordsieg in Abu Dhabi</title>
 <link>https://radar724.de/posts/2026-12-06-nachts.html#artikel-2</link>
@@ -243,6 +362,7 @@
   <r724:quelle url="https://www.formula1.com/en/latest/article/from-surviving-setbacks-to-making-history-antonellis-incredible-journey-to-his-f1-title.7as9Pn0nJF9dFsCv2F6Uis">formula1.com</r724:quelle>
   <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Gambia: Barrow gewinnt dritte Amtszeit — knapp vor Herausforderer Darboe</title>
 <link>https://radar724.de/posts/2026-12-06-nachts.html#artikel-3</link>
@@ -255,6 +375,7 @@
   <r724:quelle url="https://apnews.com/article/gambia-election-bb0f65c7554772af2c37189d6b6f079f">AP</r724:quelle>
   <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Nordzypern wählt: Opposition in Umfragen vorn — erste Ergebnisse in der Nacht erwartet</title>
 <link>https://radar724.de/posts/2026-12-06-nachts.html#artikel-4</link>
@@ -266,6 +387,7 @@
   <r724:quelle url="https://www.tagesschau.de/ausland/europa/nordzypern-wahl-104.html">tagesschau</r724:quelle>
   <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>FBI weitet KI-Warnung aus: Autonome Angriffs-Frameworks seit Oktober im Einsatz</title>
 <link>https://radar724.de/posts/2026-12-06-nachts.html#artikel-5</link>
@@ -278,6 +400,7 @@
   <r724:quelle url="https://timesof.ai/2026/12/cisa-says-ai-attack-frameworks-hit-federal-agencies-fbi-launches-countershift">timesof.ai</r724:quelle>
   <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>OpenAI stellt GPT-6.2 Astra und Sol vor — sparsames Modell knapp hinter dem Frontier-Bruder</title>
 <link>https://radar724.de/posts/2026-12-06-nachts.html#artikel-6</link>
@@ -290,6 +413,7 @@
   <r724:quelle url="https://aibriefs.news/briefing/2026-12-06">AIBriefs</r724:quelle>
   <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Berkeley-Benchmark FantasticML: KI-Agenten schlagen auf 45 von 48 Aufgaben die beste publizierte Methode</title>
 <link>https://radar724.de/posts/2026-12-06-nachts.html#artikel-7</link>
@@ -302,6 +426,7 @@
   <r724:quelle url="https://ai.info/daily/2026-12-06">AI.info</r724:quelle>
   <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>BepiColombo vor Premieren-Schritt: Erstmals sollen zwei Orbiter gleichzeitig den Merkur umkreisen</title>
 <link>https://radar724.de/posts/2026-12-06-nachts.html#artikel-8</link>
@@ -313,6 +438,7 @@
   <r724:quelle url="https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december">ESA</r724:quelle>
   <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>ESA strebt eigenes bemanntes Raumschiff an — Entscheid beim Ministerrat Mitte Dezember</title>
 <link>https://radar724.de/posts/2026-12-06-nachts.html#artikel-9</link>
@@ -324,6 +450,7 @@
   <r724:quelle url="https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/">Ars Technica</r724:quelle>
   <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>ICEYE startet drei neue Radar-Satelliten — Produktion soll sich bis 2027 verdoppeln</title>
 <link>https://radar724.de/posts/2026-12-06-nachts.html#artikel-10</link>
@@ -335,6 +462,7 @@
   <r724:quelle url="https://www.iceye.com/newsroom/press-releases/three-new-iceye-satellites-including-one-for-mda-chorus-successfully-launched">ICEYE</r724:quelle>
   <r724:ki>true</r724:ki>
 </item>
+
 <item>
   <title>Israel: Eisenkot will neue Regierung kommende Woche vorstellen</title>
   <link>https://radar724.de/posts/2026-12-06-abends.html#artikel-1</link>
@@ -348,6 +476,7 @@
   <r724:quelle url="https://www.swissinfo.ch/ger/eisenkot-plant-neue-regierung-in-israel-erst-kommende-woche/92489477"/>
   <r724:ki>true</r724:ki>
 </item>
+
 <item>
   <title>Update: Grünen-Parteitag bestätigt Doppelspitze — Giegold wird Generalsekretär</title>
   <link>https://radar724.de/posts/2026-12-06-abends.html#artikel-2</link>
@@ -361,6 +490,7 @@
   <r724:quelle url="https://www.zdfheute.de/politik/deutschland/gruene-bundesparteitag-satzung-diskussion-mitglieder-100.html"/>
   <r724:ki>true</r724:ki>
 </item>
+
 <item>
   <title>Steinmeier zu Abschiedsbesuch in Israel eingetroffen</title>
   <link>https://radar724.de/posts/2026-12-06-abends.html#artikel-3</link>
@@ -374,6 +504,7 @@
   <r724:quelle url="https://www.juedische-allgemeine.de/israel/bundespraesident-reist-nach-israel-abschied-von-herzog/"/>
   <r724:ki>true</r724:ki>
 </item>
+
 <item>
   <title>Deutsche Gasspeicher nur noch zu 48 Prozent gefüllt</title>
   <link>https://radar724.de/posts/2026-12-06-abends.html#artikel-4</link>
@@ -387,6 +518,7 @@
   <r724:quelle url="https://www.bundesnetzagentur.de/DE/Gasversorgung/aktuelle_gasversorgung/start.html"/>
   <r724:ki>true</r724:ki>
 </item>
+
 <item>
   <title>Bitcoin erholt sich nach Kapitulations-Woche — 26 Prozent unter Wochenbeginn</title>
   <link>https://radar724.de/posts/2026-12-06-abends.html#artikel-5</link>
@@ -400,6 +532,7 @@
   <r724:quelle url="https://bitwiseinvestments.eu/de/blog/regular-updates/from-ai-stress-to-monetary-relief-12-2026/"/>
   <r724:ki>true</r724:ki>
 </item>
+
 <item>
   <title>Shanghai meldet Dezember-Rekord: 26,6 Grad</title>
   <link>https://radar724.de/posts/2026-12-06-abends.html#artikel-6</link>
@@ -413,6 +546,7 @@
   <r724:quelle url="https://www.derstandard.de/story/3000000352824/266-grad-celsius-shanghai-mit-neuer-rekordtemperatur-im-dezember"/>
   <r724:ki>true</r724:ki>
 </item>
+
 <item>
   <title>Greenpeace: Nur zwei von 33 geplanten Mega-Rechenzentren vertretbar</title>
   <link>https://radar724.de/posts/2026-12-06-abends.html#artikel-7</link>
@@ -426,6 +560,7 @@
   <r724:quelle url="https://www.tagesschau.de/inland/regional/brandenburg/rbb-brandenburg-greenpeace-kritisiert-geplante-rechenzentren-100.html"/>
   <r724:ki>true</r724:ki>
 </item>
+
 <item>
   <title>Update: Pakistanische Armee beendet Geiselnahme an Mine Reko Diq — acht Geiseln getötet</title>
   <link>https://radar724.de/posts/2026-12-06-mittags.html#artikel-1</link>
@@ -439,6 +574,7 @@
   <r724:quelle url="https://www.dawn.com/news/2049360"/>
   <r724:ki>true</r724:ki>
 </item>
+
 <item>
   <title>Tarif-Einigung bei Mercedes-Benz: Alle deutschen Werke bleiben erhalten</title>
   <link>https://radar724.de/posts/2026-12-06-mittags.html#artikel-2</link>
@@ -452,6 +588,7 @@
   <r724:quelle url="https://www.br.de/nachrichten/wirtschaft/einigung-bei-mercedes-benz-mehr-arbeit-bei-gleichem-lohn,VcwoiZt"/>
   <r724:ki>true</r724:ki>
 </item>
+
 <item>
   <title>OpenAI und Anthropic melden Verschlüsselungs-Schwächen — Umstieg auf Post-Quanten-Kryptografie vorgezogen</title>
   <link>https://radar724.de/posts/2026-12-06-mittags.html#artikel-3</link>
@@ -465,6 +602,7 @@
   <r724:quelle url="https://www.anthropic.com/news/joint-statement-cryptography"/>
   <r724:ki>true</r724:ki>
 </item>
+
 <item>
   <title>„React2Keys“: KI-gestützte Kampagne erbeutet mehr als 50.000 Zugangsdaten</title>
   <link>https://radar724.de/posts/2026-12-06-mittags.html#artikel-4</link>
@@ -478,6 +616,7 @@
   <r724:quelle url="https://www.cyberdeutsch.com/posts/1453-react2keys-ki-gestuetzte-kampagne-erbeutet-zugangsdaten-von-400-organisationen/"/>
   <r724:ki>true</r724:ki>
 </item>
+
 <item>
   <title>Israel tötet Hamas-Militärchef Nafez Sabih in Gaza-Stadt</title>
   <link>https://radar724.de/posts/2026-12-06-mittags.html#artikel-5</link>
@@ -491,6 +630,7 @@
   <r724:quelle url="https://de.euronews.com/2026/12/06/israel-greift-erneut-hamas-militarchef-an-nafez-sabih-offenbar-in-gaza-getotet"/>
   <r724:ki>true</r724:ki>
 </item>
+
 <item>
   <title>CIA-Chef Ratcliffe: Verhandlungsfenster für Ukraine frühestens im Frühjahr</title>
   <link>https://radar724.de/posts/2026-12-06-mittags.html#artikel-6</link>
@@ -504,6 +644,7 @@
   <r724:quelle url="https://www.rferl.org/a/cia-ratcliffe-ukraine-putin-war-negotiations-iran/33914191.html"/>
   <r724:ki>true</r724:ki>
 </item>
+
 <item>
   <title>Deutsche Autobauer verlieren laut EY-Analyse weiter den Anschluss</title>
   <link>https://radar724.de/posts/2026-12-06-mittags.html#artikel-7</link>
@@ -517,144 +658,6 @@
   <r724:quelle url="https://www.zeit.de/news/2026-12/06/deutsche-autobauer-verlieren-weiter-den-anschluss"/>
   <r724:ki>true</r724:ki>
 </item>
-<item>
-  <title>Bitcoin setzt Erholung fort: Rund 41.400 Euro am Sonntagmittag</title>
-  <link>https://radar724.de/posts/2026-12-06-mittags.html#artikel-8</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-06-mittags.html#artikel-8</guid>
-  <pubDate>Sun, 06 Dec 2026 12:10:11 +0100</pubDate>
-  <description>Bitcoin notierte am Sonntagmittag bei rund 41.400 Euro und hat sich damit weiter vom Zweijahrestief entfernt. Gegenüber der Morgenausgabe ergibt sich ein Plus von 2,3 Prozent.</description>
-  <category>Wirtschaft &amp; Finanzen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://coinmarketcap.com/currencies/bitcoin/"/>
-  <r724:quelle url="https://www.coingecko.com/en/coins/bitcoin"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Grüne bestätigen Brantner und Banaszak an der Parteispitze</title>
-  <link>https://radar724.de/posts/2026-12-06-morgens.html#artikel-1</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-06-morgens.html#artikel-1</guid>
-  <pubDate>Sun, 06 Dec 2026 06:27:19 +0100</pubDate>
-  <description>Die Grünen haben ihre Vorsitzenden im Amt bestätigt: Brantner erhielt 80,26 Prozent, Banaszak 81,77 Prozent der Stimmen. Neuer Generalsekretär wird Sven Giegold (87,2 Prozent). Der Parteitag beschloss zudem eine Vermögensteuer ab 100 Millionen Euro.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/eilmeldung/gruene-vorsitzende-banaszak-brantner-100.html"></r724:quelle>
-  <r724:quelle url="https://www.zdfheute.de/politik/deutschland/gruene-brantner-banaszak-vorsitzende-parteitag-100.html"></r724:quelle>
-  <r724:quelle url="https://www.br.de/nachrichten/deutschland-welt/gruenen-vorsitzende-brantner-und-banaszak-wiedergewaehlt,VcvwMkO"></r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>„Wetten, dass..?"-Comeback gelungen: Kaulitz-Zwillinge empfangen Europa-Rekordpublikum</title>
-  <link>https://radar724.de/posts/2026-12-06-morgens.html#artikel-9</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-06-morgens.html#artikel-9</guid>
-  <pubDate>Sun, 06 Dec 2026 06:27:19 +0100</pubDate>
-  <description>Europas größte TV-Show ist zurück: Das Comeback von „Wetten, dass..?" mit Bill und Tom Kaulitz kam beim Publikum gut an. Für die Zwillinge, in den USA als Band Tokio Hotel bekannt, war es ein einmaliger Auftritt — ein „Wir sind wieder weg" inklusive.</description>
-  <category>Kultur &amp; Medien</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/inland/regional/sachsenanhalt/show-kaulitz-gaeste-hotel-samstag-abend,wetten-dass-196.html"></r724:quelle>
-  <r724:quelle url="https://presseportal.zdf.de/pressemitteilung/wetten-dass-europas-groesste-tv-show-kehrt-mit-bill-und-tom-kaulitz-zurueck"></r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Update: Nvidia räumt „wesentliche Schwächen" in Finanzkontrollen ein</title>
-  <link>https://radar724.de/posts/2026-12-06-morgens.html#artikel-2</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-06-morgens.html#artikel-2</guid>
-  <pubDate>Sun, 06 Dec 2026 06:27:19 +0100</pubDate>
-  <description>Das veröffentlichte Vernehmungsprotokoll gegen Nvidia-Chef Jensen Huang umfasst 253 Seiten: 138 Mal sagte Huang, er könne sich nicht erinnern. Gegenüber der SEC räumt Nvidia „wesentliche Schwächen" in den Finanzkontrollen ein und verschiebt den Quartalsbericht. Am 10. Dezember muss Huang erneut vor den Geheimausschuss.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/ausland/amerika/huang-protokoll-100.html"></r724:quelle>
-  <r724:quelle url="https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101562758/us-kongress-veroeffentlicht-protokoll-von-nvidia-chef-huang.html"></r724:quelle>
-  <r724:quelle url="https://www.all-ai.de/news/beitrage2026/nvidia-geheimprotokoll-jensen-huang"></r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Smart Glasses unter Druck: Hubig fordert EU-weite Regulierung</title>
-  <link>https://radar724.de/posts/2026-12-06-morgens.html#artikel-3</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-06-morgens.html#artikel-3</guid>
-  <pubDate>Sun, 06 Dec 2026 06:27:19 +0100</pubDate>
-  <description>Bundesjustizministerin Stefanie Hubig fordert eine EU-weite Regulierung der Nutzung von Smart Glasses. Das britische Parlament berät über ein Verbot, Norwegen prüft Einschränkungen, der Verbraucherzentrale-Bund klagt gegen Meta. Kritiker bemängeln Aufnahmen ohne Einwilligung von Passanten.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.n-tv.de/ticker/Smart-Glasses-Justizministerin-Hubig-fordert-EU-Regulierung-fuer-Nutzung-id31610009.html"></r724:quelle>
-  <r724:quelle url="https://www.heise.de/news/Smart-Glasses-In-der-EU-formiert-sich-Widerstand-11326437.html"></r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>BSW verliert Großspender und vier Gründungsmitglieder</title>
-  <link>https://radar724.de/posts/2026-12-06-morgens.html#artikel-4</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-06-morgens.html#artikel-4</guid>
-  <pubDate>Sun, 06 Dec 2026 06:27:19 +0100</pubDate>
-  <description>Mehrere Großspender mit mehr als acht Millionen Euro Zuwendungen und vier Gründungsmitglieder sind aus der BSW ausgetreten. Den Anlass bildet der Kurs der Partei an die AfD heran, den die Ausgetretenen als Verrat am Gründungsauftrag bewerten.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/inland/innenpolitik/bsw-grossspender-treten-aus-100.html"></r724:quelle>
-  <r724:quelle url="https://www.n-tv.de/politik/Grossspender-verlassen-BSW-wegen-AfD-Annaeherung-id31613328.html"></r724:quelle>
-  <r724:quelle url="https://taz.de/Grossspender-verlassen-BSW/!6236409/"></r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Frankreich: Proteste gegen umstrittenes Bankett in Vannes bleiben ohne Eskalation</title>
-  <link>https://radar724.de/posts/2026-12-06-morgens.html#artikel-5</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-06-morgens.html#artikel-5</guid>
-  <pubDate>Sun, 06 Dec 2026 06:27:19 +0100</pubDate>
-  <description>In der bretonischen Stadt Vannes ist das umstrittene „Banquet du canon français" unter Polizeischutz über die Bühne gegangen. Die Polizei setzte Wasserwerfer und Tränengas gegen Protestierende ein, zwei Personen wurden festgenommen — eine befürchtete Eskalation blieb aus.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.france24.com/fr/info-en-continu/20261205-manifestation-et-banquet-du-canon-fran%C3%A7ais-samedi-sous-tension-%C3%A0-vannes"></r724:quelle>
-  <r724:quelle url="https://france3-regions.franceinfo.fr/bretagne/morbihan/vannes/banquet-du-canon-francais-a-vannes-3-000-convives-attendus-face-a-face-entre-les-manifestants-et-les-forces-de-l-ordre-3461276.html"></r724:quelle>
-  <r724:quelle url="https://www.rfi.fr/en/france/20261205-france-protesters-rally-against-vannes-banquets-they-view-as-far-right-events"></r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>EU-Pläne für Autos: Abkehr vom strikten Verbrenner-Aus geplant</title>
-  <link>https://radar724.de/posts/2026-12-06-morgens.html#artikel-6</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-06-morgens.html#artikel-6</guid>
-  <pubDate>Sun, 06 Dec 2026 06:27:19 +0100</pubDate>
-  <description>Statt eines festen Enddatums für den Verbrenner sollen verbindliche Made-in-Europe-Quoten und angepasste Flottenzielwerte den Autostandort Europa stärken. Der EU-Rat will am Mittwoch seine Position festlegen, das Parlament stimmt am 15. Dezember ab; eine Einigung gilt erst für Anfang 2027 als wahrscheinlich.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.isi.fraunhofer.de/de/blog/2026/verbrenner-aus-aenderung-flottenzielwerte-kommission-platform-agreement-auswirkungen.html"></r724:quelle>
-  <r724:quelle url="https://www.zdfheute.de/wirtschaft/eu-parlament-abstimmung-aufweichung-verbrenner-aus-100.html"></r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
   </channel>
 </rss>
