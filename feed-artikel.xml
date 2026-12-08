@@ -6,7 +6,116 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Tue, 08 Dec 2026 06:05:00 +0100</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 12:47:00 +0100</lastBuildDate>
+
+<item>
+<title>Update: Sachsen-Anhalt wählt Siegmund zum ersten AfD-Ministerpräsidenten</title>
+<link>https://radar724.de/posts/2026-12-08-mittags.html#artikel-1</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-08-mittags.html#artikel-1</guid>
+<pubDate>Tue, 08 Dec 2026 12:47:00 +0100</pubDate>
+<description>Siegmund erhielt im zweiten Wahlgang 44 Stimmen und wird Ministerpräsident — erstmals stellt die AfD in einem Bundesland den Regierungschef. Zieschang kam auf 25 Stimmen.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.ndr.de/nachrichten/info/sachsen-anhalt-afd-kandidat-siegmund-ist-neuer-ministerpraesident,sachsen-anhalt-224.html"/>
+  <r724:quelle url="https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/siegmund-landtag-ergebnis-zieschang-dienstag,liveticker-ministerpraesident-wahl-106.html"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Update: Nato-Chef Rutte nimmt KI-Warnung zur Verschlüsselung ernst</title>
+<link>https://radar724.de/posts/2026-12-08-mittags.html#artikel-2</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-08-mittags.html#artikel-2</guid>
+<pubDate>Tue, 08 Dec 2026 12:47:00 +0100</pubDate>
+<description>OpenAI und Anthropic ziehen die Umstellung auf Post-Quanten-Kryptografie auf das erste Halbjahr 2027 vor. Eine akute Bedrohung sehen die Unternehmen nicht.</description>
+<category>Tech &amp; KI</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html"/>
+  <r724:quelle url="https://www.zeit.de/news/2026-12/06/ki-firmen-finden-schwaechen-bei-internet-verschluesselung"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+<title>US-Außenministerium nimmt gehacktes Zahlungs-Tool vom Netz</title>
+<link>https://radar724.de/posts/2026-12-08-mittags.html#artikel-3</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-08-mittags.html#artikel-3</guid>
+<pubDate>Tue, 08 Dec 2026 12:47:00 +0100</pubDate>
+<description>Das Zahlungswerkzeug SHIFTS für Botschaften und im Ausland lebende US-Bürger war Berichten zufolge vor rund zwei Wochen kompromittiert worden. Zuletzt waren auch FBI, CIA und das US-Landwirtschaftsministerium Ziel von Angriffen.</description>
+<category>Tech &amp; KI</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html"/>
+  <r724:quelle url="https://www.n-tv.de/ticker/US-Aussenministerium-meldet-Hackerangriff-id31621567.html"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Update: Thyssenkrupp steigert bereinigtes EBIT auf 804 Millionen Euro</title>
+<link>https://radar724.de/posts/2026-12-08-mittags.html#artikel-4</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-08-mittags.html#artikel-4</guid>
+<pubDate>Tue, 08 Dec 2026 12:47:00 +0100</pubDate>
+<description>Auftragseingang 38,9 Milliarden Euro, Überschuss 28 Millionen Euro, Dividende von 0,15 Euro je Aktie vorgeschlagen. Der Konzern weist auf die geplante Trennung der Marinesparte TKMS hin.</description>
+<category>Wirtschaft &amp; Finanzen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.thyssenkrupp.com/de/pressedetailseite/thyssenkrupp-steigert-im-geschaftsjahr-20252026-operative-ertragskraft-und-erzielt-wichtige-fortschritte-bei-der-transformation-97219"/>
+  <r724:quelle url="https://www.zeit.de/news/2026-12/08/thyssenkrupp-steigert-gewinn-dividende-soll-gleich-bleiben"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+<title>DAX zum Mittag kaum verändert vor Fed-Entscheid</title>
+<link>https://radar724.de/posts/2026-12-08-mittags.html#artikel-5</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-08-mittags.html#artikel-5</guid>
+<pubDate>Tue, 08 Dec 2026 12:47:00 +0100</pubDate>
+<description>Nach freundlichem Start gibt der Leitindex Gewinne zurück und notiert bei etwa 25.813 Punkten. Am Mittwoch entscheidet die US-Notenbank über den Leitzins.</description>
+<category>Wirtschaft &amp; Finanzen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.finanzen.net/nachricht/aktien/starker-wochentag-in-frankfurt-zum-start-des-dienstagshandels-pluszeichen-im-dax-16107161"/>
+  <r724:quelle url="https://www.onvista.de/news/2026/12-08-aktien-frankfurt-dax-gibt-gewinne-ab-weitere-erholung-steht-auf-der-kippe-0-10-26588675"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Industrie-Auftragseingang sinkt im Oktober um 3,1 Prozent</title>
+<link>https://radar724.de/posts/2026-12-08-mittags.html#artikel-6</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-08-mittags.html#artikel-6</guid>
+<pubDate>Tue, 08 Dec 2026 12:47:00 +0100</pubDate>
+<description>Ohne Großaufträge betrug das Minus 5,9 Prozent; Inlandsaufträge fielen deutlich, Auslandsaufträge legten zu. Der Septemberwert wurde auf plus 4,9 Prozent korrigiert.</description>
+<category>Wirtschaft &amp; Finanzen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_423_421.html"/>
+  <r724:quelle url="https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/Verarbeitendes-Gewerbe/2026/20261207-entwicklung-verarbeitendes-gewerbe-okt.html"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Neue EU-Fusionsleitlinien erleichtern große Zusammenschlüsse</title>
+<link>https://radar724.de/posts/2026-12-08-mittags.html#artikel-7</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-08-mittags.html#artikel-7</guid>
+<pubDate>Tue, 08 Dec 2026 12:47:00 +0100</pubDate>
+<description>Forschung, Nachhaltigkeit und Importunabhängigkeit sollen künftig als Argumente für Fusionen zählen; die Regeln gelten ab Januar für neue Anmeldungen.</description>
+<category>Wirtschaft &amp; Finanzen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://germany.representation.ec.europa.eu/nachrichten-und-veranstaltungen/pressemitteilungen/eu-kommission-verabschiedet-neue-eu-fusionsleitlinien-2026-12-07_de"/>
+  <r724:quelle url="https://de.euronews.com/2026/12/07/spielraum-europaeische-konzerne-eu-wirtschaft"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Wadephul fordert in Peking Verantwortung Chinas im Ukraine-Krieg</title>
+<link>https://radar724.de/posts/2026-12-08-mittags.html#artikel-8</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-08-mittags.html#artikel-8</guid>
+<pubDate>Tue, 08 Dec 2026 12:47:00 +0100</pubDate>
+<description>Der Außenminister kritisierte eine Russland zugutekommende Haltung Pekens und warb für faire Handelsregeln — zugleich erhöhte er den Druck auf Moskau.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/ausland/asien/china-deutschland-wadephul-100.html"/>
+  <r724:quelle url="https://www.zeit.de/politik/ausland/2026-12/johann-wadephul-china-wang-yi-peking-ukraine"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Ecuador: Kokain in Bananen-Exporten — Netzwerk zerschlagen</title>
+<link>https://radar724.de/posts/2026-12-08-mittags.html#artikel-9</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-08-mittags.html#artikel-9</guid>
+<pubDate>Tue, 08 Dec 2026 12:47:00 +0100</pubDate>
+<description>Rund acht Tonnen Kokain sichergestellt, 16 Festnahmen. Betroffen war demnach auch ein Unternehmen aus dem Umfeld von Präsident Noboa.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.elpais.com.uy/mundo/desarticulan-red-narco-en-ecuador-que-ocultaba-cocaina-en-envios-de-fruta-de-la-familia-del-presidente-noboa"/>
+  <r724:quelle url="https://www.n-tv.de/panorama/Ecuadors-Polizei-findet-Kokain-in-Containern-einer-Praesidentenfirma-id31620283.html"/>
+  <r724:ki>true</r724:ki>
+</item>
 <item>
 <title>EZB-Wechsel: EU-Ausschuss billigt Hernández de Cos mit 41 zu 1 Stimmen</title>
 <link>https://radar724.de/posts/2026-12-08-morgens.html#artikel-1</link>
@@ -504,110 +613,5 @@
 <r724:quelle url="https://www.sipri.org/media/press-release/2026/global-arms-industry-revenues-reach-record-high-85-top-100-arms-companies-report-growth"/>
 <r724:ki>true</r724:ki>
 </item>
-<item>
-<title>Update: Eisenkot strebt Minderheitsregierung gegen Netanjahu an</title>
-<link>https://radar724.de/posts/2026-12-07-morgens.html#artikel-8</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-07-morgens.html#artikel-8</guid>
-<pubDate>Mon, 07 Dec 2026 06:27:02 +0100</pubDate>
-<description>Gadi Eisenkot will der Knesset eine Regierung mit nur 47 von 120 Sitzen vorlegen. Die als Notstandsregierung geplante Minderheitslösung müsste Netanjahu per Vertrauensvotum ablösen; arabische Abgeordnete könnten den Ausschlag geben.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.tagesschau.de/ausland/asien/eisenkot-israel-regierungsbildung-100.html"/>
-<r724:quelle url="https://www.zdfheute.de/newsticker/schlagzeilen-100.html"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Nordzypern: Wiedervereinigungs-Partei CTP gewinnt vorgezogene Parlamentswahl</title>
-<link>https://radar724.de/posts/2026-12-07-morgens.html#artikel-9</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-07-morgens.html#artikel-9</guid>
-<pubDate>Mon, 07 Dec 2026 06:27:02 +0100</pubDate>
-<description>Die für eine föderale Wiedervereinigung eintretende CTP kommt nach vorläufigen Ergebnissen auf 25 der 50 Sitze und liegt mit 40,18 Prozent klar vorn. Sie beendet damit sieben Jahre nationalistischer Regierung mit Zwei-Staaten-Kurs.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://qncnews.com/2026/12/07/ctp-wins-northern-cyprus-election-one-seat-short-of-a-majority/"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Jordanien berät über besseren Schutz humanitärer Helfer</title>
-<link>https://radar724.de/posts/2026-12-07-morgens.html#artikel-10</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-07-morgens.html#artikel-10</guid>
-<pubDate>Mon, 07 Dec 2026 06:27:02 +0100</pubDate>
-<description>In Amman beginnt eine hochrangige Konferenz zum Schutz von Helfern in Konflikten. Anlass ist die wachsende Zahl getöteter Helfer und der nach Angaben der Organisatoren rasch schwindende Respekt vor den Schutzzeichen des humanitären Völkerrechts.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.tagesschau.de/ausland/asien/jordanien-konferenz-voelkerrecht-100.html"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Update: Eisenkot meldet Herzog Regierungsbildung — 38. Regierung soll der Knesset vorgelegt werden</title>
-<link>https://radar724.de/posts/2026-12-06-nachts.html#artikel-1</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-06-nachts.html#artikel-1</guid>
-<pubDate>Sun, 06 Dec 2026 23:37:16 +0100</pubDate>
-<description>Ex-Militärchef Gadi Eisenkot hat Israels Staatspräsident Herzog kurz vor Fristablauf die Bildung einer Koalition gemeldet. Die als Notstandsregierung geplante 38. Regierung soll Netanjahus Führung per Vertrauensvotum ablösen.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/ausland/asien/eisenkot-israel-regierungsbildung-100.html">tagesschau</r724:quelle>
-  <r724:quelle url="https://www.jpost.com/israel-news/politics-and-diplomacy/article-917230">The Jerusalem Post</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Formel-1-Finale: Antonelli erster italienischer Weltmeister seit 1953 — Verstappen holt Rekordsieg in Abu Dhabi</title>
-<link>https://radar724.de/posts/2026-12-06-nachts.html#artikel-2</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-06-nachts.html#artikel-2</guid>
-<pubDate>Sun, 06 Dec 2026 23:37:16 +0100</pubDate>
-<description>Beim Saisonfinale in Abu Dhabi gewann Max Verstappen zum sechsten Mal und übertraf Hamiltons Rekord. Kimi Antonelli krönte seine zweite Saison mit dem Titel — als erster Italiener seit Ascari 1953; Mercedes holte auch die Konstrukteurs-Wertung.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.formula1.com/en/latest/article/from-surviving-setbacks-to-making-history-antonellis-incredible-journey-to-his-f1-title.7as9Pn0nJF9dFsCv2F6Uis">formula1.com</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Gambia: Barrow gewinnt dritte Amtszeit — knapp vor Herausforderer Darboe</title>
-<link>https://radar724.de/posts/2026-12-06-nachts.html#artikel-3</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-06-nachts.html#artikel-3</guid>
-<pubDate>Sun, 06 Dec 2026 23:37:16 +0100</pubDate>
-<description>Amtsinhaber Adama Barrow hat die gambische Präsidentschaftswahl mit rund 39 Prozent vor Ousainou Darboe (rund 34,5 Prozent) gewonnen. Seine dritte Amtszeit war umstritten, eine rückwirkende Amtszeit-Begrenzung war an der Verfassungsreform gescheitert.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/multimedia/audio/audio-3638944.html">tagesschau</r724:quelle>
-  <r724:quelle url="https://apnews.com/article/gambia-election-bb0f65c7554772af2c37189d6b6f079f">AP</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Nordzypern wählt: Opposition in Umfragen vorn — erste Ergebnisse in der Nacht erwartet</title>
-<link>https://radar724.de/posts/2026-12-06-nachts.html#artikel-4</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-06-nachts.html#artikel-4</guid>
-<pubDate>Sun, 06 Dec 2026 23:37:16 +0100</pubDate>
-<description>Im international nicht anerkannten Nordzypern wurde ein neues Parlament gewählt. In Umfragen lag die wiedervereinigungsfreundliche Oppositions-CTP vorn; ein Machtwechsel könnte den Gesprächen über die Insel am 10. Dezember in New York Schub geben.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/ausland/europa/nordzypern-wahl-104.html">tagesschau</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-<title>FBI weitet KI-Warnung aus: Autonome Angriffs-Frameworks seit Oktober im Einsatz</title>
-<link>https://radar724.de/posts/2026-12-06-nachts.html#artikel-5</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-06-nachts.html#artikel-5</guid>
-<pubDate>Sun, 06 Dec 2026 23:37:16 +0100</pubDate>
-<description>Das FBI beschreibt in einer Warnung vom 5. Dezember KI-gesteuerte Kampagnen seit mindestens Oktober 2026: Mit Frameworks wie ARTEX automatisieren Angreifer Angriffe von der Aufklärung bis zum Datendiebstahl, weltweit gegen Behörden und kritische Infrastruktur.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.ic3.gov/PSA/2026/PSA261205">FBI/IC3</r724:quelle>
-  <r724:quelle url="https://timesof.ai/2026/12/cisa-says-ai-attack-frameworks-hit-federal-agencies-fbi-launches-countershift">timesof.ai</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-<title>OpenAI stellt GPT-6.2 Astra und Sol vor — sparsames Modell knapp hinter dem Frontier-Bruder</title>
-<link>https://radar724.de/posts/2026-12-06-nachts.html#artikel-6</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-06-nachts.html#artikel-6</guid>
-<pubDate>Sun, 06 Dec 2026 23:37:16 +0100</pubDate>
-<description>OpenAI kündigt das Frontier-Modell GPT-6.2 Astra und das effiziente Alltagsmodell GPT-6.2 Sol an. Beide sollen mehr Leistung bei weniger Tokens liefern; Sol liege im FrontierCode-2.0-Test nur 0,5 Punkte hinter Astra — bei einem Fünftel der Kosten.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://openai.com/index/introducing-gpt-6-2-astra-sol/">OpenAI</r724:quelle>
-  <r724:quelle url="https://aibriefs.news/briefing/2026-12-06">AIBriefs</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-
   </channel>
 </rss>
