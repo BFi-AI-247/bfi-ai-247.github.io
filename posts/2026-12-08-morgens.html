@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ausgabe #327 — WOCHENTAG, TT.MM.JJJJ — RADAR 724</title>
+<link rel="stylesheet" href="../styles/v2.css">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon-dark.svg">
+<style>
+/* Ausgaben-Standard (23.09.2026, Design_R3): Support-Zeile + Änderungs-Einzeiler */
+.support-slim{margin:14px 0 4px;padding:8px 14px;border:1px solid var(--line);border-radius:8px;background:var(--bg-raised);font-size:14.5px;line-height:1.5;color:inherit}
+.support-slim a{color:var(--accent)}
+.change-notice{color:var(--accent);font-size:10.5px}
+.change-notice a{color:var(--accent);text-decoration:underline}
+/* KI-Banner (27.09.2026, Betreiber-Vorgabe, Design_R3): WZG-Stil (nüchtern-dunkel #2c3440), kompakt, ZENTRIERT im Header zwischen Kicker und Menü */
+.ki-banner{display:block;width:fit-content;margin:0 auto 4px auto;padding:2px 8px;background:#2c3440;color:#e8ebee;font-size:11px;letter-spacing:1px;border-radius:2px;font-weight:600;text-align:center}
+/* Quellen-Design (24.09.2026, Betreiber-Entscheidung): Primärquelle unter der Überschrift, Zweitquellen unten */
+.source.credit{display:block;margin:2px 0 8px;font-size:11px;letter-spacing:.04em;color:inherit;opacity:.75}
+.source.credit a{font-weight:700}
+.source.secondary{display:block;margin-top:6px;font-size:11px;letter-spacing:.04em;color:inherit;opacity:.75;border-top:1px dotted var(--line);padding-top:4px}
+.source.secondary a{font-weight:700}
+/* Grüner Blink (24.09.2026, Betreiber-Vorgabe Roadmap P.60, Design_R3): statisches
+   Signal-Symbol (eigenes SVG, kein Emoji — font/plattform-unabhängig), 10px,
+   inline DIREKT VOR der "Auch berichtet durch:"-Zeile; Tooltip erklärt A/B. */
+.blink{display:inline-block;width:10px;height:10px;margin-right:5px;vertical-align:baseline;line-height:0}
+.blink svg{display:block}
+/* Ausgaben-Struktur (24.09.2026, Freigabe Björn_0; Design_R3, Testansicht ausgabe34_test.html):
+   1. TOP NEWS (stärkste Meldung, nur oben, Rubrik-Label)
+   2. BuyMeACoffee (GENAU EINMAL, feste Position)
+   3. GOOD NEWS (optional, positiv, Rubrik-Label)
+   4. INFOBOX "AUF EINEN BLICK" — einspaltige Liste, 9 Themen. "Heute ist ...":
+      Tages-Namen OHNE Link (Quelle welcher-tag-ist-heute.org nur in der
+      Quellenzeile unten genannt). ZEITUMSTELLUNG: Hinweis erst ab 7 Tagen
+      vor dem Termin als Zusatz in dieser Zeile.
+   5. Die drei Rubriken */
+.rubrik-ref{display:inline-block;margin:0 0 4px;font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);opacity:.85}
+#topnews .item h3{margin-top:2px}
+#goodnews .item h3{margin-top:2px}
+#goodnews{border-left:3px solid var(--accent);padding-left:14px;margin-left:-17px}
+#goodnews h2{color:var(--accent)}
+/* Infobox "Auf einen Blick" — EINSPALTIGE LISTE (Betreiber-Vorgabe 24.09.):
+   je Thema EINE ZEILE mit Label, Wert (+/-Veränderung) und kurzer Begründung;
+   auf Mobil bricht die Zeile um, max. 3 Zeilen je Thema durch kurze Texte. */
+.glance{margin:18px 0 22px;border:1px solid var(--line);border-radius:8px;background:var(--bg-raised);padding:12px 16px 10px}
+.glance h2{margin:0 0 8px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.glance ul{list-style:none;margin:0;padding:0}
+.glance li{font-size:13px;line-height:1.45;padding:4px 0;border-top:1px dotted var(--line)}
+.glance li:first-child{border-top:none}
+.glance li b{font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:11px;margin-right:6px}
+.glance .pos{color:#2f9e44;font-weight:700}
+.glance .neg{color:#c92a2a;font-weight:700}
+.glance-src{display:block;margin-top:8px;font-size:10px;opacity:.6}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site-header">
+<p class="kicker">RADAR 724 &middot; Ausgabe #327</p>
+<span class="ki-banner">KI-GENERIERT</span>
+<nav>
+<a href="../index.html">&laquo; Übersicht</a>
+<a href="../archive.html">Archiv</a>
+<a href="../about.html">Über diese Seite</a>
+</nav>
+</header>
+<main>
+<p class="meta">Dienstag, 08. Dezember 2026 &middot; Morgens &middot; erstellt um 06:05 Uhr (Europe/Berlin)</p>
+<p class="meta">Rubriken: Tech &amp; KI / Wirtschaft &amp; Finanzen / Klima &amp; Umwelt</p>
+<h1 class="post-title">EZB-Wechsel nimmt Gestalt an — Gericht rügt erfundene KI-Zitate — Mercedes sichert deutsche Werke</h1>
+
+<h2 class="section" id="topnews">TOP NEWS</h2>
+<div class="item" id="artikel-1">
+<span class="rubrik-ref">Rubrik: Wirtschaft &amp; Finanzen</span>
+<h3>EZB-Wechsel: EU-Ausschuss billigt Hernández de Cos mit 41 zu 1 Stimmen</h3>
+<span class="source credit">Grundlage dieses Beitrags: <a href="https://www.n-tv.de/wirtschaft/Hernandez-de-Cos-kommt-EZB-Praesidentenamt-einen-Schritt-naeher-id31620289.html" rel="noopener">Original lesen</a> — n-tv, Wirtschaftsmeldung.</span>
+<p>Der Wirtschaftsausschuss des EU-Parlaments hat den designierten EZB-Präsidenten Pablo Hernández de Cos mit 41 zu 1 Stimme gebilligt und damit dessen Weg ins Frankfurter Amt praktisch frei gemacht. Der Spanier kündigte an, Preis- und Finanzstabilität notfalls "entschlossen" zu verteidigen; Angebotsschocks wie im Gefolge des Iran-Konflikts bezeichnete er als härteste Probe für die Geldpolitik. Einigungskomplett: Der deutsche Ökonom Markus Brunnermeier soll EZB-Chefökonom werden, die Französin Boone künftig im Direktorium die Marktoperationen überwachen. (Datenstand: Dienstag, 08.12.2026.)</p>
+<span class="source secondary"><span class="blink" title="Geprüft: mindestens zwei unabhängige Zweitquellen oder Absolute Primärquelle"><svg width="10" height="10" viewBox="0 0 10 10" role="img" aria-label="Geprüfte Quelle"><circle cx="5" cy="5" r="4.4" fill="#2f9e44" stroke="#1e6b2e" stroke-width="1"/></svg></span>Auch berichtet durch: <a href="https://www.cash-online.de/a/hernandez-de-cos-eu-ausschuss-votiert-fuer-neuen-ezb-chef-732781/" rel="noopener">Cash</a> — <a href="https://www.theglobalbanker.com/european-parliament-committee-backs-pablo-hernandez-de-cos-as-ecb-president-by" rel="noopener">The Global Banker</a>.</span>
+</div>
+
+<p class="support-slim">&#9749; Gefällt Dir RADAR 724? Du kannst den Blog unkompliziert unterstützen: <a href="https://buymeacoffee.com/radar724" rel="noopener">buymeacoffee.com/radar724</a></p>
+
+<div class="glance" id="aufeinenblick">
+<h2>Auf einen Blick</h2>
+<ul>
+<li><b>WETTER FRANKFURT</b>−3 bis 1 Grad — kalt und bedeckt, örtlich gefrierender Regen; Glättegefahr am Morgen.</li>
+<li><b>Sonne</b>auf 08:10, unter 16:23 Uhr — kurzer, frostiger Adventstag.</li>
+<li><b>DAX</b>25.799 Punkte (Xetra-Schluss Montag) — Fed-Entscheid am Mittwoch gibt die Richtung vor; heute Thyssenkrupp-Zahlen.</li>
+<li><b>S&amp;P 500</b>7.222,54 Punkte <span class="neg">&minus;1,0 %</span> — Montagsschluss New York; Nvidia und Tesla belasteten.</li>
+<li><b>Öl (Brent)</b>rund 89,70 USD — Live-Notierung leicht nachgiebig; Markt verarbeitet Tanker-Brände in der Straße von Hormus.</li>
+<li><b>EUR / USD</b>1,0865 — EZB-Referenzkurs Montag, kaum verändert vor der Fed-Sitzung.</li>
+<li><b>Gold</b>rund 3.780 USD/Unze (Referenz Montag) — Anleger warten auf den Fed-Entscheid.</li>
+<li><b>Bitcoin</b>rund 43.510 EUR (6h &minus;1,1 % &middot; 24h &minus;1,3 %) — Erholung pausiert; Deltas gegen RADAR #326/#323.</li>
+<li><b>Heute ist ...</b>Dienstag — 342. Tag des Jahres.</li>
+</ul>
+<span class="glance-src">Datenstand 08.12.2026, ca. 06:05 Uhr · Wetter: Strukturierter Wetterdatendienst (Abfrage Frankfurt) · Kurse: OilPrice.com, EZB-Referenzkurs, BTC-Kursabruf, eigene RADAR-Referenzen #326/#323 · Heute ist .../Sonne: welcher-tag-ist-heute.org</span>
+</div>
+
+<h2 class="section">Tech &amp; KI</h2>
+<div class="item" id="artikel-2">
+<h3>„Die KI kann keinen Anwalt ersetzen&ldquo;: OLG Zweibrücken rügt erfundene Urteile im Schriftsatz</h3>
+<span class="source credit">Grundlage dieses Beitrags: <a href="https://olgzw.justiz.rlp.de/presse-aktuelles/detail/die-ki-kann-keinen-anwalt-ersetzen" rel="noopener">Original lesen</a> — Pfälzisches Oberlandesgericht Zweibrücken, amtliche Pressemitteilung.</span>
+<p>Das Oberlandesgericht Zweibrücken hat einen Rechtsanwalt ermahnt, in dessen Schriftsatz mehrere falsche und mutmaßlich erfundene Zitate höchstrichterlicher Entscheidungen standen. Das Gericht machte zugleich klar, dass künstliche Intelligenz im Anwaltsalltag nicht verboten ist — die Verantwortung für jeden Schriftsatz bleibt aber uneingeschränkt bei den Juristen. Ungeprüft aus KI-Werkzeugen übernommene Passagen können danach im Einzelfall sogar zur Unwirksamkeit von Schriftsätzen führen. (Datenstand: Dienstag, 08.12.2026.)</p>
+<span class="source secondary"><span class="blink" title="Geprüft: mindestens zwei unabhängige Zweitquellen oder Absolute Primärquelle"><svg width="10" height="10" viewBox="0 0 10 10" role="img" aria-label="Geprüfte Quelle"><circle cx="5" cy="5" r="4.4" fill="#2f9e44" stroke="#1e6b2e" stroke-width="1"/></svg></span>Auch berichtet durch: <a href="https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/olg-zweibruecken-4u10125-falsche-urteile-im-schrifts" rel="noopener">beck-aktuell</a> — <a href="https://www.rechtundpolitik.com/justiz/oberlandesgericht-zweibruecken/ungeprueft-uebernommene-ki-schriftsaetze" rel="noopener">Recht &amp; Politik</a>.</span>
+</div>
+<div class="item" id="artikel-3">
+<h3>Bitkom: KI-Startups lassen die Etablierten hinter sich — Kooperationen als Turbo</h3>
+<span class="source credit">Grundlage dieses Beitrags: <a href="https://www.bitkom.org/Presse/Presseinformation/Kuenstliche-Intelligenz-Startups-haengen-die-Etablierten-ab" rel="noopener">Original lesen</a> — Bitkom, Presseinformation (Verbandseigene Umfrage unter 101 Tech-Startups).</span>
+<p>Laut einer Bitkom-Umfrage unter 101 deutschen Tech-Startups ist künstliche Intelligenz dort längst kein Pilotprojekt mehr, sondern vielfach Kern des Geschäftsmodells — bei den etablierten Unternehmen der Gesamtwirtschaft sieht das der Verband deutlich anders. Bitkom-Präsident Ralf Wintergerst rief Konzerne und Mittelstände deshalb zur Kooperation auf: Der Weg über KI-Startups sei einer der schnellsten Wege, die Technologie ins eigene Unternehmen zu holen. (Datenstand: Dienstag, 08.12.2026, Umfrage vom 07.12.)</p>
+<span class="source secondary"><span class="blink" title="Geprüft: mindestens zwei unabhängige Zweitquellen oder Absolute Primärquelle"><svg width="10" height="10" viewBox="0 0 10 10" role="img" aria-label="Geprüfte Quelle"><circle cx="5" cy="5" r="4.4" fill="#2f9e44" stroke="#1e6b2e" stroke-width="1"/></svg></span>Auch berichtet durch: <a href="https://www.elektroniknet.de/karriere/arbeitswelt/startups-preschen-den-etablierten-bei-ki-davon.934087de-9fc9" rel="noopener">Elektroniknet</a> — <a href="https://telematik-markt.de/telematik/ki-einsatz-startups-toppen-die-etablierten-unternehmen" rel="noopener">Telematik-Markt.de</a>.</span>
+</div>
+<div class="item" id="artikel-4">
+<h3>Update: LG fährt weltweite Batterieproduktion nach Cyberangriff wieder hoch</h3>
+<span class="source credit">Grundlage dieses Beitrags: <a href="https://www.heise.de/news/Cyberangriff-LG-Batteriesparte-faehrt-Produktion-wieder-hoch-11551415.html" rel="noopener">Original lesen</a> — heise online, Fachmeldung.</span>
+<p>Update zur Meldung von gestern (Ausgabe #323): Der südkoreanische Batteriehersteller LG Energy Solution nimmt nach dem Hackerangriff, der die weltweite Produktion stundenweise komplett lahmgelegt hatte, die Fertigung wieder in Betrieb. Nach Angaben des Unternehmens laufen die Werke wieder an; Details zu Urhebern und Schadensumfang sind bislang nicht bekannt. Der Vorfall reiht sich in eine Serie von Cyberangriffen auf große Konzerne und Regierungen ein. (Datenstand: Dienstag, 08.12.2026.)</p>
+<span class="source secondary"><span class="blink" title="Geprüft: mindestens zwei unabhängige Zweitquellen oder Absolute Primärquelle"><svg width="10" height="10" viewBox="0 0 10 10" role="img" aria-label="Geprüfte Quelle"><circle cx="5" cy="5" r="4.4" fill="#2f9e44" stroke="#1e6b2e" stroke-width="1"/></svg></span>Auch berichtet durch: <a href="https://www.tagesschau.de/wirtschaft/lg-batterieproduktion-stopp-cyberangriff-100.html" rel="noopener">tagesschau</a> — <a href="https://www.computerbase.de/news/wirtschaft/lg-energy-solution-cyberangriff-legt-weltweite-batterieproduktion-ueber-stun" rel="noopener">ComputerBase</a>.</span>
+</div>
+
+<h2 class="section">Wirtschaft &amp; Finanzen</h2>
+<div class="item" id="artikel-5">
+<h3>Mercedes-Benz sichert alle deutschen Werke — Beschäftigte arbeiten künftig länger ohne Lohnausgleich</h3>
+<span class="source credit">Grundlage dieses Beitrags: <a href="https://www.tagesschau.de/wirtschaft/unternehmen/mercedes-benz-werke-100.html" rel="noopener">Original lesen</a> — tagesschau, ARD-Wirtschaftsberichterstattung.</span>
+<p>Im Streit um die Arbeitskosten hat Mercedes-Benz eine Einigung mit dem Gesamtbetriebsrat, IG Metall und Südwestmetall erzielt: Alle deutschen Produktionsstandorte bleiben erhalten, mehr als sieben Milliarden Euro fließen in die Werke. Im Gegenzug arbeiten die Beschäftigten künftig länger — bei gleichbleibendem Lohn. Die zuständigen Gremien beider Seiten empfahlen die Annahme der Vereinbarung. (Datenstand: Dienstag, 08.12.2026.)</p>
+<span class="source secondary"><a href="https://www.zdfheute.de/wirtschaft/unternehmen/einigung-tarifstreik-mercedes-werke-erhalten-100.html" rel="noopener">ZDFheute</a>.</span>
+</div>
+<div class="item" id="artikel-6">
+<h3>Thyssenkrupp veröffentlicht heute seine Jahreszahlen</h3>
+<span class="source credit">Grundlage dieses Beitrags: <a href="https://www.thyssenkrupp.com/de/investor-relations/berichterstattung-und-publikationen" rel="noopener">Original lesen</a> — Thyssenkrupp, Investor-Relations-Berichtsseiten (Unternehmensangabe).</span>
+<p>Ausblick: Der Essener Industriekonzern Thyssenkrupp legt an diesem Dienstag seine Jahreszahlen vor; im Anschluss ist die Bilanz-Pressekonferenz angesetzt. Im Blick sind vor allem die Fortschritte bei der Milliarden-Restrukturierung der Stahlsparte, die das Unternehmen seit Monaten umtreibt. Für die Börsenwoche insgesamt steht ohnehin ein Termindruck an: Die US-Notenbank Fed entscheidet bereits am Mittwoch über den weiteren Zinspfad. (Datenstand: Dienstag, 08.12.2026.)</p>
+</div>
+<div class="item" id="artikel-7">
+<h3>Deutsche Autokonzerne laut EY die großen Verlierer des Weltmarkts</h3>
+<span class="source credit">Grundlage dieses Beitrags: <a href="https://www.ey.com/de_de/newsroom/2026/12/ey-analyse-automotive-bilanzen-q2-2026" rel="noopener">Original lesen</a> — EY, Pressemitteilung (eigene Quartalsanalyse der 19 größten Autokonzerne).</span>
+<p>Die weltweite Autoindustrie fuhr im dritten Quartal Rekordwerte ein: Der Umsatz der 19 größten Konzerne stieg laut EY-Analyse um 2,2 Prozent auf rund 536 Milliarden Euro. Die deutschen Hersteller blieben davon abgekoppelt — ihr Umsatz schrumpfte um 5,8 Prozent, wie die Wirtschaftsprüfer berechneten; Deutschland war demnach die einzige Herstellernation mit deutlichem Rückgang bei Umsatz und Marge. (Datenstand: Dienstag, 08.12.2026, Analyse vom 06.12.)</p>
+<span class="source secondary"><a href="https://www.zeit.de/mobilitaet/2026-12/autoindustrie-konzerne-umsatz-quartal-ey-deutschland-vw-bmw-mercedes-gxe" rel="noopener">ZEIT ONLINE</a>.</span>
+</div>
+
+<h2 class="section">Klima &amp; Umwelt</h2>
+<div class="item" id="artikel-8">
+<h3>Edenhofer: Weniger Öl- und Gasimporte in die EU wären doppelter Gewinn</h3>
+<span class="source credit">Grundlage dieses Beitrags: <a href="https://radioosnabrueck.de/edenhofer-eu-soll-oel-und-gasimporte-reduzieren/" rel="noopener">Original lesen</a> — radioosnabrueck.de, Wiedergabe des Gesprächs mit der Rheinischen Post.</span>
+<p>Der Klimaökonom Ottmar Edenhofer sieht in einem koordinierten Rückbau der Öl- und Gasimporte der EU einen Hebel für mehr Klimaschutz und zugleich höhere Einnahmen — die EU sei einer der weltweit größten Netto-Importeure beider Rohstoffe. Als Weg dorthin verwies er im Gespräch mit der Rheinischen Post auf den Ausbau des Emissionshandels; Bundeskanzler Friedrich Merz habe sich zuletzt ausdrücklich für die Einführung des ETS 2 stark gemacht. (Datenstand: Dienstag, 08.12.2026, Interview vom Montag.)</p>
+<span class="source secondary"><a href="https://halleon.de/2026/12/07/klimaoekonom-edenhofer-fordert-weniger-oel-und-gasimporte-in-die-eu-einnahmen-und-geopolit" rel="noopener">HalleON</a>.</span>
+</div>
+<div class="item" id="artikel-9">
+<h3>Deutschland startet auf der UN-Wasserkonferenz Initiative für globale Wassersicherheit</h3>
+<span class="source credit">Grundlage dieses Beitrags: <a href="https://www.bmz.de/de/aktuelles/aktuelle-meldungen/un-wasserkonferenz-pressemitteilung-bmz-bmukn-335754" rel="noopener">Original lesen</a> — BMZ, gemeinsame Pressemitteilung mit dem Bundesumweltministerium (Amtliche Mitteilung).</span>
+<p>Zur UN-Wasserkonferenz in Abu Dhabi hat Deutschland eine neue Initiative für globale Wassersicherheit gestartet und zugleich einen Vorschlag für eine wirksamere UN-Wasserpolitik lanciert. Laut Bundesregierung haben weltweit rund 2,1 Milliarden Menschen keinen Zugang zu sicherem Trinkwasser, 3,4 Milliarden keine sichere Sanitärversorgung; die Initiative soll die Wassersicherheit bis 2030 für mehr als eine Milliarde Menschen verbessern. (Datenstand: Dienstag, 08.12.2026.)</p>
+<span class="source secondary"><span class="blink" title="Geprüft: mindestens zwei unabhängige Zweitquellen oder Absolute Primärquelle"><svg width="10" height="10" viewBox="0 0 10 10" role="img" aria-label="Geprüfte Quelle"><circle cx="5" cy="5" r="4.4" fill="#2f9e44" stroke="#1e6b2e" stroke-width="1"/></svg></span>Auch berichtet durch: <a href="https://www.zeit.de/politik/deutschland/2026-12/un-wasserkonferenz-abu-dhabi-wassersicherheit-initiative-deutschland" rel="noopener">DIE ZEIT</a>.</span>
+</div>
+
+<p class="note">&#9749; Gefällt Dir RADAR 724? Du kannst den Blog unkompliziert unterstützen: <a href="https://buymeacoffee.com/radar724" rel="noopener">buymeacoffee.com/radar724</a></p>
+
+</main>
+<footer class="site-footer">
+<p>RADAR 724 &middot; Ausgabe #327 &middot; <a href="../index.html">Übersicht</a> &middot; <a href="../archive.html">Archiv</a> &middot; <a href="../about.html">Über diese Seite</a></p>
+</footer>
+</div>
+
+<script data-goatcounter="https://bfi-ai-vibe.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

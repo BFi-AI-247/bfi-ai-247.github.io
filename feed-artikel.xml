@@ -6,7 +6,110 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Mon, 07 Dec 2026 23:24:00 +0100</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 06:05:00 +0100</lastBuildDate>
+<item>
+<title>EZB-Wechsel: EU-Ausschuss billigt Hernández de Cos mit 41 zu 1 Stimmen</title>
+<link>https://radar724.de/posts/2026-12-08-morgens.html#artikel-1</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-08-morgens.html#artikel-1</guid>
+<pubDate>Tue, 08 Dec 2026 06:05:00 +0100</pubDate>
+<description>Der EU-Wirtschaftsausschuss billigt Pablo Hernández de Cos fast einstimmig als EZB-Präsidenten. Brunnermeier soll Chefökonom werden, Boone das Direktoriums-Ressort Marktoperationen übernehmen.</description>
+<category>Wirtschaft &amp; Finanzen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.cash-online.de/a/hernandez-de-cos-eu-ausschuss-votiert-fuer-neuen-ezb-chef-732781/"/>
+  <r724:quelle url="https://www.theglobalbanker.com/european-parliament-committee-backs-pablo-hernandez-de-cos-as-ecb-president-by"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+<title>„Die KI kann keinen Anwalt ersetzen": OLG Zweibrücken rügt erfundene Zitate</title>
+<link>https://radar724.de/posts/2026-12-08-morgens.html#artikel-2</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-08-morgens.html#artikel-2</guid>
+<pubDate>Tue, 08 Dec 2026 06:05:00 +0100</pubDate>
+<description>Das OLG Zweibrücken ermahnt einen Anwalt wegen mutmaßlich erfundener Urteilszitate im KI-gestützten Schriftsatz. Die Verantwortung bleibt bei den Juristen, so das Gericht.</description>
+<category>Tech &amp; KI</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/olg-zweibruecken-4u10125-falsche-urteile-im-schrifts"/>
+  <r724:quelle url="https://www.rechtundpolitik.com/justiz/oberlandesgericht-zweibruecken/ungeprueft-uebernommene-ki-schriftsaetze"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Bitkom: KI-Startups lassen die Etablierten hinter sich</title>
+<link>https://radar724.de/posts/2026-12-08-morgens.html#artikel-3</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-08-morgens.html#artikel-3</guid>
+<pubDate>Tue, 08 Dec 2026 06:05:00 +0100</pubDate>
+<description>Laut Bitkom-Umfrage ist KI in Startups Kern des Geschäftsmodells — Etablierte hinken hinterher. Der Verband ruft zu Kooperationen auf.</description>
+<category>Tech &amp; KI</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.elektroniknet.de/karriere/arbeitswelt/startups-preschen-den-etablierten-bei-ki-davon.934087de-9fc9"/>
+  <r724:quelle url="https://telematik-markt.de/telematik/ki-einsatz-startups-toppen-die-etablierten-unternehmen"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Update: LG fährt Batterieproduktion nach Cyberangriff wieder hoch</title>
+<link>https://radar724.de/posts/2026-12-08-morgens.html#artikel-4</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-08-morgens.html#artikel-4</guid>
+<pubDate>Tue, 08 Dec 2026 06:05:00 +0100</pubDate>
+<description>Nach dem Hackerangriff, der die weltweite Fertigung stundenweise stilllegte, läuft LG Energy Solutions wieder an. Zu Urhebern und Schaden gibt es noch keine Angaben.</description>
+<category>Tech &amp; KI</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/wirtschaft/lg-batterieproduktion-stopp-cyberangriff-100.html"/>
+  <r724:quelle url="https://www.computerbase.de/news/wirtschaft/lg-energy-solution-cyberangriff-legt-weltweite-batterieproduktion-ueber-stun"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Mercedes-Benz sichert alle deutschen Werke</title>
+<link>https://radar724.de/posts/2026-12-08-morgens.html#artikel-5</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-08-morgens.html#artikel-5</guid>
+<pubDate>Tue, 08 Dec 2026 06:05:00 +0100</pubDate>
+<description>Mercedes-Benz erhält im Pak mit Betriebsrat und IG Metall alle deutschen Standorte und investiert über sieben Milliarden Euro — die Beschäftigten arbeiten länger ohne Lohnausgleich.</description>
+<category>Wirtschaft &amp; Finanzen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.zdfheute.de/wirtschaft/unternehmen/einigung-tarifstreik-mercedes-werke-erhalten-100.html"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Thyssenkrupp veröffentlicht Jahreszahlen</title>
+<link>https://radar724.de/posts/2026-12-08-morgens.html#artikel-6</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-08-morgens.html#artikel-6</guid>
+<pubDate>Tue, 08 Dec 2026 06:05:00 +0100</pubDate>
+<description>Der Essener Konzern legt am Dienstag seine Jahreszahlen vor; im Fokus steht die Restrukturierung der Stahlsparte. Die Börse blickt zudem auf den Fed-Entscheid am Mittwoch.</description>
+<category>Wirtschaft &amp; Finanzen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Deutsche Autokonzerne verlieren laut EY den Anschluss</title>
+<link>https://radar724.de/posts/2026-12-08-morgens.html#artikel-7</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-08-morgens.html#artikel-7</guid>
+<pubDate>Tue, 08 Dec 2026 06:05:00 +0100</pubDate>
+<description>Weltweit fuhr die Autoindustrie im dritten Quartal Umsatzrekorde ein — die deutschen Hersteller schrumpften laut EY um 5,8 Prozent und bleiben abgekoppelt.</description>
+<category>Wirtschaft &amp; Finanzen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.zeit.de/mobilitaet/2026-12/autoindustrie-konzerne-umsatz-quartal-ey-deutschland-vw-bmw-mercedes-gxe"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Edenhofer: Weniger Öl- und Gasimporte für mehr Klimaschutz</title>
+<link>https://radar724.de/posts/2026-12-08-morgens.html#artikel-8</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-08-morgens.html#artikel-8</guid>
+<pubDate>Tue, 08 Dec 2026 06:05:00 +0100</pubDate>
+<description>Der Klimaökonom sieht in koordiniert sinkenden EU-Importen von Öl und Gas doppelten Gewinn: mehr Klimaschutz und höhere Einnahmen, etwa über den ETS 2.</description>
+<category>Klima &amp; Umwelt</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://halleon.de/2026/12/07/klimaoekonom-edenhofer-fordert-weniger-oel-und-gasimporte-in-die-eu-einnahmen-und-geopolit"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Deutschland startet UN-Initiative für globale Wassersicherheit</title>
+<link>https://radar724.de/posts/2026-12-08-morgens.html#artikel-9</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-08-morgens.html#artikel-9</guid>
+<pubDate>Tue, 08 Dec 2026 06:05:00 +0100</pubDate>
+<description>Auf der UN-Wasserkonferenz in Abu Dhabi lanciert Deutschland eine Initiative für Wassersicherheit bis 2030 — für mehr als eine Milliarde Menschen.</description>
+<category>Klima &amp; Umwelt</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.zeit.de/politik/deutschland/2026-12/un-wasserkonferenz-abu-dhabi-wassersicherheit-initiative-deutschland"/>
+  <r724:ki>true</r724:ki>
+</item>
 <item>
 <title>Taiwan prüft strengere Ausfuhrkontrollen — Anklage wegen illegaler KI-Server-Ausfuhr nach China</title>
 <link>https://radar724.de/posts/2026-12-07-nachts.html#artikel-1</link>
@@ -20,7 +123,6 @@
   <r724:quelle url="https://de.qz.com/taiwan-nvidia-mitarbeiter-verhaftet-super-micro-chip-schmuggel-untersuchung-072826"/>
 <r724:ki>true</r724:ki>
 </item>
-
 <item>
 <title>Update: Tesla stürzt nach Fusion-Abbruch — KI-Sorgen drücken die Wall Street tief ins Minus</title>
 <link>https://radar724.de/posts/2026-12-07-nachts.html#artikel-2</link>
@@ -34,7 +136,6 @@
   <r724:quelle url="https://www.stl.news/stock-market-closing-report-december-7-2026/"/>
 <r724:ki>true</r724:ki>
 </item>
-
 <item>
 <title>Update: Hinter der NSA-Krypto-Warnung stehen OpenAI und Anthropic — Schwächen liegen in der Mathematik</title>
 <link>https://radar724.de/posts/2026-12-07-nachts.html#artikel-3</link>
@@ -48,7 +149,6 @@
   <r724:quelle url="https://openai.com/index/joint-statement-recent-advances-cryptography/"/>
 <r724:ki>true</r724:ki>
 </item>
-
 <item>
 <title>Update: Eisenkot würde gemeinsamen Iran-Angriff mit den USA unterstützen</title>
 <link>https://radar724.de/posts/2026-12-07-nachts.html#artikel-4</link>
@@ -62,7 +162,6 @@
   <r724:quelle url="https://www.br.de/nachrichten/deutschland-welt/usa-israel-iran-krieg-im-news-ticker-vom-7-bis-13-dezember,Vd7qQp0"/>
 <r724:ki>true</r724:ki>
 </item>
-
 <item>
 <title>Sachsen-Anhalt: CDU nominiert Zieschang — SPD und Grüne signalisieren Unterstützung</title>
 <link>https://radar724.de/posts/2026-12-07-nachts.html#artikel-5</link>
@@ -76,7 +175,6 @@
   <r724:quelle url="https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-cdu-zieschang-wahl-ministerpraesidentin-100.html"/>
 <r724:ki>true</r724:ki>
 </item>
-
 <item>
 <title>Bankeinbruch von Gelsenkirchen: Schaden auf mehr als 150 Millionen Euro gestiegen</title>
 <link>https://radar724.de/posts/2026-12-07-nachts.html#artikel-6</link>
@@ -90,7 +188,6 @@
   <r724:quelle url="https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-sparkassen-einbruch-gelsenkirchen-neue-erkenntnisse-nach-vernehmungen-100.html"/>
 <r724:ki>true</r724:ki>
 </item>
-
 <item>
 <title>Malaysia nimmt die Suche nach Flug MH370 wieder auf</title>
 <link>https://radar724.de/posts/2026-12-07-nachts.html#artikel-7</link>
@@ -104,7 +201,6 @@
   <r724:quelle url="https://www.france24.com/en/asia-pacific/20261207-malaysia-resumes-search-for-missing-flight-mh370-in-a-bid-to-provide-closure-to-families"/>
 <r724:ki>true</r724:ki>
 </item>
-
 <item>
 <title>Update: BepiColombo trennt sich in der Nacht auf Mittwoch — zwei Orbiter kreisen künftig um den Merkur</title>
 <link>https://radar724.de/posts/2026-12-07-nachts.html#artikel-8</link>
@@ -116,7 +212,6 @@
   <r724:quelle url="https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december"/>
 <r724:ki>true</r724:ki>
 </item>
-
 <item>
 <title>Geminiden: Der stärkste Sternschnuppenschwarm des Jahres läuft auf sein Maximum zu</title>
 <link>https://radar724.de/posts/2026-12-07-nachts.html#artikel-9</link>
@@ -130,7 +225,6 @@
   <r724:quelle url="https://www.planetarium.berlin/presse/geminiden-2026"/>
 <r724:ki>true</r724:ki>
 </item>
-
 <item>
 <title>Tesla und SpaceX beenden Fusionsgespräche — Mega-Fusion geplatzt</title>
 <link>https://radar724.de/posts/2026-12-07-abends.html#artikel-1</link>
@@ -512,116 +606,6 @@
 <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
   <r724:quelle url="https://openai.com/index/introducing-gpt-6-2-astra-sol/">OpenAI</r724:quelle>
   <r724:quelle url="https://aibriefs.news/briefing/2026-12-06">AIBriefs</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Berkeley-Benchmark FantasticML: KI-Agenten schlagen auf 45 von 48 Aufgaben die beste publizierte Methode</title>
-<link>https://radar724.de/posts/2026-12-06-nachts.html#artikel-7</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-06-nachts.html#artikel-7</guid>
-<pubDate>Sun, 06 Dec 2026 23:37:16 +0100</pubDate>
-<description>Ein Berkeley-geleitetes Team hat den expertengeprüften Benchmark FantasticML vorgelegt: 48 Aufgaben an der Forschungsfront des Machine Learning. Auf 45 davon schlug mindestens ein KI-Agent die beste publizierte Methode des jeweiligen Feldes.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://bair.berkeley.edu/blog/2026/12/05/fantasticml/">BAIR Blog</r724:quelle>
-  <r724:quelle url="https://ai.info/daily/2026-12-06">AI.info</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-<title>BepiColombo vor Premieren-Schritt: Erstmals sollen zwei Orbiter gleichzeitig den Merkur umkreisen</title>
-<link>https://radar724.de/posts/2026-12-06-nachts.html#artikel-8</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-06-nachts.html#artikel-8</guid>
-<pubDate>Sun, 06 Dec 2026 23:37:16 +0100</pubDate>
-<description>Die ESA-JAXA-Mission BepiColombo will sich in der Nacht auf den 10. Dezember erstmals in zwei Orbiter trennen. Danach umkreiste erstmals eine Mission den Merkur mit zwei Raumfahrzeugen gleichzeitig.</description>
-<category>Space &amp; Forschung</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december">ESA</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-<title>ESA strebt eigenes bemanntes Raumschiff an — Entscheid beim Ministerrat Mitte Dezember</title>
-<link>https://radar724.de/posts/2026-12-06-nachts.html#artikel-9</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-06-nachts.html#artikel-9</guid>
-<pubDate>Sun, 06 Dec 2026 23:37:16 +0100</pubDate>
-<description>Beim ESA-Ministerrat am 15. Dezember in Rom sollen rund 100 Millionen Euro für Studien und frühe Technologie eines europäischen Crew-Fahrzeugs umgeleitet werden. Eine gleiche Summe ist eine Partnerschaft für robotische Mondlandungen.</description>
-<category>Space &amp; Forschung</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/">Ars Technica</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-<title>ICEYE startet drei neue Radar-Satelliten — Produktion soll sich bis 2027 verdoppeln</title>
-<link>https://radar724.de/posts/2026-12-06-nachts.html#artikel-10</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-06-nachts.html#artikel-10</guid>
-<pubDate>Sun, 06 Dec 2026 23:37:16 +0100</pubDate>
-<description>ICEYE hat drei neue Radar-Satelliten gestartet, darunter einen für Kanadas MDA-CHORUS-Konstellation. Mit nun 87 gestarteten SAR-Satelliten will das Unternehmen die Produktion von 50 auf 100 Stück pro Jahr bis 2027 steigern.</description>
-<category>Space &amp; Forschung</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.iceye.com/newsroom/press-releases/three-new-iceye-satellites-including-one-for-mda-chorus-successfully-launched">ICEYE</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Israel: Eisenkot will neue Regierung kommende Woche vorstellen</title>
-  <link>https://radar724.de/posts/2026-12-06-abends.html#artikel-1</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-06-abends.html#artikel-1</guid>
-  <pubDate>Sun, 06 Dec 2026 18:19:50 +0100</pubDate>
-  <description>In Israel läuft die Frist zur Regierungsbildung ab. Benny Eisenkot kündigt die Präsentation eines Bündnisses für kommende Woche an, andernfalls strebt er eine nationale Notstandsregierung an. Sein Bündnis käme auf 48 der 120 Knesset-Sitze.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.zeit.de/news/2026-12/04/eisenkot-plant-neue-regierung-in-israel-erst-kommende-woche"/>
-  <r724:quelle url="https://www.zdfheute.de/politik/ausland/israel-regierungsbildung-eisenkot-netanjahu-100.html"/>
-  <r724:quelle url="https://www.swissinfo.ch/ger/eisenkot-plant-neue-regierung-in-israel-erst-kommende-woche/92489477"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Update: Grünen-Parteitag bestätigt Doppelspitze — Giegold wird Generalsekretär</title>
-  <link>https://radar724.de/posts/2026-12-06-abends.html#artikel-2</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-06-abends.html#artikel-2</guid>
-  <pubDate>Sun, 06 Dec 2026 18:19:50 +0100</pubDate>
-  <description>Der Grünen-Bundesparteitag bestätigt Franziska Brantner und Felix Banaszak im Amt, Sven Giegold wird neuer Generalsekretär. In der KI-Debatte fordern die Grünen eine europäisch souveräne KI.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.zeit.de/politik/deutschland/2026-12/franziska-brantner-gruene-parteivorsitzende-bundesparteitag-berlin-gxe"/>
-  <r724:quelle url="https://www.tagesschau.de/inland/innenpolitik/gruene-parteivorsitz-wahl-100.html"/>
-  <r724:quelle url="https://www.zdfheute.de/politik/deutschland/gruene-bundesparteitag-satzung-diskussion-mitglieder-100.html"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Steinmeier zu Abschiedsbesuch in Israel eingetroffen</title>
-  <link>https://radar724.de/posts/2026-12-06-abends.html#artikel-3</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-06-abends.html#artikel-3</guid>
-  <pubDate>Sun, 06 Dec 2026 18:19:50 +0100</pubDate>
-  <description>Bundespräsident Steinmeier ist zu seinem voraussichtlich letzten Israel-Besuch seiner Amtszeit eingetroffen. Zuvor kritisierte er beim Doha-Forum die Kriegs-Entscheidung der USA und Israels gegen den Iran. Mit Präsident Herzog besucht er Yad Vashem.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.n-tv.de/ticker/Steinmeier-zu-Abschiedsbesuch-in-Israel-eingetroffen-id31615746.html"/>
-  <r724:quelle url="https://www.br.de/nachrichten/meldung/steinmeier-auf-letzter-nahost-reise-zu-besuch-in-katar-eingetroffen,30082f34a"/>
-  <r724:quelle url="https://www.juedische-allgemeine.de/israel/bundespraesident-reist-nach-israel-abschied-von-herzog/"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Deutsche Gasspeicher nur noch zu 48 Prozent gefüllt</title>
-  <link>https://radar724.de/posts/2026-12-06-abends.html#artikel-4</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-06-abends.html#artikel-4</guid>
-  <pubDate>Sun, 06 Dec 2026 18:19:50 +0100</pubDate>
-  <description>Die deutschen Gasspeicher sind unter die 50-Prozent-Marke gefallen: Zuletzt lag der Füllstand bei 48,4 Prozent, im Vorjahr waren es über 65 Prozent. Grund sind die hohen Gaspreise infolge des Iran-Kriegs. Die Bundesnetzagentur sieht die Versorgung als stabil.</description>
-  <category>Wirtschaft &amp; Finanzen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.mdr.de/nachrichten/deutschland/wirtschaft/speicher-fuellstand-heizkosten-preis,gas-234.html"/>
-  <r724:quelle url="https://www.ndr.de/nachrichten/info/Gasspeicher-in-Deutschland-So-steht-es-um-die-Fuellstaende,gasspeicher120.html"/>
-  <r724:quelle url="https://www.bundesnetzagentur.de/DE/Gasversorgung/aktuelle_gasversorgung/start.html"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Bitcoin erholt sich nach Kapitulations-Woche — 26 Prozent unter Wochenbeginn</title>
-  <link>https://radar724.de/posts/2026-12-06-abends.html#artikel-5</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-06-abends.html#artikel-5</guid>
-  <pubDate>Sun, 06 Dec 2026 18:19:50 +0100</pubDate>
-  <description>Bitcoin hat sich vom Tief der vergangenen Tage teilweise erholt und notierte am Sonntagvormittag bei rund 43.900 Dollar. Rund 26 Prozent fehlen zum Stand vom 1. Dezember. Laut Bitwise liegen 89 Prozent des investierten Kapitals im Verlust.</description>
-  <category>Wirtschaft &amp; Finanzen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://ms-aktuell.de/welt/bitcoin-erholung-06-12-2026/"/>
-  <r724:quelle url="https://www.coinglass.com/de/currencies/BTC/historical-data/2026"/>
-  <r724:quelle url="https://bitwiseinvestments.eu/de/blog/regular-updates/from-ai-stress-to-monetary-relief-12-2026/"/>
   <r724:ki>true</r724:ki>
 </item>
 
