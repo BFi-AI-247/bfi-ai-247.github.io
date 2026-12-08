@@ -6,9 +6,135 @@
     <atom:link href="https://radar724.de/borkum_kurier/feed.xml" rel="self" type="application/rss+xml" />
     <description>KI-generierte Lokalnachrichten für die Nordsee-Insel Borkum (Ableger von RADAR 724).</description>
     <language>de-de</language>
-    <lastBuildDate>Mon, 07 Dec 2026 05:48:19 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 06:30:14 +0100</lastBuildDate>
+
 
     <item>
+      <title>AG Ems führt System-Update durch — Fahrplan- und Buchungsabfragen gestört</title>
+      <link>https://radar724.de/borkum_kurier/posts/2026-12-08-morgens.html#artikel-1</link>
+      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-08-morgens.html#artikel-1</guid>
+      <pubDate>Tue, 08 Dec 2026 06:30:14 +0100</pubDate>
+      <description>Die AG Ems führt ein System-Update durch: Online-Fahrplan- und Buchungsabfragen sind vorübergehend nicht erreichbar. Reisende nach Borkum sollten vor Fahrtantritt telefonisch prüfen und mit Verschiebungen um ±15 Minuten rechnen.</description>
+      <category>Meldung des Tages</category>
+      <category>Borkum</category>
+      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.faehren.de/aktuelles"></r724:quelle>
+      <r724:quelle url="https://www.ag-ems.de/fahrplan/"></r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+    <item>
+      <title>Durchstich in Dörpen abgeschlossen — Emder Kanal wieder uneingeschränkt befahrbar</title>
+      <link>https://radar724.de/borkum_kurier/posts/2026-12-08-morgens.html#artikel-2</link>
+      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-08-morgens.html#artikel-2</guid>
+      <pubDate>Tue, 08 Dec 2026 06:30:14 +0100</pubDate>
+      <description>Das WSA Ems-Nordsee hat den Durchstich in Dörpen abgeschlossen. Der Emder Kanal ist damit wieder uneingeschränkt befahrbar; das Schifffahrtsbüro war am 2. Dezember geschlossen.</description>
+      <category>Fähre &amp; Schifffahrt</category>
+      <category>Borkum</category>
+      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.wsa-ems-nordsee.wsv.de/"></r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+    <item>
+      <title>Polizei testet E-Quads auf Borkum und Norderney</title>
+      <link>https://radar724.de/borkum_kurier/posts/2026-12-08-morgens.html#artikel-3</link>
+      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-08-morgens.html#artikel-3</guid>
+      <pubDate>Tue, 08 Dec 2026 06:30:14 +0100</pubDate>
+      <description>Die Polizei setzt auf den Inseln Borkum und Norderney elektrisch angetriebene Quads ein, um die Präsenz vor Ort zu stärken. Die Erfahrungen werden nach dem Test ausgewertet.</description>
+      <category>Blaulicht</category>
+      <category>Borkum</category>
+      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+    <item>
+      <title>Zwei Radfahrer auf Borkum bei Unfall leicht verletzt</title>
+      <link>https://radar724.de/borkum_kurier/posts/2026-12-08-morgens.html#artikel-4</link>
+      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-08-morgens.html#artikel-4</guid>
+      <pubDate>Tue, 08 Dec 2026 06:30:14 +0100</pubDate>
+      <description>Zwei Radfahrer sind auf Borkum bei einem Verkehrsunfall leicht verletzt worden. Die Polizei nahm die Unfallaufnahme vor Ort vor; beide Verletzte wurden ärztlich versorgt.</description>
+      <category>Blaulicht</category>
+      <category>Borkum</category>
+      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+    <item>
+      <title>Neue Hausarztpraxis auf Borkum eröffnet</title>
+      <link>https://radar724.de/borkum_kurier/posts/2026-12-08-morgens.html#artikel-5</link>
+      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-08-morgens.html#artikel-5</guid>
+      <pubDate>Tue, 08 Dec 2026 06:30:14 +0100</pubDate>
+      <description>Auf Borkum ist eine neue Hausarztpraxis eröffnet worden. Sie soll die ärztliche Versorgung der Insel verbessern und bringt den Insulanern kürzere Wege in der Grundversorgung.</description>
+      <category>Gesundheit</category>
+      <category>Borkum</category>
+      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+    <item>
+      <title>Borkum: Anerkennung als Nordseeheilbad und Thalassoheilbad bestätigt</title>
+      <link>https://radar724.de/borkum_kurier/posts/2026-12-08-morgens.html#artikel-6</link>
+      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-08-morgens.html#artikel-6</guid>
+      <pubDate>Tue, 08 Dec 2026 06:30:14 +0100</pubDate>
+      <description>Borkum ist als Nordseeheilbad und Thalassoheilbad anerkannt. Die Anerkennung unterstreicht die Kur- und Gesundheitsangebote der Insel über die Badesaison hinaus.</description>
+      <category>Gesundheit</category>
+      <category>Borkum</category>
+      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+    <item>
+      <title>Abriss der alten Kuranstalt verzögert sich weiter</title>
+      <link>https://radar724.de/borkum_kurier/posts/2026-12-08-morgens.html#artikel-7</link>
+      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-08-morgens.html#artikel-7</guid>
+      <pubDate>Tue, 08 Dec 2026 06:30:14 +0100</pubDate>
+      <description>Der Abriss der alten Kuranstalt und der Neubau von rund 60 Wohnungen verschieben sich erneut. Grund ist laut Lokalbericht ein noch offenes Verwaltungsproblem.</description>
+      <category>Bauen &amp; Wohnen</category>
+      <category>Borkum</category>
+      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+    <item>
+      <title>Leony Beach Days 2027: Vorverkauf läuft — Montag fällt weg</title>
+      <link>https://radar724.de/borkum_kurier/posts/2026-12-08-morgens.html#artikel-8</link>
+      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-08-morgens.html#artikel-8</guid>
+      <pubDate>Tue, 08 Dec 2026 06:30:14 +0100</pubDate>
+      <description>Der Vorverkauf für die Leony Beach Days 2027 läuft weiter; der Montag der Veranstaltungsserie fällt nach Abstimmung mit den Partnern vor Ort weg.</description>
+      <category>Termine &amp; Kultur</category>
+      <category>Borkum</category>
+      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.borkum.de/aktuelles/"></r724:quelle>
+      <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
+      <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+    <item>
+      <title>Verspätete Post auf Borkum: Bezahlt wird trotzdem</title>
+      <link>https://radar724.de/borkum_kurier/posts/2026-12-08-morgens.html#artikel-9</link>
+      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-08-morgens.html#artikel-9</guid>
+      <pubDate>Tue, 08 Dec 2026 06:30:14 +0100</pubDate>
+      <description>Borkumer müssen trotz verspäteten Versands zahlen, wie die Borkumer Zeitung berichtet. Anlass sind Beschwerden zur Versandpraxis von Postsendungen auf der Insel.</description>
+      <category>Verbraucher</category>
+      <category>Borkum</category>
+      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+    <item>
+      <title>„Bekaan 18h Nordsee“: Studentisches Großprojekt präsentiert Zwischenstand</title>
+      <link>https://radar724.de/borkum_kurier/posts/2026-12-08-morgens.html#artikel-10</link>
+      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-08-morgens.html#artikel-10</guid>
+      <pubDate>Tue, 08 Dec 2026 06:30:14 +0100</pubDate>
+      <description>Das studentische Großprojekt „Bekaan 18h Nordsee“ hat einen Zwischenstand präsentiert. Es knüpft an die 18-Stunden-Überlebensgeschichte des Borkumers Steffen Bekaan an.</description>
+      <category>Bildung</category>
+      <category>Borkum</category>
+      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
+      <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
+      <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+<item>
       <title>Klaasohm 2026: Friedliches Fest, positives Polizeifazit</title>
       <link>https://radar724.de/borkum_kurier/posts/2026-12-07-morgens.html#artikel-1</link>
       <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-07-morgens.html#artikel-1</guid>
@@ -22,7 +148,8 @@
       <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+
+<item>
       <title>Bronzestatue in der Kirchstraße beschädigt — Polizei sucht Zeugen</title>
       <link>https://radar724.de/borkum_kurier/posts/2026-12-07-morgens.html#artikel-2</link>
       <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-07-morgens.html#artikel-2</guid>
@@ -34,7 +161,8 @@
       <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+
+<item>
       <title>Vandalismus bei „Maria Meeresstern“: Kirchengemeinde erstattet Anzeige</title>
       <link>https://radar724.de/borkum_kurier/posts/2026-12-07-morgens.html#artikel-3</link>
       <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-07-morgens.html#artikel-3</guid>
@@ -46,7 +174,8 @@
       <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+
+<item>
       <title>Julia Kruse aus Borkum ist Landeszweite — Zweiradmechatronikerin geehrt</title>
       <link>https://radar724.de/borkum_kurier/posts/2026-12-07-morgens.html#artikel-4</link>
       <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-07-morgens.html#artikel-4</guid>
@@ -58,7 +187,8 @@
       <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+
+<item>
       <title>Abriss der alten Kuranstalt verzögert sich weiter</title>
       <link>https://radar724.de/borkum_kurier/posts/2026-12-07-morgens.html#artikel-5</link>
       <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-07-morgens.html#artikel-5</guid>
@@ -70,7 +200,8 @@
       <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+
+<item>
       <title>Windsurfer Bekaan: Wie ein Borkumer 18 Stunden auf der Nordsee überlebte</title>
       <link>https://radar724.de/borkum_kurier/posts/2026-12-07-morgens.html#artikel-6</link>
       <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-07-morgens.html#artikel-6</guid>
@@ -83,7 +214,8 @@
       <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+
+<item>
       <title>Spielinsel öffnet künftig auch sonntags — Stadtwerke können Stromsteuer-Entlastung</title>
       <link>https://radar724.de/borkum_kurier/posts/2026-12-07-morgens.html#artikel-7</link>
       <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-07-morgens.html#artikel-7</guid>
@@ -95,7 +227,8 @@
       <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+
+<item>
       <title>Leony-Open-Air: Beach Days Borkum 2027 — Vorverkauf läuft</title>
       <link>https://radar724.de/borkum_kurier/posts/2026-12-07-morgens.html#artikel-8</link>
       <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-07-morgens.html#artikel-8</guid>
@@ -107,7 +240,8 @@
       <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+
+<item>
       <title>Vor 75 Jahren: „Teeswood“-Seenotrettung vor Borkum — 13 Seeleute gerettet</title>
       <link>https://radar724.de/borkum_kurier/posts/2026-12-07-morgens.html#artikel-9</link>
       <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-07-morgens.html#artikel-9</guid>
@@ -120,7 +254,7 @@
       <r724:ki>true</r724:ki>
     </item>
 
-    <item>
+<item>
       <title>Klaasohm-Nacht überstanden: Borkum wacht nach dem hoogsten Fierdag auf</title>
       <link>https://radar724.de/borkum_kurier/posts/2026-12-06-morgens.html#artikel-1</link>
       <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-06-morgens.html#artikel-1</guid>
@@ -133,7 +267,8 @@
       <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+
+<item>
       <title>Bronzestatue in der Kirchstraße beschädigt – Polizei sucht Zeugen</title>
       <link>https://radar724.de/borkum_kurier/posts/2026-12-06-morgens.html#artikel-2</link>
       <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-06-morgens.html#artikel-2</guid>
@@ -145,7 +280,8 @@
       <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+
+<item>
       <title>Vandalismus bei Maria Meeresstern: Kirchengemeinde erstattet Anzeige</title>
       <link>https://radar724.de/borkum_kurier/posts/2026-12-06-morgens.html#artikel-3</link>
       <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-06-morgens.html#artikel-3</guid>
@@ -157,7 +293,8 @@
       <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+
+<item>
       <title>Kuranstalt-Abriss verzögert sich – Stadt verhandelt über Kaiserhof-Pläne</title>
       <link>https://radar724.de/borkum_kurier/posts/2026-12-06-morgens.html#artikel-4</link>
       <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-06-morgens.html#artikel-4</guid>
@@ -169,7 +306,8 @@
       <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+
+<item>
       <title>Seenotrettung in zwei Zeitaltern: Bekaan-Überleben und Teeswood-Jubiläum</title>
       <link>https://radar724.de/borkum_kurier/posts/2026-12-06-morgens.html#artikel-5</link>
       <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-06-morgens.html#artikel-5</guid>
@@ -182,7 +320,8 @@
       <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+
+<item>
       <title>Spielinsel öffnet künftig auch sonntags – heute geöffnet</title>
       <link>https://radar724.de/borkum_kurier/posts/2026-12-06-morgens.html#artikel-6</link>
       <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-06-morgens.html#artikel-6</guid>
@@ -194,7 +333,8 @@
       <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+
+<item>
       <title>Leony-Open-Air: Vorverkauf für Beach Days 2027 läuft weiter</title>
       <link>https://radar724.de/borkum_kurier/posts/2026-12-06-morgens.html#artikel-7</link>
       <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-06-morgens.html#artikel-7</guid>
@@ -207,7 +347,8 @@
       <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+
+<item>
       <title>Neue Hausarztpraxis eröffnet – Polizei rüstet mit E-Quads auf</title>
       <link>https://radar724.de/borkum_kurier/posts/2026-12-06-morgens.html#artikel-8</link>
       <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-06-morgens.html#artikel-8</guid>
@@ -219,7 +360,8 @@
       <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+
+<item>
       <title>Klaasohm in der Nacht zu Sonntag: Borkum erwartet ein friedliches Fest</title>
       <link>https://radar724.de/borkum_kurier/posts/2026-12-05-morgens.html#artikel-1</link>
       <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-05-morgens.html#artikel-1</guid>
@@ -231,7 +373,8 @@
       <r724:quelle url="https://www.ndr.de/nachrichten/niedersachsen/oldenburg_ostfriesland/borkum-feiert-am-wochenende-wieder-klaasohm-fest,klaasohm-118.html"></r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+
+<item>
       <title>Bronzestatue in der Kirchstraße beschädigt – Polizei sucht Zeugen</title>
       <link>https://radar724.de/borkum_kurier/posts/2026-12-05-morgens.html#artikel-2</link>
       <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-05-morgens.html#artikel-2</guid>
@@ -243,7 +386,8 @@
       <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+
+<item>
       <title>Abriss der alten Kuranstalt verzögert sich weiter</title>
       <link>https://radar724.de/borkum_kurier/posts/2026-12-05-morgens.html#artikel-3</link>
       <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-05-morgens.html#artikel-3</guid>
@@ -255,7 +399,8 @@
       <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+
+<item>
       <title>Klaasohm-Wochenende: Leony-Tickets für 2027 weiter im Verkauf</title>
       <link>https://radar724.de/borkum_kurier/posts/2026-12-05-morgens.html#artikel-4</link>
       <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-05-morgens.html#artikel-4</guid>
@@ -268,7 +413,8 @@
       <r724:quelle url="https://www.borkum.de/aktuelles/"></r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+
+<item>
       <title>Die Nacht auf der Nordsee: Geschichte eines überlebten Surfers erzählt</title>
       <link>https://radar724.de/borkum_kurier/posts/2026-12-05-morgens.html#artikel-5</link>
       <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-05-morgens.html#artikel-5</guid>
@@ -280,7 +426,8 @@
       <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+
+<item>
       <title>Ostwind-Lage: NWZ meldet Einschränkungen beim Fährbetrieb</title>
       <link>https://radar724.de/borkum_kurier/posts/2026-12-04-morgens.html#artikel-1</link>
       <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-04-morgens.html#artikel-1</guid>
@@ -293,7 +440,8 @@
       <r724:quelle url="https://www.ag-ems.de/fahrplan/"></r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+
+<item>
       <title>Stadt Borkum stellt Verwaltungs-Software Anfang 2027 um</title>
       <link>https://radar724.de/borkum_kurier/posts/2026-12-04-morgens.html#artikel-2</link>
       <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-04-morgens.html#artikel-2</guid>
@@ -305,7 +453,8 @@
       <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+
+<item>
       <title>Hotel beschädigt und Fahrradunfall: Polizei meldet Vorkommnisse</title>
       <link>https://radar724.de/borkum_kurier/posts/2026-12-04-morgens.html#artikel-3</link>
       <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-04-morgens.html#artikel-3</guid>
@@ -317,7 +466,8 @@
       <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+
+<item>
       <title>Kirchengemeinde „Maria Meeresstern“ erstattet Anzeige</title>
       <link>https://radar724.de/borkum_kurier/posts/2026-12-04-morgens.html#artikel-4</link>
       <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-04-morgens.html#artikel-4</guid>
@@ -329,7 +479,8 @@
       <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+
+<item>
       <title>AG Ems: Winterfahrplan 2026/27 — Busfahrplan-Downloads online</title>
       <link>https://radar724.de/borkum_kurier/posts/2026-12-04-morgens.html#artikel-5</link>
       <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-04-morgens.html#artikel-5</guid>
@@ -341,7 +492,8 @@
       <r724:quelle url="https://www.ag-ems.de/fahrplan/"></r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+
+<item>
       <title>Spielinsel öffnet künftig auch sonntags</title>
       <link>https://radar724.de/borkum_kurier/posts/2026-12-04-morgens.html#artikel-6</link>
       <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-04-morgens.html#artikel-6</guid>
@@ -353,7 +505,8 @@
       <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+
+<item>
       <title>Leony-Vorverkauf läuft — Beach Days 2027 vom 12. bis 15. August</title>
       <link>https://radar724.de/borkum_kurier/posts/2026-12-04-morgens.html#artikel-7</link>
       <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-04-morgens.html#artikel-7</guid>
@@ -367,7 +520,8 @@
       <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+
+<item>
       <title>Silvesterparty an der Promenade: Musik und Laser-Effekte im Plan</title>
       <link>https://radar724.de/borkum_kurier/posts/2026-12-04-morgens.html#artikel-8</link>
       <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-04-morgens.html#artikel-8</guid>
@@ -379,7 +533,8 @@
       <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+
+<item>
       <title>Wochenend-Vorschau: Grauer Samstag, mildere Luft am Sonntag</title>
       <link>https://radar724.de/borkum_kurier/posts/2026-12-04-morgens.html#artikel-9</link>
       <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-04-morgens.html#artikel-9</guid>
@@ -391,5 +546,6 @@
       <r724:quelle url="https://www.tide-forecast.com/locations/Borkum-Germany/tides/latest"></r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
+
   </channel>
 </rss>
