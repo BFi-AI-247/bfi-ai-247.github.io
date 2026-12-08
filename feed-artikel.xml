@@ -6,8 +6,109 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Tue, 08 Dec 2026 12:47:00 +0100</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 18:17:00 +0100</lastBuildDate>
 
+<item>
+<title>Update: Siegmund schwört acht Minister ein — Steinmeier mahnt zur Verfassungstreue</title>
+<link>https://radar724.de/posts/2026-12-08-abends.html#artikel-1</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-08-abends.html#artikel-1</guid>
+<pubDate>Tue, 08 Dec 2026 18:17:00 +0100</pubDate>
+<description>Siegmund hat in Magdeburg acht Minister ernannt. Steinmeier mahnt zur Verfassungstreue und gratuliert nicht, Merz spricht von einer tiefen Zäsur, zehn Länder prüfen AfD-Optionen.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/inland/innenpolitik/reaktionen-wahl-siegmund-100.html"/>
+  <r724:quelle url="https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/siegmund-landtag-afd-ministerpraesident-reaktionen-berlin,liveticker-ministerpraesident-wahl-106.html"/>
+  <r724:quelle url="https://www.n-tv.de/politik/Steinmeier-mahnt-AfD-Politiker-Siegmund-zu-Verfassungstreue-id31623088.html"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Zwei Jahre nach Assads Sturz: Syrien richtet sich langsam wieder auf</title>
+<link>https://radar724.de/posts/2026-12-08-abends.html#artikel-2</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-08-abends.html#artikel-2</guid>
+<pubDate>Tue, 08 Dec 2026 18:17:00 +0100</pubDate>
+<description>Zwei Jahre nach dem Sturz Assads verspricht Übergangspräsident al-Scharaa Wiederaufbau; die Lage bleibt gemischt, der Ton der Berichterstattung aber hoffnungsvoller.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/ausland/asien/syrien-zwei-jahre-nach-assad-100.html"/>
+  <r724:quelle url="https://www.zdfheute.de/politik/ausland/syrien-sturz-assad-regime-zwei-jahre-100.html"/>
+  <r724:quelle url="https://www.france24.com/en/middle-east/20261208-two-years-after-assad-fall-syrians-face-rebuilding-challenges"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+<title>DAX schwächelt vor Fed-Entscheid: 0,16 Prozent Minus zum Xetra-Schluss</title>
+<link>https://radar724.de/posts/2026-12-08-abends.html#artikel-3</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-08-abends.html#artikel-3</guid>
+<pubDate>Tue, 08 Dec 2026 18:17:00 +0100</pubDate>
+<description>Der DAX schloss bei 25.758,99 Punkten, 0,16 Prozent im Minus. MDax und EuroStoxx gaben ebenfalls nach; am Mittwoch entscheidet die Fed über den Zins.</description>
+<category>Wirtschaft &amp; Finanzen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://live.deutsche-boerse.com/index/DAX?mic=XETR"/>
+  <r724:quelle url="https://www.onvista.de/news/2026/12-08-roundup-aktien-frankfurt-schluss-dax-schwaechelt-vor-zinsentscheidung-in-den-usa-0-10-26588931"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+<title>VCI-Bilanz: Chemieindustrie steckt im vierten Krisenjahr in Folge</title>
+<link>https://radar724.de/posts/2026-12-08-abends.html#artikel-4</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-08-abends.html#artikel-4</guid>
+<pubDate>Tue, 08 Dec 2026 18:17:00 +0100</pubDate>
+<description>Die Chemie-Produktion sank 2026 laut VCI um 1,5 Prozent, Anlagen sind zu unter drei Vierteln ausgelastet. Der Verband warnt vor einem Strukturbruch.</description>
+<category>Wirtschaft &amp; Finanzen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.vci.de/presse/pressemitteilungen/jahresbilanz-2026-wirtschaftliche-lage.jsp"/>
+  <r724:quelle url="https://www.tagesschau.de/wirtschaft/chemieindustrie-bilanz-2026-100.html"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Nato schätzt 700.000 gefallene russische Soldaten seit Kriegsbeginn</title>
+<link>https://radar724.de/posts/2026-12-08-abends.html#artikel-5</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-08-abends.html#artikel-5</guid>
+<pubDate>Tue, 08 Dec 2026 18:17:00 +0100</pubDate>
+<description>Nato-Generalsekretär Rutte geht von rund 700.000 gefallenen russischen Soldaten aus. Unabhängig prüfbar sind die Zahlen nicht.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/ausland/europa/russland-krieg-verluste-100.html"/>
+  <r724:quelle url="https://www.zeit.de/politik/ausland/2026-12/russland-ukrainekrieg-mark-rutte-verluste-soldaten-rekrutierung"/>
+  <r724:quelle url="https://orf.at/stories/3450384/"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Trump droht bei möglichem Shutdown mit Truppenabzug aus Europa</title>
+<link>https://radar724.de/posts/2026-12-08-abends.html#artikel-6</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-08-abends.html#artikel-6</guid>
+<pubDate>Tue, 08 Dec 2026 18:17:00 +0100</pubDate>
+<description>Trump kündigt für den Shutdown-Fall einen Truppenabzug aus Europa und das Ende der Ukraine-Hilfen an; das Pentagon prüft Berichten zufolge konkret.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html"/>
+  <r724:quelle url="https://www.srf.ch/news/international/usa/streit-um-us-haushalt-trump-droht-bei-shutdown-mit-truppenabzug-aus-europa"/>
+  <r724:quelle url="https://www.berliner-zeitung.de/article/trump-pentagon-truppenabzug-europa-ukraine-hilfen-shutdown-10677606"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+<title>ESA wirbt vor Rom-Ministerrat um eigene Astronauten-Starts sowie Mond- und Marspläne</title>
+<link>https://radar724.de/posts/2026-12-08-abends.html#artikel-7</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-08-abends.html#artikel-7</guid>
+<pubDate>Tue, 08 Dec 2026 18:17:00 +0100</pubDate>
+<description>Vor dem ESA-Ministerrat am 15. Dezember in Rom strebt die Agentur ein grünes Licht für eigene bemannte Starts an; Argonaut soll 2030 zum Mond starten.</description>
+<category>Space &amp; Forschung</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://de.euronews.com/2026/12/08/esa-setzt-neue-raumfahrtziele-eigene-starts-mondmission-marsrover"/>
+  <r724:quelle url="https://www.esa.int/events/esa-intermediate-ministerial-meeting-2026"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+<title>NASA-Teleskop „Roman“ liefert erste Bilder — Hubble-Spiegel, 100-faches Gesichtsfeld</title>
+<link>https://radar724.de/posts/2026-12-08-abends.html#artikel-8</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-08-abends.html#artikel-8</guid>
+<pubDate>Tue, 08 Dec 2026 18:17:00 +0100</pubDate>
+<description>Das Roman Space Telescope hat seine ersten sieben Bilder geliefert. Der Betrieb soll im Januar 2027 beginnen, die Betriebsdauer könnte sich verdoppeln.</description>
+<category>Space &amp; Forschung</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.spektrum.de/news/der-beginn-einer-neuen-aera-roman-praesentiert-seine-ersten-bilder/2357927"/>
+  <r724:quelle url="https://www.derstandard.at/story/3000000353070/einfach-magisch-nasa-zeigt-erste-bilder-des-nancy-grace-roman-weltraumteleskops"/>
+  <r724:quelle url="https://www.raumfahrer.net/nasa-veroeffentlicht-erste-bilder-des-nancy-grace-roman-weltraumteleskops/"/>
+  <r724:ki>true</r724:ki>
+</item>
 <item>
 <title>Update: Sachsen-Anhalt wählt Siegmund zum ersten AfD-Ministerpräsidenten</title>
 <link>https://radar724.de/posts/2026-12-08-mittags.html#artikel-1</link>
@@ -516,101 +617,6 @@
 <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
   <r724:quelle url="https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december"></r724:quelle>
   <r724:quelle url="https://www.dlr.de/en/latest/news/2026/bepicolombo-arrives-at-mercury-next-the-two-orbiters-separate"></r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>KI klärt nach OpenAI-Angaben den letzten offenen Fall der Poincaré-Vermutung — Fachwelt prüft</title>
-<link>https://radar724.de/posts/2026-12-07-mittags.html#artikel-8</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-07-mittags.html#artikel-8</guid>
-<pubDate>Mon, 07 Dec 2026 13:02:04 +0100</pubDate>
-<description>OpenAI veröffentlicht Arbeiten, wonach ein KI-Modell den letzten offenen Fall der Poincaré-Vermutung geklärt haben soll. Ein Teilargument gilt als formal verifiziert, die Fachwelt prüft erst.</description>
-<category>Space &amp; Forschung</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.nature.com/articles/d41586-026-03994-0"></r724:quelle>
-  <r724:quelle url="https://extrapolator.ai/2026/12/06/openai-smooth-4d-poincare-disproof/"></r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>LG Energy Solution stoppt nach Cyberangriff alle Werke weltweit</title>
-<link>https://radar724.de/posts/2026-12-07-morgens.html#artikel-1</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-07-morgens.html#artikel-1</guid>
-<pubDate>Mon, 07 Dec 2026 06:27:02 +0100</pubDate>
-<description>LG Energy Solution hat nach einem am Sonntag entdeckten Cyberangriff vorsorglich die Produktion aller Werke im In- und Ausland ausgesetzt. Die Netzwerke wurden heruntergefahren; die Fertigung soll nach Sicherheitsprüfungen wieder anlaufen. Zulieferer von Tesla, GM und Hyundai — die Aktie gab in Seoul deutlich nach.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.channelnewsasia.com/business/battery-maker-lg-energy-solution-suspends-global-production-after-cyberattack-6608521"/>
-<r724:quelle url="https://www.straitstimes.com/business/battery-maker-lg-energy-solution-suspends-plants-globally-over-cyberattack"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Update: China-gebundene Hacker sollen KI-Werkzeug „Artex“ gegen CIA und FBI eingesetzt haben</title>
-<link>https://radar724.de/posts/2026-12-07-morgens.html#artikel-2</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-07-morgens.html#artikel-2</guid>
-<pubDate>Mon, 07 Dec 2026 06:27:02 +0100</pubDate>
-<description>US-Behörden ordnen Einbrüche in Regierungsnetze, auch bei CIA und FBI, zunehmend Hackern mit China-Verbindungen zu. Als Werkzeug dient dem Bericht der New York Times zufolge das KI-Programm „Artex“, das Angriffe automatisiert. Analysten sehen die Geschwindigkeit als besorgniserregend, die Tarnung noch als begrenzt.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://thenextweb.com/news/artex-hackers-china-cia-fbi-breaches-nyt"/>
-<r724:quelle url="https://finance.yahoo.com/technology/ai/articles/china-linked-hackers-suspected-using-113000170.html"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Anthropic-Frühinvestor Tallinn warnt vor „Auslöschung in den nächsten Jahren“</title>
-<link>https://radar724.de/posts/2026-12-07-morgens.html#artikel-3</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-07-morgens.html#artikel-3</guid>
-<pubDate>Mon, 07 Dec 2026 06:27:02 +0100</pubDate>
-<description>Skype-Mitgründer Jaan Tallinn, früher Investor bei Anthropic, rechnet ohne Regulierung mit einer „Auslöschung in den nächsten Jahren“. Die MI6-Chefin warnte zeitgleich vor potenziell katastrophalen KI-Risiken und nannte die Kooperation mit China unverzichtbar.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://qz.com/anthropic-investor-tallinn-warns-ai-extinction-risk-120526"/>
-<r724:quelle url="https://www.youtube.com/watch?v=mj8bAWEsiHc"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Bill Gates nennt KI einen „Ersatz für menschliche Kognition“</title>
-<link>https://radar724.de/posts/2026-12-07-morgens.html#artikel-4</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-07-morgens.html#artikel-4</guid>
-<pubDate>Mon, 07 Dec 2026 06:27:02 +0100</pubDate>
-<description>Auf dem Axios AI Summit warnte Bill Gates vor einem gefährlichen globalen KI-Wettlauf zwischen den USA und China. KI sei ein möglicher „Ersatz für menschliche Kognition“ und damit eine grundsätzlich neue Kategorie von Technologie.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://economictimes.indiatimes.com/tech/artificial-intelligence/bill-gates-calls-ai-replacement-for-human-cognition-warns-us-china-firms-crossing-dangerous-thresholds/articleshow/136472269.cms"/>
-<r724:quelle url="https://aiuniversejournal.org/issues/2026-12-07/"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Fed-Woche: Zinsschritt am Mittwoch gilt als sicher</title>
-<link>https://radar724.de/posts/2026-12-07-morgens.html#artikel-5</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-07-morgens.html#artikel-5</guid>
-<pubDate>Mon, 07 Dec 2026 06:27:02 +0100</pubDate>
-<description>Am Mittwoch entscheidet die Fed über den Leitzins; ein Viertelpunkt-Schritt gilt als ausgemacht, die Signale für die Folgemonate sind offen. Der DAX hat das Wochenende bei 25.917 Punkten mit gut zwei Prozent Wochenplus beendet. Heute kommen die Industrieaufträge für Oktober.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.n-tv.de/wirtschaft/der_boersen_tag/Der-Boersen-Tag-Montag-7-Dezember-2026-id31616686.html"/>
-<r724:quelle url="https://aktiencheck.de/artikel/boersentermine-montag-7-dezember-2026-auftragseingang-tkms-airbus-sentix"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Vor Merz-Gipfel: Kommunen warnen vor „Finanzkollaps“</title>
-<link>https://radar724.de/posts/2026-12-07-morgens.html#artikel-6</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-07-morgens.html#artikel-6</guid>
-<pubDate>Mon, 07 Dec 2026 06:27:02 +0100</pubDate>
-<description>Städte und Landkreise verschärfen vor dem Spitzentreffen mit Kanzler Merz ihre Warnungen: Ohne schnelle Hilfe drohe Handlungsunfähigkeit. Die kommunalen Rekorddefizite liegen bei rund 30 Milliarden Euro pro Jahr.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.zdfheute.de/newsticker/schlagzeilen-100.html"/>
-<r724:quelle url="https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101564314/deutsche-kommunen-es-ist-bereits-fuenf-nach-zwoelf.html"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Rüstungsbranche meldet Rekordumsatz von 766 Milliarden Dollar</title>
-<link>https://radar724.de/posts/2026-12-07-morgens.html#artikel-7</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-07-morgens.html#artikel-7</guid>
-<pubDate>Mon, 07 Dec 2026 06:27:02 +0100</pubDate>
-<description>Die 100 größten Rüstungsfirmen der Welt haben 2025 laut SIPRI 766 Milliarden US-Dollar umgesetzt — ein Rekord. 85 der 100 Konzerne legten zu, getrieben von anhaltender Nachfrage aus Kriegen und Konflikten.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.sipri.org/media/press-release/2026/global-arms-industry-revenues-reach-record-high-85-top-100-arms-companies-report-growth"/>
 <r724:ki>true</r724:ki>
 </item>
   </channel>
