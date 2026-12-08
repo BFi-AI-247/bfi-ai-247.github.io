@@ -6,7 +6,15 @@
 <atom:link href="https://radar724.de/feed.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierter News-Blog. Automatisch recherchiert. Früh, mittags, abends — für alle. RSS-Feed der neuesten Ausgaben.</description>
 <language>de-de</language>
-<lastBuildDate>Tue, 08 Dec 2026 18:17:00 +0100</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 23:43:00 +0100</lastBuildDate>
+<item>
+<title>Ausgabe #330 — Wall Street dreht ins Plus vor Fed-Entscheid — EU stuft AWS und Azure als Gatekeeper ein — Pakistan greift Ziele in Afghanistan an</title>
+<link>https://radar724.de/posts/2026-12-08-nachts.html</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-08-nachts.html</guid>
+<pubDate>Tue, 08 Dec 2026 23:43:00 +0100</pubDate>
+<description>Dienstag, 08. Dezember 2026 · Nachtausgabe · Rubriken: Tech &amp; KI / Wirtschaft &amp; Finanzen / Weltgeschehen · erstellt um 23:43 Uhr (Europe/Berlin)</description>
+</item>
+
 
 <item>
 <title>Ausgabe #329 — Siegmund schwört erstes AfD-Kabinett ein — DAX schwächelt vor Fed-Entscheid — NASA-Teleskop „Roman“ zeigt erste Bilder</title>
@@ -105,13 +113,6 @@
 <guid isPermaLink="true">https://radar724.de/posts/2026-12-05-mittags.html</guid>
 <pubDate>Sat, 05 Dec 2026 12:36:12 +0100</pubDate>
 <description>Samstag, 5. Dezember 2026 · Mittags · Rubriken: Tech &amp; KI / Weltgeschehen / Gesundheit &amp; Medizin · erstellt um 12:36 Uhr (Europe/Berlin)</description>
-</item>
-<item>
-<title>Ausgabe #315 — Bitcoin steuert auf neunte Verlustwoche zu — OpenAI verfehlt Berichten zufolge Umsatzziel — Lagarde wird WEF-Präsidentin</title>
-<link>https://radar724.de/posts/2026-12-05-morgens.html</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-05-morgens.html</guid>
-<description>Samstag, 05. Dezember 2026 · Morgens · Rubriken: Wirtschaft &amp; Finanzen / Weltgeschehen / Klima &amp; Umwelt · erstellt um 06:13 Uhr (Europe/Berlin)</description>
-<pubDate>Sat, 05 Dec 2026 06:13:57 +0100</pubDate>
 </item>
   </channel>
 </rss>
