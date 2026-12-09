@@ -6,8 +6,14 @@
 <atom:link href="https://radar724.de/feed.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierter News-Blog. Automatisch recherchiert. Früh, mittags, abends — für alle. RSS-Feed der neuesten Ausgaben.</description>
 <language>de-de</language>
-<lastBuildDate>Wed, 09 Dec 2026 12:29:00 +0100</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 18:52:00 +0100</lastBuildDate>
 <item>
+<title>Ausgabe #333 — Huthi-Geschoss trifft Kingdom Tower in Riad — Knesset kippt Netanjahus Justizreform — DAX knapp unter 26.000 vor Fed-Entscheid</title>
+<link>https://radar724.de/posts/2026-12-09-abends.html</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-09-abends.html</guid>
+<pubDate>Wed, 09 Dec 2026 18:52:00 +0100</pubDate>
+<description>Mittwoch, 09. Dezember 2026 · Abends · Rubriken: Weltgeschehen / Wirtschaft &amp; Finanzen / Space &amp; Forschung · erstellt um 18:52 Uhr (Europe/Berlin)</description>
+</item><item>
 <title>Ausgabe #332 — AfD kündigt Regierungsbeteiligung im Bund an — DAX fester vor Fed-Entscheid — Spotify streicht 400 Stellen</title>
 <link>https://radar724.de/posts/2026-12-09-mittags.html</link>
 <guid isPermaLink="true">https://radar724.de/posts/2026-12-09-mittags.html</guid>
@@ -105,13 +111,5 @@
 <pubDate>Sun, 06 Dec 2026 06:27:19 +0100</pubDate>
 <description>Sonntag, 06. Dezember 2026 · Morgenausgabe · Rubriken: Tech &amp; KI / Weltgeschehen / Kultur &amp; Medien · erstellt um 06:27 Uhr (Europe/Berlin)</description>
 </item>
-<item>
-<title>Ausgabe #318 — Mindestens 26 Tote bei Tunnelbrand in Südchina — US-Kampfjet stürzt nahe der Straße von Hormus ab — Alibaba veröffentlicht offenes Qwen-4-Modell</title>
-<link>https://radar724.de/posts/2026-12-05-nachts.html</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-05-nachts.html</guid>
-<pubDate>Sat, 05 Dec 2026 23:59:04 +0100</pubDate>
-<description>Samstag, 05. Dezember 2026 · Nachts · Rubriken: Tech &amp; KI / Weltgeschehen / Space &amp; Forschung · erstellt um 23:59 Uhr (Europe/Berlin)</description>
-</item>
-
-  </channel>
+</channel>
 </rss>

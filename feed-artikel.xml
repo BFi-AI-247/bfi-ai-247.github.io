@@ -6,8 +6,128 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Wed, 09 Dec 2026 12:29:00 +0100</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 18:52:00 +0100</lastBuildDate>
 <item>
+<title>Huthi-Geschoss trifft Kingdom Tower in Riad — 13 Verletzte nach Evakuierungs-Warnung</title>
+<link>https://radar724.de/posts/2026-12-09-abends.html#artikel-1</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-09-abends.html#artikel-1</guid>
+<pubDate>Wed, 09 Dec 2026 18:52:00 +0100</pubDate>
+<description>Ein Geschoss der Huthi-Miliz trifft den Kingdom Tower in Riad, 13 Menschen werden verletzt. Es ist der dritte Angriff auf ein Wahrzeichen der Stadt binnen einer Woche — erstmals nach einer Evakuierungs-Warnung.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-102.html"/>
+  <r724:quelle url="https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site"/>
+  <r724:quelle url="https://www.cbsnews.com/news/kingdom-tower-riyadh-houthi-strike/"/>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Israel: Knesset kippt Kernstück von Netanjahus Justizreform</title>
+<link>https://radar724.de/posts/2026-12-09-abends.html#artikel-2</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-09-abends.html#artikel-2</guid>
+<pubDate>Wed, 09 Dec 2026 18:52:00 +0100</pubDate>
+<description>Mit 65 zu 44 Stimmen nimmt die Knesset das Gesetz zur Richterernennung aus Netanjahus Justizreform zurück. Am Donnerstag stimmt das Parlament über die Minderheitsregierung Eisenkots ab.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/ausland/asien/israel-parlament-kippt-justizreform-teilweise-100.html"/>
+  <r724:quelle url="https://www.aljazeera.com/news/2026/12/9/israels-knesset-overturns-netanyahus-judicial-reforms"/>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Zwei Tote nach Schüssen in einer Zahnarztpraxis in Hiroshima</title>
+<link>https://radar724.de/posts/2026-12-09-abends.html#artikel-3</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-09-abends.html#artikel-3</guid>
+<pubDate>Wed, 09 Dec 2026 18:52:00 +0100</pubDate>
+<description>In einer Zahnarztpraxis in Hiroshima sterben zwei Männer; der mutmaßliche Schütze, ein 85-jähriger Patient, nahm sich vermutlich selbst das Leben. Schusswaffengewalt ist in Japan extrem selten.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.asahi.com/ajw/articles/17119000"/>
+  <r724:quelle url="https://www.swissinfo.ch/ger/zwei-tote-durch-sch%c3%bcsse-in-japanischer-zahnarztpraxis/92510578"/>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>RSF-Jahresbilanz: 35 getötete Medienschaffende — niedrigster Stand seit 20 Jahren</title>
+<link>https://radar724.de/posts/2026-12-09-abends.html#artikel-4</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-09-abends.html#artikel-4</guid>
+<pubDate>Wed, 09 Dec 2026 18:52:00 +0100</pubDate>
+<description>Reporter ohne Grenzen zählt 35 getötete Medienschaffende in zwölf Monaten. Mexiko bleibt das gefährlichste Land außerhalb von Kriegsgebieten, 474 Journalisten sitzen weltweit in Haft.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://media.reporter-ohne-grenzen.de/production/6733/rsf-jahresbilanz-der-pressefreiheit-2026.pdf"/>
+  <r724:quelle url="https://www.tagesschau.de/ausland/amerika/pressefreiheit-weltweit-weniger-journalisten-getoetet-100.html"/>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Tagesrückblick: DAX schließt 0,84 Prozent fester bei 25.975 Punkten</title>
+<link>https://radar724.de/posts/2026-12-09-abends.html#artikel-5</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-09-abends.html#artikel-5</guid>
+<pubDate>Wed, 09 Dec 2026 18:52:00 +0100</pubDate>
+<description>Der DAX beendet den Mittwoch bei 25.975 Punkten und rückt im Tagesverlauf über die 26.000-Punkte-Marke — behält sie aber nicht bis zum Schluss. Der Handel wartete auf die Fed.</description>
+<category>Wirtschaft &amp; Finanzen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.finanzen.net/nachricht/aktien/starker-wochentag-in-frankfurt-dax-zeigt-sich-schlussendlich-fester-16110518"/>
+  <r724:quelle url="https://www.ariva.de/news/aktien-frankfurt-schluss-dax-kratzt-vor-us-zinsentscheid-an-12236191"/>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Fed-Abend: Erwartete Zinserhöhung auf 4,00 bis 4,25 Prozent</title>
+<link>https://radar724.de/posts/2026-12-09-abends.html#artikel-6</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-09-abends.html#artikel-6</guid>
+<pubDate>Wed, 09 Dec 2026 18:52:00 +0100</pubDate>
+<description>Um 20 Uhr entscheidet die US-Notenbank über den letzten Zinsschritt des Jahres. 25 Basispunkte auf 4,00 bis 4,25 Prozent sind weitgehend eingepreist — die neuen Projektionen dürften entscheidend sein.</description>
+<category>Wirtschaft &amp; Finanzen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.goldreporter.de/goldpreis-heute-fed-zinsentscheid-09-12-2026/marktbericht-gold/263670/"/>
+  <r724:quelle url="https://admiralmarkets.com/de/analysen/traders-blog/fed-zinsentscheid-dezember-2026-vorschau"/>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>DIW senkt Prognosen: Erholung wird fast nur vom Staat getragen</title>
+<link>https://radar724.de/posts/2026-12-09-abends.html#artikel-7</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-09-abends.html#artikel-7</guid>
+<pubDate>Wed, 09 Dec 2026 18:52:00 +0100</pubDate>
+<description>Das DIW erwartet 2026 noch 1,3 Prozent Wachstum, für 2027 aber nur 0,9 und für 2028 nur 0,4 Prozent. Die Erholung trage fast allein der Staat, warnt das Institut.</description>
+<category>Wirtschaft &amp; Finanzen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.diw.de/de/diw_01.c.1028730.de/erholung_ohne_fundament__deutsche_wirtschaft_verliert_nach_kraeftigem_jahr_2026_an_schwung.html"/>
+  <r724:quelle url="https://www.tagesschau.de/wirtschaft/konjunktur/diw-prognose-steigende-inflation-wachstum-100.html"/>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Exporte im Oktober gesunken: Minus von 2,1 Prozent auf 138,2 Milliarden Euro</title>
+<link>https://radar724.de/posts/2026-12-09-abends.html#artikel-8</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-09-abends.html#artikel-8</guid>
+<pubDate>Wed, 09 Dec 2026 18:52:00 +0100</pubDate>
+<description>Die deutschen Ausfuhren sinken im Oktober überraschend um 2,1 Prozent auf 138,2 Milliarden Euro. Vor allem die Nachfrage aus Europa und China schwächelt.</description>
+<category>Wirtschaft &amp; Finanzen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_427_51.html"/>
+  <r724:quelle url="https://www.zeit.de/wirtschaft/2026-12/exporte-deutschland-statistisches-bundesamt-usa-eu-gxe"/>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Geminiden: Bis zu 150 Sternschnuppen pro Stunde in den kommenden Nächten</title>
+<link>https://radar724.de/posts/2026-12-09-abends.html#artikel-9</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-09-abends.html#artikel-9</guid>
+<pubDate>Wed, 09 Dec 2026 18:52:00 +0100</pubDate>
+<description>Der stärkste Sternschnuppenstrom des Jahres erreicht um den 14. Dezember sein Maximum — bei guten Bedingungen bis zu 150 Meteore pro Stunde aus dem Sternbild Zwillinge.</description>
+<category>Space &amp; Forschung</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.swr.de/swraktuell/geminiden-sternschnuppen-hoehepunkt-dezember-2026-100.html"/>
+  <r724:quelle url="https://www.planetarium.berlin/presse/geminiden-2026"/>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Nobelpreise werden am Donnerstag überreicht — zwei Deutsche unter den Preisträgern</title>
+<link>https://radar724.de/posts/2026-12-09-abends.html#artikel-10</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-09-abends.html#artikel-10</guid>
+<pubDate>Wed, 09 Dec 2026 18:52:00 +0100</pubDate>
+<description>In Stockholm und Oslo werden am Donnerstag die Nobelpreise überreicht. Peter Hegemann und Georg Nagel erhalten den Medizinnobelpreis für die Optogenetik.</description>
+<category>Space &amp; Forschung</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.nobelprize.org/prizes/medicine/2026/press-release/"/>
+  <r724:quelle url="https://www.tagesschau.de/wissen/gesundheit/optogenetik-nobelpreis-100.html"/>
+<r724:ki>true</r724:ki>
+</item><item>
 <title>Nach dem Magdeburg-Erfolg: AfD strebt nun „Regierungsbeteiligung im Bund“ an</title>
 <link>https://radar724.de/posts/2026-12-09-mittags.html#artikel-1</link>
 <guid isPermaLink="true">https://radar724.de/posts/2026-12-09-mittags.html#artikel-1</guid>
@@ -501,131 +621,5 @@
   <r724:quelle url="https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/Verarbeitendes-Gewerbe/2026/20261207-entwicklung-verarbeitendes-gewerbe-okt.html"/>
   <r724:ki>true</r724:ki>
 </item>
-<item>
-<title>Neue EU-Fusionsleitlinien erleichtern große Zusammenschlüsse</title>
-<link>https://radar724.de/posts/2026-12-08-mittags.html#artikel-7</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-08-mittags.html#artikel-7</guid>
-<pubDate>Tue, 08 Dec 2026 12:47:00 +0100</pubDate>
-<description>Forschung, Nachhaltigkeit und Importunabhängigkeit sollen künftig als Argumente für Fusionen zählen; die Regeln gelten ab Januar für neue Anmeldungen.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://germany.representation.ec.europa.eu/nachrichten-und-veranstaltungen/pressemitteilungen/eu-kommission-verabschiedet-neue-eu-fusionsleitlinien-2026-12-07_de"/>
-  <r724:quelle url="https://de.euronews.com/2026/12/07/spielraum-europaeische-konzerne-eu-wirtschaft"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Wadephul fordert in Peking Verantwortung Chinas im Ukraine-Krieg</title>
-<link>https://radar724.de/posts/2026-12-08-mittags.html#artikel-8</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-08-mittags.html#artikel-8</guid>
-<pubDate>Tue, 08 Dec 2026 12:47:00 +0100</pubDate>
-<description>Der Außenminister kritisierte eine Russland zugutekommende Haltung Pekens und warb für faire Handelsregeln — zugleich erhöhte er den Druck auf Moskau.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/ausland/asien/china-deutschland-wadephul-100.html"/>
-  <r724:quelle url="https://www.zeit.de/politik/ausland/2026-12/johann-wadephul-china-wang-yi-peking-ukraine"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Ecuador: Kokain in Bananen-Exporten — Netzwerk zerschlagen</title>
-<link>https://radar724.de/posts/2026-12-08-mittags.html#artikel-9</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-08-mittags.html#artikel-9</guid>
-<pubDate>Tue, 08 Dec 2026 12:47:00 +0100</pubDate>
-<description>Rund acht Tonnen Kokain sichergestellt, 16 Festnahmen. Betroffen war demnach auch ein Unternehmen aus dem Umfeld von Präsident Noboa.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.elpais.com.uy/mundo/desarticulan-red-narco-en-ecuador-que-ocultaba-cocaina-en-envios-de-fruta-de-la-familia-del-presidente-noboa"/>
-  <r724:quelle url="https://www.n-tv.de/panorama/Ecuadors-Polizei-findet-Kokain-in-Containern-einer-Praesidentenfirma-id31620283.html"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-<title>EZB-Wechsel: EU-Ausschuss billigt Hernández de Cos mit 41 zu 1 Stimmen</title>
-<link>https://radar724.de/posts/2026-12-08-morgens.html#artikel-1</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-08-morgens.html#artikel-1</guid>
-<pubDate>Tue, 08 Dec 2026 06:05:00 +0100</pubDate>
-<description>Der EU-Wirtschaftsausschuss billigt Pablo Hernández de Cos fast einstimmig als EZB-Präsidenten. Brunnermeier soll Chefökonom werden, Boone das Direktoriums-Ressort Marktoperationen übernehmen.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.cash-online.de/a/hernandez-de-cos-eu-ausschuss-votiert-fuer-neuen-ezb-chef-732781/"/>
-  <r724:quelle url="https://www.theglobalbanker.com/european-parliament-committee-backs-pablo-hernandez-de-cos-as-ecb-president-by"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-<title>„Die KI kann keinen Anwalt ersetzen": OLG Zweibrücken rügt erfundene Zitate</title>
-<link>https://radar724.de/posts/2026-12-08-morgens.html#artikel-2</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-08-morgens.html#artikel-2</guid>
-<pubDate>Tue, 08 Dec 2026 06:05:00 +0100</pubDate>
-<description>Das OLG Zweibrücken ermahnt einen Anwalt wegen mutmaßlich erfundener Urteilszitate im KI-gestützten Schriftsatz. Die Verantwortung bleibt bei den Juristen, so das Gericht.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/olg-zweibruecken-4u10125-falsche-urteile-im-schrifts"/>
-  <r724:quelle url="https://www.rechtundpolitik.com/justiz/oberlandesgericht-zweibruecken/ungeprueft-uebernommene-ki-schriftsaetze"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Bitkom: KI-Startups lassen die Etablierten hinter sich</title>
-<link>https://radar724.de/posts/2026-12-08-morgens.html#artikel-3</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-08-morgens.html#artikel-3</guid>
-<pubDate>Tue, 08 Dec 2026 06:05:00 +0100</pubDate>
-<description>Laut Bitkom-Umfrage ist KI in Startups Kern des Geschäftsmodells — Etablierte hinken hinterher. Der Verband ruft zu Kooperationen auf.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.elektroniknet.de/karriere/arbeitswelt/startups-preschen-den-etablierten-bei-ki-davon.934087de-9fc9"/>
-  <r724:quelle url="https://telematik-markt.de/telematik/ki-einsatz-startups-toppen-die-etablierten-unternehmen"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Update: LG fährt Batterieproduktion nach Cyberangriff wieder hoch</title>
-<link>https://radar724.de/posts/2026-12-08-morgens.html#artikel-4</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-08-morgens.html#artikel-4</guid>
-<pubDate>Tue, 08 Dec 2026 06:05:00 +0100</pubDate>
-<description>Nach dem Hackerangriff, der die weltweite Fertigung stundenweise stilllegte, läuft LG Energy Solutions wieder an. Zu Urhebern und Schaden gibt es noch keine Angaben.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/wirtschaft/lg-batterieproduktion-stopp-cyberangriff-100.html"/>
-  <r724:quelle url="https://www.computerbase.de/news/wirtschaft/lg-energy-solution-cyberangriff-legt-weltweite-batterieproduktion-ueber-stun"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Mercedes-Benz sichert alle deutschen Werke</title>
-<link>https://radar724.de/posts/2026-12-08-morgens.html#artikel-5</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-08-morgens.html#artikel-5</guid>
-<pubDate>Tue, 08 Dec 2026 06:05:00 +0100</pubDate>
-<description>Mercedes-Benz erhält im Pak mit Betriebsrat und IG Metall alle deutschen Standorte und investiert über sieben Milliarden Euro — die Beschäftigten arbeiten länger ohne Lohnausgleich.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.zdfheute.de/wirtschaft/unternehmen/einigung-tarifstreik-mercedes-werke-erhalten-100.html"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Thyssenkrupp veröffentlicht Jahreszahlen</title>
-<link>https://radar724.de/posts/2026-12-08-morgens.html#artikel-6</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-08-morgens.html#artikel-6</guid>
-<pubDate>Tue, 08 Dec 2026 06:05:00 +0100</pubDate>
-<description>Der Essener Konzern legt am Dienstag seine Jahreszahlen vor; im Fokus steht die Restrukturierung der Stahlsparte. Die Börse blickt zudem auf den Fed-Entscheid am Mittwoch.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Deutsche Autokonzerne verlieren laut EY den Anschluss</title>
-<link>https://radar724.de/posts/2026-12-08-morgens.html#artikel-7</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-08-morgens.html#artikel-7</guid>
-<pubDate>Tue, 08 Dec 2026 06:05:00 +0100</pubDate>
-<description>Weltweit fuhr die Autoindustrie im dritten Quartal Umsatzrekorde ein — die deutschen Hersteller schrumpften laut EY um 5,8 Prozent und bleiben abgekoppelt.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.zeit.de/mobilitaet/2026-12/autoindustrie-konzerne-umsatz-quartal-ey-deutschland-vw-bmw-mercedes-gxe"/>
-  <r724:ki>true</r724:ki>
-</item>
-
-
-
-
-
-
-
-
-
-  </channel>
+</channel>
 </rss>
