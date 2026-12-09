@@ -3,8 +3,184 @@
   "job": "Borkum",
   "laeufe": [
     {
+      "datum": "2026-12-09",
+      "ist_start": "2026-12-09T05:44:42+01:00",
+      "dauer_min": 64,
+      "status": "ok"
+    },
+    {
       "datum": "2026-12-08",
       "ist_start": "2026-12-08T06:30:48+01:00",
       "dauer_min": 3,
       "status": "ok"
     },
+    {
+      "datum": "2026-12-07",
+      "ist_start": "2026-12-07T05:45:39+01:00",
+      "dauer_min": 3,
+      "status": "ok"
+    },
+    {
+      "datum": "2026-12-06",
+      "ist_start": "2026-12-06T06:10:48+01:00",
+      "dauer_min": 4,
+      "status": "ok"
+    },
+    {
+      "datum": "2026-12-05",
+      "ist_start": "2026-12-05T06:26:43+01:00",
+      "dauer_min": 3,
+      "status": "ok"
+    },
+    {
+      "datum": "2026-12-04",
+      "ist_start": "2026-12-04T06:16:40+01:00",
+      "dauer_min": 5,
+      "status": "ok"
+    },
+    {
+      "datum": "2026-12-03",
+      "ist_start": "2026-12-03T05:51:39+01:00",
+      "dauer_min": 5,
+      "status": "ok"
+    },
+    {
+      "datum": "2026-12-02",
+      "ist_start": "2026-12-02T06:28:20+01:00",
+      "dauer_min": 4,
+      "status": "ok"
+    },
+    {
+      "datum": "2026-11-30",
+      "ist_start": "2026-11-30T06:01:49+01:00",
+      "dauer_min": 3,
+      "status": "ok"
+    },
+    {
+      "datum": "2026-11-29",
+      "ist_start": "2026-11-29T06:16:02+01:00",
+      "dauer_min": 4,
+      "status": "ok"
+    },
+    {
+      "datum": "2026-11-28",
+      "ist_start": "2026-11-28T06:34:04+01:00",
+      "dauer_min": 5,
+      "status": "ok"
+    },
+    {
+      "datum": "2026-11-27",
+      "ist_start": "2026-11-27T06:22:34+01:00",
+      "dauer_min": 4,
+      "status": "ok"
+    },
+    {
+      "datum": "2026-11-26",
+      "ist_start": "2026-11-26T05:51:08+01:00",
+      "dauer_min": 4,
+      "status": "ok"
+    },
+    {
+      "datum": "2026-11-25",
+      "ist_start": "2026-11-25T05:41:34+01:00",
+      "dauer_min": 11,
+      "status": "ok"
+    },
+    {
+      "datum": "2026-11-24",
+      "ist_start": "2026-11-24T05:24:31+01:00",
+      "dauer_min": 64,
+      "status": "ok"
+    },
+    {
+      "datum": "2026-11-23",
+      "ist_start": "2026-11-23T05:53:10+01:00",
+      "dauer_min": 3,
+      "status": "ok"
+    },
+    {
+      "datum": "2026-11-22",
+      "ist_start": "2026-11-22T06:19:04+01:00",
+      "dauer_min": 3,
+      "status": "ok"
+    },
+    {
+      "datum": "2026-11-21",
+      "ist_start": "2026-11-21T06:17:59+01:00",
+      "dauer_min": 5,
+      "status": "ok"
+    },
+    {
+      "datum": "2026-11-20",
+      "ist_start": "2026-11-20T05:36:42+01:00",
+      "dauer_min": 8,
+      "status": "ok"
+    },
+    {
+      "datum": "2026-11-19",
+      "ist_start": "2026-11-19T05:39:37+01:00",
+      "dauer_min": 2,
+      "status": "ok"
+    },
+    {
+      "datum": "2026-11-18",
+      "ist_start": "2026-11-18T06:15:38+01:00",
+      "dauer_min": 3,
+      "status": "ok"
+    },
+    {
+      "datum": "2026-11-17",
+      "ist_start": "2026-11-17T06:31:38+01:00",
+      "dauer_min": 6,
+      "status": "ok"
+    },
+    {
+      "datum": "2026-11-16",
+      "ist_start": "2026-11-16T05:40:07.829+01:00",
+      "dauer_min": 4,
+      "status": "ok"
+    },
+    {
+      "datum": "2026-11-15",
+      "ist_start": "2026-11-15T05:45:26+01:00",
+      "dauer_min": 4,
+      "status": "ok"
+    },
+    {
+      "datum": "2026-11-14",
+      "ist_start": "2026-11-14T05:57:49+01:00",
+      "dauer_min": 5,
+      "status": "ok"
+    },
+    {
+      "datum": "2026-11-13",
+      "ist_start": "2026-11-13T05:50:54+01:00",
+      "dauer_min": 5,
+      "status": "ok"
+    },
+    {
+      "datum": "2026-11-12",
+      "ist_start": "2026-11-12T06:22:38+01:00",
+      "dauer_min": 5,
+      "status": "ok"
+    },
+    {
+      "datum": "2026-11-11",
+      "ist_start": "2026-11-11T06:19:13.943+01:00",
+      "dauer_min": 3,
+      "status": "ok"
+    },
+    {
+      "datum": "2026-11-10",
+      "ist_start": "2026-11-10T06:00:00+01:00",
+      "dauer_min": 7,
+      "status": "ok"
+    },
+    {
+      "datum": "2026-11-09",
+      "ist_start": "2026-11-09T05:58:24.235+01:00",
+      "dauer_min": 13,
+      "status": "ok"
+    }
+  ]
+}
