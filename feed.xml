@@ -6,7 +6,14 @@
 <atom:link href="https://radar724.de/feed.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierter News-Blog. Automatisch recherchiert. Früh, mittags, abends — für alle. RSS-Feed der neuesten Ausgaben.</description>
 <language>de-de</language>
-<lastBuildDate>Wed, 09 Dec 2026 18:52:00 +0100</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 00:01:46 +0100</lastBuildDate>
+<item>
+<title>Ausgabe #334 — Fed hebt Leitzins auf 4,00 bis 4,25 Prozent an — Pistorius kündigt größte Bundeswehr-Umstellung an — Schwesig will SPD-Chefin werden</title>
+<link>https://radar724.de/posts/2026-12-09-nachts.html</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-09-nachts.html</guid>
+<pubDate>Thu, 10 Dec 2026 00:01:46 +0100</pubDate>
+<description>Mittwoch, 9. Dezember 2026 · Nachts · erstellt um 00:01 Uhr (Europe/Berlin)</description>
+</item>
 <item>
 <title>Ausgabe #333 — Huthi-Geschoss trifft Kingdom Tower in Riad — Knesset kippt Netanjahus Justizreform — DAX knapp unter 26.000 vor Fed-Entscheid</title>
 <link>https://radar724.de/posts/2026-12-09-abends.html</link>
@@ -104,12 +111,5 @@
 <pubDate>Sun, 06 Dec 2026 12:10:11 +0100</pubDate>
 <description>Sonntag, 06. Dezember 2026 · Mittagsausgabe · Rubriken: Tech &amp; KI / Weltgeschehen / Wirtschaft &amp; Finanzen · erstellt um 12:10 Uhr (Europe/Berlin)</description>
 </item>
-<item>
-<title>Ausgabe #319 — Grüne bestätigen ihre Doppelspitze — Nvidia räumt Kontroll-Schwächen ein — „Wetten, dass..?" feiert Comeback</title>
-<link>https://radar724.de/posts/2026-12-06-morgens.html</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-06-morgens.html</guid>
-<pubDate>Sun, 06 Dec 2026 06:27:19 +0100</pubDate>
-<description>Sonntag, 06. Dezember 2026 · Morgenausgabe · Rubriken: Tech &amp; KI / Weltgeschehen / Kultur &amp; Medien · erstellt um 06:27 Uhr (Europe/Berlin)</description>
-</item>
-</channel>
+  </channel>
 </rss>
