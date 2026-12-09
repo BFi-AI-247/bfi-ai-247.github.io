@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ausgabe #331 — MITTWOCH, 09.12.2026 — RADAR 724</title>
+<link rel="stylesheet" href="../styles/v2.css">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon-dark.svg">
+<style>
+/* Ausgaben-Standard (23.09.2026, Design_R3): Support-Zeile + Änderungs-Einzeiler */
+.support-slim{margin:14px 0 4px;padding:8px 14px;border:1px solid var(--line);border-radius:8px;background:var(--bg-raised);font-size:14.5px;line-height:1.5;color:inherit}
+.support-slim a{color:var(--accent)}
+.change-notice{color:var(--accent);font-size:10.5px}
+.change-notice a{color:var(--accent);text-decoration:underline}
+/* KI-Banner (27.09.2026, Betreiber-Vorgabe, Design_R3): WZG-Stil (nüchtern-dunkel #2c3440), kompakt, ZENTRIERT im Header zwischen Kicker und Menü */
+.ki-banner{display:block;width:fit-content;margin:0 auto 4px auto;padding:2px 8px;background:#2c3440;color:#e8ebee;font-size:11px;letter-spacing:1px;border-radius:2px;font-weight:600;text-align:center}
+/* Quellen-Design (24.09.2026, Betreiber-Entscheidung): Primärquelle unter der Überschrift, Zweitquellen unten */
+.source.credit{display:block;margin:2px 0 8px;font-size:11px;letter-spacing:.04em;color:inherit;opacity:.75}
+.source.credit a{font-weight:700}
+.source.secondary{display:block;margin-top:6px;font-size:11px;letter-spacing:.04em;color:inherit;opacity:.75;border-top:1px dotted var(--line);padding-top:4px}
+.source.secondary a{font-weight:700}
+/* Grüner Blink (24.09.2026, Betreiber-Vorgabe Roadmap P.60, Design_R3): statisches
+   Signal-Symbol (eigenes SVG, kein Emoji — font/plattform-unabhängig), 10px,
+   inline DIREKT VOR der "Auch berichtet durch:"-Zeile; Tooltip erklärt A/B. */
+.blink{display:inline-block;width:10px;height:10px;margin-right:5px;vertical-align:baseline;line-height:0}
+.blink svg{display:block}
+/* Ausgaben-Struktur (24.09.2026, Freigabe Björn_0; Design_R3, Testansicht ausgabe34_test.html):
+   1. TOP NEWS (stärkste Meldung, nur oben, Rubrik-Label)
+   2. BuyMeACoffee (GENAU EINMAL, feste Position)
+   3. GOOD NEWS (optional, positiv, Rubrik-Label)
+   4. INFOBOX "AUF EINEN BLICK" — einspaltige Liste, 9 Themen. "Heute ist ...":
+      Tages-Namen OHNE Link (Quelle welcher-tag-ist-heute.org nur in der
+      Quellenzeile unten genannt). ZEITUMSTELLUNG: Hinweis erst ab 7 Tagen
+      vor dem Termin als Zusatz in dieser Zeile.
+   5. Die drei Rubriken */
+.rubrik-ref{display:inline-block;margin:0 0 4px;font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);opacity:.85}
+#topnews .item h3{margin-top:2px}
+#goodnews .item h3{margin-top:2px}
+#goodnews{border-left:3px solid var(--accent);padding-left:14px;margin-left:-17px}
+#goodnews h2{color:var(--accent)}
+/* Infobox "Auf einen Blick" — EINSPALTIGE LISTE (Betreiber-Vorgabe 24.09.):
+   je Thema EINE ZEILE mit Label, Wert (+/-Veränderung) und kurzer Begründung;
+   auf Mobil bricht die Zeile um, max. 3 Zeilen je Thema durch kurze Texte. */
+.glance{margin:18px 0 22px;border:1px solid var(--line);border-radius:8px;background:var(--bg-raised);padding:12px 16px 10px}
+.glance h2{margin:0 0 8px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.glance ul{list-style:none;margin:0;padding:0}
+.glance li{font-size:13px;line-height:1.45;padding:4px 0;border-top:1px dotted var(--line)}
+.glance li:first-child{border-top:none}
+.glance li b{font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:11px;margin-right:6px}
+.glance .pos{color:#2f9e44;font-weight:700}
+.glance .neg{color:#c92a2a;font-weight:700}
+.glance-src{display:block;margin-top:8px;font-size:10px;opacity:.6}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site-header">
+<p class="kicker">RADAR 724 &middot; Ausgabe #331</p>
+<span class="ki-banner">KI-GENERIERT</span>
+<nav>
+<a href="../index.html">&laquo; Übersicht</a>
+<a href="../archive.html">Archiv</a>
+<a href="../about.html">Über diese Seite</a>
+</nav>
+</header>
+<main>
+<!-- Reihenfolge der Meta-Zeilen oben (Pflicht): 1. erstellt, 2. Geändert (nur falls zutreffend, als EINZEILER mit Verweis), 3. Rubriken -->
+<p class="meta">Mittwoch, 09.12.2026 &middot; Morgens &middot; erstellt um 06:30 Uhr (Europe/Berlin)</p>
+<!-- NUR bei nachträglicher Änderung, sonst weglassen. Immer EINZEILER; die lange Erläuterung steht unten im Abschnitt "Nachträgliche Änderungen" -->
+<p class="meta">Rubriken: Tech &amp; KI / Wirtschaft &amp; Finanzen / Klima &amp; Umwelt</p>
+<h1 class="post-title">US-Kongress rüstet gegen Nvidia auf — Fed entscheidet heute über die nächste Zinserhöhung — Macron gibt acht neue Atomreaktoren frei</h1>
+
+<!-- ============================================================
+     1. TOP NEWS — stärkste Meldung der Ausgabe, NUR hier (erscheint
+     nicht zusätzlich in einer Rubrik), mit Rubrik-Label (rubrik-ref).
+     Blink/Quellenzeilen-Regeln wie bei jedem Beitrag.
+     ============================================================ -->
+<h2 class="section" id="topnews">TOP NEWS</h2>
+<div class="item" id="artikel-1">
+<span class="rubrik-ref">Rubrik: Tech &amp; KI</span>
+<h3>Nach Chip-Skandal: US-Kongress steht kurz vor verschärften Exportkontrollen</h3>
+<span class="source credit">Grundlage dieses Beitrags: <a href="https://www.technologyreview.com/2026/11/12/1148483/nvidia-chip-tracking/" rel="noopener">Original lesen</a> — MIT Technology Review, Recherche von James O&rsquo;Donnell (Fachrecherche zum Chip Security Act).</span>
+<p>Nach dem Skandal um mutmaßlich geschmuggelte KI-Chips nach China drängt der US-Kongress auf schärfere Exportregeln. Bereits in dieser Woche könnten mehrere Gesetzentwürfe aufgegriffen werden; sie sollen möglicherweise an den Verteidigungshaushalt für 2027 angehängt werden, über den vor der Weihnachtspause abgestimmt wird. Der sogenannte Chip Security Act sieht vor, dass künftig nachvollziehbar sein muss, wo exportierte Chips tatsächlich landen, und dass Unternehmen verdächtige Vorgänge dem US-Handelsministerium melden. Ein zweiter Entwurf, der AI Overwatch Act, würde dem Parlament mehr Einfluss auf Exportentscheidungen der Regierung geben. Nvidia-Chef Jensen Huang hatte bei Anhörungen eingeräumt, dass Spitzenchips seines Konzerns illegal nach China gelangt sind; am Donnerstag muss er sich dazu vor dem Geheimdienstausschuss des Repräsentantenhauses erklären. Für Europa wird die Debatte brisant, weil strengere Regeln auch deutsche Zulieferer der Halbleiter-Industrie treffen könnten. (Datenstand: Mittwoch, 09.12.2026.)</p>
+<span class="source secondary"><span class="blink" title="Geprüft: mindestens zwei unabhängige Zweitquellen oder Absolute Primärquelle"><svg width="10" height="10" viewBox="0 0 10 10" role="img" aria-label="Geprüfte Quelle"><circle cx="5" cy="5" r="4.4" fill="#2f9e44" stroke="#1e6b2e" stroke-width="1"/></svg></span>Auch berichtet durch: <a href="news-afp-20261208-078867d9" rel="noopener">AFP</a> — <a href="https://apnews.com/article/stock-markets-ai-earnings-oil-nvidia-b144145fdb7bc332a6b5bb1b7820dd50" rel="noopener">ap</a>.</span>
+</div>
+
+<p class="support-slim">&#9749; Gefällt Dir RADAR 724? Du kannst den Blog unkompliziert unterstützen: <a href="https://buymeacoffee.com/radar724" rel="noopener">buymeacoffee.com/radar724</a></p>
+
+<h2 class="section" id="goodnews">GOOD NEWS</h2>
+<div class="item" id="artikel-2">
+<span class="rubrik-ref">Rubrik: Tech &amp; KI</span>
+<h3>Über zehn Milliarden Dollar für grüne KI-Rechenzentren in Indien</h3>
+<span class="source credit">Grundlage dieses Beitrags: <a href="https://www.business-standard.com/companies/news/adani-group-to-invest-rs-1-trillion-in-telangana-data-centres-126120700666_1.html" rel="noopener">Original lesen</a> — Business Standard, Recherche von Shine Jacob (eigenständige Wirtschaftsberichterstattung).</span>
+<p>Indiens Adani-Gruppe stockt ihr Engagement im Bereich Künstliche Intelligenz weiter auf. Auf einem Investitionsgipfel im Bundesstaat Telangana kündigte der Konzern an, dort binnen fünf Jahren rund eine Billion Rupien zu investieren, umgerechnet gut zehn Milliarden Dollar. Geplant sind Rechenzentren mit einer Kapazität von 1,5 Gigawatt, betrieben werden sollen sie im Kern mit Strom aus erneuerbaren Quellen; das Vorhaben läuft über das Gemeinschaftsunternehmen AdaniConneX. Es ist Teil eines deutlich größeren Programms: Bis 2035 sollen landesweit rund 100 Milliarden Dollar in KI-Rechenzentren fließen. Hintergrund ist die rasant wachsende Nachfrage nach KI-Diensten in Indien, das bislang nur einen kleinen Teil der weltweiten Rechenzentrumskapazität bereitstellt. (Datenstand: Mittwoch, 09.12.2026.)</p>
+<span class="source secondary"><span class="blink" title="Geprüft: mindestens zwei unabhängige Zweitquellen oder Absolute Primärquelle"><svg width="10" height="10" viewBox="0 0 10 10" role="img" aria-label="Geprüfte Quelle"><circle cx="5" cy="5" r="4.4" fill="#2f9e44" stroke="#1e6b2e" stroke-width="1"/></svg></span>Auch berichtet durch: <a href="https://cfo.economictimes.indiatimes.com/news/corporate-finance/indias-adani-to-invest-10-8-bn-in-ai-data-centres/136550228" rel="noopener">ETCFO</a> — <a href="news-afp-20261208-7b587794" rel="noopener">AFP</a>.</span>
+</div>
+
+<div class="glance" id="aufeinenblick">
+<h2>Auf einen Blick</h2>
+<ul>
+<li><b>WETTER FRANKFURT</b>0 bis 6 Grad — frostiger Morgen, tagsüber Schauer; Glättegefahr am Vormittag.</li>
+<li><b>Sonne</b>auf 08:11, unter 16:23 Uhr — trüber, kurzer Adventstag.</li>
+<li><b>DAX</b>25.759 Punkte <span class="neg">&minus;0,16 %</span> — Xetra-Schluss Dienstag; dünner Handel vor der Fed.</li>
+<li><b>S&amp;P 500</b>7.257,08 Punkte <span class="pos">+0,48 %</span> — Dienstag-Schluss New York, Tech-Aktien zogen an.</li>
+<li><b>Öl (Brent)</b>rund 90,70 USD <span class="pos">+1,4 %</span> — Referenz Dienstag; Erholung vom Tief der Vorwoche.</li>
+<li><b>EUR / USD</b>1,0865 — kaum verändert, Markt wartet auf die Fed.</li>
+<li><b>Gold</b>rund 3.782 USD/Unze <span class="pos">+0,2 %</span> — leichte Erholung vor dem Fed-Entscheid.</li>
+<li><b>Bitcoin</b>rund 43.710 EUR (6h <span class="pos">+0,3 %</span> &middot; 24h <span class="pos">+0,5 %</span>) — Erholung nach Korrektur; Deltas gegen RADAR-Ausgaben #330/#327.</li>
+<li><b>Heute ist ...</b>Mittwoch — 343. Tag des Jahres.</li>
+</ul>
+<span class="glance-src">Datenstand 09.12.2026, ca. 06:30 Uhr · Wetter: strukturierter Wetterdatendienst (Abfrage Frankfurt) · Kurse: Kursdatendienste (Referenz 08.12.2026) · Bitcoin: Kursdatendienst · Bitcoin-Deltas aus RADAR-Ausgaben #330/#327 · Heute ist .../Sonne: welcher-tag-ist-heute.org</span>
+</div>
+
+<h2 class="section">Tech &amp; KI</h2>
+<div class="item" id="artikel-3">
+<h3>Peking wirbt für ein globales Regelwerk für Künstliche Intelligenz</h3>
+<span class="source credit">Grundlage dieses Beitrags: <a href="https://de.euronews.com/2026/12/08/china-unterstutzt-globalen-rahmen-fur-ki-sicherheit-und-regulierung" rel="noopener">Original lesen</a> — Euronews, Recherche von Jonathan Benton (mit AFP).</span>
+<p>China hat sich für eine weltweite Steuerung der Künstlichen Intelligenz ausgesprochen. Das Außenministerium in Peking reagierte damit auf einen Vorstoß von Anthropic-Chef Dario Amodei, der sich für eine weltweit überprüfbare Pause der KI-Entwicklung ausgesprochen hatte, sofern China sich beteiligt. Eine Ministeriumssprecherin warb für echten Multilateralismus und dafür, Regulierung so zu gestalten, dass die Technologie nicht außer Kontrolle gerät. Zugleich räumte Amodei ein, dass die Chancen für eine echte Pause gering seien; realistischer sei eine Verlangsamung, etwa durch Exportkontrollen bei Chips und strengere Laborsicherheiten. US-Präsident Donald Trump hatte weitreichende internationale KI-Regelwerke wiederholt abgelehnt. (Datenstand: Mittwoch, 09.12.2026.)</p>
+<span class="source secondary">Auch berichtet durch: <a href="https://www.zeit.de/digital/2026-12/ki-regulierung-china-anthropic-dario-amodei-gxe" rel="noopener">ZEIT ONLINE</a>.</span>
+</div>
+<h2 class="section">Wirtschaft &amp; Finanzen</h2>
+<div class="item" id="artikel-4">
+<h3>Fed-Tag: Zweite Zinserhöhung des Jahres erwartet</h3>
+<span class="source credit">Grundlage dieses Beitrags: <a href="https://admiralmarkets.com/de/analysen/traders-blog/fed-zinsentscheid-dezember-2026-vorschau" rel="noopener">Original lesen</a> — Admirals, Marktanalyse (Vorschau auf den Fed-Entscheid).</span>
+<p>Die US-Notenbank verkündet heute Abend ihre letzte Zinsentscheidung des Jahres. Um 20.00 Uhr Mitteleuropäischer Zeit wird das Gremium das Ergebnis bekannt geben, eine halbe Stunde später will Fed-Chef Kevin Warsh es auf einer Pressekonferenz erläutern. Nach einer Erhöhung im September und einer Pause Ende Oktober peilen die Märkte eine weitere Anhebung um 0,25 Punkte auf dann 4,00 bis 4,25 Prozent an. Ausschlaggebend ist die Inflation, die unter anderem durch den Iran-Krieg angeheizt wurde; Warsh hatte betont, die Teuerung zu senken sei die Aufgabe der Notenbank. Politischen Gegenwind bekommt er von US-Präsident Donald Trump, der immer wieder Zinssenkungen fordert. (Datenstand: Mittwoch, 09.12.2026.)</p>
+<span class="source secondary"><span class="blink" title="Geprüft: mindestens zwei unabhängige Zweitquellen oder Absolute Primärquelle"><svg width="10" height="10" viewBox="0 0 10 10" role="img" aria-label="Geprüfte Quelle"><circle cx="5" cy="5" r="4.4" fill="#2f9e44" stroke="#1e6b2e" stroke-width="1"/></svg></span>Auch berichtet durch: <a href="https://www.fuw.ch/boerse/newsticker/202610284847/fed-legt-zinspause-ein-naechste-erhoehung-schon-im-dezember/" rel="noopener">Finanz und Wirtschaft</a> — <a href="news-afp-20261208-53df21c5" rel="noopener">AFP</a>.</span>
+</div>
+<div class="item" id="artikel-5">
+<h3>Japan: Schwächelnde Exporte drücken die Wirtschaft ins Minus</h3>
+<span class="source credit">Grundlage dieses Beitrags: <a href="https://de.euronews.com/2026/12/08/japan-revidierte-zahlen-zeigen-bip-ruckgang-im-dritten-quartal" rel="noopener">Original lesen</a> — Euronews, Recherche von Angela Barnes.</span>
+<p>Die japanische Wirtschaft hat sich im Sommer schlechter entwickelt als zunächst angenommen. Wie revidierte Regierungsdaten zeigen, schrumpfte die Wirtschaftsleistung von Juli bis September gegenüber dem vorherigen Quartal um 0,2 Prozent; die erste Schätzung war noch von einem Nullwachstum ausgegangen. Als Hauptgrund gelten schwächere Exporte, hinzu kamen die Folgen eines Erdbebens und extremer Regenfälle Ende Juli sowie steigende Preise infolge des Iran-Kriegs. Hochgerechnet auf ein Jahr ergibt das ein Minus von 0,8 Prozent. An der Geldpolitik dürfte das wenig ändern: Für die Sitzung kommende Woche wird gleichwohl mit einer Zinserhöhung der japanischen Notenbank gerechnet, unter anderem weil Löhne und Investitionen im KI-Umfeld stabil wachsen. (Datenstand: Mittwoch, 09.12.2026.)</p>
+<span class="source secondary">Auch berichtet durch: <a href="https://www.channelnewsasia.com/business/japans-q3-gdp-contracts-more-initially-estimated-weak-exports-6618826" rel="noopener">Channel News Asia</a>.</span>
+</div>
+<div class="item" id="artikel-6">
+<h3>Was heute ansteht: Außenhandel, TUI-Zahlen und der Next Level ICE</h3>
+<span class="source credit">Grundlage dieses Beitrags: <a href="news-afp-20261208-30fba4b7" rel="noopener">Bericht lesen</a> — AFP (Tagesvorschau Wirtschaft).</span>
+<p>Der Mittwoch ist datenreich: Das Statistische Bundesamt veröffentlicht um 08:00 Uhr die Außenhandelszahlen für Oktober, TUI legt Quartalszahlen vor, und die Deutsche Bahn stellt ihr Servicepaket Next Level ICE für den Fernverkehr vor. Das Deutsche Institut für Wirtschaftsforschung gibt seine Winterprognose zur Konjunktur, in Brüssel berät die EU-Kommission unter anderem über einen Plan für ein Verbot der Käfighaltung von Hühnern. Zum Abschluss des Handelstages steht dann abends der Fed-Entscheid. (Datenstand: Mittwoch, 09.12.2026.)</p>
+</div>
+<h2 class="section">Klima &amp; Umwelt</h2>
+<div class="item" id="artikel-7">
+<h3>Frankreich baut die Atomkraft massiv aus: Acht neue Reaktoren, vier Standorte</h3>
+<span class="source credit">Grundlage dieses Beitrags: <a href="https://fr.euronews.com/2026/12/08/nucleaire-emmanuel-macron-devrait-confirmer-la-construction-de-huit-nouveaux-reacteurs" rel="noopener">Original lesen</a> — Euronews, Recherche von Valérie Gauriat und Vincent Reynier.</span>
+<p>Frankreichs Staatschef Emmanuel Macron hat den lang erwarteten Standortentscheid für den weiteren Atomausbau getroffen. Vorgesehen sind je zwei Reaktoren vom Typ EPR2 an den Standorten Chinon, Nogent-sur-Seine, Creys-Mépieu und Blayais. Zugleich meldete Macron eine weitreichende Einigung mit der EU-Kommission: Brüssel will dem französischen Finanzierungsmodell demnach formal Anfang 2027 zustimmen, das den Staatskonzern EDF bei den ersten sechs Reaktoren entlasten und unter anderem auf dem Volks-Sparkonto Livret A basieren soll. Die Atomkraft deckt derzeit rund zwei Drittel des französischen Strombedarfs; künftig soll sie auch den wachsenden Stromhunger von Rechenzentren stillen. Parallel kündigte Macron die Förderung kleiner, modularer Reaktoren an. (Datenstand: Mittwoch, 09.12.2026.)</p>
+<span class="source secondary"><span class="blink" title="Geprüft: mindestens zwei unabhängige Zweitquellen oder Absolute Primärquelle"><svg width="10" height="10" viewBox="0 0 10 10" role="img" aria-label="Geprüfte Quelle"><circle cx="5" cy="5" r="4.4" fill="#2f9e44" stroke="#1e6b2e" stroke-width="1"/></svg></span>Auch berichtet durch: <a href="https://www.radiofrance.fr/franceinfo/podcasts/les-documents-franceinfo/emmanuel-macron-devoile-les-sites-retenus-pour-accueillir-huit-nouveaux-reacteurs-nucleaires-epr2-5038919" rel="noopener">franceinfo</a> — <a href="news-afp-20261208-a117f23b" rel="noopener">AFP</a>.</span>
+</div>
+<div class="item" id="artikel-8">
+<h3>EU stuft CO2-Ziele für Autos ab: Schlupflöcher für Verbrenner</h3>
+<span class="source credit">Grundlage dieses Beitrags: <a href="https://www.tagesschau.de/wirtschaft/verbrenner-aus-eu-106.html" rel="noopener">Original lesen</a> — tagesschau.de (ARD, eigene Berichterstattung).</span>
+<p>In Brüssel zeichnet sich eine Abkehr vom strikten Verbrenner-Aus ab. Die EU-Länder wollen heute eine gemeinsame Position zu den CO2-Grenzwerten für Neuwagen finden. Nach dem Kommissionsentwurf müssten Hersteller ab 2035 nur noch 90 Prozent weniger CO2 ausstoßen als im Vergleichsjahr 2021, statt wie bisher vorgesehen auf null zu kommen. Restemissionen sollen anderweitig ausgeglichen werden können, etwa durch Biokraftstoffe oder Einsparungen in der Industrie. Elektroautos sollen beim Flottenschnitt höher zählen als real, und die geplante Verschärfung der Berechnung von Plug-in-Hybriden würde auf 2030 verschoben. Das Europaparlament liegt mit eigenen Forderungen etwas strenger. Kritiker sehen die Klimaziele des Verkehrs in Gefahr, Befürworter eine Entlastung für die europäische Autobranche. (Datenstand: Mittwoch, 09.12.2026.)</p>
+<span class="source secondary">Auch berichtet durch: <a href="news-afp-20261208-6a7d8a50" rel="noopener">AFP</a>.</span>
+</div>
+
+
+<!-- Abschlussnote (Pflicht): kurze Fassung, exakt dieser Wortlaut, nach dem letzten Beitrag -->
+<p class="note">&#9749; Gefällt Dir RADAR 724? Du kannst den Blog unkompliziert unterstützen: <a href="https://buymeacoffee.com/radar724" rel="noopener">buymeacoffee.com/radar724</a></p>
+</main>
+<footer class="site-footer">
+<p>RADAR 724 &middot; Ausgabe #331 &middot; <a href="../index.html">Übersicht</a> &middot; <a href="../archive.html">Archiv</a> &middot; <a href="../about.html">Über diese Seite</a></p>
+</footer>
+</div>
+
+<script data-goatcounter="https://bfi-ai-vibe.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

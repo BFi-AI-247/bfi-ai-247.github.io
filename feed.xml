@@ -6,7 +6,14 @@
 <atom:link href="https://radar724.de/feed.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierter News-Blog. Automatisch recherchiert. Früh, mittags, abends — für alle. RSS-Feed der neuesten Ausgaben.</description>
 <language>de-de</language>
-<lastBuildDate>Tue, 08 Dec 2026 23:43:00 +0100</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 06:30:47 +0100</lastBuildDate>
+<item>
+<title>Ausgabe #331 — US-Kongress rüstet gegen Nvidia auf — Fed entscheidet heute über die nächste Zinserhöhung — Macron gibt acht neue Atomreaktoren frei</title>
+<link>https://radar724.de/posts/2026-12-09-morgens.html</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-09-morgens.html</guid>
+<pubDate>Wed, 09 Dec 2026 06:30:47 +0100</pubDate>
+<description>Mittwoch, 09. Dezember 2026 · Morgens · Rubriken: Tech &amp; KI / Wirtschaft &amp; Finanzen / Klima &amp; Umwelt · erstellt um 06:30 Uhr (Europe/Berlin)</description>
+</item>
 <item>
 <title>Ausgabe #330 — Wall Street dreht ins Plus vor Fed-Entscheid — EU stuft AWS und Azure als Gatekeeper ein — Pakistan greift Ziele in Afghanistan an</title>
 <link>https://radar724.de/posts/2026-12-08-nachts.html</link>
@@ -14,8 +21,6 @@
 <pubDate>Tue, 08 Dec 2026 23:43:00 +0100</pubDate>
 <description>Dienstag, 08. Dezember 2026 · Nachtausgabe · Rubriken: Tech &amp; KI / Wirtschaft &amp; Finanzen / Weltgeschehen · erstellt um 23:43 Uhr (Europe/Berlin)</description>
 </item>
-
-
 <item>
 <title>Ausgabe #329 — Siegmund schwört erstes AfD-Kabinett ein — DAX schwächelt vor Fed-Entscheid — NASA-Teleskop „Roman“ zeigt erste Bilder</title>
 <link>https://radar724.de/posts/2026-12-08-abends.html</link>
@@ -106,13 +111,6 @@
 <guid isPermaLink="true">https://radar724.de/posts/2026-12-05-abends.html</guid>
 <pubDate>Sat, 05 Dec 2026 18:45:18 +0100</pubDate>
 <description>Samstag, 05. Dezember 2026 · Abends · Rubriken: Weltgeschehen / Wirtschaft &amp; Finanzen / Kultur &amp; Medien · erstellt um 18:45 Uhr (Europe/Berlin)</description>
-</item>
-<item>
-<title>Ausgabe #316 — Geiselnahme in Pakistan: 950 Menschen befreit — OECD warnt vor KI-Risiken — Karlspreis für Carney</title>
-<link>https://radar724.de/posts/2026-12-05-mittags.html</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-05-mittags.html</guid>
-<pubDate>Sat, 05 Dec 2026 12:36:12 +0100</pubDate>
-<description>Samstag, 5. Dezember 2026 · Mittags · Rubriken: Tech &amp; KI / Weltgeschehen / Gesundheit &amp; Medizin · erstellt um 12:36 Uhr (Europe/Berlin)</description>
 </item>
   </channel>
 </rss>
