@@ -6,7 +6,14 @@
 <atom:link href="https://radar724.de/feed.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierter News-Blog. Automatisch recherchiert. Früh, mittags, abends — für alle. RSS-Feed der neuesten Ausgaben.</description>
 <language>de-de</language>
-<lastBuildDate>Wed, 09 Dec 2026 06:30:47 +0100</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 12:29:00 +0100</lastBuildDate>
+<item>
+<title>Ausgabe #332 — AfD kündigt Regierungsbeteiligung im Bund an — DAX fester vor Fed-Entscheid — Spotify streicht 400 Stellen</title>
+<link>https://radar724.de/posts/2026-12-09-mittags.html</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-09-mittags.html</guid>
+<pubDate>Wed, 09 Dec 2026 12:29:00 +0100</pubDate>
+<description>Mittwoch, 09. Dezember 2026 · Mittags · Rubriken: Weltgeschehen / Wirtschaft &amp; Finanzen / Tech &amp; KI · erstellt um 12:29 Uhr (Europe/Berlin)</description>
+</item>
 <item>
 <title>Ausgabe #331 — US-Kongress rüstet gegen Nvidia auf — Fed entscheidet heute über die nächste Zinserhöhung — Macron gibt acht neue Atomreaktoren frei</title>
 <link>https://radar724.de/posts/2026-12-09-morgens.html</link>
@@ -105,12 +112,6 @@
 <pubDate>Sat, 05 Dec 2026 23:59:04 +0100</pubDate>
 <description>Samstag, 05. Dezember 2026 · Nachts · Rubriken: Tech &amp; KI / Weltgeschehen / Space &amp; Forschung · erstellt um 23:59 Uhr (Europe/Berlin)</description>
 </item>
-<item>
-<title>Ausgabe #317 — Großangriff auf die Ukraine — USA setzen erste Militär-Hinrichtung seit 65 Jahren an — Bitcoin auf Zwei-Jahres-Tief</title>
-<link>https://radar724.de/posts/2026-12-05-abends.html</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-05-abends.html</guid>
-<pubDate>Sat, 05 Dec 2026 18:45:18 +0100</pubDate>
-<description>Samstag, 05. Dezember 2026 · Abends · Rubriken: Weltgeschehen / Wirtschaft &amp; Finanzen / Kultur &amp; Medien · erstellt um 18:45 Uhr (Europe/Berlin)</description>
-</item>
+
   </channel>
 </rss>
