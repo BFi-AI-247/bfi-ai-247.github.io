@@ -6,7 +6,95 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Thu, 10 Dec 2026 12:09:00 +0100</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 23:40:00 +0100</lastBuildDate>
+<item>
+<title>Update: Eisenkot gewinnt die Vertrauensabstimmung — Israel hat einen neuen Regierungschef</title>
+<link>https://radar724.de/posts/2026-12-10-nachts.html#artikel-1</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-10-nachts.html#artikel-1</guid>
+<pubDate>Thu, 10 Dec 2026 23:40:00 +0100</pubDate>
+<description>Israels Knesset hat Gadi Eisenkot mit 58 zu 50 Stimmen das Vertrauen ausgesprochen; der Ex-Generalstabschef leistete sofort den Amtseid und löst Benjamin Netanjahu ab.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.tagesschau.de/ausland/asien/eisenkot-wird-premier-in-israel-100.html" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Update: Erste Ministerpräsidentenkonferenz mit AfD-Spitze endet in kalter Abgrenzung</title>
+<link>https://radar724.de/posts/2026-12-10-nachts.html#artikel-2</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-10-nachts.html#artikel-2</guid>
+<pubDate>Thu, 10 Dec 2026 23:40:00 +0100</pubDate>
+<description>Nach der ersten Ministerpräsidentenkonferenz mit AfD-Beteiligung schließen die übrigen Länderchefs eine politische Zusammenarbeit mit Sachsen-Anhalts Regierungschef Siegmund aus.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.tagesschau.de/inland/innenpolitik/mpk-siegmund-100.html" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Kurz vor dem Iran-Krieg: Centcom-Chef bezweifelte laut interner Note jeden tragfähigen Plan</title>
+<link>https://radar724.de/posts/2026-12-10-nachts.html#artikel-3</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-10-nachts.html#artikel-3</guid>
+<pubDate>Thu, 10 Dec 2026 23:40:00 +0100</pubDate>
+<description>Laut einer von der New York Times ausgewerteten Einschätzung bezweifelte Centcom-Chef Brad Cooper kurz vor Kriegsbeginn, dass es einen tragfähigen Plan für den Iran-Krieg gab.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.timesofisrael.com/days-before-iran-war-centcom-chief-said-it-needed-more-rigorous-planning-nyt/" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Wirecard-Prozess: Staatsanwaltschaft fordert 13 Jahre Haft für Ex-Chef Markus Braun</title>
+<link>https://radar724.de/posts/2026-12-10-nachts.html#artikel-4</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-10-nachts.html#artikel-4</guid>
+<pubDate>Thu, 10 Dec 2026 23:40:00 +0100</pubDate>
+<description>Im Wirecard-Mammutprozess fordert die Staatsanwaltschaft 13 Jahre Haft für Ex-Chef Markus Braun; die Urteile werden am 14. Januar erwartet.</description>
+<category>Wirtschaft &amp; Finanzen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.tagesschau.de/wirtschaft/unternehmen/wirecard-braun-112.html" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Trump kündigt Verlängerung der Zollpause mit China an — Treffen mit Xi beim G20-Gipfel in Florida</title>
+<link>https://radar724.de/posts/2026-12-10-nachts.html#artikel-5</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-10-nachts.html#artikel-5</guid>
+<pubDate>Thu, 10 Dec 2026 23:40:00 +0100</pubDate>
+<description>US-Präsident Trump will die im Januar auslaufende Zollpause mit China verlängern; mit Xi Jinping will er beim G20-Gipfel in Florida darüber sprechen.</description>
+<category>Wirtschaft &amp; Finanzen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.tagesschau.de/wirtschaft/weltwirtschaft/usa-china-zollstreit-pause-trump-100.html" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Zinsangst an der Wall Street: S&amp;P 500 fast drei Prozent im Minus — DAX verliert 1,4 Prozent</title>
+<link>https://radar724.de/posts/2026-12-10-nachts.html#artikel-6</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-10-nachts.html#artikel-6</guid>
+<pubDate>Thu, 10 Dec 2026 23:40:00 +0100</pubDate>
+<description>Nach dem Fed-Zinsschritt rutschte der S&amp;P 500 um fast drei Prozent ab; der DAX schloss 1,43 Prozent tiefer bei 25.605 Punkten.</description>
+<category>Wirtschaft &amp; Finanzen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-fed-nvidia-100.html" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Kritisches Manöver geglückt: Merkur-Sonde BepiColombo teilt sich in zwei Orbiter</title>
+<link>https://radar724.de/posts/2026-12-10-nachts.html#artikel-7</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-10-nachts.html#artikel-7</guid>
+<pubDate>Thu, 10 Dec 2026 23:40:00 +0100</pubDate>
+<description>In der Merkur-Umlaufbahn haben sich die europäische Sonde MPO und die japanische Sonde Mio getrennt — das kritischste Manöver der ESA-JAXA-Mission ist geglückt.</description>
+<category>Space &amp; Forschung</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.tagesschau.de/wissen/weltraum/weltraumsonde-bepicolombo-getrennt-100.html" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Italien und die NASA besiegeln das erste bewohnbare Modul auf dem Mond</title>
+<link>https://radar724.de/posts/2026-12-10-nachts.html#artikel-8</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-10-nachts.html#artikel-8</guid>
+<pubDate>Thu, 10 Dec 2026 23:40:00 +0100</pubDate>
+<description>ASI und NASA haben die Vereinbarung für das Multi-Purpose-Habitation-Modul unterzeichnet — das erste bewohnbare Modul für eine Mondbasis.</description>
+<category>Space &amp; Forschung</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.asi.it/2026/12/spazio-italia-e-usa-firmano-accordo-di-sviluppo-e-utilizzo-della-prima-casa-delluomo-sulla-luna/" />
+<r724:ki>true</r724:ki>
+</item>
 <item>
 <title>Vor der Vertrauensabstimmung: Israel bekommt womöglich heute einen neuen Ministerpräsidenten</title>
 <link>https://radar724.de/posts/2026-12-10-mittags.html#artikel-1</link>
@@ -506,101 +594,5 @@
 <r724:quelle url="https://en.yna.co.kr/view/AEN20261209009252315">RADAR 724</r724:quelle>
 <r724:ki>true</r724:ki>
 </item>
-<item>
-<title>Entführungs-Plot gegen Mbappé: Ermittler fassen mutmaßliche Gang</title>
-<link>https://radar724.de/posts/2026-12-09-mittags.html#artikel-9</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-09-mittags.html#artikel-9</guid>
-<pubDate>Wed, 09 Dec 2026 12:29:00 +0100</pubDate>
-<description>In einem beschlagnahmten Handy fanden die Ermittler die Adresse des Stürmers. Mehrere Tatverdächtige sitzen bereits fest.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://de.euronews.com/2026/12/09/entfuhrung-von-kylian-mbappe-geplant-gang-festgenommen">RADAR 724</r724:quelle>
-<r724:quelle url="https://www.derstandard.at/story/3000000353065/entfuehrung-von-mbappe-geplant-sechs-personen-gefasst">RADAR 724</r724:quelle>
-<r724:quelle url="https://www.beinsports.com/en-us/soccer/la-liga/articles/alleged-kylian-mbapp%C3%A9-kidnapping-plot-foiled-2026-12-07">RADAR 724</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Nach Chip-Skandal: US-Kongress steht kurz vor verschärften Exportkontrollen</title>
-<link>https://radar724.de/posts/2026-12-09-morgens.html#artikel-1</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-09-morgens.html#artikel-1</guid>
-<pubDate>Wed, 09 Dec 2026 06:30:47 +0100</pubDate>
-<description>Nach dem Skandal um mutmaßlich geschmuggelte KI-Chips nach China könnten noch in dieser Woche schärfere Exportregeln beschlossen werden. Auch deutsche Zulieferer der Halbleiter-Industrie könnten betroffen sein.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.technologyreview.com/2026/11/12/1148483/nvidia-chip-tracking/">MIT Technology Review</r724:quelle>
-<r724:quelle url="news-afp-20261208-078867d9">AFP</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Über zehn Milliarden Dollar für grüne KI-Rechenzentren in Indien</title>
-<link>https://radar724.de/posts/2026-12-09-morgens.html#artikel-2</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-09-morgens.html#artikel-2</guid>
-<pubDate>Wed, 09 Dec 2026 06:30:47 +0100</pubDate>
-<description>Die Adani-Gruppe investiert gut zehn Milliarden Dollar in KI-Rechenzentren im indischen Bundesstaat Telangana, betrieben im Kern mit erneuerbarem Strom. Es ist Teil eines 100-Milliarden-Dollar-Programms bis 2035.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.business-standard.com/companies/news/adani-group-to-invest-rs-1-trillion-in-telangana-data-centres-126120700666_1.html">Business Standard</r724:quelle>
-<r724:quelle url="https://cfo.economictimes.indiatimes.com/news/corporate-finance/indias-adani-to-invest-10-8-bn-in-ai-data-centres/136550228">ETCFO</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Peking wirbt für ein globales Regelwerk für Künstliche Intelligenz</title>
-<link>https://radar724.de/posts/2026-12-09-morgens.html#artikel-3</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-09-morgens.html#artikel-3</guid>
-<pubDate>Wed, 09 Dec 2026 06:30:47 +0100</pubDate>
-<description>Peking hat sich hinter Forderungen nach einer globalen Steuerung der Künstlichen Intelligenz gestellt. Anlass ist ein Vorstoß von Anthropic-Chef Dario Amodei für eine weltweit überprüfbare Entwicklungspause mit chinesischer Beteiligung.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://de.euronews.com/2026/12/08/china-unterstutzt-globalen-rahmen-fur-ki-sicherheit-und-regulierung">Euronews</r724:quelle>
-<r724:quelle url="https://www.zeit.de/digital/2026-12/ki-regulierung-china-anthropic-dario-amodei-gxe">ZEIT ONLINE</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Fed-Tag: Zweite Zinserhöhung des Jahres erwartet</title>
-<link>https://radar724.de/posts/2026-12-09-morgens.html#artikel-4</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-09-morgens.html#artikel-4</guid>
-<pubDate>Wed, 09 Dec 2026 06:30:47 +0100</pubDate>
-<description>Zum Abschluss des Handelstags entscheidet die Fed über den Leitzins. Erwartet wird die zweite Erhöhung des Jahres um 0,25 Punkte auf 4,00 bis 4,25 Prozent.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://admiralmarkets.com/de/analysen/traders-blog/fed-zinsentscheid-dezember-2026-vorschau">Admirals</r724:quelle>
-<r724:quelle url="https://www.fuw.ch/boerse/newsticker/202610284847/fed-legt-zinspause-ein-naechste-erhoehung-schon-im-dezember/">Finanz und Wirtschaft</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Japan: Schwächelnde Exporte drücken die Wirtschaft ins Minus</title>
-<link>https://radar724.de/posts/2026-12-09-morgens.html#artikel-5</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-09-morgens.html#artikel-5</guid>
-<pubDate>Wed, 09 Dec 2026 06:30:47 +0100</pubDate>
-<description>Die japanische Wirtschaft schrumpfte im dritten Quartal um 0,2 Prozent, wie revidierte Daten zeigen. Schwache Exporte, ein Erdbeben und Inflation belasten; an der Notenbank-Kurs dürfte sich wenig ändern.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://de.euronews.com/2026/12/08/japan-revidierte-zahlen-zeigen-bip-ruckgang-im-dritten-quartal">Euronews</r724:quelle>
-<r724:quelle url="https://www.channelnewsasia.com/business/japans-q3-gdp-contracts-more-initially-estimated-weak-exports-6618826">Channel News Asia</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Was heute ansteht: Außenhandel, TUI-Zahlen und der Next Level ICE</title>
-<link>https://radar724.de/posts/2026-12-09-morgens.html#artikel-6</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-09-morgens.html#artikel-6</guid>
-<pubDate>Wed, 09 Dec 2026 06:30:47 +0100</pubDate>
-<description>Der Mittwoch ist datenreich: Außenhandelszahlen für Oktober, TUI-Quartalszahlen, die Vorstellung des Next Level ICE der Deutschen Bahn und abends der Fed-Entscheid.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="news-afp-20261208-30fba4b7">AFP</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Frankreich baut die Atomkraft massiv aus: Acht neue Reaktoren, vier Standorte</title>
-<link>https://radar724.de/posts/2026-12-09-morgens.html#artikel-7</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-09-morgens.html#artikel-7</guid>
-<pubDate>Wed, 09 Dec 2026 06:30:47 +0100</pubDate>
-<description>Frankreichs Präsident Macron hat die Standorte für acht neue Atomreaktoren vom Typ EPR2 benannt. Die EU-Kommission will das französische Finanzierungsmodell Anfang 2027 formell genehmigen.</description>
-<category>Klima &amp; Umwelt</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://fr.euronews.com/2026/12/08/nucleaire-emmanuel-macron-devrait-confirmer-la-construction-de-huit-nouveaux-reacteurs">Euronews</r724:quelle>
-<r724:quelle url="https://www.radiofrance.fr/franceinfo/podcasts/les-documents-franceinfo/emmanuel-macron-devoile-les-sites-retenus-pour-accueillir-huit-nouveaux-reacteurs-nucleaires-epr2-5038919">franceinfo</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-  </channel>
+</channel>
 </rss>

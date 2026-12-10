@@ -6,7 +6,14 @@
 <atom:link href="https://radar724.de/feed.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierter News-Blog. Automatisch recherchiert. Früh, mittags, abends — für alle. RSS-Feed der neuesten Ausgaben.</description>
 <language>de-de</language>
-<lastBuildDate>Thu, 10 Dec 2026 12:09:00 +0100</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 23:40:00 +0100</lastBuildDate>
+<item>
+<title>Ausgabe #337 — Machtwechsel in Israel: Eisenkot ersetzt Netanjahu — Zinsangst schickt Wall Street ins Minus — Merkur-Sonde geteilt</title>
+<link>https://radar724.de/posts/2026-12-10-nachts.html</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-10-nachts.html</guid>
+<pubDate>Thu, 10 Dec 2026 23:40:00 +0100</pubDate>
+<description>Donnerstag, 10. Dezember 2026 · Nachts · Rubriken: Weltgeschehen / Wirtschaft &amp; Finanzen / Space &amp; Forschung · erstellt um 23:40 Uhr (Europe/Berlin)</description>
+</item>
 <item>
 <title>Ausgabe #336 — Israel vor möglichem Machtwechsel — DAX nach Fed-Schritt im Minus — Nvidia-Chef vor dem US-Kongress</title>
 <link>https://radar724.de/posts/2026-12-10-mittags.html</link>
@@ -105,12 +112,5 @@
 <pubDate>Mon, 07 Dec 2026 06:27:02 +0100</pubDate>
 <description>Montag, 07. Dezember 2026 · Morgens · Rubriken: Tech &amp; KI / Wirtschaft &amp; Finanzen / Weltgeschehen · erstellt um 06:27 Uhr (Europe/Berlin)</description>
 </item>
-<item>
-<title>Ausgabe #322 — Eisenkot meldet Regierungsbildung — FBI warnt vor autonomen KI-Angriffen — Merkur-Mission vor Premieren-Schritt</title>
-<link>https://radar724.de/posts/2026-12-06-nachts.html</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-06-nachts.html</guid>
-<pubDate>Sun, 06 Dec 2026 23:37:16 +0100</pubDate>
-<description>Sonntag, 06. Dezember 2026 · Nachts · Rubriken: Tech &amp; KI / Weltgeschehen / Space &amp; Forschung · erstellt um 23:37 Uhr (Europe/Berlin)</description>
-</item>
-  </channel>
+</channel>
 </rss>
