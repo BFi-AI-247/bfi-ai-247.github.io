@@ -6,7 +6,91 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Thu, 10 Dec 2026 06:09:42 +0100</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 12:09:00 +0100</lastBuildDate>
+<item>
+<title>Vor der Vertrauensabstimmung: Israel bekommt womöglich heute einen neuen Ministerpräsidenten</title>
+<link>https://radar724.de/posts/2026-12-10-mittags.html#artikel-1</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-10-mittags.html#artikel-1</guid>
+<pubDate>Thu, 10 Dec 2026 12:09:00 +0100</pubDate>
+<description>Israel wählt möglicherweise noch heute einen neuen Ministerpräsidenten: Das Parlament stimmt am Nachmittag über eine Regierung von Oppositionsführer Gadi Eisenkot ab, dessen Bündnis mit den Ultraorthodoxen auf 54 von 120 Sitzen kommt.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/ausland/asien/israel-eisenkot-machtwechsel-abstimmung-100.html"/>
+  <r724:quelle url="https://www.zeit.de/politik/ausland/2026-12/gadi-eisenkot-jaschar-utj-koalition-israel-wehrpflicht-gxe"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Schulbus-Unfall bei Passau: schwer verletzte Kinder auf dem Weg der Besserung</title>
+<link>https://radar724.de/posts/2026-12-10-mittags.html#artikel-2</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-10-mittags.html#artikel-2</guid>
+<pubDate>Thu, 10 Dec 2026 12:09:00 +0100</pubDate>
+<description>Nach dem Schulbus-Unfall im niederbayerischen Obernzell geht es den drei schwerverletzten Kindern nach Polizeiangaben besser. 17 Menschen waren bei dem Unfall verletzt worden, die Unfallursache bleibt unklar.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/inland/regional/bayern/grosseinsatz-nach-schulbus-unfall-100.html"/>
+  <r724:quelle url="https://www.br.de/nachrichten/bayern/nach-busunfall-bei-passau-verletzten-kindern-geht-es-besser,VdOCGx1"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Erste Ministerpräsidentenkonferenz mit AfD-Politiker: Länderchefs treffen Siegmund</title>
+<link>https://radar724.de/posts/2026-12-10-mittags.html#artikel-3</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-10-mittags.html#artikel-3</guid>
+<pubDate>Thu, 10 Dec 2026 12:09:00 +0100</pubDate>
+<description>Erstmals nimmt ein AfD-Politiker an der Ministerpräsidentenkonferenz teil: Ulrich Siegmund aus Sachsen-Anhalt trifft die Länderchefs und im Kanzleramt auch Bundeskanzler Merz.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/inland/innenpolitik/ministerpraesidentenkonferenz-siegmund-100.html"/>
+  <r724:quelle url="https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/siegmund-landtag-ergebnis-linke,liveticker-ministerpraesident-wahl-106.html"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Update: DAX nach Fed-Zinsschritt im Minus — Anleger blicken auf EZB und US-Inflation</title>
+<link>https://radar724.de/posts/2026-12-10-mittags.html#artikel-4</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-10-mittags.html#artikel-4</guid>
+<pubDate>Thu, 10 Dec 2026 12:09:00 +0100</pubDate>
+<description>Der DAX gibt nach dem Fed-Zinsschritt um etwa 0,6 Prozent auf rund 25.819 Punkte nach. Anleger blicken auf die EZB-Sitzung der kommenden Woche und die heutigen US-Verbraucherpreise.</description>
+<category>Wirtschaft &amp; Finanzen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-fed-nvidia-100.html"/>
+  <r724:quelle url="https://live.deutsche-boerse.com/index/DAX?mic=XETR"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Vor EZB-Entscheid am 17. Dezember: Ökonomen rechnen mit Zinserhöhung auf 2,75 Prozent</title>
+<link>https://radar724.de/posts/2026-12-10-mittags.html#artikel-5</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-10-mittags.html#artikel-5</guid>
+<pubDate>Thu, 10 Dec 2026 12:09:00 +0100</pubDate>
+<description>Vor der EZB-Sitzung am 17. Dezember erwarten Ökonomen nahezu einstimmig eine Anhebung des Einlagesatzes auf 2,75 Prozent; 46 von 71 Befragten sehen darin den Zyklus-Höhepunkt.</description>
+<category>Wirtschaft &amp; Finanzen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.cash-online.de/a/nach-der-zinspause-im-oktober-oekonomen-erwarten-hoehere-ezb-zinsen-732650/"/>
+  <r724:quelle url="https://www.aktien.news/ezb-chefvolkswirt-lane-spricht-sich-fur-zinserhohung-im-dezember-aus"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Update: Nvidia-Chef Huang tritt heute vor den US-Kongress</title>
+<link>https://radar724.de/posts/2026-12-10-mittags.html#artikel-6</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-10-mittags.html#artikel-6</guid>
+<pubDate>Thu, 10 Dec 2026 12:09:00 +0100</pubDate>
+<description>Nvidia-Chef Jensen Huang muss sich in dieser Woche zweimal vor dem US-Kongress erklären — heute im Repräsentantenhaus. Es geht um mögliche China-Weiterleitungen von KI-Chips durch einen Kunden.</description>
+<category>Tech &amp; KI</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/wirtschaft/digitales/huang-nvidia-anhoerungen-kongress-usa-100.html"/>
+  <r724:quelle url="https://www.srf.ch/news/international/nvidia-affaere-was-wusste-huang-und-welche-rolle-spielt-trump"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+<title>KI-Suche für Agenten: Exa sammelt 500 Millionen Dollar bei 7 Milliarden Bewertung</title>
+<link>https://radar724.de/posts/2026-12-10-mittags.html#artikel-7</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-10-mittags.html#artikel-7</guid>
+<pubDate>Thu, 10 Dec 2026 12:09:00 +0100</pubDate>
+<description>Das KI-Such-Startup Exa sammelt 500 Millionen Dollar zu einer Bewertung von 7 Milliarden Dollar — erst sieben Monate nach der vorherigen Runde. Das Rennen um Agenten-Suche zieht massiv Kapital an.</description>
+<category>Tech &amp; KI</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"/>
+  <r724:quelle url="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-10-2026/"/>
+  <r724:ki>true</r724:ki>
+</item>
 <item>
 <title>Update: Nvidia reicht Quartalsbericht verspätet ein — hohe Strafen wegen Taiwan-Lieferungen möglich</title>
 <link>https://radar724.de/posts/2026-12-10-morgens.html#artikel-1</link>
@@ -518,92 +602,5 @@
 <r724:quelle url="https://www.radiofrance.fr/franceinfo/podcasts/les-documents-franceinfo/emmanuel-macron-devoile-les-sites-retenus-pour-accueillir-huit-nouveaux-reacteurs-nucleaires-epr2-5038919">franceinfo</r724:quelle>
 <r724:ki>true</r724:ki>
 </item>
-<item>
-<title>EU stuft CO2-Ziele für Autos ab: Schlupflöcher für Verbrenner</title>
-<link>https://radar724.de/posts/2026-12-09-morgens.html#artikel-8</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-09-morgens.html#artikel-8</guid>
-<pubDate>Wed, 09 Dec 2026 06:30:47 +0100</pubDate>
-<description>Die EU-Länder beraten über eine Aufweichung der CO2-Grenzwerte für Neuwagen: Statt null Emissionen ab 2035 sollen es nur noch minus 90 Prozent gegenüber 2021 werden, mit Ausgleichsoptionen.</description>
-<category>Klima &amp; Umwelt</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.tagesschau.de/wirtschaft/verbrenner-aus-eu-106.html">tagesschau.de</r724:quelle>
-<r724:quelle url="news-afp-20261208-6a7d8a50">AFP</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Wall Street fängt sich: Dow beendet dreitägige Minusserie — S&amp;P 500 schließt 0,48 Prozent höher</title>
-<link>https://radar724.de/posts/2026-12-08-nachts.html#artikel-1</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-08-nachts.html#artikel-1</guid>
-<pubDate>Tue, 08 Dec 2026 23:43:00 +0100</pubDate>
-<description>Dow, S&amp;P 500 und Nasdaq schließen fester; die Fed entscheidet am Mittwoch über den Zins. Tesla bleibt nach dem Fusion-Abbruch unter Druck.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html"/>
-  <r724:quelle url="https://portfolio-terminal.com/markets/stock-market-close"/>
-  <r724:quelle url="https://apnews.com/article/wall-street-stocks-dow-nasdaq-6070d27fec8b7d8d78c399395771e57e"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Ozon-Schicht heilt weiter — trotz ungewöhnlich großem Ozonloch 2026</title>
-<link>https://radar724.de/posts/2026-12-08-nachts.html#artikel-2</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-08-nachts.html#artikel-2</guid>
-<pubDate>Tue, 08 Dec 2026 23:43:00 +0100</pubDate>
-<description>Das Ozonloch 2026 war so groß wie seit einem Jahrzehnt nicht — die langfristige Erholung der Ozonschicht bleibt aber auf Kurs, zeigen NASA-, NOAA- und DLR-Daten.</description>
-<category>Klima &amp; Umwelt</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.dlr.de/de/eoc/aktuelles/nachrichten/2026/ozonloch-2026-eines-der-groessten-seit-jahren"/>
-  <r724:quelle url="https://www.noaa.gov/news-release/noaa-nasa-release-measurements-of-2026-ozone-hole"/>
-  <r724:quelle url="https://science.nasa.gov/earth/2026-ozone-hole/"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>OpenAI und Anthropic suchen den gemeinsamen Tacho — streiten aber über die Bremse</title>
-<link>https://radar724.de/posts/2026-12-08-nachts.html#artikel-3</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-08-nachts.html#artikel-3</guid>
-<pubDate>Tue, 08 Dec 2026 23:43:00 +0100</pubDate>
-<description>OpenAI und Anthropic veröffentlichen erstmals Fortschritts-Kennzahlen, sind sich über Messgröße und Bremspunkt aber uneins.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://de.euronews.com/2026/12/08/openai-und-anthropic-einigkeit-bei-messung-streit-um-ki-bremse"/>
-  <r724:quelle url="https://the-decoder.de/nach-openai-teilt-auch-anthropic-forschungsmetrik-fuer-internen-fortschritt/"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>EU stuft AWS und Azure als Gatekeeper ein — sechs Monate für die Umstellung</title>
-<link>https://radar724.de/posts/2026-12-08-nachts.html#artikel-4</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-08-nachts.html#artikel-4</guid>
-<pubDate>Tue, 08 Dec 2026 23:43:00 +0100</pubDate>
-<description>Erstmals fallen Cloud-Dienste unter den Digital Markets Act: AWS und Azure haben sechs Monate für die Umstellung; Amazon kündigt Klage an.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://germany.representation.ec.europa.eu/nachrichten-und-veranstaltungen/pressemitteilungen/dma-neue-verpflichtungen-fur-cloud-dienste-von-amazon-und-microsoft-2026-12-08_de"/>
-  <r724:quelle url="https://www.euronews.com/2026/12/08/eu-brings-amazon-and-microsoft-cloud-services-under-big-tech-rules"/>
-  <r724:quelle url="https://www.cnbc.com/2026/12/08/amazon-microsoft-eu-tech-gatekeeper-rules.html"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Großbritannien verbietet Social Media für unter 16-Jährige — ab 26. Mai 2027</title>
-<link>https://radar724.de/posts/2026-12-08-nachts.html#artikel-5</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-08-nachts.html#artikel-5</guid>
-<pubDate>Tue, 08 Dec 2026 23:43:00 +0100</pubDate>
-<description>Ab dem 26. Mai 2027 gelten strenge Alterskontrollen für Plattformen wie YouTube, Instagram und TikTok; Messenger und Musik-Apps bleiben erlaubt.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027"/>
-  <r724:quelle url="https://www.n-tv.de/politik/Grossbritannien-verbietet-soziale-Medien-fuer-unter-16-Jaehrige-id31620874.html"/>
-  <r724:quelle url="https://www.derstandard.de/story/3000000353087/gro223britannien-verbannt-social-media-f252r-unter-16-j228hrige-ab-mai-2027"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Deutsche Industrieproduktion rutscht im Oktober um 2,8 Prozent ab</title>
-<link>https://radar724.de/posts/2026-12-08-nachts.html#artikel-6</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-08-nachts.html#artikel-6</guid>
-<pubDate>Tue, 08 Dec 2026 23:43:00 +0100</pubDate>
-<description>Produzierendes Gewerbe minus 2,8 Prozent zum Vormonat; die Automobilindustrie bricht nach dem starken September um 12,3 Prozent ein.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_426_421.html"/>
-  <r724:quelle url="https://www.n-tv.de/ticker/Industrieproduktion-in-Deutschland-im-Oktober-um-drei-Prozent-gesunken-id31622172.html"/>
-<r724:ki>true</r724:ki>
-</item>  </channel>
+  </channel>
 </rss>
