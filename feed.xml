@@ -6,7 +6,14 @@
 <atom:link href="https://radar724.de/feed.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierter News-Blog. Automatisch recherchiert. Früh, mittags, abends — für alle. RSS-Feed der neuesten Ausgaben.</description>
 <language>de-de</language>
-<lastBuildDate>Thu, 10 Dec 2026 00:01:46 +0100</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 06:09:42 +0100</lastBuildDate>
+<item>
+<title>Update: Nvidia drohen hohe Strafen wegen Taiwan-Lieferungen — digitaler Euro kommt 2029 — Wall Street nach Fed-Entscheid unter Druck</title>
+<link>https://radar724.de/posts/2026-12-10-morgens.html</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-10-morgens.html</guid>
+<pubDate>Thu, 10 Dec 2026 06:09:42 +0100</pubDate>
+<description>Donnerstag, 10. Dezember 2026 · Morgens · Rubriken: Tech &amp; KI / Wirtschaft &amp; Finanzen / Gesundheit &amp; Medizin · erstellt um 06:09 Uhr (Europe/Berlin)</description>
+</item>
 <item>
 <title>Ausgabe #334 — Fed hebt Leitzins auf 4,00 bis 4,25 Prozent an — Pistorius kündigt größte Bundeswehr-Umstellung an — Schwesig will SPD-Chefin werden</title>
 <link>https://radar724.de/posts/2026-12-09-nachts.html</link>
@@ -20,7 +27,8 @@
 <guid isPermaLink="true">https://radar724.de/posts/2026-12-09-abends.html</guid>
 <pubDate>Wed, 09 Dec 2026 18:52:00 +0100</pubDate>
 <description>Mittwoch, 09. Dezember 2026 · Abends · Rubriken: Weltgeschehen / Wirtschaft &amp; Finanzen / Space &amp; Forschung · erstellt um 18:52 Uhr (Europe/Berlin)</description>
-</item><item>
+</item>
+<item>
 <title>Ausgabe #332 — AfD kündigt Regierungsbeteiligung im Bund an — DAX fester vor Fed-Entscheid — Spotify streicht 400 Stellen</title>
 <link>https://radar724.de/posts/2026-12-09-mittags.html</link>
 <guid isPermaLink="true">https://radar724.de/posts/2026-12-09-mittags.html</guid>
@@ -103,13 +111,6 @@
 <guid isPermaLink="true">https://radar724.de/posts/2026-12-06-abends.html</guid>
 <pubDate>Sun, 06 Dec 2026 18:19:50 +0100</pubDate>
 <description>Sonntag, 06. Dezember 2026 · Abends · Rubriken: Weltgeschehen / Wirtschaft &amp; Finanzen / Klima &amp; Umwelt · erstellt um 18:19 Uhr (Europe/Berlin)</description>
-</item>
-<item>
-<title>Ausgabe #320 — Geiselnahme an pakistanischer Mine beendet — Israel tötet Hamas-Militärchef — KI-Konzerne melden Verschlüsselungs-Schwächen</title>
-<link>https://radar724.de/posts/2026-12-06-mittags.html</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-06-mittags.html</guid>
-<pubDate>Sun, 06 Dec 2026 12:10:11 +0100</pubDate>
-<description>Sonntag, 06. Dezember 2026 · Mittagsausgabe · Rubriken: Tech &amp; KI / Weltgeschehen / Wirtschaft &amp; Finanzen · erstellt um 12:10 Uhr (Europe/Berlin)</description>
 </item>
   </channel>
 </rss>
