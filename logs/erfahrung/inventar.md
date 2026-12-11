@@ -1,1 +1,3 @@
-undefinedRK0600_1112_50 · morgens · 2026-12-11
+<!-- Inventar der RADAR-724-Instanz-Kennungen (RK). Format: <Kennung> · <Slot> · <JJJJ-MM-TT>. Append-only. -->
+RK0600_1112_50 · morgens · 2026-12-11
+RK1200_1112_51 · mittags · 2026-12-11
