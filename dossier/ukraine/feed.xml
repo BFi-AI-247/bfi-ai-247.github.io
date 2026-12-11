@@ -6,7 +6,83 @@
     <atom:link href="https://radar724.de/dossier/ukraine/feed.xml" rel="self" type="application/rss+xml" />
     <description>KI-generierte Dossier-Beiträge zum Ukraine-Krieg (RADAR 724).</description>
     <language>de-de</language>
-    <lastBuildDate>Thu, 10 Dec 2026 06:03:00 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 07:00:00 +0100</lastBuildDate>
+<item>
+      <title>Russische ballistische Raketen treffen Kiew und Dnipro — Kiewer Südbrücke getroffen</title>
+      <link>https://radar724.de/dossier/ukraine/posts/2026-12-11.html#artikel-1</link>
+      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-11.html#artikel-1</guid>
+      <pubDate>Fri, 11 Dec 2026 07:00:00 +0100</pubDate>
+      <description>Russland griff Kiew und Dnipro laut Selenskyj mit 16 ballistischen Raketen an. Klitschko meldete einen Treffer auf die Südbrücke; die U-Bahn-Infrastruktur wurde beschädigt. Das AKW Saporischschja verlor erneut die externe Stromversorgung.</description>
+      <category>Luftangriffe</category>
+      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://kyivindependent.com/russian-ballistic-missiles-rock-kyiv-infrastructure-facility-reportedly-hit/">Kyiv Independent</r724:quelle>
+      <r724:quelle url="https://www.n-tv.de/politik/09-09-Ukrainische-Luftwaffe-Russland-greift-mit-mehr-als-130-Drohnen-an-id30859357.html">n-tv</r724:quelle>
+      <r724:quelle url="https://orf.at/stories/3450698/">ORF</r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+<item>
+      <title>Keine neue unabhängige Lagebewertung — Kaliningrad-Aufbau als Streitpunkt</title>
+      <link>https://radar724.de/dossier/ukraine/posts/2026-12-11.html#artikel-2</link>
+      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-11.html#artikel-2</guid>
+      <pubDate>Fri, 11 Dec 2026 07:00:00 +0100</pubDate>
+      <description>Im Fenster lag keine neue Gelände-Entwicklung vor; ISW ohne neue Report-Titel, OSINT-Kernquellen gesperrt. Selenskyj warnt vor einer 40.000er-Armee in Kaliningrad, Putin kündigt eine Verstärkung der Exklave an — beide Parteiversionen gegenübergestellt.</description>
+      <category>Front</category>
+      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.understandingwar.org/analysis">ISW</r724:quelle>
+      <r724:quelle url="https://kyivindependent.com/russia-plans-to-form-new-army-of-over-40-000-troops-in-kaliningrad-zelensky-says/">Kyiv Independent</r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+<item>
+      <title>Taganrog nach ukrainischem Angriff: Behörden melden 14 Tote</title>
+      <link>https://radar724.de/dossier/ukraine/posts/2026-12-11.html#artikel-3</link>
+      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-11.html#artikel-3</guid>
+      <pubDate>Fri, 11 Dec 2026 07:00:00 +0100</pubDate>
+      <description>Nach dem ukrainischen Angriff auf Taganrog stieg die Zahl der Toten auf 14 (Behördenangaben Region Rostow), 101 Menschen wurden verletzt, neun gelten als vermisst. Der Generalstab meldet die Zerstörung von drei Produktionsanlagen der Drohnenfabrik Atlant-Aero — ein kaum überprüfbarer Partei-Claim.</description>
+      <category>Luftangriffe</category>
+      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.bbc.co.uk/news/articles/cme87k3j64w9o">BBC</r724:quelle>
+      <r724:quelle url="https://orf.at/stories/3450697/">ORF</r724:quelle>
+      <r724:quelle url="https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-zelensky-putin-uk-nato-b3100060.html">The Independent</r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+<item>
+      <title>Putins Jahrespressekonferenz: keine Antwort auf die Frage nach dem Kriegsende</title>
+      <link>https://radar724.de/dossier/ukraine/posts/2026-12-11.html#artikel-4</link>
+      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-11.html#artikel-4</guid>
+      <pubDate>Fri, 11 Dec 2026 07:00:00 +0100</pubDate>
+      <description>Vier Stunden Pressekonferenz, keine Friedensperspektive: Putin nennt die Einnahme der Region Donezk unvermeidbar, lässt den Zeitpunkt offen und wiederholt eine Einladung an Selenskyj nach Moskau. Zur Krim-Brücke bleibt offen, was bis zur Touristensaison möglich ist.</description>
+      <category>Politik</category>
+      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.zdfheute.de/politik/ausland/wladimir-putin-pressekonferenz-2026-ukraine-100.html">ZDFheute</r724:quelle>
+      <r724:quelle url="https://www.tagesschau.de/ausland/asien/putin-donbass-100.html">tagesschau</r724:quelle>
+      <r724:quelle url="https://kyivindependent.com/ukraine-war-latest-well-see-what-can-be-done-by-tourist-season-putin-leaves-timing-of-crimean-bridge-repairs-unclear/">Kyiv Independent</r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+<item>
+      <title>Nationalbank-Gouverneurin der Ukraine tritt zurück</title>
+      <link>https://radar724.de/dossier/ukraine/posts/2026-12-11.html#artikel-5</link>
+      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-11.html#artikel-5</guid>
+      <pubDate>Fri, 11 Dec 2026 07:00:00 +0100</pubDate>
+      <description>Die Gouverneurin der Ukrainischen Nationalbank tritt zurück und nennt ein belastetes Verhältnis zu Präsident Selenskyj. ORF bestätigte den Rücktritt unabhängig.</description>
+      <category>Politik</category>
+      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://kyivindependent.com/ukraine-national-bank-governor-resigns-citing-strained-relationship-with-zelensky/">Kyiv Independent</r724:quelle>
+      <r724:quelle url="https://orf.at/stories/3450696/">ORF</r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+<item>
+      <title>Macron beruft Raketenabwehr-Koalition nach Paris — EU nimmt Ukraine und Moldau in Militärmobilitätspläne auf</title>
+      <link>https://radar724.de/dossier/ukraine/posts/2026-12-11.html#artikel-6</link>
+      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-11.html#artikel-6</guid>
+      <pubDate>Fri, 11 Dec 2026 07:00:00 +0100</pubDate>
+      <description>Frankreich und die Ukraine versammeln die Koalition für ballistische Raketenabwehr in Paris. Die EU nimmt die Ukraine und Moldau in ihre Militärmobilitätspläne auf; Litauen nennt Ukraine-Unterstützung und EU-Erweiterung als Prioritäten seiner Ratspräsidentschaft 2027.</description>
+      <category>Politik</category>
+      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://kyivindependent.com/macron-to-convene-ballistic-missile-defense-coalition-in-paris/">Kyiv Independent</r724:quelle>
+      <r724:quelle url="https://kyivindependent.com/eu-agrees-on-inclusion-of-ukraine-and-moldova-in-military-mobility-plans/">Kyiv Independent (EU-Mobilität)</r724:quelle>
+      <r724:quelle url="https://www.taz.de/Verhandlungen-zu-EU-Budget-geplatzt/!6237771/">taz</r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
 <item>
       <title>Russische Drohne zerstört Einkaufszentrum in Tschernihiw — ein Toter, 33 Verletzte</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-12-10.html#artikel-1</link>
@@ -525,77 +601,6 @@
       <r724:quelle url="https://www.tagesschau.de/ausland/asien/russland-sarow-zwischenfall-100.html">tagesschau</r724:quelle>
       <r724:quelle url="https://kyivindependent.com/breaking-5-dead-after-serious-incident-at-russian-nuclear-research-facility/">Kyiv Independent</r724:quelle>
       <r724:quelle url="https://taz.de/Unfall-in-Atomanlage-in-Russland/!6236205/">taz</r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Europa, Ukraine und USA stimmen sich vor Friedensgesprächen ab — Moskau stört die Verhandlungslogik</title>
-      <link>https://radar724.de/dossier/ukraine/posts/2026-12-05.html#artikel-5</link>
-      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-05.html#artikel-5</guid>
-      <pubDate>Sat, 05 Dec 2026 06:39:30 +0100</pubDate>
-      <description>Vertreter Europas und der Ukraine stimmten sich mit US-Sondergesandten vor Friedensgesprächen mit Russland ab. Zeitgleich kursiert ein gefälschtes „Protokoll“, und der Kreml fordert Gespräche ohne EU-Beteiligung.</description>
-      <category>Politik</category>
-      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://kyivindependent.com/officials-from-europe-ukraine-us-meet-to-align-positions-ahead-of-peace-talks-with-russia/">Kyiv Independent</r724:quelle>
-      <r724:quelle url="https://www.dw.com/de/fake-telefonat-von-macron-und-burnham-welchen-zweck-verfolgt-moskau/a-80143879">Deutsche Welle</r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Selenskyj kündigt Verdopplung des Mindestsoldes zum Jahreswechsel an — Finanzbedarf über zwei Milliarden</title>
-      <link>https://radar724.de/dossier/ukraine/posts/2026-12-05.html#artikel-6</link>
-      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-05.html#artikel-6</guid>
-      <pubDate>Sat, 05 Dec 2026 06:39:30 +0100</pubDate>
-      <description>Das monatliche Mindest-Nettosold soll ab dem 1. Januar in allen Komponenten der ukrainischen Verteidigungskräfte steigen — sofern die Regierung Finanzierung über zwei Milliarden Dollar sichert.</description>
-      <category>Politik</category>
-      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://kyivindependent.com/zelensky-announces-new-year-pay-raise-for-soldiers-if-government-can-secure-over-2-billion/">Kyiv Independent</r724:quelle>
-      <r724:quelle url="https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-kiew-soldaten-li.3585810">Süddeutsche Zeitung</r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>EU zahlt 1,79 Milliarden Euro für Drohnen, Munition und Luftverteidigung</title>
-      <link>https://radar724.de/dossier/ukraine/posts/2026-12-05.html#artikel-7</link>
-      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-05.html#artikel-7</guid>
-      <pubDate>Sat, 05 Dec 2026 06:39:30 +0100</pubDate>
-      <description>Die EU-Kommission zahlte fast 1,8 Milliarden Euro für ukrainische Drohnen, Munition sowie Luft- und Raketenabwehr aus, darunter Mittel für SAMP/T NG und Piorun. Kiew bestätigte den Eingang.</description>
-      <category>Politik</category>
-      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://ec.europa.eu/commission/presscorner/home/de">EU-Kommission</r724:quelle>
-      <r724:quelle url="https://www.mod.gov.ua">Verteidigungsministerium Ukraine</r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>LibMod-Papier fragt: Ist der Westen fit für eine lange Konfrontation mit Moskau?</title>
-      <link>https://radar724.de/dossier/ukraine/posts/2026-12-05.html#artikel-8</link>
-      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-05.html#artikel-8</guid>
-      <pubDate>Sat, 05 Dec 2026 06:39:30 +0100</pubDate>
-      <description>Das Zentrum Liberale Moderne stellt ein polnisch-deutsches Expertenpapier zu einer neuen Russlandpolitik vor — Themen sind unter anderem russische Kriegswirtschaft und die Militarisierung des Bildungswesens.</description>
-      <category>Politik</category>
-      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://russlandverstehen.eu/">Zentrum Liberale Moderne</r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Dritter Tag in Folge: Russische Drohnen treffen Kiew und Umland — Einkaufszentrum über der Station Heroiv Dnipra, mindestens vier Tote</title>
-      <link>https://radar724.de/dossier/ukraine/posts/2026-12-04.html#artikel-1</link>
-      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-04.html#artikel-1</guid>
-      <pubDate>Fri, 04 Dec 2026 06:35:00 +0100</pubDate>
-      <description>Russland griff Kiew und das Umland zum dritten Tag in Folge mit Drohnen an. Nach ukrainischen Angaben starben landesweit mindestens sechs Menschen, über 50 wurden verletzt. Ein Einkaufszentrum direkt über der Metro-Station Heroiv Dnipra wurde getroffen, die Station geschlossen.</description>
-      <category>Luftangriffe</category>
-      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://kyivindependent.com/ukraine-war-latest-russia-bombards-kyiv-oblast-with-drones-on-third-day-of-terror-kills-6-people-and-injures-over-50/">Kyiv Independent</r724:quelle>
-      <r724:quelle url="https://kyivindependent.com/russia-strikes-shopping-center-in-kyiv-at-least-4-dead-12-injured/">Kyiv Independent</r724:quelle>
-      <r724:quelle url="https://www.tagesschau.de/ausland/europa/angriffe-ukraine-144.html">tagesschau</r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Keine neue unabhängige Lagebewertung im Fenster — OSINT-Kernquellen heute nicht abrufbar</title>
-      <link>https://radar724.de/dossier/ukraine/posts/2026-12-04.html#artikel-2</link>
-      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-04.html#artikel-2</guid>
-      <pubDate>Fri, 04 Dec 2026 06:35:00 +0100</pubDate>
-      <description>Im Datenstandsfenster lag keine wesentliche neue Gelände-Entwicklung vor. Eine datierte ISW-Einzelbewertung war nicht extrahierbar, Frontelligence, MilitaryLand und Oryx waren über den Abrufweg gesperrt. OSINT-Karten werden nur verlinkt, nie eingebettet.</description>
-      <category>Front</category>
-      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.understandingwar.org/analysis">ISW</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
   </channel>
