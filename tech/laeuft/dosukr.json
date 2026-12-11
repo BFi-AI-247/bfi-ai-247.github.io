@@ -3,6 +3,12 @@
   "job": "DosUKR",
   "laeufe": [
     {
+      "datum": "2026-12-11",
+      "ist_start": "2026-12-11T06:59:33+01:00",
+      "dauer_min": 1,
+      "status": "ok"
+    },
+    {
       "datum": "2026-12-10",
       "ist_start": "2026-12-10T06:01:50+01:00",
       "dauer_min": 4,
@@ -174,12 +180,6 @@
       "datum": "2026-11-24",
       "ist_start": "2026-11-24T05:45:25+01:00",
       "dauer_min": 13,
-      "status": "ok"
-    },
-    {
-      "datum": "2026-11-25",
-      "ist_start": "2026-11-25T06:18:50+01:00",
-      "dauer_min": 15,
       "status": "ok"
     }
   ]
