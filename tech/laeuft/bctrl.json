@@ -3,6 +3,12 @@
   "job": "Bctrl",
   "laeufe": [
     {
+      "datum": "2026-12-11",
+      "ist_start": "2026-12-11T13:07:00+01:00",
+      "dauer_min": 5,
+      "status": "ok"
+    },
+    {
       "datum": "2026-12-08",
       "ist_start": "2026-12-08T12:17:40+01:00",
       "dauer_min": 3,
@@ -174,24 +180,6 @@
       "datum": "2026-10-02",
       "ist_start": "2026-10-02T13:46:44+02:00",
       "dauer_min": 10,
-      "status": "ok"
-    },
-    {
-      "datum": "2026-10-01",
-      "ist_start": "2026-10-01T11:03:00+02:00",
-      "dauer_min": 10,
-      "status": "ok"
-    },
-    {
-      "datum": "2026-09-28",
-      "ist_start": "2026-09-28T13:05:00+02:00",
-      "dauer_min": 9,
-      "status": "ok"
-    },
-    {
-      "datum": "2026-09-27",
-      "ist_start": "2026-09-27T13:14:28+02:00",
-      "dauer_min": 2,
       "status": "ok"
     }
   ]
