@@ -1,15 +1,15 @@
 {
   "format": "dossier_ukraine",
-  "ausgabe": "Ukraine #73",
-  "titel": "Dossier Ukraine-Krieg — 10.12.2026",
-  "link": "posts/2026-12-10.html",
+  "ausgabe": "Ukraine #74",
+  "titel": "Dossier Ukraine-Krieg — 11.12.2026",
+  "link": "posts/2026-12-11.html",
   "kicker": [
-      "Russische Drohne zerstört Einkaufszentrum in Tschernihiw — ein Toter, 33 Verletzte",
-      "Gerasimow behauptet Einnahme von Orichiow — ukrainischer Generalstab widerspricht",
-      "UN-Bericht: Zivilopfer auf Höchststand seit Anfang 2022",
-      "FBI-Chef Patel heimlich in Moskau — USA baten Kiew, Hauptstadt nicht anzugreifen"
+    "Russische ballistische Raketen treffen Kiew und Dnipro — Südbrücke getroffen",
+    "Ukrainischer Angriff auf Taganrog — Behörden melden 14 Tote",
+    "Putin lässt Kriegsende offen — Jahrespressekonferenz ohne Termin",
+    "Nationalbank-Gouverneurin der Ukraine tritt zurück"
   ],
-  "datum": "2026-12-10",
-  "uhrzeit": "06:03",
+  "datum": "2026-12-11",
+  "uhrzeit": "07:00",
   "fertig_um": "07:45"
 }
