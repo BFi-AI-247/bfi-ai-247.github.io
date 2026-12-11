@@ -6,7 +6,14 @@
 <atom:link href="https://radar724.de/feed.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierter News-Blog. Automatisch recherchiert. Früh, mittags, abends — für alle. RSS-Feed der neuesten Ausgaben.</description>
 <language>de-de</language>
-<lastBuildDate>Fri, 11 Dec 2026 18:35:08 +0100</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 00:02:44 +0100</lastBuildDate>
+<item>
+<title>Ausgabe #341 — Ukraine: 25 Tote bei Angriffen auf Nahverkehr — Bundestag beschließt Pflegereform — Google startet Verkauf der KI-Brillen</title>
+<link>https://radar724.de/posts/2026-12-11-nachts.html</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-11-nachts.html</guid>
+<pubDate>Sat, 12 Dec 2026 00:02:44 +0100</pubDate>
+<description>Freitag, 11. Dezember 2026 · Nachts · Rubriken: Weltgeschehen / Tech &amp; KI / Space &amp; Forschung · erstellt um 00:02 Uhr (Europe/Berlin)</description>
+</item>
 <item>
 <title>Ausgabe #340 — Klingbeil verzichtet auf SPD-Spitze — Dax schließt schwache Woche im Minus — US-Haus will Iran-Krieg beenden</title>
 <link>https://radar724.de/posts/2026-12-11-abends.html</link>
@@ -104,13 +111,6 @@
 <guid isPermaLink="true">https://radar724.de/posts/2026-12-08-morgens.html</guid>
 <pubDate>Tue, 08 Dec 2026 06:05:00 +0100</pubDate>
 <description>Dienstag, 08. Dezember 2026 · Morgens · Rubriken: Tech &amp; KI / Wirtschaft &amp; Finanzen / Klima &amp; Umwelt · erstellt um 06:05 Uhr (Europe/Berlin)</description>
-</item>
-<item>
-<title>Ausgabe #326 — Taiwan zieht Ausfuhrkontrollen für KI-Chips an — Tesla stürzt nach Fusion-Abbruch — Eisenkot signalisiert Iran-Kurs</title>
-<link>https://radar724.de/posts/2026-12-07-nachts.html</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-07-nachts.html</guid>
-<pubDate>Mon, 07 Dec 2026 23:24:00 +0100</pubDate>
-<description>Montag, 07. Dezember 2026 · Nachtausgabe · Rubriken: Tech &amp; KI / Weltgeschehen / Space &amp; Forschung · erstellt um 23:24 Uhr (Europe/Berlin)</description>
 </item>
 </channel>
 </rss>

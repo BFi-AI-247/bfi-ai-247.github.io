@@ -6,7 +6,111 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Fri, 11 Dec 2026 18:35:08 +0100</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 00:02:44 +0100</lastBuildDate>
+<item>
+<title>Mindestens 25 Tote bei russischen Angriffen auf Nahverkehr in Saporischschja</title>
+<link>https://radar724.de/posts/2026-12-11-nachts.html#artikel-1</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-11-nachts.html#artikel-1</guid>
+<pubDate>Sat, 12 Dec 2026 00:02:44 +0100</pubDate>
+<description>Bei russischen Angriffen auf zwei Nahverkehrsbusse in Saporischschja sind mindestens 25 Menschen getötet worden. In Kiew forderte eine Autoexplosion vier Todesopfer; die Staatsanwaltschaft ermittelt wegen Terrorverdachts.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.tagesschau.de/ausland/europa/ukraine-bus-explosion-kiew-100.html"/>
+<r724:quelle url="https://www.zdfheute.de/politik/ausland/angriff-bus-saporischschja-ukraine-krieg-russland-100.html"/>
+<r724:quelle url="https://www.euronews.com/2026/12/11/russian-strikes-across-ukraine-kill-at-least-four-people"/>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Bundestag beschließt erste Stufe der Pflegereform</title>
+<link>https://radar724.de/posts/2026-12-11-nachts.html#artikel-2</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-11-nachts.html#artikel-2</guid>
+<pubDate>Sat, 12 Dec 2026 00:02:44 +0100</pubDate>
+<description>Das Pflegeneuordnungsgesetz sieht höhere Beiträge für Kinderlose und Gutverdiener vor; die Bemessungsgrenze steigt um 300 Euro im Monat. Bis Ende Januar soll eine Pflegestrukturkommission die zweite Stufe vorbereiten.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.tagesschau.de/inland/innenpolitik/bundestag-pflegereform-100.html"/>
+<r724:quelle url="https://www.zdfheute.de/politik/deutschland/pflegereform-bundestag-erste-stufe-100.html"/>
+<r724:quelle url="https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/bundestag-beschliesst-pflegeneuordnungsgesetz"/>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Frankreichs Cannes-Bürgermeister Lisnard überholt Le Pen erstmals in Umfrage</title>
+<link>https://radar724.de/posts/2026-12-11-nachts.html#artikel-3</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-11-nachts.html#artikel-3</guid>
+<pubDate>Sat, 12 Dec 2026 00:02:44 +0100</pubDate>
+<description>Der Liberalkonservative käme in einer Stichwahl laut Odoxa auf 53 Prozent — die erste Umfrage seit Monaten, in der Marine Le Pen nicht führt. Die Präsidentschaftswahl ist im April 2027.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.n-tv.de/politik/Buergermeister-von-Cannes-will-Frankreichs-Praesident-werden-id31599055.html"/>
+<r724:quelle url="https://de.euronews.com/2026/12/08/frankreich-wahl-2027-kann-er-marine-le-pen-schlagen"/>
+<r724:quelle url="https://www.augsburger-allgemeine.de/politik/praesidentschaftswahl-frankreich-ein-neuer-kandidat-sorgt-fuer-furore-1-115811859"/>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Google startet Verkauf der KI-Brillen — ab 395 US-Dollar, vorerst ohne Europa</title>
+<link>https://radar724.de/posts/2026-12-11-nachts.html#artikel-4</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-11-nachts.html#artikel-4</guid>
+<pubDate>Sat, 12 Dec 2026 00:02:44 +0100</pubDate>
+<description>Die Brillen von Warby Parker und Gentle Monster kosten ab 395 beziehungsweise 449 US-Dollar und arbeiten mit Gemini. Verkauft wird zunächst nur in den USA und in Südkorea, ein Europa-Start ist nicht angekündigt.</description>
+<category>Tech &amp; KI</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.heise.de/news/Googles-KI-Brillen-starten-im-Dezember-ab-395-US-Dollar-11523374.html"/>
+<r724:quelle url="https://de.qz.com/google-samsung-vorbestellungen-ki-smart-brillen-111226"/>
+<r724:quelle url="https://www.it-boltwise.de/google-verkauft-android-xr-smartglasses-ab-10-dezember-fuer-395-us-dollar.html"/>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Anthropic stuft KI-Risiken höher ein und verschiebt Trainingsstart</title>
+<link>https://radar724.de/posts/2026-12-11-nachts.html#artikel-5</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-11-nachts.html#artikel-5</guid>
+<pubDate>Sat, 12 Dec 2026 00:02:44 +0100</pubDate>
+<description>Das Risiko fehlausgerichteter Modelle in katastrophalen Szenarien wurde von „very low“ auf „low“ heraufgestuft; Anlass ist ein intern eingesetztes Modell mit der Bezeichnung Model 7. Der Trainingsstart des nächsten Modells verschiebt sich um rund sechs Wochen.</description>
+<category>Tech &amp; KI</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.anthropic.com/news/risk-report-updates"/>
+<r724:quelle url="https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment"/>
+<r724:quelle url="https://qz.com/anthropic-ai-research-risk-uncertain-delays-training-121126"/>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Time kürt Anthropic-Chef Dario Amodei zur Person des Jahres 2026</title>
+<link>https://radar724.de/posts/2026-12-11-nachts.html#artikel-6</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-11-nachts.html#artikel-6</guid>
+<pubDate>Sat, 12 Dec 2026 00:02:44 +0100</pubDate>
+<description>Chefredakteur Sam Jacobs würdigt den Anthropic-Chef als Gesicht der KI-Entwicklung des Jahres. Im Vorjahr hatten die „Architekten der KI“ die Auszeichnung erhalten.</description>
+<category>Tech &amp; KI</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://de.euronews.com/2026/12/10/time-kurt-anthropic-chef-dario-amodei-zur-person-des-jahres-2026"/>
+<r724:quelle url="https://www.businessinsider.de/wirtschaft/dario-amodei-ist-time-person-des-jahres-er-warnt-vor-ki/svls5zr/"/>
+<r724:quelle url="https://de.qz.com/anthropic-dario-amodei-time-person-year-2026-121026"/>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Voyager 1 sendet wieder Daten — Notizen von 1981 machen es möglich</title>
+<link>https://radar724.de/posts/2026-12-11-nachts.html#artikel-7</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-11-nachts.html#artikel-7</guid>
+<pubDate>Sat, 12 Dec 2026 00:02:44 +0100</pubDate>
+<description>Nach wochenlanger Funkstille sendet die NASA-Sonde wieder Telemetrie zur Erde. Ingenieuren halfen Aufzeichnungen aus dem Jahr 1981; die vollständige Diagnose dauert noch Wochen.</description>
+<category>Space &amp; Forschung</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.heise.de/news/NASA-Voyager-1-sendet-dank-Notizen-aus-dem-Jahr-1981-wieder-Daten-11556994.html"/>
+<r724:quelle url="https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/"/>
+<r724:quelle url="https://www.raumfahrer.net/voyager-1-sendet-wieder-daten-zur-erde/"/>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Geminiden: Bis zu 150 Sternschnuppen pro Stunde am Wochenende</title>
+<link>https://radar724.de/posts/2026-12-11-nachts.html#artikel-8</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-11-nachts.html#artikel-8</guid>
+<pubDate>Sat, 12 Dec 2026 00:02:44 +0100</pubDate>
+<description>In der Nacht von Sonntag auf Montag sind beim Geminiden-Meteorschauer bis zu 150 Sternschnuppen pro Stunde möglich. Mutterkörper ist der Asteroid Phaethon.</description>
+<category>Space &amp; Forschung</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.br.de/nachrichten/wissen/beeindruckend-viele-geminiden-sternschnuppen-14-dezember,VarPy0V"/>
+<r724:quelle url="https://www.tagesschau.de/inland/regional/niedersachsen/geminiden-im-norden-wann-die-sternschnuppen-zu-sehen-sind,geminiden-130.html"/>
+<r724:quelle url="https://www.swr.de/swraktuell/geminiden-sternschnuppen-hoehepunkt-dezember-2026-100.html"/>
+<r724:ki>true</r724:ki>
+</item>
 <item>
 <title>Klingbeil kandidiert nicht wieder als SPD-Chef — Weg frei für eine neue Doppelspitze</title>
 <link>https://radar724.de/posts/2026-12-11-abends.html#artikel-1</link>
@@ -510,98 +614,6 @@
   <r724:quelle url="https://www.n-tv.de/wirtschaft/der_boersen_tag/Der-Boersen-Tag-Mittwoch-9-Dezember-2026-id31625583.html"/>
   <r724:quelle url="https://www.onvista.de/news/2026/12-09-anleger-in-europa-vor-fed-zinsentscheid-optimistisch-0-20-26589497"/>
   <r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Digitaler Euro rückt näher: EU einigt sich auf Rechtsrahmen — Start 2029 angestrebt</title>
-<link>https://radar724.de/posts/2026-12-10-morgens.html#artikel-4</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-10-morgens.html#artikel-4</guid>
-<pubDate>Thu, 10 Dec 2026 06:09:42 +0100</pubDate>
-<description>EU-Rat und Parlament haben sich auf den Rechtsrahmen für den digitalen Euro verständigt. Die EZB peilt die Ausgabe für 2029 an, ein Pilot läuft 2027; Händler sollen das Zahlungsmittel verpflichtend akzeptieren.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.consilium.europa.eu/de/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/"/>
-  <r724:quelle url="https://www.tagesschau.de/ausland/europa/eu-digitaler-euro-100.html"/>
-  <r724:quelle url="https://www.zdfheute.de/wirtschaft/eu-digitaler-euro-rechtsrahmen-einigung-100.html"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-<title>US-Repräsentantenhaus verbietet Abgeordneten und Richtern den Kauf einzelner Aktien</title>
-<link>https://radar724.de/posts/2026-12-10-morgens.html#artikel-5</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-10-morgens.html#artikel-5</guid>
-<pubDate>Thu, 10 Dec 2026 06:09:42 +0100</pubDate>
-<description>Das US-Repräsentantenhaus hat ein Gesetz verabschiedet, das Abgeordneten, dem Präsidenten und den Richtern des Obersten Gerichtshofs den Kauf einzelner Aktien untersagt.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.deutschlandfunk.de/nachrichten-100.rss?paged=1"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Googles Gemini-Agent startet weltweit — mit eigenen KI-Mitarbeitern als Vorschau</title>
-<link>https://radar724.de/posts/2026-12-10-morgens.html#artikel-6</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-10-morgens.html#artikel-6</guid>
-<pubDate>Thu, 10 Dec 2026 06:09:42 +0100</pubDate>
-<description>Google rollt seinen Gemini-Agenten für Geschäftskunden weltweit aus und führt in einer Vorschau „Minis“ ein — KI-Agenten mit eigenem Workspace-Konto für einzelne Jobs oder Teams.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://theairankings.com/daily/2026-12-10/"/>
-  <r724:quelle url="https://www.thecodew.com/2026/12/daily-tech-briefing-december-10.html"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Ethereum Foundation ruft „War Mode“ aus: Quanten- und KI-Verteidigung vorgezogen</title>
-<link>https://radar724.de/posts/2026-12-10-morgens.html#artikel-7</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-10-morgens.html#artikel-7</guid>
-<pubDate>Thu, 10 Dec 2026 06:09:42 +0100</pubDate>
-<description>Die Ethereum Foundation zieht ihre Verteidigung gegen KI- und Quantenangriffe auf Anfang 2027 vor. Forscher schätzen die Kosten eines KI-Angriffs auf Elliptic-Curve-Kryptographie auf hunderte Millionen bis Milliarden Dollar.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://basisdesk.news/crypto-market-today"/>
-  <r724:quelle url="https://aibriefs.news/ai-news-today"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Abnehmspritze gegen Bluthochdruck: MHH prüft neuen Therapieansatz</title>
-<link>https://radar724.de/posts/2026-12-10-morgens.html#artikel-8</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-10-morgens.html#artikel-8</guid>
-<pubDate>Thu, 10 Dec 2026 06:09:42 +0100</pubDate>
-<description>Eine MHH-Studie prüft, ob ein Diabetes-Medikament („Abnehmspritze“) resistenten Bluthochdruck bei stark übergewichtigen Patienten senken kann — eine Alternative, wenn klassische Blutdrucksenker versagen.</description>
-<category>Gesundheit &amp; Medizin</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.deutschesgesundheitsportal.de/category/gesundheitsnachrichten/"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Brustkrebs-Studie: Bei mehr als der Hälfte der Hochrisiko-Patientinnen könnte Chemotherapie entfallen</title>
-<link>https://radar724.de/posts/2026-12-10-morgens.html#artikel-9</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-10-morgens.html#artikel-9</guid>
-<pubDate>Thu, 10 Dec 2026 06:09:42 +0100</pubDate>
-<description>In der Phase-2-Studie RIBOLARIS konnte bei 51,8 Prozent der Patientinnen mit hochriskantem Brustkrebs nach neoadjuvanter Ribociclib-Therapie auf eine Chemotherapie verzichtet werden — Langzeitdaten stehen noch aus.</description>
-<category>Gesundheit &amp; Medizin</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.nature.com/nm/articles?year=2026"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Fed erhöht Zinsen einstimmig — und stellt zwei weitere Erhöhungen für 2027 in Aussicht</title>
-<link>https://radar724.de/posts/2026-12-09-nachts.html#artikel-1</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-09-nachts.html#artikel-1</guid>
-<pubDate>Thu, 10 Dec 2026 00:01:46 +0100</pubDate>
-<description>Die US-Notenbank hebt den Leitzins um 25 Basispunkte auf 4,00 bis 4,25 Prozent an und projiziert zwei weitere Erhöhungen für 2027. Notenbankchef Warsh verweist auf erhöhte Inflation bei kräftigem Wachstum.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Wall Street bleibt gelassen: S&amp;P 500 schließt praktisch unverändert</title>
-<link>https://radar724.de/posts/2026-12-09-nachts.html#artikel-2</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-09-nachts.html#artikel-2</guid>
-<pubDate>Thu, 10 Dec 2026 00:01:46 +0100</pubDate>
-<description>Dow und S&amp;P 500 beenden den Handelstag nach dem Fed-Entscheid nahe der Nulllinie, der Nasdaq 100 dreht ins Plus. Beruhigende Warsh-Äußerungen sorgen zum Schluss für die Wende.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.onvista.de/news/2026/12-09-aktien-new-york-schluss-stabilisierungskurs-haelt-nach-zinsprojektionen-0-10-26589696" />
-<r724:ki>true</r724:ki>
 </item>
 </channel>
 </rss>
