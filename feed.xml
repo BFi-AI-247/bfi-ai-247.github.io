@@ -6,7 +6,14 @@
 <atom:link href="https://radar724.de/feed.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierter News-Blog. Automatisch recherchiert. Früh, mittags, abends — für alle. RSS-Feed der neuesten Ausgaben.</description>
 <language>de-de</language>
-<lastBuildDate>Fri, 11 Dec 2026 13:00:55 +0100</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 18:35:08 +0100</lastBuildDate>
+<item>
+<title>Ausgabe #340 — Klingbeil verzichtet auf SPD-Spitze — Dax schließt schwache Woche im Minus — US-Haus will Iran-Krieg beenden</title>
+<link>https://radar724.de/posts/2026-12-11-abends.html</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-11-abends.html</guid>
+<pubDate>Fri, 11 Dec 2026 18:35:08 +0100</pubDate>
+<description>Freitag, 11. Dezember 2026 · Abendausgabe · Rubriken: Wirtschaft &amp; Finanzen / Weltgeschehen / Gesundheit &amp; Medizin · erstellt um 18:35 Uhr (Europe/Berlin)</description>
+</item>
 <item>
 <title>Ausgabe #339 — Bundestag beschließt Spritpreisdeckel — DAX-Talfahrt mit KI-Zweifeln — „New York Times“ verklagt Musks KI-Sparte</title>
 <link>https://radar724.de/posts/2026-12-11-mittags.html</link>
@@ -104,13 +111,6 @@
 <guid isPermaLink="true">https://radar724.de/posts/2026-12-07-nachts.html</guid>
 <pubDate>Mon, 07 Dec 2026 23:24:00 +0100</pubDate>
 <description>Montag, 07. Dezember 2026 · Nachtausgabe · Rubriken: Tech &amp; KI / Weltgeschehen / Space &amp; Forschung · erstellt um 23:24 Uhr (Europe/Berlin)</description>
-</item>
-<item>
-<title>Ausgabe #325 — Tesla-SpaceX-Fusion geplatzt — DAX stoppt Erholungsserie — Eisenkot vor Knesset-Votum</title>
-<link>https://radar724.de/posts/2026-12-07-abends.html</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-07-abends.html</guid>
-<pubDate>Mon, 07 Dec 2026 18:49:00 +0100</pubDate>
-<description>Montag, 07. Dezember 2026 · Abendausgabe · Rubriken: Tech &amp; KI / Wirtschaft &amp; Finanzen / Weltgeschehen · erstellt um 18:49 Uhr (Europe/Berlin)</description>
 </item>
 </channel>
 </rss>
