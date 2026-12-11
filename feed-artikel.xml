@@ -6,7 +6,102 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Fri, 11 Dec 2026 06:14:00 +0100</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 13:00:55 +0100</lastBuildDate>
+<item>
+<title>Bundestag beschließt Spritpreisdeckel — 12-Uhr-Regel an Tankstellen fällt</title>
+<link>https://radar724.de/posts/2026-12-11-mittags.html#artikel-1</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-11-mittags.html#artikel-1</guid>
+<pubDate>Fri, 11 Dec 2026 13:00:55 +0100</pubDate>
+<description>Der Bundestag hat die gesetzliche Grundlage für einen befristeten Spritpreisdeckel beschlossen; der erste Höchstpreis soll am 6. Januar greifen. Zum Jahreswechsel enden Tankrabatt und 12-Uhr-Regel.</description>
+<category>Wirtschaft &amp; Finanzen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.zeit.de/politik/deutschland/2026-12/bundestag-beschliesst-spritpreisdeckel" />
+<r724:quelle url="https://www.bundestag.de/presse/hib/kurzmeldungen-1244166" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>DAX-Zwischenstand: Talfahrt setzt sich fort — „toxische Mischung“ aus Zins- und KI-Sorgen</title>
+<link>https://radar724.de/posts/2026-12-11-mittags.html#artikel-2</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-11-mittags.html#artikel-2</guid>
+<pubDate>Fri, 11 Dec 2026 13:00:55 +0100</pubDate>
+<description>Der DAX hat seine Donnerstag-Verluste fortgesetzt und pendelte um die Mittagszeit nahe 25.150 Punkten. Analysten verweisen auf Zinssorgen und neue Zweifel an der Finanzierung von KI-Rechenzentren.</description>
+<category>Wirtschaft &amp; Finanzen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.fuw.ch/boerse/newsticker/202612111618/aktien-frankfurt-dax-talfahrt-beschleunigt-sich-mit-anhaltenden-ki-finanzsorgen" />
+<r724:quelle url="https://live.deutsche-boerse.com/index/DAX?mic=XETR" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Mehr als 26.000 Firmenpleiten: Insolvenzen auf höchstem Stand seit 2012</title>
+<link>https://radar724.de/posts/2026-12-11-mittags.html#artikel-3</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-11-mittags.html#artikel-3</guid>
+<pubDate>Fri, 11 Dec 2026 13:00:55 +0100</pubDate>
+<description>Laut Creditreform-Analyse meldeten 2026 rund 26.200 Unternehmen Insolvenz — neun Prozent mehr als im Vorjahr. Besonders betroffen sind Dienstleistungen, Handel und Bau.</description>
+<category>Wirtschaft &amp; Finanzen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.br.de/nachrichten/bayern/firmenpleiten-hoechster-stand-seit-2012-anstieg-auch-in-bayern,VdDMInG" />
+<r724:quelle url="https://www.stb-web.de/news/article.php/id/26871" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>„New York Times“ verklagt Musks KI-Sparte: Grok soll Millionen Artikel kopiert haben</title>
+<link>https://radar724.de/posts/2026-12-11-mittags.html#artikel-4</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-11-mittags.html#artikel-4</guid>
+<pubDate>Fri, 11 Dec 2026 13:00:55 +0100</pubDate>
+<description>Die Zeitung wirft SpaceX Super Intelligence (früher xAI) in einer 41-seitigen Klage systematische Urheberrechtsverstöße beim Training und Betrieb des Chatbots Grok vor.</description>
+<category>Tech &amp; KI</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.zeit.de/digital/2026-12/new-york-times-grok-ki-elon-musk-klage" />
+<r724:quelle url="https://variety.com/2026/digital/news/new-york-times-sues-elon-musk-spacex-grok-ai-1236968962/" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>China stellt sich hinter globalen Rahmen für KI-Sicherheit</title>
+<link>https://radar724.de/posts/2026-12-11-mittags.html#artikel-5</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-11-mittags.html#artikel-5</guid>
+<pubDate>Fri, 11 Dec 2026 13:00:55 +0100</pubDate>
+<description>Peking unterstützt Forderungen nach weltweiter KI-Regulierung und schließt sich damit einem Vorstoß von Anthropic-Chef Dario Amodei für eine global gebremste KI-Entwicklung an.</description>
+<category>Tech &amp; KI</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://de.euronews.com/2026/12/08/china-unterstutzt-globalen-rahmen-fur-ki-sicherheit-und-regulierung" />
+<r724:quelle url="https://www.channelnewsasia.com/east-asia/china-says-supports-global-framework-ensure-ai-safety-6634766" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>80 Jahre „Hörzu“: Deutschlands erste Programmzeitschrift wird zum Jubilar</title>
+<link>https://radar724.de/posts/2026-12-11-mittags.html#artikel-6</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-11-mittags.html#artikel-6</guid>
+<pubDate>Fri, 11 Dec 2026 13:00:55 +0100</pubDate>
+<description>Am 11. Dezember 1946 erschien die erste Ausgabe der „Hörzu“. Nach 4,4 Millionen Auflage in den 1980ern verkauft sich das TV-Magazin heute noch rund 570.000-mal pro Woche.</description>
+<category>Kultur &amp; Medien</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.funkemedien.de/de/presse/80-geburtstag-einer-legende-deutschlands-erste-programmzeitschrift-hoerzu-feiert-grosses-jubilaeum" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Doppelte Golden-Globe-Nominierung: Sandra Hüller mit besten Oscar-Aussichten</title>
+<link>https://radar724.de/posts/2026-12-11-mittags.html#artikel-7</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-11-mittags.html#artikel-7</guid>
+<pubDate>Fri, 11 Dec 2026 13:00:55 +0100</pubDate>
+<description>Die Schauspielerin ist für „Rose“ und „Vaterland“ doppelt nominiert und gilt nach vier großen Kinofilmen des Jahres als deutsche Oscar-Hoffnung.</description>
+<category>Kultur &amp; Medien</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.br.de/nachrichten/kultur/sandra-hueller-auf-dem-weg-zum-oscar,VdD3Z4v" />
+<r724:quelle url="https://www.n-tv.de/leute/Sandra-Hueller-hat-doppelte-Golden-Globe-Chance-id31619077.html" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Turner-Preis 2026 geht an Simeon Barclay und sein Werk „The Ruin“</title>
+<link>https://radar724.de/posts/2026-12-11-mittags.html#artikel-8</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-11-mittags.html#artikel-8</guid>
+<pubDate>Fri, 11 Dec 2026 13:00:55 +0100</pubDate>
+<description>Der 51-jährige Multimedia-Künstler erhält den mit 25.000 Pfund dotierten Preis für eine Performance aus Musik und Poesie, die eine nächtliche Fahrt durch Nordengland erzählt.</description>
+<category>Kultur &amp; Medien</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.theartnewspaper.com/2026/12/10/simeon-barclay-wins-turner-prize" />
+<r724:quelle url="https://www.independent.co.uk/arts-entertainment/art/turner-prize-2026-winner-simeon-barclay-b3100712.html" />
+<r724:ki>true</r724:ki>
+</item>
 <item>
 <title>Update: Israels neuer Premier Eisenkot startet mit Heilungs-Versprechen und scharfem Iran-Kurs</title>
 <link>https://radar724.de/posts/2026-12-11-morgens.html#artikel-1</link>
@@ -497,102 +592,6 @@
 <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
   <r724:quelle url="https://www.tagesschau.de/ausland/asien/israel-parlament-kippt-justizreform-teilweise-100.html"/>
   <r724:quelle url="https://www.aljazeera.com/news/2026/12/9/israels-knesset-overturns-netanyahus-judicial-reforms"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Zwei Tote nach Schüssen in einer Zahnarztpraxis in Hiroshima</title>
-<link>https://radar724.de/posts/2026-12-09-abends.html#artikel-3</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-09-abends.html#artikel-3</guid>
-<pubDate>Wed, 09 Dec 2026 18:52:00 +0100</pubDate>
-<description>In einer Zahnarztpraxis in Hiroshima sterben zwei Männer; der mutmaßliche Schütze, ein 85-jähriger Patient, nahm sich vermutlich selbst das Leben. Schusswaffengewalt ist in Japan extrem selten.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.asahi.com/ajw/articles/17119000"/>
-  <r724:quelle url="https://www.swissinfo.ch/ger/zwei-tote-durch-sch%c3%bcsse-in-japanischer-zahnarztpraxis/92510578"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>RSF-Jahresbilanz: 35 getötete Medienschaffende — niedrigster Stand seit 20 Jahren</title>
-<link>https://radar724.de/posts/2026-12-09-abends.html#artikel-4</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-09-abends.html#artikel-4</guid>
-<pubDate>Wed, 09 Dec 2026 18:52:00 +0100</pubDate>
-<description>Reporter ohne Grenzen zählt 35 getötete Medienschaffende in zwölf Monaten. Mexiko bleibt das gefährlichste Land außerhalb von Kriegsgebieten, 474 Journalisten sitzen weltweit in Haft.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://media.reporter-ohne-grenzen.de/production/6733/rsf-jahresbilanz-der-pressefreiheit-2026.pdf"/>
-  <r724:quelle url="https://www.tagesschau.de/ausland/amerika/pressefreiheit-weltweit-weniger-journalisten-getoetet-100.html"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Tagesrückblick: DAX schließt 0,84 Prozent fester bei 25.975 Punkten</title>
-<link>https://radar724.de/posts/2026-12-09-abends.html#artikel-5</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-09-abends.html#artikel-5</guid>
-<pubDate>Wed, 09 Dec 2026 18:52:00 +0100</pubDate>
-<description>Der DAX beendet den Mittwoch bei 25.975 Punkten und rückt im Tagesverlauf über die 26.000-Punkte-Marke — behält sie aber nicht bis zum Schluss. Der Handel wartete auf die Fed.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.finanzen.net/nachricht/aktien/starker-wochentag-in-frankfurt-dax-zeigt-sich-schlussendlich-fester-16110518"/>
-  <r724:quelle url="https://www.ariva.de/news/aktien-frankfurt-schluss-dax-kratzt-vor-us-zinsentscheid-an-12236191"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Fed-Abend: Erwartete Zinserhöhung auf 4,00 bis 4,25 Prozent</title>
-<link>https://radar724.de/posts/2026-12-09-abends.html#artikel-6</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-09-abends.html#artikel-6</guid>
-<pubDate>Wed, 09 Dec 2026 18:52:00 +0100</pubDate>
-<description>Um 20 Uhr entscheidet die US-Notenbank über den letzten Zinsschritt des Jahres. 25 Basispunkte auf 4,00 bis 4,25 Prozent sind weitgehend eingepreist — die neuen Projektionen dürften entscheidend sein.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.goldreporter.de/goldpreis-heute-fed-zinsentscheid-09-12-2026/marktbericht-gold/263670/"/>
-  <r724:quelle url="https://admiralmarkets.com/de/analysen/traders-blog/fed-zinsentscheid-dezember-2026-vorschau"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>DIW senkt Prognosen: Erholung wird fast nur vom Staat getragen</title>
-<link>https://radar724.de/posts/2026-12-09-abends.html#artikel-7</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-09-abends.html#artikel-7</guid>
-<pubDate>Wed, 09 Dec 2026 18:52:00 +0100</pubDate>
-<description>Das DIW erwartet 2026 noch 1,3 Prozent Wachstum, für 2027 aber nur 0,9 und für 2028 nur 0,4 Prozent. Die Erholung trage fast allein der Staat, warnt das Institut.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.diw.de/de/diw_01.c.1028730.de/erholung_ohne_fundament__deutsche_wirtschaft_verliert_nach_kraeftigem_jahr_2026_an_schwung.html"/>
-  <r724:quelle url="https://www.tagesschau.de/wirtschaft/konjunktur/diw-prognose-steigende-inflation-wachstum-100.html"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Exporte im Oktober gesunken: Minus von 2,1 Prozent auf 138,2 Milliarden Euro</title>
-<link>https://radar724.de/posts/2026-12-09-abends.html#artikel-8</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-09-abends.html#artikel-8</guid>
-<pubDate>Wed, 09 Dec 2026 18:52:00 +0100</pubDate>
-<description>Die deutschen Ausfuhren sinken im Oktober überraschend um 2,1 Prozent auf 138,2 Milliarden Euro. Vor allem die Nachfrage aus Europa und China schwächelt.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_427_51.html"/>
-  <r724:quelle url="https://www.zeit.de/wirtschaft/2026-12/exporte-deutschland-statistisches-bundesamt-usa-eu-gxe"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Geminiden: Bis zu 150 Sternschnuppen pro Stunde in den kommenden Nächten</title>
-<link>https://radar724.de/posts/2026-12-09-abends.html#artikel-9</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-09-abends.html#artikel-9</guid>
-<pubDate>Wed, 09 Dec 2026 18:52:00 +0100</pubDate>
-<description>Der stärkste Sternschnuppenstrom des Jahres erreicht um den 14. Dezember sein Maximum — bei guten Bedingungen bis zu 150 Meteore pro Stunde aus dem Sternbild Zwillinge.</description>
-<category>Space &amp; Forschung</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.swr.de/swraktuell/geminiden-sternschnuppen-hoehepunkt-dezember-2026-100.html"/>
-  <r724:quelle url="https://www.planetarium.berlin/presse/geminiden-2026"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Nobelpreise werden am Donnerstag überreicht — zwei Deutsche unter den Preisträgern</title>
-<link>https://radar724.de/posts/2026-12-09-abends.html#artikel-10</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-09-abends.html#artikel-10</guid>
-<pubDate>Wed, 09 Dec 2026 18:52:00 +0100</pubDate>
-<description>In Stockholm und Oslo werden am Donnerstag die Nobelpreise überreicht. Peter Hegemann und Georg Nagel erhalten den Medizinnobelpreis für die Optogenetik.</description>
-<category>Space &amp; Forschung</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.nobelprize.org/prizes/medicine/2026/press-release/"/>
-  <r724:quelle url="https://www.tagesschau.de/wissen/gesundheit/optogenetik-nobelpreis-100.html"/>
 <r724:ki>true</r724:ki>
 </item>
 </channel>

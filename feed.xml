@@ -6,7 +6,14 @@
 <atom:link href="https://radar724.de/feed.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierter News-Blog. Automatisch recherchiert. Früh, mittags, abends — für alle. RSS-Feed der neuesten Ausgaben.</description>
 <language>de-de</language>
-<lastBuildDate>Fri, 11 Dec 2026 06:14:00 +0100</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 13:00:55 +0100</lastBuildDate>
+<item>
+<title>Ausgabe #339 — Bundestag beschließt Spritpreisdeckel — DAX-Talfahrt mit KI-Zweifeln — „New York Times“ verklagt Musks KI-Sparte</title>
+<link>https://radar724.de/posts/2026-12-11-mittags.html</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-11-mittags.html</guid>
+<pubDate>Fri, 11 Dec 2026 13:00:55 +0100</pubDate>
+<description>Freitag, 11. Dezember 2026 · Mittags · Rubriken: Wirtschaft &amp; Finanzen / Tech &amp; KI / Kultur &amp; Medien · erstellt um 13:00 Uhr (Europe/Berlin)</description>
+</item>
 <item>
 <title>Ausgabe #338 — Update: Eisenkot startet mit Heilungs-Versprechen und scharfem Iran-Kurs — Wirecard: 13 Jahre für Braun gefordert — Nvidia-Chef räumt Chip-Schmuggel-Möglichkeit ein</title>
 <link>https://radar724.de/posts/2026-12-11-morgens.html</link>
@@ -104,13 +111,6 @@
 <guid isPermaLink="true">https://radar724.de/posts/2026-12-07-abends.html</guid>
 <pubDate>Mon, 07 Dec 2026 18:49:00 +0100</pubDate>
 <description>Montag, 07. Dezember 2026 · Abendausgabe · Rubriken: Tech &amp; KI / Wirtschaft &amp; Finanzen / Weltgeschehen · erstellt um 18:49 Uhr (Europe/Berlin)</description>
-</item>
-<item>
-<title>Ausgabe #324 — Nvidia rückt Quartalsbericht nach — BepiColombo vor Merkur-Trennung — Börse verhalten in der Fed-Woche</title>
-<link>https://radar724.de/posts/2026-12-07-mittags.html</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-07-mittags.html</guid>
-<pubDate>Mon, 07 Dec 2026 13:02:04 +0100</pubDate>
-<description>Montag, 07. Dezember 2026 · Mittagsausgabe · Rubriken: Tech &amp; KI / Wirtschaft &amp; Finanzen / Space &amp; Forschung · erstellt um 13:02 Uhr (Europe/Berlin)</description>
 </item>
 </channel>
 </rss>
