@@ -6,7 +6,129 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Sat, 12 Dec 2026 00:02:44 +0100</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 06:17:18 +0100</lastBuildDate>
+<item>
+<title>Trump kündigt zwei Feuerpausen im Ukraine-Krieg und großen Gefangenenaustausch an</title>
+<link>https://radar724.de/posts/2026-12-12-morgens.html#artikel-1</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-12-morgens.html#artikel-1</guid>
+<pubDate>Sat, 12 Dec 2026 06:17:18 +0100</pubDate>
+<description>Nach einem weiteren Trump-Putin-Telefonat sollen die Waffen vom 31. Dezember bis 2. Januar sowie vom 6. bis 8. Januar schweigen. Parallel wurde ein Austausch über 3.404 Gefangene, je 1.702 pro Seite, finalisiert.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.zdfheute.de/politik/ausland/trump-putin-waffenruhe-ukraine-krieg-russland-100.html"/>
+<r724:quelle url="https://www.cbsnews.com/news/trump-putin-russia-ukraine-ceasefire-prisoner-swap/"/>
+<r724:quelle url="https://www.n-tv.de/politik/Moskau-und-Kiew-unterstuetzen-Weihnachts-Feuerpause-id31638116.html"/>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Köln: Festnahme nach Hinweisen auf geplanten Anschlag auf den Weihnachtsmarkt</title>
+<link>https://radar724.de/posts/2026-12-12-morgens.html#artikel-2</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-12-morgens.html#artikel-2</guid>
+<pubDate>Sat, 12 Dec 2026 06:17:18 +0100</pubDate>
+<description>Ein 38-jähriger Iraker sitzt seit Donnerstag in Langzeitgewahrsam; er soll einen Fahrzeug-Anschlag auf den Weihnachtsmarkt geplant haben. Das Sicherheitskonzept bleibt unverändert.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.tagesschau.de/inland/regional/nordrheinwestfalen/weihnachtsmarkt-koeln-verhaftung-anschlagsplanung-100.html"/>
+<r724:quelle url="https://www.ksta.de/koeln/weihnachtsmarkt-koeln-festnahme-nach-moeglichem-anschlagsplan-1438308"/>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>US-Kongress wendet Government Shutdown im letzten Schritt ab</title>
+<link>https://radar724.de/posts/2026-12-12-morgens.html#artikel-3</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-12-morgens.html#artikel-3</guid>
+<pubDate>Sat, 12 Dec 2026 06:17:18 +0100</pubDate>
+<description>Senat (82:14) und Repräsentantenhaus (344:74) haben ein Übergangshaushalt bis zum 19. März 2027 verabschiedet. Trump will das Gesetz unterzeichnen; Gelder für den Iran-Einsatz sind nicht enthalten.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.tagesschau.de/ausland/amerika/usa-kein-shutdown-100.html"/>
+<r724:quelle url="https://www.n-tv.de/politik/US-Kongress-wendet-Shutdown-ab-id31638155.html"/>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>EU verabschiedet 22. Sanktionspaket gegen Russland</title>
+<link>https://radar724.de/posts/2026-12-12-morgens.html#artikel-4</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-12-morgens.html#artikel-4</guid>
+<pubDate>Sat, 12 Dec 2026 06:17:18 +0100</pubDate>
+<description>Kernpunkte sind ein Sportverbot für russische Teams unter eigener Flagge, Visaverbote für russische Kämpfer, SWIFT-Abschaltungen für rund 60 weitere Banken und Maßnahmen gegen die Schattenflotte.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://ec.europa.eu/commission/presscorner/api/files/document/print/en/statement_26_2563/STATEMENT_26_2563_EN.pdf"/>
+<r724:quelle url="https://de.euronews.com/2026/11/23/eu-neues-sanktionspaket-russland-banken-schattenflotte-sport"/>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>SPD-Spitzenkandidatur: Klingbeil verzichtet und unterstützt Schwesig</title>
+<link>https://radar724.de/posts/2026-12-12-morgens.html#artikel-5</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-12-morgens.html#artikel-5</guid>
+<pubDate>Sat, 12 Dec 2026 06:17:18 +0100</pubDate>
+<description>Nach Absagen von Klingbeil, Bovenschulte und Pistorius wollen Präsidium und Vorstand bis zum 16. Dezember einen Personalvorschlag vorlegen. Der Parteitag tagt am 16. und 17. Januar in Bremen.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.tagesschau.de/inland/klingbeil-spd-vorsitz-100.html"/>
+<r724:quelle url="https://www.zdfheute.de/politik/deutschland/spd-klingbeil-vorsitz-schwesig-100.html"/>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>OpenAI stellt neues Flaggschiff-Modell GPT-6.3 Astra vor</title>
+<link>https://radar724.de/posts/2026-12-12-morgens.html#artikel-6</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-12-morgens.html#artikel-6</guid>
+<pubDate>Sat, 12 Dec 2026 06:17:18 +0100</pubDate>
+<description>Das Modell zielt auf Software-Entwicklung und professionelle Anwendungen, führt auf Terminal-Bench 4.1 und verarbeitet erstmals Audio und Video direkt. Vorgänger GPT-6.2 war lauwarmer aufgenommen worden.</description>
+<category>Tech &amp; KI</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://openai.com/index/introducing-gpt-6-3-astra/"/>
+<r724:quelle url="https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"/>
+<r724:quelle url="https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/"/>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Ryanair bestätigt Datenleck mit rund 500.000 betroffenen Kunden</title>
+<link>https://radar724.de/posts/2026-12-12-morgens.html#artikel-7</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-12-morgens.html#artikel-7</guid>
+<pubDate>Sat, 12 Dec 2026 06:17:18 +0100</pubDate>
+<description>Über den Zahlungsdienstleister APEXX sind Namen, Kontaktdaten und Buchungsnummern abgeflossen; Zahlungsdaten sind nicht betroffen. APEXX verarbeitet vorerst keine Ryanair-Zahlungen mehr.</description>
+<category>Tech &amp; KI</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers"/>
+<r724:quelle url="https://www.rte.ie/news/ireland/2026/1211/1602644-ryanair-data-breach-customers/"/>
+<r724:quelle url="https://news.sky.com/story/half-a-million-ryanair-passengers-hit-by-data-breach-13622764"/>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Forscher warnen: FCC genehmigt eine Million Satelliten für KI-Rechenzentren</title>
+<link>https://radar724.de/posts/2026-12-12-morgens.html#artikel-8</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-12-morgens.html#artikel-8</guid>
+<pubDate>Sat, 12 Dec 2026 06:17:18 +0100</pubDate>
+<description>Die FCC hat Starmind bis zu eine Million Satelliten für KI-Rechenzentren im Orbit lizenziert. Wissenschaftler warnen vor Kollisionen, Lichtverschmutzung und Ozon-Schäden.</description>
+<category>Tech &amp; KI</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.mdr.de/wissen/astronomie-raumfahrt/spacex-plant-millionen-satelliten-fuer-kuenstliche-intelligenz-im-orbit-forschende-warnen-,ki-im-weltall-100.html"/>
+<r724:quelle url="https://www.spektrum.de/kolumne/satelliten-ein-fiebertraum-vom-rechenzentrum-im-weltall/2308328"/>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Stärkster El Niño seit Messbeginn: WMO rechnet mit Spitze um den Jahreswechsel</title>
+<link>https://radar724.de/posts/2026-12-12-morgens.html#artikel-9</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-12-morgens.html#artikel-9</guid>
+<pubDate>Sat, 12 Dec 2026 06:17:18 +0100</pubDate>
+<description>Die WMO stuft das aktuelle El-Niño-Ereignis als stärkstes seit Messbeginn 1950 ein; die Bedingungen dürften bis mindestens März 2027 anhalten. Die Folgen erstrecken sich weit über den Höhepunkt hinaus.</description>
+<category>Klima &amp; Umwelt</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://public.wmo.int/resources/publication-series/el-ninola-nina-updates/november-2026"/>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Deutsche Gasspeicher so früh wie nie nur noch zur Hälfte gefüllt</title>
+<link>https://radar724.de/posts/2026-12-12-morgens.html#artikel-10</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-12-morgens.html#artikel-10</guid>
+<pubDate>Sat, 12 Dec 2026 06:17:18 +0100</pubDate>
+<description>Nach kaltem November sinken die Füllstände so früh wie nie unter die 50-Prozent-Marke. Netzagentur und DWD erwarten dennoch keine Versorgungskrise, eher einen milden Winter.</description>
+<category>Klima &amp; Umwelt</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://sciencemediacenter.de/angebote/gasspeicher-so-frueh-wie-nie-nur-noch-zur-haelfte-gefuellt--wie-kommt-deutschland-durch-den-winter-26294"/>
+<r724:quelle url="https://www.diw.de/de/diw_01.c.616824.de/abteilung_energie_verkehr_umwelt/nachrichten_der_abteilung_energie_verkehr_umwelt.html"/>
+<r724:ki>true</r724:ki>
+</item>
 <item>
 <title>Mindestens 25 Tote bei russischen Angriffen auf Nahverkehr in Saporischschja</title>
 <link>https://radar724.de/posts/2026-12-11-nachts.html#artikel-1</link>
@@ -494,126 +616,6 @@
 <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
 <r724:quelle url="https://www.asi.it/2026/12/spazio-italia-e-usa-firmano-accordo-di-sviluppo-e-utilizzo-della-prima-casa-delluomo-sulla-luna/" />
 <r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Vor der Vertrauensabstimmung: Israel bekommt womöglich heute einen neuen Ministerpräsidenten</title>
-<link>https://radar724.de/posts/2026-12-10-mittags.html#artikel-1</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-10-mittags.html#artikel-1</guid>
-<pubDate>Thu, 10 Dec 2026 12:09:00 +0100</pubDate>
-<description>Israel wählt möglicherweise noch heute einen neuen Ministerpräsidenten: Das Parlament stimmt am Nachmittag über eine Regierung von Oppositionsführer Gadi Eisenkot ab, dessen Bündnis mit den Ultraorthodoxen auf 54 von 120 Sitzen kommt.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/ausland/asien/israel-eisenkot-machtwechsel-abstimmung-100.html"/>
-  <r724:quelle url="https://www.zeit.de/politik/ausland/2026-12/gadi-eisenkot-jaschar-utj-koalition-israel-wehrpflicht-gxe"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Schulbus-Unfall bei Passau: schwer verletzte Kinder auf dem Weg der Besserung</title>
-<link>https://radar724.de/posts/2026-12-10-mittags.html#artikel-2</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-10-mittags.html#artikel-2</guid>
-<pubDate>Thu, 10 Dec 2026 12:09:00 +0100</pubDate>
-<description>Nach dem Schulbus-Unfall im niederbayerischen Obernzell geht es den drei schwerverletzten Kindern nach Polizeiangaben besser. 17 Menschen waren bei dem Unfall verletzt worden, die Unfallursache bleibt unklar.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/inland/regional/bayern/grosseinsatz-nach-schulbus-unfall-100.html"/>
-  <r724:quelle url="https://www.br.de/nachrichten/bayern/nach-busunfall-bei-passau-verletzten-kindern-geht-es-besser,VdOCGx1"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Erste Ministerpräsidentenkonferenz mit AfD-Politiker: Länderchefs treffen Siegmund</title>
-<link>https://radar724.de/posts/2026-12-10-mittags.html#artikel-3</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-10-mittags.html#artikel-3</guid>
-<pubDate>Thu, 10 Dec 2026 12:09:00 +0100</pubDate>
-<description>Erstmals nimmt ein AfD-Politiker an der Ministerpräsidentenkonferenz teil: Ulrich Siegmund aus Sachsen-Anhalt trifft die Länderchefs und im Kanzleramt auch Bundeskanzler Merz.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/inland/innenpolitik/ministerpraesidentenkonferenz-siegmund-100.html"/>
-  <r724:quelle url="https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/siegmund-landtag-ergebnis-linke,liveticker-ministerpraesident-wahl-106.html"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Update: DAX nach Fed-Zinsschritt im Minus — Anleger blicken auf EZB und US-Inflation</title>
-<link>https://radar724.de/posts/2026-12-10-mittags.html#artikel-4</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-10-mittags.html#artikel-4</guid>
-<pubDate>Thu, 10 Dec 2026 12:09:00 +0100</pubDate>
-<description>Der DAX gibt nach dem Fed-Zinsschritt um etwa 0,6 Prozent auf rund 25.819 Punkte nach. Anleger blicken auf die EZB-Sitzung der kommenden Woche und die heutigen US-Verbraucherpreise.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-fed-nvidia-100.html"/>
-  <r724:quelle url="https://live.deutsche-boerse.com/index/DAX?mic=XETR"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Vor EZB-Entscheid am 17. Dezember: Ökonomen rechnen mit Zinserhöhung auf 2,75 Prozent</title>
-<link>https://radar724.de/posts/2026-12-10-mittags.html#artikel-5</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-10-mittags.html#artikel-5</guid>
-<pubDate>Thu, 10 Dec 2026 12:09:00 +0100</pubDate>
-<description>Vor der EZB-Sitzung am 17. Dezember erwarten Ökonomen nahezu einstimmig eine Anhebung des Einlagesatzes auf 2,75 Prozent; 46 von 71 Befragten sehen darin den Zyklus-Höhepunkt.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.cash-online.de/a/nach-der-zinspause-im-oktober-oekonomen-erwarten-hoehere-ezb-zinsen-732650/"/>
-  <r724:quelle url="https://www.aktien.news/ezb-chefvolkswirt-lane-spricht-sich-fur-zinserhohung-im-dezember-aus"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Update: Nvidia-Chef Huang tritt heute vor den US-Kongress</title>
-<link>https://radar724.de/posts/2026-12-10-mittags.html#artikel-6</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-10-mittags.html#artikel-6</guid>
-<pubDate>Thu, 10 Dec 2026 12:09:00 +0100</pubDate>
-<description>Nvidia-Chef Jensen Huang muss sich in dieser Woche zweimal vor dem US-Kongress erklären — heute im Repräsentantenhaus. Es geht um mögliche China-Weiterleitungen von KI-Chips durch einen Kunden.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/wirtschaft/digitales/huang-nvidia-anhoerungen-kongress-usa-100.html"/>
-  <r724:quelle url="https://www.srf.ch/news/international/nvidia-affaere-was-wusste-huang-und-welche-rolle-spielt-trump"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-<title>KI-Suche für Agenten: Exa sammelt 500 Millionen Dollar bei 7 Milliarden Bewertung</title>
-<link>https://radar724.de/posts/2026-12-10-mittags.html#artikel-7</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-10-mittags.html#artikel-7</guid>
-<pubDate>Thu, 10 Dec 2026 12:09:00 +0100</pubDate>
-<description>Das KI-Such-Startup Exa sammelt 500 Millionen Dollar zu einer Bewertung von 7 Milliarden Dollar — erst sieben Monate nach der vorherigen Runde. Das Rennen um Agenten-Suche zieht massiv Kapital an.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"/>
-  <r724:quelle url="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-10-2026/"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Update: Nvidia reicht Quartalsbericht verspätet ein — hohe Strafen wegen Taiwan-Lieferungen möglich</title>
-<link>https://radar724.de/posts/2026-12-10-morgens.html#artikel-1</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-10-morgens.html#artikel-1</guid>
-<pubDate>Thu, 10 Dec 2026 06:09:42 +0100</pubDate>
-<description>Nvidia hat seinen verspäteten Quartalsbericht eingereicht und hält erhebliche Strafen wegen möglicher Exportkontroll-Verstöße bei Lieferungen an einen Kunden in Taiwan für möglich. Chef Huang verdient bis Ende 2028 nur noch einen Dollar im Jahr.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-quartalsbericht-100.html"/>
-  <r724:quelle url="https://www.srf.ch/news/wirtschaft/verspaeteter-quartalsbericht-nvidia-drohen-wegen-lieferungen-nach-taiwan-hohe-strafen"/>
-  <r724:quelle url="https://finance.yahoo.com/markets/stocks/articles/nvidia-files-delayed-quarterly-financial-221239722.html"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Weltpremiere in Zürich: Erste Patientenbehandlung mit neuem Accela-Bestrahlungssystem</title>
-<link>https://radar724.de/posts/2026-12-10-morgens.html#artikel-2</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-10-morgens.html#artikel-2</guid>
-<pubDate>Thu, 10 Dec 2026 06:09:42 +0100</pubDate>
-<description>Am UniversitätsSpital Zürich ist weltweit erstmals ein Patient mit dem neuen Accela-Bestrahlungssystem behandelt worden — zeitgleich mit dem Maastro-Zentrum in Maastricht. Die Plattform kombiniert modernste Bildgebung mit kurzen Behandlungszeiten.</description>
-<category>Gesundheit &amp; Medizin</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.deutschesgesundheitsportal.de/category/gesundheitsnachrichten/"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Nach Fed-Entscheid: Wall Street unter Druck — heute kommen die US-Verbraucherpreise</title>
-<link>https://radar724.de/posts/2026-12-10-morgens.html#artikel-3</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-10-morgens.html#artikel-3</guid>
-<pubDate>Thu, 10 Dec 2026 06:09:42 +0100</pubDate>
-<description>Nach der Fed-Zinserhöhung reagiert die Wall Street mit Verlusten auf den straffen Ausblick. Der DAX schloss am Mittwoch 0,84 Prozent höher bei 25.975 Punkten; heute stehen die US-Verbraucherpreise an, am 17. Dezember die EZB.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.n-tv.de/wirtschaft/der_boersen_tag/Der-Boersen-Tag-Mittwoch-9-Dezember-2026-id31625583.html"/>
-  <r724:quelle url="https://www.onvista.de/news/2026/12-09-anleger-in-europa-vor-fed-zinsentscheid-optimistisch-0-20-26589497"/>
-  <r724:ki>true</r724:ki>
 </item>
 </channel>
 </rss>
