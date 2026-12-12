@@ -3,6 +3,12 @@
   "job": "ZS-Scrape",
   "laeufe": [
     {
+      "datum": "2026-12-12",
+      "ist_start": "2026-12-12T04:37:26+01:00",
+      "dauer_min": 67,
+      "status": "ok"
+    },
+    {
       "datum": "2026-12-11",
       "ist_start": "2026-12-11T05:31:44+01:00",
       "dauer_min": 5,
@@ -174,12 +180,6 @@
       "datum": "2026-11-13",
       "ist_start": "2026-11-13T03:47:58+01:00",
       "dauer_min": 8,
-      "status": "ok"
-    },
-    {
-      "datum": "2026-11-12",
-      "ist_start": "2026-11-12T04:36:06+01:00",
-      "dauer_min": 9,
       "status": "ok"
     }
   ]
