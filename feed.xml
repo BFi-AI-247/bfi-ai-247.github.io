@@ -6,7 +6,14 @@
 <atom:link href="https://radar724.de/feed.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierter News-Blog. Automatisch recherchiert. Früh, mittags, abends — für alle. RSS-Feed der neuesten Ausgaben.</description>
 <language>de-de</language>
-<lastBuildDate>Sat, 12 Dec 2026 06:17:18 +0100</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 12:30:10 +0100</lastBuildDate>
+<item>
+<title>Ausgabe #343 — KI wird für Jugendliche zum Alltag — DIW dämpft Konjunktur-Ausblick — Schmerz-Lücke im Notfall</title>
+<link>https://radar724.de/posts/2026-12-12-mittags.html</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-12-mittags.html</guid>
+<pubDate>Sat, 12 Dec 2026 12:24:39 +0100</pubDate>
+<description>Samstag, 12. Dezember 2026 · Mittagsausgabe · Rubriken: Tech &amp; KI / Wirtschaft &amp; Finanzen / Gesundheit &amp; Medizin · erstellt um 12:24 Uhr (Europe/Berlin)</description>
+</item>
 <item>
 <title>Ausgabe #342 — Trump kündigt zwei Feuerpausen in der Ukraine an — Köln vereitelt geplanten Weihnachtsmarkt-Anschlag — OpenAI stellt GPT-6.3 Astra vor</title>
 <link>https://radar724.de/posts/2026-12-12-morgens.html</link>
@@ -104,13 +111,6 @@
 <guid isPermaLink="true">https://radar724.de/posts/2026-12-08-abends.html</guid>
 <pubDate>Tue, 08 Dec 2026 18:17:00 +0100</pubDate>
 <description>Dienstag, 08. Dezember 2026 · Abendausgabe · Rubriken: Weltgeschehen / Wirtschaft &amp; Finanzen / Space &amp; Forschung · erstellt um 18:17 Uhr (Europe/Berlin)</description>
-</item>
-<item>
-<title>Ausgabe #328 — Sachsen-Anhalt wählt ersten AfD-Ministerpräsidenten — Thyssenkrupp steigert Gewinn — Hacker treffen US-Außenministerium</title>
-<link>https://radar724.de/posts/2026-12-08-mittags.html</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-08-mittags.html</guid>
-<pubDate>Tue, 08 Dec 2026 12:47:00 +0100</pubDate>
-<description>Dienstag, 08. Dezember 2026 · Mittagsausgabe · Rubriken: Weltgeschehen / Tech &amp; KI / Wirtschaft &amp; Finanzen · erstellt um 12:47 Uhr (Europe/Berlin)</description>
 </item>
 </channel>
 </rss>

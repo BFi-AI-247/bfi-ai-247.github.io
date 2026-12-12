@@ -6,7 +6,103 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Sat, 12 Dec 2026 06:17:18 +0100</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 12:30:10 +0100</lastBuildDate>
+<item>
+<title>KI wird für Jugendliche zum Alltag: 83 Prozent nutzen KI-Anwendungen</title>
+<link>https://radar724.de/posts/2026-12-12-mittags.html#artikel-1</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-12-mittags.html#artikel-1</guid>
+<pubDate>Sat, 12 Dec 2026 12:24:39 +0100</pubDate>
+<description>Bitkom-Studie: 83 Prozent der 10- bis 18-Jährigen haben KI-Anwendungen genutzt, vor zwei Jahren erst 44 Prozent. Vor allem in Schule und Lernen ist KI angekommen.</description>
+<category>Tech &amp; KI</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.bitkom.org/print/pdf/node/28846">Bitkom</r724:quelle>
+<r724:quelle url="https://www.aok.de/pp/gg/update/kinder-ki-internet/">AOK G+G Update</r724:quelle>
+<r724:quelle url="https://de.nachrichten.yahoo.com/ki-nutzung-kindern-jugendlichen-stark-134500763.html">Yahoo Nachrichten (DW)</r724:quelle>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Huawei liefert 2026 mehr als eine Million Ascend-KI-Produkte aus</title>
+<link>https://radar724.de/posts/2026-12-12-mittags.html#artikel-2</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-12-mittags.html#artikel-2</guid>
+<pubDate>Sat, 12 Dec 2026 12:24:39 +0100</pubDate>
+<description>Huawei-Chef Eric Xu kündigt auf der Zulieferer-Konferenz mehr als eine Million ausgelieferte Ascend-KI-Produkte an. Der Spartenumsatz übersteigt erstmals eine Billion Yuan.</description>
+<category>Tech &amp; KI</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://thenextweb.com/news/huawei-says-it-shipped-more-than-1-million-ascend-ai-products-in-2026">The Next Web</r724:quelle>
+<r724:quelle url="https://www.drweb.de/huawei-eine-billion-yuan-ascend/">Dr. Web</r724:quelle>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>KI-Boom beschert Elektroindustrie Aufträge — Chip-Engpässe bremsen</title>
+<link>https://radar724.de/posts/2026-12-12-mittags.html#artikel-3</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-12-mittags.html#artikel-3</guid>
+<pubDate>Sat, 12 Dec 2026 12:24:39 +0100</pubDate>
+<description>Der KI-Boom füllt die Auftragsbücher der Elektroindustrie, doch Engpässe bei Speicherchips und Mikrocontrollern bremsen das Wachstum. ifo-Forscher Wohlrabe warnt vor Lieferketten-Risiken.</description>
+<category>Tech &amp; KI</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.tagesschau.de/wirtschaft/unternehmen/ki-boom-elektroindustrie-100.html">tagesschau.de</r724:quelle>
+<r724:quelle url="https://www.businessinsider.de/wirtschaft/ki-frisst-die-chips-jetzt-droht-der-industrie-der-naechste-lieferketten-schock/">Business Insider</r724:quelle>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>DIW dämpft Konjunkturhoffnungen: 2027 nur noch 0,9 Prozent Wachstum</title>
+<link>https://radar724.de/posts/2026-12-12-mittags.html#artikel-4</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-12-mittags.html#artikel-4</guid>
+<pubDate>Sat, 12 Dec 2026 12:24:39 +0100</pubDate>
+<description>Das DIW senkt seine Prognosen: 2027 erwartet es nur 0,9 Prozent Wachstum, 2028 gar nur 0,4 Prozent. Zugleich steigt die erwartete Inflation auf 3,2 Prozent. Der Staat trägt die Konjunktur fast allein.</description>
+<category>Wirtschaft &amp; Finanzen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.tagesschau.de/wirtschaft/konjunktur/diw-prognose-steigende-inflation-wachstum-100.html">tagesschau.de</r724:quelle>
+<r724:quelle url="https://www.n-tv.de/ticker/Wirtschaftsforscher-Wachstumsprognose-fuer-2027-und-2028-deutlich-abgeflacht-id31626438.html">n-tv</r724:quelle>
+<r724:quelle url="https://www.comdirect.de/inf/news/detail.html?ID_NEWS=1170652930">comdirect</r724:quelle>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Verbraucher blicken verhalten ins Jahr 2027: Optimisten werden weniger</title>
+<link>https://radar724.de/posts/2026-12-12-mittags.html#artikel-5</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-12-mittags.html#artikel-5</guid>
+<pubDate>Sat, 12 Dec 2026 12:24:39 +0100</pubDate>
+<description>Postbank/YouGov-Umfrage: Nur noch 42,9 Prozent erwarten 2027 bessere Verhältnisse, 47,7 Prozent rechnen mit Verschlechterung. 72,6 Prozent nennen steigende Preise als größte Belastung.</description>
+<category>Wirtschaft &amp; Finanzen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.n-tv.de/ticker/Umfrage-Verbraucher-sehen-ihre-Finanzen-im-kommenden-Jahr-in-duesterem-Licht-id31634945.html">n-tv</r724:quelle>
+<r724:quelle url="news-afp-20261211-2dc290a4">AFP</r724:quelle>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>ifo: Unternehmen blicken ohne Zuversicht auf 2027</title>
+<link>https://radar724.de/posts/2026-12-12-mittags.html#artikel-6</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-12-mittags.html#artikel-6</guid>
+<pubDate>Sat, 12 Dec 2026 12:24:39 +0100</pubDate>
+<description>ifo-Umfrage: 27,2 Prozent der Unternehmen erwarten 2027 schlechtere Geschäfte, nur 16,2 Prozent bessere. Gastgewerbe und Einzelhandel sind besonders pessimistisch.</description>
+<category>Wirtschaft &amp; Finanzen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.ifo.de/pressemitteilung/2026-12-08/unternehmen-blicken-mit-wenig-zuversicht-auf-2027">ifo Institut</r724:quelle>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Schmerz-Lücke im Notfall: Frauen erhalten seltener Analgetika</title>
+<link>https://radar724.de/posts/2026-12-12-mittags.html#artikel-7</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-12-mittags.html#artikel-7</guid>
+<pubDate>Sat, 12 Dec 2026 12:24:39 +0100</pubDate>
+<description>Freiburger Analyse von 106.888 Rettungshubschrauber-Einsätzen: Frauen bekommen seltener Schmerzmittel als Männer. Die BMC-Medicine-Studie wurde mit dem DIVI-Forschungspreis ausgezeichnet.</description>
+<category>Gesundheit &amp; Medizin</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.uniklinik-freiburg.de/presse/pressemitteilungen/detailansicht/7113-frauen-erhalten-bei-notfaellen-seltener-schmerzmittel-als-maenner.html">Uniklinik Freiburg</r724:quelle>
+<r724:quelle url="https://www.skverlag.de/news/detail/frauen-bei-rth-einsaetzen-seltener-analgesiert">Stumpf + Kossendey</r724:quelle>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Tag der allgemeinen Gesundheitsversorgung: Appell für bezahlbare Versorgung</title>
+<link>https://radar724.de/posts/2026-12-12-mittags.html#artikel-8</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-12-mittags.html#artikel-8</guid>
+<pubDate>Sat, 12 Dec 2026 12:24:39 +0100</pubDate>
+<description>Am 12. Dezember ruft die UN zum Internationalen Tag der allgemeinen Gesundheitsversorgung auf. Motto 2026: Bezahlbare Gesundheitsversorgung — hier und jetzt.</description>
+<category>Gesundheit &amp; Medizin</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://lavg.brandenburg.de/lavg/de/lavg/aktuelle-meldungen/aktuelles-detail/~11-12-2026-tag-der-allgemeinen-gesundheitsversorgung-am-12-dezember">LAVG Brandenburg</r724:quelle>
+<r724:ki>true</r724:ki>
+</item>
 <item>
 <title>Trump kündigt zwei Feuerpausen im Ukraine-Krieg und großen Gefangenenaustausch an</title>
 <link>https://radar724.de/posts/2026-12-12-morgens.html#artikel-1</link>
@@ -527,94 +623,6 @@
 <r724:quelle url="https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/" />
 <r724:quelle url="https://www.usatoday.com/story/news/nation/2026/12/10/time-magazine-person-of-the-year-dario-amodei/93164344007/" />
 <r724:quelle url="https://abcnews.com/US/anthropics-dario-amodei-named-times-2026-person-year/story?id=138815382" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Update: Eisenkot gewinnt die Vertrauensabstimmung — Israel hat einen neuen Regierungschef</title>
-<link>https://radar724.de/posts/2026-12-10-nachts.html#artikel-1</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-10-nachts.html#artikel-1</guid>
-<pubDate>Thu, 10 Dec 2026 23:40:00 +0100</pubDate>
-<description>Israels Knesset hat Gadi Eisenkot mit 58 zu 50 Stimmen das Vertrauen ausgesprochen; der Ex-Generalstabschef leistete sofort den Amtseid und löst Benjamin Netanjahu ab.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.tagesschau.de/ausland/asien/eisenkot-wird-premier-in-israel-100.html" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Update: Erste Ministerpräsidentenkonferenz mit AfD-Spitze endet in kalter Abgrenzung</title>
-<link>https://radar724.de/posts/2026-12-10-nachts.html#artikel-2</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-10-nachts.html#artikel-2</guid>
-<pubDate>Thu, 10 Dec 2026 23:40:00 +0100</pubDate>
-<description>Nach der ersten Ministerpräsidentenkonferenz mit AfD-Beteiligung schließen die übrigen Länderchefs eine politische Zusammenarbeit mit Sachsen-Anhalts Regierungschef Siegmund aus.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.tagesschau.de/inland/innenpolitik/mpk-siegmund-100.html" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Kurz vor dem Iran-Krieg: Centcom-Chef bezweifelte laut interner Note jeden tragfähigen Plan</title>
-<link>https://radar724.de/posts/2026-12-10-nachts.html#artikel-3</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-10-nachts.html#artikel-3</guid>
-<pubDate>Thu, 10 Dec 2026 23:40:00 +0100</pubDate>
-<description>Laut einer von der New York Times ausgewerteten Einschätzung bezweifelte Centcom-Chef Brad Cooper kurz vor Kriegsbeginn, dass es einen tragfähigen Plan für den Iran-Krieg gab.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.timesofisrael.com/days-before-iran-war-centcom-chief-said-it-needed-more-rigorous-planning-nyt/" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Wirecard-Prozess: Staatsanwaltschaft fordert 13 Jahre Haft für Ex-Chef Markus Braun</title>
-<link>https://radar724.de/posts/2026-12-10-nachts.html#artikel-4</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-10-nachts.html#artikel-4</guid>
-<pubDate>Thu, 10 Dec 2026 23:40:00 +0100</pubDate>
-<description>Im Wirecard-Mammutprozess fordert die Staatsanwaltschaft 13 Jahre Haft für Ex-Chef Markus Braun; die Urteile werden am 14. Januar erwartet.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.tagesschau.de/wirtschaft/unternehmen/wirecard-braun-112.html" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Trump kündigt Verlängerung der Zollpause mit China an — Treffen mit Xi beim G20-Gipfel in Florida</title>
-<link>https://radar724.de/posts/2026-12-10-nachts.html#artikel-5</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-10-nachts.html#artikel-5</guid>
-<pubDate>Thu, 10 Dec 2026 23:40:00 +0100</pubDate>
-<description>US-Präsident Trump will die im Januar auslaufende Zollpause mit China verlängern; mit Xi Jinping will er beim G20-Gipfel in Florida darüber sprechen.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.tagesschau.de/wirtschaft/weltwirtschaft/usa-china-zollstreit-pause-trump-100.html" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Zinsangst an der Wall Street: S&amp;P 500 fast drei Prozent im Minus — DAX verliert 1,4 Prozent</title>
-<link>https://radar724.de/posts/2026-12-10-nachts.html#artikel-6</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-10-nachts.html#artikel-6</guid>
-<pubDate>Thu, 10 Dec 2026 23:40:00 +0100</pubDate>
-<description>Nach dem Fed-Zinsschritt rutschte der S&amp;P 500 um fast drei Prozent ab; der DAX schloss 1,43 Prozent tiefer bei 25.605 Punkten.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-fed-nvidia-100.html" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Kritisches Manöver geglückt: Merkur-Sonde BepiColombo teilt sich in zwei Orbiter</title>
-<link>https://radar724.de/posts/2026-12-10-nachts.html#artikel-7</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-10-nachts.html#artikel-7</guid>
-<pubDate>Thu, 10 Dec 2026 23:40:00 +0100</pubDate>
-<description>In der Merkur-Umlaufbahn haben sich die europäische Sonde MPO und die japanische Sonde Mio getrennt — das kritischste Manöver der ESA-JAXA-Mission ist geglückt.</description>
-<category>Space &amp; Forschung</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.tagesschau.de/wissen/weltraum/weltraumsonde-bepicolombo-getrennt-100.html" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Italien und die NASA besiegeln das erste bewohnbare Modul auf dem Mond</title>
-<link>https://radar724.de/posts/2026-12-10-nachts.html#artikel-8</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-10-nachts.html#artikel-8</guid>
-<pubDate>Thu, 10 Dec 2026 23:40:00 +0100</pubDate>
-<description>ASI und NASA haben die Vereinbarung für das Multi-Purpose-Habitation-Modul unterzeichnet — das erste bewohnbare Modul für eine Mondbasis.</description>
-<category>Space &amp; Forschung</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.asi.it/2026/12/spazio-italia-e-usa-firmano-accordo-di-sviluppo-e-utilizzo-della-prima-casa-delluomo-sulla-luna/" />
 <r724:ki>true</r724:ki>
 </item>
 </channel>
