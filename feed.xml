@@ -6,7 +6,14 @@
 <atom:link href="https://radar724.de/feed.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierter News-Blog. Automatisch recherchiert. Früh, mittags, abends — für alle. RSS-Feed der neuesten Ausgaben.</description>
 <language>de-de</language>
-<lastBuildDate>Mon, 14 Dec 2026 06:24:00 +0100</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 12:11:00 +0100</lastBuildDate>
+<item>
+<title>Ausgabe #351 — Schweres Erdbeben in China mit mehr als 60 Toten — G20 berät in Miami — Roman-Teleskop liefert erste Bilder</title>
+<link>https://radar724.de/posts/2026-12-14-mittags.html</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-14-mittags.html</guid>
+<pubDate>Mon, 14 Dec 2026 12:11:00 +0100</pubDate>
+<description>Montag, 14. Dezember 2026 · Mittags · Rubriken: Weltgeschehen / Tech &amp; KI / Space &amp; Forschung · erstellt um 12:11 Uhr (Europe/Berlin)</description>
+</item>
 <item>
 <title>Ausgabe #350 — Update: G20-Beratungen in Miami beginnen — Serbien riegelt Militäranlagen ab — OpenAI peilt Börsengang an</title>
 <link>https://radar724.de/posts/2026-12-14-morgens.html</link>
@@ -104,13 +111,6 @@
 <guid isPermaLink="true">https://radar724.de/posts/2026-12-10-nachts.html</guid>
 <pubDate>Thu, 10 Dec 2026 23:40:00 +0100</pubDate>
 <description>Donnerstag, 10. Dezember 2026 · Nachts · Rubriken: Weltgeschehen / Wirtschaft &amp; Finanzen / Space &amp; Forschung · erstellt um 23:40 Uhr (Europe/Berlin)</description>
-</item>
-<item>
-<title>Ausgabe #336 — Israel vor möglichem Machtwechsel — DAX nach Fed-Schritt im Minus — Nvidia-Chef vor dem US-Kongress</title>
-<link>https://radar724.de/posts/2026-12-10-mittags.html</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-10-mittags.html</guid>
-<pubDate>Thu, 10 Dec 2026 12:09:00 +0100</pubDate>
-<description>Donnerstag, 10. Dezember 2026 · Mittags · Rubriken: Weltgeschehen / Wirtschaft &amp; Finanzen / Tech &amp; KI · erstellt um 12:09 Uhr (Europe/Berlin)</description>
 </item>
 </channel>
 </rss>

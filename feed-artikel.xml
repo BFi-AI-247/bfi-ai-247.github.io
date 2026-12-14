@@ -6,7 +6,117 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Mon, 14 Dec 2026 06:24:00 +0100</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 12:11:00 +0100</lastBuildDate>
+  <item>
+    <title>Schweres Erdbeben in China: Behörden melden mehr als 60 Tote</title>
+    <link>https://radar724.de/posts/2026-12-14-mittags.html#artikel-1</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-14-mittags.html#artikel-1</guid>
+    <pubDate>Mon, 14 Dec 2026 12:11:00 +0100</pubDate>
+    <description>Ein Erdbeben der Stärke 5,8 hat den Nordwesten Chinas erschüttert. Behörden melden mindestens 62 Tote und mehr als 120 Verletzte. Rettungskräfte suchen bei Schnee und Kälte nach Verschütteten; Erdrutsche erschweren die Arbeiten.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/ausland/asien/china-erdbeben-tote-100.html" />
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>UNICEF wird 80: Hilfswerk blickt auf acht Jahrzehnte Einsatz für Kinder</title>
+    <link>https://radar724.de/posts/2026-12-14-mittags.html#artikel-2</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-14-mittags.html#artikel-2</guid>
+    <pubDate>Mon, 14 Dec 2026 12:11:00 +0100</pubDate>
+    <description>Das Kinderhilfswerk der Vereinten Nationen feiert sein 80-jähriges Bestehen — von der Nachkriegshilfe in Europa bis zu weltweiten Programmen in Bildung, Gesundheit und Nothilfe.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://news.un.org/" />
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>Update: Merz trifft Xi und Modi am G20-Rand — Putin schaltet sich nur per Video zu</title>
+    <link>https://radar724.de/posts/2026-12-14-mittags.html#artikel-3</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-14-mittags.html#artikel-3</guid>
+    <pubDate>Mon, 14 Dec 2026 12:11:00 +0100</pubDate>
+    <description>Am ersten G20-Tag in Miami traf Bundeskanzler Merz Xi Jinping und Narendra Modi. Putin nimmt nur per Videoschalte teil; Burnham will ihn zur Rede stellen.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://de.euronews.com/2026/12/14/g20-in-trumps-golfresort-miami-putin-schaltet-sich-zu-ukrainekrieg-bleibt-randthema" />
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>Nach Machtwechsel in Israel: Netanjahu stellt sich hinter protestierende Anhänger — 32 Festnahmen</title>
+    <link>https://radar724.de/posts/2026-12-14-mittags.html#artikel-4</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-14-mittags.html#artikel-4</guid>
+    <pubDate>Mon, 14 Dec 2026 12:11:00 +0100</pubDate>
+    <description>Nach gewaltsamen Protesten in Tel Aviv zeigt sich der abgewählte Netanjahu stolz auf seine Anhänger. Die Polizei nahm 32 Menschen fest, fünf Beamte wurden verletzt.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.juedische-allgemeine.de/israel/nach-machtwechsel-in-israel-zusammenstoesse-bei-protesten/" />
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>Großbritannien warnt: Moskau dürfte Cyberangriffe und Desinformation 2027 ausweiten</title>
+    <link>https://radar724.de/posts/2026-12-14-mittags.html#artikel-5</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-14-mittags.html#artikel-5</guid>
+    <pubDate>Mon, 14 Dec 2026 12:11:00 +0100</pubDate>
+    <description>Eine deklassifizierte britische Geheimdienstbewertung erwartet 2027 mehr russischen Hybriddruck gegen NATO-Staaten — bei gleichzeitig gering eingeschätzter Kriegsgefahr.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.independent.co.uk/bulletin/news/russia-cyberattacks-europe-putin-burnham-b3102061.html" />
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>Meta-Störung am Morgen behoben: WhatsApp, Instagram und Facebook wieder erreichbar</title>
+    <link>https://radar724.de/posts/2026-12-14-mittags.html#artikel-6</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-14-mittags.html#artikel-6</guid>
+    <pubDate>Mon, 14 Dec 2026 12:11:00 +0100</pubDate>
+    <description>Weltweit meldeten Nutzer Morgen-Störungen bei WhatsApp, Instagram und Facebook. Meta bestätigte einen technischen Fehler und meldete die Dienste wiederhergestellt.</description>
+    <category>Tech &amp; KI</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/wirtschaft/unternehmen/meta-stoerungen-100.html" />
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>Volkswagen entwickelt eigene Chips: Lambda 51 entsteht in der Gläsernen Manufaktur</title>
+    <link>https://radar724.de/posts/2026-12-14-mittags.html#artikel-7</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-14-mittags.html#artikel-7</guid>
+    <pubDate>Mon, 14 Dec 2026 12:11:00 +0100</pubDate>
+    <description>VW will mit Partnern eigene System-on-Chips für softwaredefinierte Fahrzeuge entwickeln — entwickelt in Dresden, erste Fahrzeuge in den 2030er-Jahren.</description>
+    <category>Tech &amp; KI</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.volkswagen-group.com/en/press-releases/volkswagen-group-plans-to-develop-tailor-made-chips-for-next-generation-vehicles-with-technology-partners-20911" />
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>Lufthansa Group startet KI-gestützte Flugsuche</title>
+    <link>https://radar724.de/posts/2026-12-14-mittags.html#artikel-8</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-14-mittags.html#artikel-8</guid>
+    <pubDate>Mon, 14 Dec 2026 12:11:00 +0100</pubDate>
+    <description>Die Lufthansa Group führt eine neue KI-gestützte Flugsuche ein, die Passagierenden besser passende Verbindungen vorschlagen soll.</description>
+    <category>Tech &amp; KI</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://newsroom.lufthansagroup.com/lufthansa-group-startet-neue-ki-gestuetzte-flugsuche/" />
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>NASAs Roman-Teleskop liefert erste Bilder: Milliarden Pixel aus dem tiefen Kosmos</title>
+    <link>https://radar724.de/posts/2026-12-14-mittags.html#artikel-9</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-14-mittags.html#artikel-9</guid>
+    <pubDate>Mon, 14 Dec 2026 12:11:00 +0100</pubDate>
+    <description>Das Roman-Weltraumteleskop hat sieben erste Bilder geliefert — darunter ein Zehn-Gigapixel-Panorama der Carina-Region und 300 Millionen Sterne im Milchstraßenzentrum.</description>
+    <category>Space &amp; Forschung</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/" />
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>BepiColombo vor Merkur-Ankunft: ESA überträgt die Orbit-Einführung live</title>
+    <link>https://radar724.de/posts/2026-12-14-mittags.html#artikel-10</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-14-mittags.html#artikel-10</guid>
+    <pubDate>Mon, 14 Dec 2026 12:11:00 +0100</pubDate>
+    <description>Die Merkur-Sonde BepiColombo tritt am Dienstag in die Umlaufbahn des innersten Planeten ein; die ESA begleitet die Ankunft im Livestream.</description>
+    <category>Space &amp; Forschung</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.esa.int/" />
+    <r724:ki>true</r724:ki>
+  </item>
 <item>
 <title>Update: G20-Beratungen beginnen — Ukraine-Krieg fehlt offiziell auf der Agenda</title>
 <link>https://radar724.de/posts/2026-12-14-morgens.html#artikel-1</link>
@@ -495,125 +605,6 @@
 <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
 <r724:quelle url="https://winfuture.de/news,163287.html" />
 <r724:quelle url="https://www.heise.de/news/Neue-Filme-und-Serien-bei-Netflix-Disney-und-Amazon-Prime-im-Dezember-2026-11544929.html" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Nach Haushaltsstreit: Belgiens Regierung tritt zurück</title>
-<link>https://radar724.de/posts/2026-12-12-nachts.html#artikel-1</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-12-nachts.html#artikel-1</guid>
-<pubDate>Sat, 12 Dec 2026 23:31:00 +0100</pubDate>
-<description>Belgiens Premier De Wever bietet nach gescheiterten Haushaltsverhandlungen den Rücktritt an, König Philippe nimmt ihn an. Ob es Neuwahlen gibt, ist offen.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://de.euronews.com/2026/12/12/belgische-regierung-sturzt-rucktritt-bart-de-wever" />
-<r724:quelle url="https://www.tagesschau.de/ausland/europa/belgien-ruecktritt-regierung-haushalt-100.html" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>KI-Modelle finden Schwächen in der Kryptografie des Internets</title>
-<link>https://radar724.de/posts/2026-12-12-nachts.html#artikel-2</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-12-nachts.html#artikel-2</guid>
-<pubDate>Sat, 12 Dec 2026 23:31:00 +0100</pubDate>
-<description>OpenAI und Anthropic entdeckten beim Testen eigener Modelle Schwachstellen in verbreiteter Verschlüsselung; die Migration auf Post-Quantum-Verfahren wird beschleunigt.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://openai.com/index/joint-statement-recent-advances-cryptography/" />
-<r724:quelle url="https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Anthropic öffnet den KI-Arbeitsagenten Claude Duet in über 150 Ländern</title>
-<link>https://radar724.de/posts/2026-12-12-nachts.html#artikel-3</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-12-nachts.html#artikel-3</guid>
-<pubDate>Sat, 12 Dec 2026 23:31:00 +0100</pubDate>
-<description>Der proaktive Arbeitsagent verlässt die Forschungsvorschau und ist für zahlende Kunden ohne Warteliste verfügbar.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://claude.com/resources/articles/claude-duet" />
-<r724:quelle url="https://www.digitaltrends.com/computing/claude-duet-is-out-of-research-preview-and-open-to-anyone-on-a-paid-plan-in-150-countries/" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Cyberangriff: Daten von mehr als 575.000 Fluggästen gestohlen</title>
-<link>https://radar724.de/posts/2026-12-12-nachts.html#artikel-4</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-12-nachts.html#artikel-4</guid>
-<pubDate>Sat, 12 Dec 2026 23:31:00 +0100</pubDate>
-<description>Ryanair, Wizz Air und Jet2 sind von Datenlecks betroffen; Betroffene werden benachrichtigt, Wizz Air rät zur Passwort-Änderung.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.tagesschau.de/wirtschaft/unternehmen/ryanair-wizzair-cyberangriff-100.html" />
-<r724:quelle url="https://www.cnbc.com/2026/12/12/data-breaches-hit-european-budget-airlines-including-ryanair-wizz-air.html" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Firmenpleiten steigen weiter: 2.200 Insolvenzanträge im September</title>
-<link>https://radar724.de/posts/2026-12-12-nachts.html#artikel-5</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-12-nachts.html#artikel-5</guid>
-<pubDate>Sat, 12 Dec 2026 23:31:00 +0100</pubDate>
-<description>Destatis meldet 13,4 Prozent mehr Unternehmensinsolvenzen als im Vorjahresmonat; Verkehr und Lagerei ist am stärksten betroffen.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_435_52411.html" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Warum die Stromsteuersenkung für viele Verbraucher verpuffen könnte</title>
-<link>https://radar724.de/posts/2026-12-12-nachts.html#artikel-6</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-12-nachts.html#artikel-6</guid>
-<pubDate>Sat, 12 Dec 2026 23:31:00 +0100</pubDate>
-<description>Eine Umlage für neue Gas-Reservekraftwerke könnte die Entlastung auffressen; Biogas bleibt laut Kritikern außen vor.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.tagesschau.de/wirtschaft/energie/stromsteuersenkung-teuer-100.html" />
-<r724:quelle url="https://www.deutsche-handwerks-zeitung.de/handwerker-frust-wo-die-stromsteuer-verpufft-386934/" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Digitaler Euro: Testphase ab 2027, Start 2029</title>
-<link>https://radar724.de/posts/2026-12-12-nachts.html#artikel-7</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-12-nachts.html#artikel-7</guid>
-<pubDate>Sat, 12 Dec 2026 23:31:00 +0100</pubDate>
-<description>EU-Institutionen haben den Rechtsrahmen verständigt; ab kommendem Jahr testen Banken und Händler das digitale Bargeld der EZB.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.tagesschau.de/wirtschaft/finanzen/digitaler-euro-ezb-bezahlen-100.html" />
-<r724:quelle url="https://de.euronews.com/2026/12/10/eu-digitaler-euro-wie-funktioniert" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Puigdemont kehrt nach neun Jahren nach Spanien zurück</title>
-<link>https://radar724.de/posts/2026-12-12-nachts.html#artikel-8</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-12-nachts.html#artikel-8</guid>
-<pubDate>Sat, 12 Dec 2026 23:31:00 +0100</pubDate>
-<description>Der katalanische Separatistenführer dankt des Amnestiegesetzes zurück — und will weiter für die Unabhängigkeit kämpfen.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.tagesschau.de/ausland/europa/puigdemont-katalonien-spanien-100.html" />
-<r724:quelle url="https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Serbien: Mindestens elf Tote nach Explosionen in Sprengstofffabrik</title>
-<link>https://radar724.de/posts/2026-12-12-nachts.html#artikel-9</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-12-nachts.html#artikel-9</guid>
-<pubDate>Sat, 12 Dec 2026 23:31:00 +0100</pubDate>
-<description>In Baric nahe Belgrad explodierte eine Sprengstofffabrik; über 1.700 Menschen wurden verletzt, Sabotage wird nicht ausgeschlossen.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents" />
-<r724:quelle url="https://www.tagesschau.de/ausland/europa/serbien-explosion-ruestungsfabrik-tote-verletzte-100.html" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Zehntausende demonstrieren bundesweit für ein AfD-Prüfverfahren</title>
-<link>https://radar724.de/posts/2026-12-12-nachts.html#artikel-10</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-12-nachts.html#artikel-10</guid>
-<pubDate>Sat, 12 Dec 2026 23:31:00 +0100</pubDate>
-<description>In über 40 Städten protestieren Menschen gegen die AfD und für eine Prüfung durch das Bundesverfassungsgericht.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://de.euronews.com/2026/12/12/proteste-afd-demonstrationen-deutschland" />
-<r724:quelle url="https://www.tagesschau.de/inland/gesellschaft/anti-afd-demonstrationen-100.html" />
 <r724:ki>true</r724:ki>
 </item>
 </channel>
