@@ -6,7 +6,67 @@
     <atom:link href="https://radar724.de/wiesenzeitung_gifhorn/feed.xml" rel="self" type="application/rss+xml" />
     <description>KI-generierte Lokalnachrichten für Gifhorn (Ableger von RADAR 247).</description>
     <language>de-de</language>
-    <lastBuildDate>Sun, 13 Dec 2026 06:17:45 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 05:36:34 +0100</lastBuildDate>
+<item>
+<title>POL-GF fasst die Sonntagseinsätze im aktuellen Pressebericht zusammen</title>
+<link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-14-morgens.html#artikel-1</link>
+<guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-14-morgens.html#artikel-1</guid>
+<pubDate>Mon, 14 Dec 2026 05:36:34 +0100</pubDate>
+<description>Die Polizeiinspektion Gifhorn hat ihren Pressebericht vom 13. Dezember veröffentlicht und fasst darin die Einsätze des Sonntags zusammen. Die vollständige Meldung ist über den Presseportal-Newsroom abrufbar.</description>
+<category>Meldung des Tages</category>
+<category>Gifhorn</category>
+<dc:creator>Wiesenzeitung Gifhorn Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.presseportal.de/blaulicht/nr/56517" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Verkehrsunfall auf der L 292 mit Sachschaden gemeldet</title>
+<link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-14-morgens.html#artikel-2</link>
+<guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-14-morgens.html#artikel-2</guid>
+<pubDate>Mon, 14 Dec 2026 05:36:34 +0100</pubDate>
+<description>Die Polizei meldet einen Verkehrsunfall auf der Landesstraße 292 im Landkreis Gifhorn mit Sachschaden. Ob es sich um denselben Abschnitt wie beim Freitag-Unfall handelt, geht aus der Vorqualifikation nicht hervor.</description>
+<category>Blaulicht</category>
+<category>Gifhorn</category>
+<dc:creator>Wiesenzeitung Gifhorn Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.presseportal.de/blaulicht/nr/56517" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Papenteich: Gemeinderat beschließt den Haushalt 2027</title>
+<link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-14-morgens.html#artikel-3</link>
+<guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-14-morgens.html#artikel-3</guid>
+<pubDate>Mon, 14 Dec 2026 05:36:34 +0100</pubDate>
+<description>Der Gemeinderat der Samtgemeinde Papenteich hat den Haushalt für das Jahr 2027 verabschiedet. Die zahlenmäßigen Eckpunkte sind der Mitteilung der Gemeinde zu entnehmen.</description>
+<category>Aus dem Rathaus</category>
+<category>Gifhorn</category>
+<dc:creator>Wiesenzeitung Gifhorn Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.papenteich.de/" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>VMZ-Baustellenlage: B 4, K 12 und K 54 sind aus der Liste gerrollt</title>
+<link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-14-morgens.html#artikel-4</link>
+<guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-14-morgens.html#artikel-4</guid>
+<pubDate>Mon, 14 Dec 2026 05:36:34 +0100</pubDate>
+<description>Die amtliche VMZ-Übersicht listet aktuell Vorhaben im Raum Gifhorn auf A 2, A 39 und Kreisstraßen. Die Vortags-Lagen an B 4, K 12 und K 54 sind aus der Liste gerollt.</description>
+<category>Verkehr</category>
+<category>Gifhorn</category>
+<dc:creator>Wiesenzeitung Gifhorn Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.vmz-niedersachsen.de/niedersachsen/baustellen-aktuell/" />
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Gifhorner Weihnachtsmarkt läuft in der neuen Woche bis zum 23. Dezember</title>
+<link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-14-morgens.html#artikel-5</link>
+<guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-14-morgens.html#artikel-5</guid>
+<pubDate>Mon, 14 Dec 2026 05:36:34 +0100</pubDate>
+<description>Der Gifhorner Weihnachtsmarkt ist auch am Montag geöffnet und läuft nach städtischem Veranstaltungskalender noch bis zum 23. Dezember.</description>
+<category>Termine heute</category>
+<category>Gifhorn</category>
+<dc:creator>Wiesenzeitung Gifhorn Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.stadt-gifhorn.de/sv_gifhorn/Aktuell/Veranstaltungen/" />
+<r724:ki>true</r724:ki>
+</item>
 <item>
 <title>L 292: Zwei Leichtverletzte nach Unfall zwischen Calberlah und Sülfeld</title>
 <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-13-morgens.html#artikel-1</link>
@@ -19,6 +79,7 @@
 <r724:quelle url="https://www.presseportal.de/blaulicht/nr/56517" />
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Isenbüttel veröffentlicht elftes elektronisches Verkündungsblatt 2026</title>
 <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-13-morgens.html#artikel-2</link>
@@ -31,6 +92,7 @@
 <r724:quelle url="https://www.isenbuettel.de/" />
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Adventskonzert der Singgemeinschaft Isenbüttel heute im Schulforum</title>
 <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-13-morgens.html#artikel-3</link>
@@ -43,6 +105,7 @@
 <r724:quelle url="https://www.isenbuettel.de/" />
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Gifhorner Weihnachtsmarkt läuft bis zum 23. Dezember</title>
 <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-13-morgens.html#artikel-4</link>
@@ -55,6 +118,7 @@
 <r724:quelle url="https://www.stadt-gifhorn.de/sv_gifhorn/Aktuell/Veranstaltungen/" />
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Gina de l’Amore Weihnachtsshow am 19. Dezember</title>
 <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-13-morgens.html#artikel-5</link>
@@ -67,6 +131,7 @@
 <r724:quelle url="https://www.papenteich.de/" />
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Brand in der Lindenstraße: Ermittler arbeiten an Hinweisen auf mögliche Täter</title>
 <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-12-morgens.html#artikel-1</link>
@@ -79,6 +144,7 @@
 <r724:quelle url="https://www.presseportal.de/blaulicht/nr/56517" />
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Vier Baustellen mit Gifhorn-Bezug auf der amtlichen VMZ-Karte</title>
 <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-12-morgens.html#artikel-2</link>
@@ -91,6 +157,7 @@
 <r724:quelle url="https://www.vmz-niedersachsen.de/niedersachsen/baustellen-aktuell/" />
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>VW plant maßgeschneiderte Chips für die nächste Fahrzeuggeneration</title>
 <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-12-morgens.html#artikel-3</link>
@@ -105,6 +172,7 @@
 <r724:quelle url="https://www.n-tv.de/wirtschaft/Das-zahlt-Volkswagen-seinen-Mitarbeitern" />
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Weihnachtsmarkt-Wochenende: Gifhorner Weihnachtsmarkt läuft bis zum 23. Dezember</title>
 <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-12-morgens.html#artikel-4</link>
@@ -117,6 +185,7 @@
 <r724:quelle url="https://www.stadt-gifhorn.de/sv_gifhorn/Aktuell/Veranstaltungen/" />
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Rathaus-Ausstellung EINGÄNGE: Kunst im Foyer des Isenbütteler Rathauses</title>
 <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-12-morgens.html#artikel-5</link>
@@ -129,6 +198,7 @@
 <r724:quelle url="https://www.isenbuettel.de/" />
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Ermittlungserfolg im Verfahren wegen unerlaubten Handels mit Betäubungsmitteln</title>
 <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-11-morgens.html#artikel-1</link>
@@ -141,6 +211,7 @@
 <r724:quelle url="https://www.presseportal.de/blaulicht/nr/56517" />
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Zeugen nach Verkehrsunfall auf der B 188 bei Meinersen gesucht</title>
 <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-11-morgens.html#artikel-2</link>
@@ -153,6 +224,7 @@
 <r724:quelle url="https://www.presseportal.de/blaulicht/nr/56517" />
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Update Bundeswehr-Standort Ehra-Lessien: Landkreis bestätigt Stellungnahme</title>
 <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-11-morgens.html#artikel-3</link>
@@ -165,6 +237,7 @@
 <r724:quelle url="https://www.landkreis-gifhorn.de/Aktuelles/Pressemitteilungen/" />
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Update VW: Audi-Entscheidung über US-Werk vertagt (Konzernangabe)</title>
 <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-11-morgens.html#artikel-4</link>
@@ -178,6 +251,7 @@
 <r724:quelle url="https://www.ndr.de/nachrichten/niedersachsen/audi-werk-in-usa-entscheidung-vertagt,vw-1774.html" />
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Adventskonzerte heute in Isenbüttel und Calberlah — Weihnachtsmarkt läuft weiter</title>
 <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-11-morgens.html#artikel-5</link>
@@ -191,6 +265,7 @@
 <r724:quelle url="https://www.isenbuettel.de/" />
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Bundeswehr plant neuen Standort in Ehra-Lessien — Landkreis nimmt Stellung</title>
 <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-10-morgens.html#artikel-1</link>
@@ -204,6 +279,7 @@
 <r724:quelle url="https://www.tagesschau.de/inland/innenpolitik/pistorius-bundeswehrstruktur-100.html" />
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>2041 Kinder: Landkreis veröffentlicht Ergebnisse der Schuleingangsuntersuchungen</title>
 <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-10-morgens.html#artikel-2</link>
@@ -216,6 +292,7 @@
 <r724:quelle url="https://www.landkreis-gifhorn.de/Aktuelles/Pressemitteilungen/" />
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Polizeiorchester Niedersachsen: Benefizkonzert in Gifhorn angekündigt</title>
 <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-10-morgens.html#artikel-3</link>
@@ -228,6 +305,7 @@
 <r724:quelle url="https://www.presseportal.de/blaulicht/nr/56517" />
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Volkswagen weitet Aufhebungsverträge mit Sprint-Prämie aus (Konzernangabe)</title>
 <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-10-morgens.html#artikel-4</link>
@@ -241,6 +319,7 @@
 <r724:quelle url="https://www.dw.com/de/vw-lockt-mit-hohen-abfindungen/a-80183268" />
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Termine heute: Weihnachtsmarkt läuft weiter — Adventskonzerte am Freitag</title>
 <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-10-morgens.html#artikel-5</link>
@@ -254,6 +333,7 @@
 <r724:quelle url="https://www.isenbuettel.de/" />
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Warnung vor neuer Betrugsmasche: Täter geben sich als vertraute Absender aus</title>
 <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-09-morgens.html#artikel-1</link>
@@ -266,6 +346,7 @@
 <r724:quelle url="https://www.presseportal.de/blaulicht/nr/56517" />
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>LKW-Unfall auf der B 214 bei Ohof: Sperrung nach dem Zusammenstoß</title>
 <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-09-morgens.html#artikel-2</link>
@@ -278,6 +359,7 @@
 <r724:quelle url="https://www.presseportal.de/blaulicht/nr/56517" />
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Isenbüttel: Sekretär-Stelle an der Grundschule Wasbüttel weiter offen — Vernissage läuft weiter</title>
 <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-09-morgens.html#artikel-3</link>
@@ -290,6 +372,7 @@
 <r724:quelle url="https://www.isenbuettel.de/" />
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Volkswagen Group erhöht Prognose für 2026 (Konzernangabe)</title>
 <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-09-morgens.html#artikel-4</link>
@@ -302,6 +385,7 @@
 <r724:quelle url="https://www.volkswagen-group.com/de/pressemitteilungen" />
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Termine heute: ruhiger Mittwoch — Weihnachtsmarkt läuft, Adventskonzerte am Freitag</title>
 <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-09-morgens.html#artikel-5</link>
@@ -315,6 +399,7 @@
 <r724:quelle url="https://www.isenbuettel.de/" />
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Zeugen gesucht: Mann in Gifhorn in seiner Wohnung überfallen und verletzt</title>
 <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-08-morgens.html#artikel-1</link>
@@ -327,6 +412,7 @@
 <r724:quelle url="https://www.presseportal.de/blaulicht/nr/56517" />
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Strickpuppen im Einsatz: Polizei trostet betroffene Kinder</title>
 <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-08-morgens.html#artikel-2</link>
@@ -339,6 +425,7 @@
 <r724:quelle url="https://www.presseportal.de/blaulicht/nr/56517" />
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Abbiegeunfall auf der B 214: eine Person verletzt</title>
 <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-08-morgens.html#artikel-3</link>
@@ -351,6 +438,7 @@
 <r724:quelle url="https://www.presseportal.de/blaulicht/nr/56517" />
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Ungewöhnliche Kollision: Linienbus und LKW auf der Allerstraße</title>
 <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-08-morgens.html#artikel-4</link>
@@ -363,6 +451,7 @@
 <r724:quelle url="https://www.presseportal.de/blaulicht/nr/56517" />
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Nach Brand im Landkreis: Tatverdächtiger ermittelt</title>
 <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-08-morgens.html#artikel-5</link>
@@ -375,6 +464,7 @@
 <r724:quelle url="https://www.presseportal.de/blaulicht/nr/56517" />
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Fünf Jahre Kreisseniorenbeirat: Bilanz einer Anlaufstelle</title>
 <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-08-morgens.html#artikel-6</link>
@@ -387,6 +477,7 @@
 <r724:quelle url="https://www.landkreis-gifhorn.de/Aktuelles/Pressemitteilungen/" />
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Landrat Philipp Raulfs: Bilanz nach dem ersten Amtsjahr</title>
 <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-08-morgens.html#artikel-7</link>
@@ -400,6 +491,7 @@
 <r724:quelle url="https://www.landkreis-gifhorn.de/Startseite/Ein-Jahr-im-Amt-Landrat-Philipp-Raulfs-blickt-auf-das-erste-Jahr-seiner-Amtszeit-zur%C3%BCck.php?object=tx,4083.7250.1" />
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Historische Textilien aus dem Landkreis wissenschaftlich untersucht</title>
 <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-08-morgens.html#artikel-8</link>
@@ -412,6 +504,7 @@
 <r724:quelle url="https://www.landkreis-gifhorn.de/Aktuelles/Pressemitteilungen/" />
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Termine heute: ruhiger Dienstag — Blick auf Isenbütteler Adventsprogramm</title>
 <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-08-morgens.html#artikel-9</link>
@@ -424,6 +517,7 @@
 <r724:quelle url="https://www.isenbuettel.de/" />
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Schockanrufe und falsche Spendensammler: Die Polizeiwarnungen bleiben aktuell</title>
 <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-07-morgens.html#artikel-1</link>
@@ -436,6 +530,7 @@
 <r724:quelle url="https://www.presseportal.de/blaulicht/nr/56517" />
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Schönewörde: Weihnachtsdeko am Lenker – Polizei sucht weiterhin die Eigentümer</title>
 <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-07-morgens.html#artikel-2</link>
@@ -448,6 +543,7 @@
 <r724:quelle url="https://www.presseportal.de/blaulicht/nr/56517" />
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Müden: Zeugen nach Einbruch in ein Gewerbeobjekt gesucht</title>
 <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-07-morgens.html#artikel-3</link>
@@ -460,6 +556,7 @@
 <r724:quelle url="https://www.presseportal.de/blaulicht/nr/56517" />
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>IAV-Perspektiven: Landrat Raulfs begrüßt den Accenture-Einstieg</title>
 <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-07-morgens.html#artikel-4</link>
@@ -473,6 +570,7 @@
 <r724:quelle url="https://www.volkswagen-group.com/de/pressemitteilungen" />
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Papenteich: Rathaus bleibt ab Heiligabend über die Feiertage geschlossen</title>
 <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-07-morgens.html#artikel-5</link>
@@ -485,6 +583,7 @@
 <r724:quelle url="https://www.papenteich.de/" />
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Landkreis: Feiertagsregelungen für Trichinen- und Blutprobenannahme</title>
 <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-07-morgens.html#artikel-6</link>
@@ -497,6 +596,7 @@
 <r724:quelle url="https://www.landkreis-gifhorn.de/Aktuelles/Pressemitteilungen/" />
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Keine neue Großsperrung im Landkreis – VMZ-Baustellenlage unverändert</title>
 <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-07-morgens.html#artikel-7</link>
@@ -509,6 +609,7 @@
 <r724:quelle url="https://www.vmz-niedersachsen.de/niedersachsen/baustellen-aktuell/" />
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Adventswoche: Archäologie-Vortrag am Dienstag in Brome, Konzerte am Wochenende in Isenbüttel</title>
 <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-07-morgens.html#artikel-8</link>
@@ -522,6 +623,7 @@
 <r724:quelle url="https://www.isenbuettel.de/" />
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Schockanrufe: Polizei meldet mehr als 40 Betroffene im Landkreis</title>
 <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-06-morgens.html#artikel-1</link>
@@ -534,6 +636,7 @@
 <r724:quelle url="https://www.presseportal.de/blaulicht/nr/56517" />
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Schönewörde: Polizei stellt E-Scooter-Fahrer mit Weihnachtsdeko — Eigentümer gesucht</title>
 <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-06-morgens.html#artikel-2</link>
@@ -546,6 +649,7 @@
 <r724:quelle url="https://www.presseportal.de/blaulicht/nr/56517" />
 <r724:ki>true</r724:ki>
 </item>
+
 <item>
 <title>Glätte zum Nikolaustag: NDR warnt vor rutschigen Straßen — keine neue Gifhorn-Großsperrung</title>
 <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-06-morgens.html#artikel-3</link>
@@ -559,66 +663,6 @@
 <r724:quelle url="https://www.vmz-niedersachsen.de/niedersachsen/baustellen-aktuell/" />
 <r724:ki>true</r724:ki>
 </item>
-<item>
-<title>Isenbüttel: Schulsekretär-Stelle an der Grundschule Wasbüttel weiterhin offen</title>
-<link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-06-morgens.html#artikel-4</link>
-<guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-06-morgens.html#artikel-4</guid>
-<pubDate>Sun, 06 Dec 2026 05:42:55 +0100</pubDate>
-<description>Die Samtgemeinde Isenbüttel sucht weiterhin unbefristet eine Schulsekretärin oder einen Schulsekretär für die Grundschule Wasbüttel.</description>
-<category>Aus dem Rathaus</category>
-<category>Gifhorn</category>
-<dc:creator>Wiesenzeitung Gifhorn Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.isenbuettel.de/" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Nikolaus-Sonntag in Gifhorn: Weihnachtsmarkt läuft — Archäologie-Vortrag am Dienstag in Brome</title>
-<link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-06-morgens.html#artikel-5</link>
-<guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-06-morgens.html#artikel-5</guid>
-<pubDate>Sun, 06 Dec 2026 05:42:55 +0100</pubDate>
-<description>Der Gifhorner Weihnachtsmarkt läuft bis zum 23. Dezember; am 8. Dezember, 19 Uhr, spricht die Kreis- und Stadtarchäologie im Museum Burg Brome über archäologische Textilien.</description>
-<category>Termine heute</category>
-<category>Gifhorn</category>
-<dc:creator>Wiesenzeitung Gifhorn Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.stadt-gifhorn.de/sv_gifhorn/Aktuell/Veranstaltungen/" />
-<r724:quelle url="https://www.landkreis-gifhorn.de/Aktuelles/Pressemitteilungen/" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Isenbüttel: Adventskonzerte am 11. und 13. Dezember</title>
-<link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-06-morgens.html#artikel-6</link>
-<guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-06-morgens.html#artikel-6</guid>
-<pubDate>Sun, 06 Dec 2026 05:42:55 +0100</pubDate>
-<description>Posaunenchor Isenbüttel und Christusgemeinde Calberlah laden am 11. Dezember zum Adventskonzert, die Singgemeinschaft folgt am 13. Dezember.</description>
-<category>Vereine &amp; Ehrenamt</category>
-<category>Gifhorn</category>
-<dc:creator>Wiesenzeitung Gifhorn Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.isenbuettel.de/" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Ermittlungen nach Brand in einem Gewerbeobjekt an der Hamburger Straße</title>
-<link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-05-morgens.html#artikel-1</link>
-<guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-05-morgens.html#artikel-1</guid>
-<pubDate>Sat, 05 Dec 2026 05:55:30 +0100</pubDate>
-<description>Die Polizeiinspektion Gifhorn ermittelt nach einem Brand in einem Gewerbeobjekt an der Hamburger Straße. Den Fall hat der Zentrale Kriminaldienst übernommen.</description>
-<category>Meldung des Tages</category>
-<category>Gifhorn</category>
-<dc:creator>Wiesenzeitung Gifhorn Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.presseportal.de/blaulicht/nr/56517" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Müden (Aller): Einbruch in Gewerbeobjekt — Zentraler Kriminaldienst sucht Zeugen</title>
-<link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-05-morgens.html#artikel-2</link>
-<guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-05-morgens.html#artikel-2</guid>
-<pubDate>Sat, 05 Dec 2026 05:55:30 +0100</pubDate>
-<description>Der Zentrale Kriminaldienst ermittelt nach einem Einbruch in ein Gewerbeobjekt in Müden (Aller) und sucht Zeugen.</description>
-<category>Blaulicht</category>
-<category>Gifhorn</category>
-<dc:creator>Wiesenzeitung Gifhorn Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.presseportal.de/blaulicht/nr/56517" />
-<r724:ki>true</r724:ki>
-</item>
+
   </channel>
 </rss>
