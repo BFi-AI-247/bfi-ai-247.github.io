@@ -6,7 +6,14 @@
 <atom:link href="https://radar724.de/feed.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierter News-Blog. Automatisch recherchiert. Früh, mittags, abends — für alle. RSS-Feed der neuesten Ausgaben.</description>
 <language>de-de</language>
-<lastBuildDate>Sun, 13 Dec 2026 23:46:46 +0100</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 06:24:00 +0100</lastBuildDate>
+<item>
+<title>Ausgabe #350 — Update: G20-Beratungen in Miami beginnen — Serbien riegelt Militäranlagen ab — OpenAI peilt Börsengang an</title>
+<link>https://radar724.de/posts/2026-12-14-morgens.html</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-14-morgens.html</guid>
+<pubDate>Mon, 14 Dec 2026 06:24:00 +0100</pubDate>
+<description>Montag, 14. Dezember 2026 · Morgens · Rubriken: Weltgeschehen / Wirtschaft &amp; Finanzen / Tech &amp; KI · erstellt um 06:24 Uhr (Europe/Berlin)</description>
+</item>
 <item>
 <title>Ausgabe #349 — Update: G20 startet in Miami — Serbien trauert nach den Fabrik-Explosionen — Anthropic stuft Risiko internen KI-Modells hoch</title>
 <link>https://radar724.de/posts/2026-12-14-nachts.html</link>
@@ -105,12 +112,5 @@
 <pubDate>Thu, 10 Dec 2026 12:09:00 +0100</pubDate>
 <description>Donnerstag, 10. Dezember 2026 · Mittags · Rubriken: Weltgeschehen / Wirtschaft &amp; Finanzen / Tech &amp; KI · erstellt um 12:09 Uhr (Europe/Berlin)</description>
 </item>
-<item>
-<title>Ausgabe #335 — Update: Nvidia drohen hohe Strafen wegen Taiwan-Lieferungen — digitaler Euro kommt 2029 — Wall Street nach Fed-Entscheid unter Druck</title>
-<link>https://radar724.de/posts/2026-12-10-morgens.html</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-10-morgens.html</guid>
-<pubDate>Thu, 10 Dec 2026 06:09:42 +0100</pubDate>
-<description>Donnerstag, 10. Dezember 2026 · Morgens · Rubriken: Tech &amp; KI / Wirtschaft &amp; Finanzen / Gesundheit &amp; Medizin · erstellt um 06:09 Uhr (Europe/Berlin)</description>
-</item>
-  </channel>
+</channel>
 </rss>
