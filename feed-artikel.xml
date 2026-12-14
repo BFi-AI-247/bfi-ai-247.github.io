@@ -6,7 +6,103 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Mon, 14 Dec 2026 18:20:44 +0100</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 23:35:00 +0100</lastBuildDate>
+  <item>
+    <title>Update: Merz empört über Putins G20-Auftritt — „Er hört nicht zu, er redet“</title>
+    <link>https://radar724.de/posts/2026-12-14-nachts-2.html#artikel-1</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-14-nachts-2.html#artikel-1</guid>
+    <pubDate>Mon, 14 Dec 2026 23:35:00 +0100</pubDate>
+    <description>Putin war per Videoschalte dabei, erklärte Russlands Friedensbereitschaft mit einer neuen Bedingung und beendete dann die Verbindung. Merz kritisierte scharf, Putin höre nicht zu und spiele auf Zeit; von der Leyen hielt ihm entgegen, er könne den Krieg jeden Tag beenden.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.n-tv.de/politik/Putin-stellt-in-G20-Rede-neue-Forderung-fuer-Ukraine-Frieden-id31645192.html" />
+    <r724:quelle url="https://www.br.de/nachrichten/meldung/merz-kritisiert-putin-nach-g20-videoansprache,30083367f" />
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>Update: Erdbeben in China — mindestens 62 Tote, Suche weitgehend abgeschlossen</title>
+    <link>https://radar724.de/posts/2026-12-14-nachts-2.html#artikel-2</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-14-nachts-2.html#artikel-2</guid>
+    <pubDate>Mon, 14 Dec 2026 23:35:00 +0100</pubDate>
+    <description>Nach dem Beben in der Provinz Gansu steigt die Zahl der Toten auf mindestens 62, mehr als 120 Menschen wurden verletzt. Die Suche nach Verschütteten ist laut Xinhua weitgehend abgeschlossen, tausende Betroffene erhalten Notunterkünfte und Winterkleidung.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/ausland/asien/china-erdbeben-tote-100.html" />
+    <r724:quelle url="https://www.srf.ch/news/international/erdbeben-der-staerke-5-8-mindestens-62-tote-bei-erdbeben-in-china-das-ist-bekannt" />
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>Straße von Hormus: Tanker von Projektil getroffen und in Brand geraten</title>
+    <link>https://radar724.de/posts/2026-12-14-nachts-2.html#artikel-3</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-14-nachts-2.html#artikel-3</guid>
+    <pubDate>Mon, 14 Dec 2026 23:35:00 +0100</pubDate>
+    <description>Ein Tanker wurde beim Verlassen der Meerenge nach UKMTO-Angaben von einem unbekannten Projektil getroffen und fing Feuer; Verletzte wurden nicht gemeldet. Der Vorfall reiht sich in die Spannungen des Iran-Kriegs um die Straße von Hormus ein.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.swissinfo.ch/ger/beh%c3%b6rde-meldet-neuen-vorfall-in-strasse-von-hormus/92540877" />
+    <r724:quelle url="https://www.thb.info/rubriken/maritime-sicherheit/detail/news/strasse-von-hormus-tanker-unter-beschuss.html" />
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>Wall Street schwach zum Wochenauftakt: S&amp;P 500 verliert 1,15 Prozent</title>
+    <link>https://radar724.de/posts/2026-12-14-nachts-2.html#artikel-4</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-14-nachts-2.html#artikel-4</guid>
+    <pubDate>Mon, 14 Dec 2026 23:35:00 +0100</pubDate>
+    <description>Frühe Gewinne an der US-Börse kippten: Der S&amp;P 500 schloss 1,15 Prozent tiefer bei 6.984,58 Punkten, der Dow gab rund 494 Punkte ab. Tech-Aktien bleiben seit Oktober unter Druck, Oracle- und Micron-Zahlen bremsten zusätzlich.</description>
+    <category>Wirtschaft &amp; Finanzen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.finanzen.net/nachricht/aktien/aktien-new-york-schluss-schwacher-wochenauftakt-16117423" />
+    <r724:quelle url="https://www.comdirect.de/inf/news/marktberichte-2026-12-14-roundup-aktien-new-york-schluss-schwacher-wochenauftakt-74040b3fda7e1046-ntid-3792910757" />
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>Oracle übertrifft nach Börsenschluss die Erwartungen — Umsatz plus 38 Prozent</title>
+    <link>https://radar724.de/posts/2026-12-14-nachts-2.html#artikel-5</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-14-nachts-2.html#artikel-5</guid>
+    <pubDate>Mon, 14 Dec 2026 23:35:00 +0100</pubDate>
+    <description>Oracle legte starke Quartalszahlen vor: Der Umsatz stieg um 38 Prozent auf 22,1 Milliarden Dollar, die Cloud-Infrastruktur wuchs um 146 Prozent. Im Nachbörslichen Handel zog die Aktie an.</description>
+    <category>Wirtschaft &amp; Finanzen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx" />
+    <r724:quelle url="https://de.investing.com/news/stock-market-news/oracleaktie-legt-nach-starken-q2zahlen-zu-gewinn-und-umsatz-ubertreffen-markterwartungen-3811563" />
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>Künftig Vögel und Flüsse auf den Scheinen: EZB wählt Design der neuen Euro-Banknoten</title>
+    <link>https://radar724.de/posts/2026-12-14-nachts-2.html#artikel-6</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-14-nachts-2.html#artikel-6</guid>
+    <pubDate>Mon, 14 Dec 2026 23:35:00 +0100</pubDate>
+    <description>Der EZB-Rat hat das Design „Flüsse und Vögel: Stark durch Vielfalt“ des Ateliers Goppel-Toperngpong für die nächste Banknotenserie gewählt. Die ersten Scheine der ersten vollständigen Neugestaltung seit 2002 sollen Anfang der 2030er Jahre kommen.</description>
+    <category>Wirtschaft &amp; Finanzen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.de.html" />
+    <r724:quelle url="https://orf.at/stories/3451041/" />
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>Zweifel an Caspar David Friedrich: Stammt der „Wanderer über dem Nebelmeer“ wirklich von ihm?</title>
+    <link>https://radar724.de/posts/2026-12-14-nachts-2.html#artikel-7</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-14-nachts-2.html#artikel-7</guid>
+    <pubDate>Mon, 14 Dec 2026 23:35:00 +0100</pubDate>
+    <description>Eine Recherche des DLF-Podcasts „Tatort Kunst“ nährt den Verdacht, dass das berühmte Hamburger Gemälde nicht von Caspar David Friedrich stammt. Die Kunsthalle führt das unsignierte Bild unverändert weiter unter seinem Namen.</description>
+    <category>Kultur &amp; Medien</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.ndr.de/kultur/kunst/der-wanderer-ueber-dem-nebelmeer-zweifel-an-urheberschaft,nebelmeer-102.html" />
+    <r724:quelle url="https://www.berliner-zeitung.de/article/caspar-david-friedrich-stammt-der-wanderer-ueber-dem-nebelmeer-wirklich-von-ihm-10699655" />
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>Zeichen gegen US-Sanktionen: EU-Parlament vergibt Sacharow-Preis an den IStGH</title>
+    <link>https://radar724.de/posts/2026-12-14-nachts-2.html#artikel-8</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-14-nachts-2.html#artikel-8</guid>
+    <pubDate>Mon, 14 Dec 2026 23:35:00 +0100</pubDate>
+    <description>Am Dienstag verleiht das Europäische Parlament den Sacharow-Preis an den Internationalen Strafgerichtshof und seine Mitarbeiter. Die Ehrung würdigt das Völkerrecht-Engagement — auch ein Signal gegen die US-Sanktionen gegen das Gericht.</description>
+    <category>Kultur &amp; Medien</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.zdfheute.de/politik/ausland/sacharow-preis-internationaler-strafgerichtshof-100.html" />
+    <r724:quelle url="https://www.europarl.europa.eu/pdfs/news/expert/2026/10/press_release/20261018IPR48263/20261018IPR48263_de.pdf" />
+    <r724:ki>true</r724:ki>
+  </item>
   <item>
     <title>Update: G20 in Miami eröffnet — Gruppenfoto ohne Russland, Putin nur per Videoschalte</title>
     <link>https://radar724.de/posts/2026-12-14-abends.html#artikel-1</link>
@@ -484,106 +580,6 @@
 <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
 <r724:quelle url="https://www.swr.de/swraktuell/geminiden-sternschnuppen-dezember-maximum-advent-2026-102.html"/>
 <r724:quelle url="https://www.ndr.de/nachrichten/niedersachsen/geminiden-im-norden-wann-die-sternschnuppen-zu-sehen-sind,geminiden-130.html"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>SpaceX: Erster Starship-Booster für Florida-Starts erreicht das Kennedy Space Center</title>
-<link>https://radar724.de/posts/2026-12-13-abends.html#artikel-7</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-13-abends.html#artikel-7</guid>
-<pubDate>Sun, 13 Dec 2026 18:13:00 +0100</pubDate>
-<description>Der erste Super-Heavy-Booster für Starts von der Ostküste ist am Kennedy Space Center eingetroffen; parallel läuft die Vorbereitung des Testflugs Flight 16 mit frühestensem Startdatum 20. Dezember.</description>
-<category>Space &amp; Forschung</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/"/>
-<r724:quelle url="https://www.floridatoday.com/story/tech/science/space/spacex/2026/12/12/spacex-starship-super-heavy-comes-to-florida-as-first-launch-nears/93195812007/"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>G20-Auftakt in Miami: Merz reist an — Trump empfängt 35 Staaten in eigenem Golfclub</title>
-<link>https://radar724.de/posts/2026-12-13-mittags.html#artikel-1</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-13-mittags.html#artikel-1</guid>
-<pubDate>Sun, 13 Dec 2026 12:50:17 +0100</pubDate>
-<description>Merz reist zum G20-Gipfel nach Florida und trifft vorab US-Wirtschaftsbosse. Trump empfängt die Staatengruppe in seinem eigenen Golfclub — die Ukraine ist nicht eingeladen.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.br.de/nachrichten/meldung/merz-tritt-reise-zum-g20-gipfel-an,300832c5c"/>
-<r724:quelle url="https://www.n-tv.de/politik/Werden-Merz-Macron-und-Co-zu-Statisten-in-grosser-Trump-Show-id31640236.html"/>
-<r724:quelle url="https://www.bundesregierung.de/breg-de/aktuelles/bundeskanzler-merz-reist-zum-g20-gipfel-in-die-vereinigten-staaten-von-amerika-2466112"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Nach über 50 Jahren: Weg frei für Kontrollmechanismus im Biowaffen-Übereinkommen</title>
-<link>https://radar724.de/posts/2026-12-13-mittags.html#artikel-2</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-13-mittags.html#artikel-2</guid>
-<pubDate>Sun, 13 Dec 2026 12:50:17 +0100</pubDate>
-<description>Erstmals seit 1972 sollen die Bestimmungen gegen biologische Waffen überprüfbar werden: Die Vertragsstaaten in Genf machten den Weg für einen verbindlichen Kontrollmechanismus frei.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.zeit.de/gesundheit/2026-12/biowaffenuebereinkommen-kontrollmechanismus-uno-genf-usa"/>
-<r724:quelle url="https://www.ungeneva.org/en/news-media/press-release/2026/12/final-session-working-group-strengthening-biological-weapons"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Nach neun Jahren Exil: Puigdemont kehrt nach Spanien zurück</title>
-<link>https://radar724.de/posts/2026-12-13-mittags.html#artikel-3</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-13-mittags.html#artikel-3</guid>
-<pubDate>Sun, 13 Dec 2026 12:50:17 +0100</pubDate>
-<description>Nach der Aufhebung des Haftbefehls ist Puigdemont aus Belgien zurückgekehrt. Der Separatistenführer will weiter für Kataloniens Unabhängigkeit kämpfen.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.tagesschau.de/ausland/europa/puigdemont-rueckkehr-barcelona-100.html"/>
-<r724:quelle url="https://www.zeit.de/politik/ausland/2026-12/carles-puigdemont-katalonien-rueckkehr-spanien-amnestiegesetz-gxe"/>
-<r724:quelle url="https://www.zdfheute.de/politik/ausland/spanien-separatistenfuehrer-puigdemont-rueckkehr-100.html"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Update: Wadephul gratuliert Israels neuer Regierung — und mahnt Verbesserungen in Gaza an</title>
-<link>https://radar724.de/posts/2026-12-13-mittags.html#artikel-4</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-13-mittags.html#artikel-4</guid>
-<pubDate>Sun, 13 Dec 2026 12:50:17 +0100</pubDate>
-<description>Wadephul telefonierte mit seinem neuen Amtskollegen Lapid, gratulierte im Namen der Bundesregierung — und verband dies mit der Forderung nach Verbesserungen in Gaza und im Westjordanland.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.n-tv.de/ticker/Johann-Wadephul-gratuliert-neuer-israelischer-Regierung-id31639453.html"/>
-<r724:quelle url="https://www.juedische-allgemeine.de/politik/wadephul-hofft-auf-engere-beziehungen-zu-israel/"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>EU-Staaten verpassen Einigung auf Reform des Emissionshandels</title>
-<link>https://radar724.de/posts/2026-12-13-mittags.html#artikel-5</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-13-mittags.html#artikel-5</guid>
-<pubDate>Sun, 13 Dec 2026 12:50:17 +0100</pubDate>
-<description>Die Reform des EU-Emissionshandels bleibt ungeklärt: Die Umweltministerinnen und -minister einigten sich nicht — Italien und Polen blockieren, strengere Staaten wehren sich gegen Industrie-Ausnahmen.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.derstandard.de/story/3000000353844/eu-staaten-erzielten-keine-einigung-252ber-reform-des-emissionshandels"/>
-<r724:quelle url="https://www.euronews.com/2026/12/12/eu-fails-to-clinch-carbon-market-deal-as-italy-digs-in"/>
-<r724:quelle url="https://www.brusselstimes.com/2447168/eu-member-states-fail-to-agree-on-emission-trading-system"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>KI-gestützte Angriffe lähmen US-Arbeitslosenversicherung — Maryland ruft den Notstand aus</title>
-<link>https://radar724.de/posts/2026-12-13-mittags.html#artikel-6</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-13-mittags.html#artikel-6</guid>
-<pubDate>Sun, 13 Dec 2026 12:50:17 +0100</pubDate>
-<description>Cyberangriffe mit KI-Unterstützung haben in mehr als einem Dutzend US-Bundesstaaten Systeme der Arbeitslosenversicherung getroffen. Maryland rief den Notstand aus — Trump ordnete eine IT-Überprüfung an.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.zeit.de/politik/ausland/2026-12/cyberangriff-maryland-arbeitslosenversicherung-ki-wes-moore"/>
-<r724:quelle url="https://www.computerbase.de/news/netzpolitik/mutmasslich-ki-gestuetzte-cyberangriffe-maryland-ruft-notstand-aus-und-setzt-nationalgarde-ein.100791/"/>
-<r724:quelle url="https://www.pbs.org/newshour/politics/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Vance kündigt das Ende der Globalisierung an — und verlangt KI-Gewinne für die Beschäftigten</title>
-<link>https://radar724.de/posts/2026-12-13-mittags.html#artikel-7</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-13-mittags.html#artikel-7</guid>
-<pubDate>Sun, 13 Dec 2026 12:50:17 +0100</pubDate>
-<description>Vor Konzernchefs in Florida rief Vance das Ende der Globalisierung aus. Wer von KI profitiere, müsse die Beschäftigten daran teilhaben lassen — sonst drohe Wut im Land.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.zeit.de/politik/ausland/2026-12/jd-vance-globalismus-g20-usa"/>
-<r724:quelle url="https://www.usatoday.com/story/news/politics/2026/12/12/jd-vance-ai-businesses-american-workers/93211096007/"/>
 <r724:ki>true</r724:ki>
 </item>
 <item>
