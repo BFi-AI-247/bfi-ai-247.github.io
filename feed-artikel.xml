@@ -6,8 +6,123 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Mon, 14 Dec 2026 23:35:00 +0100</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 07:02:00 +0100</lastBuildDate>
   <item>
+    <title>Update: G20-Gipfel endet in Miami — Trump empfängt Xi zum Abendessen</title>
+    <link>https://radar724.de/posts/2026-12-15-morgens.html#artikel-1</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-15-morgens.html#artikel-1</guid>
+    <pubDate>Tue, 15 Dec 2026 07:02:00 +0100</pubDate>
+    <description>Die G20 schließt ihre Beratungen in Miami ab; Trump will mit Xi über den Handelsfrieden sprechen, Südafrika fehlt. Am Montag hatte es Kritik an Putins kurzem Video-Auftritt gegeben.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.br.de/nachrichten/meldung/g20-gipfel-in-miami-geht-heute-zu-ende,30083388b" />
+    <r724:quelle url="https://www.boersennews.de/nachrichten/artikel/dpa-afx/g20-gipfel-in-florida-endet/5391796/" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>Venezuela: Übergangspräsidentin begnadigt mehr als 1.000 Menschen</title>
+    <link>https://radar724.de/posts/2026-12-15-morgens.html#artikel-2</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-15-morgens.html#artikel-2</guid>
+    <pubDate>Tue, 15 Dec 2026 07:02:00 +0100</pubDate>
+    <description>Delcy Rodríguez hat per Dekret mehr als 1.000 Menschen begnadigt, darunter politische Gefangene. Es ist die größte Begnadigung eines venezolanischen Staatsoberhaupts.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/ausland/amerika/venezuela-rodriguez-begnadigt-mehr-als-tausend-menschen-100.html" />
+    <r724:quelle url="https://www.aljazeera.com/news/2026/12/15/delcy-rodriguez-announces-venezuelas-largest-presidential-pardon" />
+    <r724:quelle url="https://www.straitstimes.com/world/venezuela-grants-amnesty-to-more-than-1000-detainees" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>OpenAI startet Skydive: ChatGPT steuert künftig den Mac in Echtzeit</title>
+    <link>https://radar724.de/posts/2026-12-15-morgens.html#artikel-3</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-15-morgens.html#artikel-3</guid>
+    <pubDate>Tue, 15 Dec 2026 07:02:00 +0100</pubDate>
+    <description>Der neue Skydive-Modus der ChatGPT-Desktop-App für macOS sieht den Bildschirm in Echtzeit und setzt Sprach- und Textanweisungen direkt am Rechner um. Der Live-Feed wirft Fragen zum Umgang mit sensiblen Inhalten auf.</description>
+    <category>Tech &amp; KI</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://openai.com/index/meet-skydive/" />
+    <r724:quelle url="https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/" />
+    <r724:quelle url="https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>Weltweiter Schlag gegen Ransomware-Gruppe Akira — rund 900 Server abgeschaltet</title>
+    <link>https://radar724.de/posts/2026-12-15-morgens.html#artikel-4</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-15-morgens.html#artikel-4</guid>
+    <pubDate>Tue, 15 Dec 2026 07:02:00 +0100</pubDate>
+    <description>Behörden aus über einem Dutzend Ländern haben Akiras Infrastruktur zerstört: Server offline, Wallets beschlagnahmt, ein Festnahmefall. Auch deutsche und Schweizer Ermittler waren beteiligt.</description>
+    <category>Tech &amp; KI</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.europol.europa.eu/media-press/newsroom/news/ransomware-group-akira-targeted-in-global-operation" />
+    <r724:quelle url="https://www.eurojust.europa.eu/news/targeted-action-against-akira-global-ransomware-threat" />
+    <r724:quelle url="https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>EU einigt sich auf 22. Sanktionspaket gegen Russland</title>
+    <link>https://radar724.de/posts/2026-12-15-morgens.html#artikel-5</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-15-morgens.html#artikel-5</guid>
+    <pubDate>Tue, 15 Dec 2026 07:02:00 +0100</pubDate>
+    <description>Die EU-Außenminister verständigen sich auf Visa-Streichungen für Kriegsbeteiligte und erstmals gezielte Sanktionen gegen den russischen Sport. Die formale Annahme soll in den kommenden Tagen erfolgen.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/ausland/eu-sanktionspaket-russland-104.html" />
+    <r724:quelle url="https://www.berliner-zeitung.de/article/eu-russland-sanktionen-visaverbot-kriegsteilnehmer-sportler-10700236" />
+    <r724:quelle url="https://www.onvista.de/news/2026/12-14-eu-staaten-einigen-sich-auf-22-sanktionspaket-gegen-russland-0-20-26592016" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>Israel: Neue Regierung setzt Untersuchungskommission zum 7. Oktober ein</title>
+    <link>https://radar724.de/posts/2026-12-15-morgens.html#artikel-6</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-15-morgens.html#artikel-6</guid>
+    <pubDate>Tue, 15 Dec 2026 07:02:00 +0100</pubDate>
+    <description>Eisenkots Regierung will Versäumnisse der Sicherheitskräfte beim Hamas-Überfall 2023 aufklären. Netanjahu weist persönliche Verantwortung zurück.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/ausland/asien/israel-untersuchungskommission-ueberfall-hamas-gaza-krieg-100.html" />
+    <r724:quelle url="https://www.zdfheute.de/politik/ausland/eisenkot-hamas-angriff-7-oktober-aufklaerung-israel-nahost-100.html" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>EZB-Entscheid am Donnerstag: Ökonomen erwarten die dritte Zinserhöhung in Folge</title>
+    <link>https://radar724.de/posts/2026-12-15-morgens.html#artikel-7</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-15-morgens.html#artikel-7</guid>
+    <pubDate>Tue, 15 Dec 2026 07:02:00 +0100</pubDate>
+    <description>Analysten erwarten 25 Basispunkte auf 2,75 Prozent Einlagesatz; in Umfragen gilt der Straffungszyklus danach als weitgehend beendet. Auch Bank of England und Bank of Japan tagen diese Woche.</description>
+    <category>Wirtschaft &amp; Finanzen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://dzresearchblog.dzbank.de/content/dzresearch/de/2026/12/11/ezb-preview--im-dezember-wird-s-was-geben---25-bp-.html" />
+    <r724:quelle url="https://global.morningstar.com/de/wirtschaft/zinsentscheidung-der-ezb-was-ist-am-17-dezember-zu-erwarten" />
+    <r724:quelle url="https://www.cash-online.de/a/dritte-ezb-zinserhoehung-erwartet-fuer-46-von-71-oekonomen-ist-dann-schluss-733260/" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>Tokio eröffnet schwächer — Wall-Street-Abgabe lastet auf Asien</title>
+    <link>https://radar724.de/posts/2026-12-15-morgens.html#artikel-8</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-15-morgens.html#artikel-8</guid>
+    <pubDate>Tue, 15 Dec 2026 07:02:00 +0100</pubDate>
+    <description>Nikkei und Kospi geben nach dem schwachen US-Schluss nach. Für Europa steht der EZB-Entscheid am Donnerstag im Fokus.</description>
+    <category>Wirtschaft &amp; Finanzen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tradingkey.com/de/analysis/stocks/more/262348614-japan-south-korea-stocks-kospi-nikkei-softbank-sk-hynix-samsung-kioxia-tradingkey" />
+    <r724:quelle url="https://www.finanzen.ch/nachrichten/aktien/japan-stock-market-tipped-to-open-in-the-red-1036841287" />
+    <r724:quelle url="https://en.kabutan.com/jp/news/n202612150271" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>USA schließen milliardenschwere Handelsabkommen mit Indien und Vietnam</title>
+    <link>https://radar724.de/posts/2026-12-15-morgens.html#artikel-9</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-15-morgens.html#artikel-9</guid>
+    <pubDate>Tue, 15 Dec 2026 07:02:00 +0100</pubDate>
+    <description>Trump beziffert das Abkommen mit Indien auf rund 500 Milliarden Dollar; mit Vietnam wurde eine Erklärung zu einem geplanten Abkommen unterzeichnet. Am Abend trifft Trump Xi zum Abendessen.</description>
+    <category>Wirtschaft &amp; Finanzen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/wirtschaft/weltwirtschaft/handelsabkommen-usa-indien-vietnam-100.html" />
+    <r724:quelle url="https://www.channelnewsasia.com/world/us-india-vietnam-trade-deal-g20-summit-6716176" />
+    <r724:quelle url="https://de.finance.yahoo.com/nachrichten/usa-indien-unterzeichnen-miami-milliardenschweres-233117542.html" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
     <title>Update: Merz empört über Putins G20-Auftritt — „Er hört nicht zu, er redet“</title>
     <link>https://radar724.de/posts/2026-12-14-nachts-2.html#artikel-1</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-14-nachts-2.html#artikel-1</guid>
@@ -19,7 +134,7 @@
     <r724:quelle url="https://www.br.de/nachrichten/meldung/merz-kritisiert-putin-nach-g20-videoansprache,30083367f" />
     <r724:ki>true</r724:ki>
   </item>
-  <item>
+<item>
     <title>Update: Erdbeben in China — mindestens 62 Tote, Suche weitgehend abgeschlossen</title>
     <link>https://radar724.de/posts/2026-12-14-nachts-2.html#artikel-2</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-14-nachts-2.html#artikel-2</guid>
@@ -31,7 +146,7 @@
     <r724:quelle url="https://www.srf.ch/news/international/erdbeben-der-staerke-5-8-mindestens-62-tote-bei-erdbeben-in-china-das-ist-bekannt" />
     <r724:ki>true</r724:ki>
   </item>
-  <item>
+<item>
     <title>Straße von Hormus: Tanker von Projektil getroffen und in Brand geraten</title>
     <link>https://radar724.de/posts/2026-12-14-nachts-2.html#artikel-3</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-14-nachts-2.html#artikel-3</guid>
@@ -43,7 +158,7 @@
     <r724:quelle url="https://www.thb.info/rubriken/maritime-sicherheit/detail/news/strasse-von-hormus-tanker-unter-beschuss.html" />
     <r724:ki>true</r724:ki>
   </item>
-  <item>
+<item>
     <title>Wall Street schwach zum Wochenauftakt: S&amp;P 500 verliert 1,15 Prozent</title>
     <link>https://radar724.de/posts/2026-12-14-nachts-2.html#artikel-4</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-14-nachts-2.html#artikel-4</guid>
@@ -55,7 +170,7 @@
     <r724:quelle url="https://www.comdirect.de/inf/news/marktberichte-2026-12-14-roundup-aktien-new-york-schluss-schwacher-wochenauftakt-74040b3fda7e1046-ntid-3792910757" />
     <r724:ki>true</r724:ki>
   </item>
-  <item>
+<item>
     <title>Oracle übertrifft nach Börsenschluss die Erwartungen — Umsatz plus 38 Prozent</title>
     <link>https://radar724.de/posts/2026-12-14-nachts-2.html#artikel-5</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-14-nachts-2.html#artikel-5</guid>
@@ -67,7 +182,7 @@
     <r724:quelle url="https://de.investing.com/news/stock-market-news/oracleaktie-legt-nach-starken-q2zahlen-zu-gewinn-und-umsatz-ubertreffen-markterwartungen-3811563" />
     <r724:ki>true</r724:ki>
   </item>
-  <item>
+<item>
     <title>Künftig Vögel und Flüsse auf den Scheinen: EZB wählt Design der neuen Euro-Banknoten</title>
     <link>https://radar724.de/posts/2026-12-14-nachts-2.html#artikel-6</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-14-nachts-2.html#artikel-6</guid>
@@ -79,7 +194,7 @@
     <r724:quelle url="https://orf.at/stories/3451041/" />
     <r724:ki>true</r724:ki>
   </item>
-  <item>
+<item>
     <title>Zweifel an Caspar David Friedrich: Stammt der „Wanderer über dem Nebelmeer“ wirklich von ihm?</title>
     <link>https://radar724.de/posts/2026-12-14-nachts-2.html#artikel-7</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-14-nachts-2.html#artikel-7</guid>
@@ -91,7 +206,7 @@
     <r724:quelle url="https://www.berliner-zeitung.de/article/caspar-david-friedrich-stammt-der-wanderer-ueber-dem-nebelmeer-wirklich-von-ihm-10699655" />
     <r724:ki>true</r724:ki>
   </item>
-  <item>
+<item>
     <title>Zeichen gegen US-Sanktionen: EU-Parlament vergibt Sacharow-Preis an den IStGH</title>
     <link>https://radar724.de/posts/2026-12-14-nachts-2.html#artikel-8</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-14-nachts-2.html#artikel-8</guid>
@@ -103,7 +218,7 @@
     <r724:quelle url="https://www.europarl.europa.eu/pdfs/news/expert/2026/10/press_release/20261018IPR48263/20261018IPR48263_de.pdf" />
     <r724:ki>true</r724:ki>
   </item>
-  <item>
+<item>
     <title>Update: G20 in Miami eröffnet — Gruppenfoto ohne Russland, Putin nur per Videoschalte</title>
     <link>https://radar724.de/posts/2026-12-14-abends.html#artikel-1</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-14-abends.html#artikel-1</guid>
@@ -114,7 +229,7 @@
     <r724:quelle url="https://www.n-tv.de/politik/Trump-wirbt-fuer-Oel-Abkommen-mit-China-id31644948.html" />
     <r724:ki>true</r724:ki>
 </item>
-  <item>
+<item>
     <title>Südafrika fehlt am G20-Tisch: Frust beim ausgeladenen Gründungsmitglied</title>
     <link>https://radar724.de/posts/2026-12-14-abends.html#artikel-2</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-14-abends.html#artikel-2</guid>
@@ -125,7 +240,7 @@
     <r724:quelle url="https://www.tagesschau.de/ausland/afrika/suedafrika-gipfel-industriestaaten-ausschluss-100.html" />
     <r724:ki>true</r724:ki>
 </item>
-  <item>
+<item>
     <title>Update: Erdbeben in China — Eis und Minusgrade behindern die Suche nach Verschütteten</title>
     <link>https://radar724.de/posts/2026-12-14-abends.html#artikel-3</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-14-abends.html#artikel-3</guid>
@@ -136,7 +251,7 @@
     <r724:quelle url="https://de.euronews.com/2026/12/14/erdbeben-in-china-tote-eis-und-schnee-behindern-rettungsarbeiten" />
     <r724:ki>true</r724:ki>
 </item>
-  <item>
+<item>
     <title>15 Jahre nach Aussetzung der Wehrpflicht: Erstes Musterungszentrum in Schwerin eröffnet</title>
     <link>https://radar724.de/posts/2026-12-14-abends.html#artikel-4</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-14-abends.html#artikel-4</guid>
@@ -147,7 +262,7 @@
     <r724:quelle url="https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/wehrdienst-erstes-musterungszentrum-in-schwerin-eroeffnet,wehrdienst-162.html" />
     <r724:ki>true</r724:ki>
 </item>
-  <item>
+<item>
     <title>Tagesrückblick: DAX schließt kaum erholt — Börse wartet auf EZB und Bank of England</title>
     <link>https://radar724.de/posts/2026-12-14-abends.html#artikel-5</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-14-abends.html#artikel-5</guid>
@@ -158,7 +273,7 @@
     <r724:quelle url="https://www.finanzen.ch/nachrichten/aktien/freundlicher-handel-in-frankfurt-dax-zum-handelsende-staerker-1036841078" />
     <r724:ki>true</r724:ki>
 </item>
-  <item>
+<item>
     <title>EU-Indien: Rat gibt grünes Licht — Freihandelsabkommen wird am Mittwoch in Brüssel unterzeichnet</title>
     <link>https://radar724.de/posts/2026-12-14-abends.html#artikel-6</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-14-abends.html#artikel-6</guid>
@@ -169,7 +284,7 @@
     <r724:quelle url="https://www.consilium.europa.eu/de/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/" />
     <r724:ki>true</r724:ki>
 </item>
-  <item>
+<item>
     <title>Cyberangriffe auf griechische Ministerien: Millionen Bürger sollen Passwörter ändern</title>
     <link>https://radar724.de/posts/2026-12-14-abends.html#artikel-7</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-14-abends.html#artikel-7</guid>
@@ -180,7 +295,7 @@
     <r724:quelle url="https://www.heise.de/news/Cyberangriffe-in-Griechenland-Millionen-Buerger-sollen-Passwoerter-aendern-11558340.html" />
     <r724:ki>true</r724:ki>
 </item>
-  <item>
+<item>
     <title>Verfassungsbeschwerde gegen NRW-Verfassungsschutzgesetz: Digitalcourage zieht vor die Karlsruher Richter</title>
     <link>https://radar724.de/posts/2026-12-14-abends.html#artikel-8</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-14-abends.html#artikel-8</guid>
@@ -484,113 +599,6 @@
 <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
 <r724:quelle url="https://www.bundesregierung.de/breg-de/aktuelles/schnellere-behoerden-bescheide-2464384"></r724:quelle>
 <r724:quelle url="https://www.nbtimes.de/post/ki-woche-kuenstliche-intelligenz-news-kw-50-2026"></r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>„Dune: Part Three" startet am Donnerstag in den deutschen Kinos</title>
-<link>https://radar724.de/posts/2026-12-14-nachts.html#artikel-8</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-14-nachts.html#artikel-8</guid>
-<pubDate>Sun, 13 Dec 2026 23:46:46 +0100</pubDate>
-<description>Der dritte Teil der Dune-Verfilmung nach Frank Herbert kommt laut Verleih Warner Bros. am 17. Dezember in die deutschen Kinos. Der Ticketvorverkauf läuft bereits.</description>
-<category>Kultur &amp; Medien</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.warnerbros.de/de-de/filme/dune-part-three"></r724:quelle>
-<r724:quelle url="https://www.scifiscene.de/sci-fi-im-kino-und-tv"></r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Hans Gál-Ensemblepreis geht an das Viatores Quartett</title>
-<link>https://radar724.de/posts/2026-12-14-nachts.html#artikel-9</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-14-nachts.html#artikel-9</guid>
-<pubDate>Sun, 13 Dec 2026 23:46:46 +0100</pubDate>
-<description>Das junge Streichquartett Viatores erhält am 15. Dezember in Mainz den mit 12.000 Euro dotierten Hans Gál-Ensemblepreis, verbunden mit Konzerten bei der Villa Musica Rheinland-Pfalz.</description>
-<category>Kultur &amp; Medien</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.adwmainz.de/fileadmin/adwmainz/Pressemitteilungen/2026/2026_09_17_PM_Hans_Gal-Ensemblepreis_an_Viatores_Quartet.pdf"></r724:quelle>
-<r724:quelle url="https://magazin.klassik.com/news/latest.cfm"></r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Update: Showtime in Miami — Trump empfängt die Staatschefs im eigenen Golfclub</title>
-<link>https://radar724.de/posts/2026-12-13-abends.html#artikel-1</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-13-abends.html#artikel-1</guid>
-<pubDate>Sun, 13 Dec 2026 18:13:00 +0100</pubDate>
-<description>Merz reist zum G20-Gipfel nach Florida und trifft vorab US-Wirtschaftsbosse. Trump empfängt die Staatsengruppe in seinem Golfclub — für ein Dinner mit Xi Jinping werden keine Ankündigungen erwartet, die Ukraine ist nicht eingeladen.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.bundesregierung.de/breg-de/aktuelles/bundeskanzler-merz-reist-zum-g20-gipfel-in-die-vereinigten-staaten-von-amerika-2466112"/>
-<r724:quelle url="https://www.zeit.de/news/2026-12/13/showtime-in-miami-die-welt-bei-trump-zu-hause"/>
-<r724:quelle url="https://www.n-tv.de/politik/Werden-Merz-Macron-und-Co-zu-Statisten-in-grosser-Trump-Show-id31640236.html"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Update: Zwei Feuerpausen zum Jahreswechsel stehen — Waffenruhe vor Weihnachten bleibt offen</title>
-<link>https://radar724.de/posts/2026-12-13-abends.html#artikel-2</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-13-abends.html#artikel-2</guid>
-<pubDate>Sun, 13 Dec 2026 18:13:00 +0100</pubDate>
-<description>Zwei zeitlich begrenzte Feuerpausen über Silvester und dem orthodoxen Weihnachten gelten als vereinbart. Eine Waffenruhe über Weihnachten ist weiter offen; parallel steht der Austausch von 3.404 Gefangenen kurz bevor.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.pesterlloyd.net/russland-und-ukraine-erwaegen-feuerpausen-ueber-die-feiertage/"/>
-<r724:quelle url="https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html"/>
-<r724:quelle url="https://www.kyivpost.com/post/92757"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Update: Israel will Verantwortung für den 7. Oktober untersuchen</title>
-<link>https://radar724.de/posts/2026-12-13-abends.html#artikel-3</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-13-abends.html#artikel-3</guid>
-<pubDate>Sun, 13 Dec 2026 18:13:00 +0100</pubDate>
-<description>Israels neue Regierung unter Gadi Eisenkot will eine staatliche Untersuchungskommission zum Hamas-Massaker vom 7. Oktober 2023 einsetzen — ein Bruch mit der Linie der Vorgängerregierung Netanjahu.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.zeit.de/news/2026-12/13/israel-will-verantwortung-fuer-7-oktober-untersuchen"/>
-<r724:quelle url="https://www.goettinger-allgemeine.de/2026/12/13/israel-will-verantwortung-fuer-7-oktober-untersuchen/"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>DIHK vor dem G20-Gipfel: „Jeder vierte Arbeitsplatz hängt am internationalen Geschäft"</title>
-<link>https://radar724.de/posts/2026-12-13-abends.html#artikel-4</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-13-abends.html#artikel-4</guid>
-<pubDate>Sun, 13 Dec 2026 18:13:00 +0100</pubDate>
-<description>Der DIHK fordert kurz vor dem G20-Gipfel in Miami internationale Zusammenarbeit statt Protektionismus — und geschlossenes Auftreten von Deutschland, Frankreich und Italien.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://unternehmen-heute.de/news.php?newsid=6720975"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>IEA: Weltweite Öl-Nachfrage schrumpft 2026 um 2,7 Millionen Barrel pro Tag</title>
-<link>https://radar724.de/posts/2026-12-13-abends.html#artikel-5</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-13-abends.html#artikel-5</guid>
-<pubDate>Sun, 13 Dec 2026 18:13:00 +0100</pubDate>
-<description>Die IEA erwartet für das vierte Quartal und das Gesamtjahr 2026 einen Nachfragerückgang von 2,7 Millionen Barrel täglich — auch 2027 bliebe der Konsum unter dem Niveau von 2025.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.iea.org/reports/oil-market-report-december-2026"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Update: Geminiden — in dieser Nacht erreicht der Sternschnuppenstrom sein Maximum</title>
-<link>https://radar724.de/posts/2026-12-13-abends.html#artikel-6</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-13-abends.html#artikel-6</guid>
-<pubDate>Sun, 13 Dec 2026 18:13:00 +0100</pubDate>
-<description>Die Geminiden erreichen ihr breites Maximum: Bis zu 150 Sternschnuppen pro Stunde sind möglich. Der Radiant im Sternbild Zwillinge steigt im Lauf der Nacht fast bis zum Zenit.</description>
-<category>Space &amp; Forschung</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.swr.de/swraktuell/geminiden-sternschnuppen-dezember-maximum-advent-2026-102.html"/>
-<r724:quelle url="https://www.ndr.de/nachrichten/niedersachsen/geminiden-im-norden-wann-die-sternschnuppen-zu-sehen-sind,geminiden-130.html"/>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>DIHK-Alarm: Nachfolgelücke im Mittelstand erreicht Rekordhoch</title>
-<link>https://radar724.de/posts/2026-12-13-mittags.html#artikel-8</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-13-mittags.html#artikel-8</guid>
-<pubDate>Sun, 13 Dec 2026 12:50:17 +0100</pubDate>
-<description>Immer mehr Mittelständler finden keinen Übernehmer: Der DIHK meldet eine Rekordlücke bei der Unternehmensnachfolge — Ostdeutschland ist am stärksten betroffen.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.dihk.de/de/newsroom/unternehmensnachfolge-report-2025-157794"/>
 <r724:ki>true</r724:ki>
 </item>
 </channel>

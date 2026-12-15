@@ -6,7 +6,14 @@
 <atom:link href="https://radar724.de/feed.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierter News-Blog. Automatisch recherchiert. Früh, mittags, abends — für alle. RSS-Feed der neuesten Ausgaben.</description>
 <language>de-de</language>
-<lastBuildDate>Mon, 14 Dec 2026 23:35:00 +0100</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 07:02:00 +0100</lastBuildDate>
+<item>
+<title>Ausgabe #354 — Update: G20-Gipfel endet mit Trump-Xi-Abendessen — USA schließen Milliarden-Handelsabkommen mit Indien und Vietnam — OpenAI lässt ChatGPT den Mac steuern</title>
+<link>https://radar724.de/posts/2026-12-15-morgens.html</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-15-morgens.html</guid>
+<pubDate>Tue, 15 Dec 2026 07:02:00 +0100</pubDate>
+<description>Dienstag, 15. Dezember 2026 · Morgens · Rubriken: Tech &amp; KI / Weltgeschehen / Wirtschaft &amp; Finanzen · erstellt um 07:02 Uhr (Europe/Berlin)</description>
+</item>
 <item>
 <title>Ausgabe #353 — Update: Putin beendet G20-Schalte nach eigener Rede — Wall Street schließt schwach — Erdbeben-Suche in China weitgehend abgeschlossen</title>
 <link>https://radar724.de/posts/2026-12-14-nachts-2.html</link>
@@ -105,11 +112,5 @@
 <pubDate>Fri, 11 Dec 2026 18:35:08 +0100</pubDate>
 <description>Freitag, 11. Dezember 2026 · Abendausgabe · Rubriken: Wirtschaft &amp; Finanzen / Weltgeschehen / Gesundheit &amp; Medizin · erstellt um 18:35 Uhr (Europe/Berlin)</description>
 </item>
-<item>
-<title>Ausgabe #339 — Bundestag beschließt Spritpreisdeckel — DAX-Talfahrt mit KI-Zweifeln — „New York Times“ verklagt Musks KI-Sparte</title>
-<link>https://radar724.de/posts/2026-12-11-mittags.html</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-11-mittags.html</guid>
-<pubDate>Fri, 11 Dec 2026 13:00:55 +0100</pubDate>
-<description>Freitag, 11. Dezember 2026 · Mittags · Rubriken: Wirtschaft &amp; Finanzen / Tech &amp; KI / Kultur &amp; Medien · erstellt um 13:00 Uhr (Europe/Berlin)</description>
-</item></channel>
+</channel>
 </rss>
