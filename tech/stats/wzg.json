@@ -1,13 +1,13 @@
 {
   "key": "wzg",
   "job": "WZG Morgenausgabe Gifhorn",
-  "runs_total": 79,
+  "runs_total": 80,
   "runs_beweisbar_seit": "2026-09-24",
   "beweis": "Ausgaben-Dateien wiesenzeitung_gifhorn/posts/*-morgens.html",
-  "instanzen": 76,
+  "instanzen": 77,
   "instanzen_seit": "2026-09-27 (RK-Inventar-Start)",
-  "laufzeit_gesamt_min": 417,
+  "laufzeit_gesamt_min": 422,
   "laufzeit_erfasst_seit": "2026-09-27",
-  "last_run": "2026-12-14T05:33:57+01:00",
-  "updated": "2026-12-14T04:36:57.849Z"
+  "last_run": "2026-12-15T05:55:00+01:00",
+  "updated": "2026-12-15T05:00:00.685Z"
 }
