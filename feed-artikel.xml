@@ -6,8 +6,108 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Tue, 15 Dec 2026 12:24:00 +0100</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 18:22:00 +0100</lastBuildDate>
+    <item>
+    <title>Update: G20-Abschluss in Miami — Trump lehnt globale KI-Aufsicht ab, Dinner mit Xi läuft</title>
+    <link>https://radar724.de/posts/2026-12-15-abends.html#artikel-1</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-15-abends.html#artikel-1</guid>
+    <pubDate>Tue, 15 Dec 2026 18:22:00 +0100</pubDate>
+    <description>Am letzten Gipfeltag in Miami streiten die G20 über die Regulierung Künstlicher Intelligenz; Trump weist globale Aufsicht zurück, Großbritannien dringt auf Sicherheitsstandards. Zum Abschluss speist Trump mit Xi Jinping über den Handelskonflikt und eine Verlängerung der Zollpause.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.france24.com/en/americas/20261215-live-g20-summit-enters-final-day-with-ai-and-trump-xi-talks-in-focus" />
+    <r724:quelle url="https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade" />
+    <r724:quelle url="https://en.sedaily.com/world/2026/12/15/trump-touts-tariff-boom-as-xi-calls-for-freer-trade-at-g20" />
+    <r724:ki>true</r724:ki>
+  </item>
   <item>
+    <title>Tagesrückblick: DAX schließt 0,85 Prozent tiefer — Anleger resignieren vor dem Jahreswechsel</title>
+    <link>https://radar724.de/posts/2026-12-15-abends.html#artikel-2</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-15-abends.html#artikel-2</guid>
+    <pubDate>Tue, 15 Dec 2026 18:22:00 +0100</pubDate>
+    <description>Der DAX beendet den Dienstag bei 25.141,77 Punkten und verliert 0,85 Prozent; schwache US-Vorgaben und der ZEW-Dämpfer belasten. Das Jahresplus schrumpft auf 2,7 Prozent, der MDAX notiert für 2026 leicht im Minus.</description>
+    <category>Wirtschaft &amp; Finanzen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.finanzen.net/nachricht/aktien/verluste-in-frankfurt-dax-beendet-die-dienstagssitzung-mit-verlusten-16119129" />
+    <r724:quelle url="https://www.finanzen.ch/nachrichten/aktien/xetra-schluss-dax-gibt-nach-heidelberg-materials-klar-schlusslicht-1036842738" />
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>EU und Indien unterzeichnen am Mittwoch ihr Freihandelsabkommen in Brüssel</title>
+    <link>https://radar724.de/posts/2026-12-15-abends.html#artikel-3</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-15-abends.html#artikel-3</guid>
+    <pubDate>Tue, 15 Dec 2026 18:22:00 +0100</pubDate>
+    <description>Nach dem grünen Licht des EU-Rats besiegeln Kommissionspräsidentin von der Leyen und Premierminister Modi am Mittwoch in Brüssel das größte Handelsabkommen beider Seiten — ein Markt mit mehr als zwei Milliarden Menschen.</description>
+    <category>Wirtschaft &amp; Finanzen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.europesays.com/be/53564/" />
+    <r724:quelle url="https://www.consilium.europa.eu/de/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/" />
+    <r724:quelle url="https://brusselsmorning.com/india-and-eu-sign-2-billion-market-trade-deal-brussels-2026/107733/" />
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>Update: Zweite VW-Tarifrunde ohne Durchbruch — Friedenspflicht endet am 31. Dezember</title>
+    <link>https://radar724.de/posts/2026-12-15-abends.html#artikel-4</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-15-abends.html#artikel-4</guid>
+    <pubDate>Tue, 15 Dec 2026 18:22:00 +0100</pubDate>
+    <description>Die Tarifverhandlungen bei Volkswagen gehen ohne Ergebnis weiter; Tausende demonstrierten in Zwickau gegen die Sparpläne. Mit dem Ende der Friedenspflicht zum 31. Dezember verschärft sich der Konflikt zum Jahreswechsel.</description>
+    <category>Wirtschaft &amp; Finanzen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.ndr.de/nachrichten/niedersachsen/tausende-demonstrieren-vor-letzter-vw-tarifrunde-des-jahres,vw-1776.html" />
+    <r724:quelle url="https://www.mdr.de/nachrichten/deutschland/wirtschaft/vw-tarifverhandlungen-werke-zwickau-ig-metall,volkswagen-474.html" />
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>Oracle verdient an der KI-Nachfrage: Cloud-Umsatz um fast 150 Prozent gestiegen</title>
+    <link>https://radar724.de/posts/2026-12-15-abends.html#artikel-5</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-15-abends.html#artikel-5</guid>
+    <pubDate>Tue, 15 Dec 2026 18:22:00 +0100</pubDate>
+    <description>Oracles Cloud-Umsatz wächst um fast 150 Prozent auf rund zehn Milliarden Dollar; ein großer Teil des Auftragsbestands entfällt auf OpenAI, deren Stargate-Standort in Texas fertig ist. Die Aktie hatte zuvor im Jahr fast die Hälfte verloren.</description>
+    <category>Tech &amp; KI</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.derstandard.at/story/3000000354197/oracle-steigert-erl246se-mit-ki-rechenzentren-st228rker-als-erwartet" />
+    <r724:quelle url="https://www.cio.de/article/4260854/oracle-sprengt-ki-prognosen-doch-der-gewinn-bricht-ein.html" />
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>KI-Finanzierungssorgen belasten die Wall Street — Tech-Werte unter Druck</title>
+    <link>https://radar724.de/posts/2026-12-15-abends.html#artikel-6</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-15-abends.html#artikel-6</guid>
+    <pubDate>Tue, 15 Dec 2026 18:22:00 +0100</pubDate>
+    <description>Der S&amp;P 500 schloss am Montag 1,15 Prozent tiefer bei 6.984,58 Punkten; Sorgen um die Finanzierung des KI-Ausbaus belasten Bank- und Tech-Werte. Auch am Dienstag startete der Index leichter.</description>
+    <category>Tech &amp; KI</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.ideas-daily-us.de/2026/dezember/kw-51/15-dezember/marktueberblick" />
+    <r724:quelle url="https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-15-132900279.html" />
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>Update: Größter Gefangenenaustausch seit Kriegsbeginn — mehr als 3.000 Menschen sollen freikommen</title>
+    <link>https://radar724.de/posts/2026-12-15-abends.html#artikel-7</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-15-abends.html#artikel-7</guid>
+    <pubDate>Tue, 15 Dec 2026 18:22:00 +0100</pubDate>
+    <description>Russland und die Ukraine haben in Belarus ihren größten Austausch von Kriegsgefangenen begonnen; mehr als 3.000 Menschen sollen über mehrere Tage hinweg freikommen. Die Operation läuft auf US-Vermittlung.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-128.html" />
+    <r724:quelle url="https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war" />
+    <r724:quelle url="https://de.euronews.com/2026/12/14/russisches-verteidigungsministerium-bestatigt-waffenstillstand-zu-weihnachten-und-neujahr" />
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>Sachsen-Anhalt: AfD-Ministerpräsident Siegmund kündigt Spar- und Verbotskurs an</title>
+    <link>https://radar724.de/posts/2026-12-15-abends.html#artikel-8</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-15-abends.html#artikel-8</guid>
+    <pubDate>Tue, 15 Dec 2026 18:22:00 +0100</pubDate>
+    <description>In seiner ersten Regierungserklärung kündigt Ministerpräsident Ulrich Siegmund striktes Sparen und ein Verbot von Gendersprache in Behörden und Bildung an; zugleich ruft er zur Überwindung gesellschaftlicher Gräben auf.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/inland/innenpolitik/siegmund-regierungserklaerung-afd-magdeburg-100.html" />
+    <r724:quelle url="https://stk.sachsen-anhalt.de/staatskanzlei-und-ministerium-fuer-kultur/2026/12/15/siegmund-graeben-ueberwinden-eine-gute-zukunft-fuer-sachsenanhalt-gemeinsam-gestalten-703448" />
+    <r724:quelle url="https://www.landtag.sachsen-anhalt.de/artikel/regierungserklaerung" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
     <title>Update: G20-Endspurt in Miami — Trump empfängt Xi zum Abendessen</title>
     <link>https://radar724.de/posts/2026-12-15-mittags.html#artikel-1</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-15-mittags.html#artikel-1</guid>
@@ -505,109 +605,5 @@
     <r724:quelle url="https://www.esa.int/" />
     <r724:ki>true</r724:ki>
   </item>
-<item>
-<title>Update: G20-Beratungen beginnen — Ukraine-Krieg fehlt offiziell auf der Agenda</title>
-<link>https://radar724.de/posts/2026-12-14-morgens.html#artikel-1</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-14-morgens.html#artikel-1</guid>
-<pubDate>Mon, 14 Dec 2026 06:24:00 +0100</pubDate>
-<description>Im Golfclub Doral bei Miami beginnt das zweitägige Gipfeltreffen der G20. Der russische Angriffskrieg gegen die Ukraine steht nicht im offiziellen Programm, dürfte aber viele Gespräche prägen; Putin ist per Videoschalte zugeschaltet. Bundeskanzler Merz ist auf Einladung Trumps vor Ort.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.tagesschau.de/ausland/amerika/g20-miami-perspektive-china-100.html"></r724:quelle>
-<r724:quelle url="https://www.bundeskanzler.de/bk-de/aktuelles/g20-gipfel-in-miami-2466036"></r724:quelle>
-<r724:quelle url="https://www.ksta.de/spezial/trends/g20-gipfel-in-miami"></r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Spendenrekord bei „Ein Herz für Kinder“: Über 30 Millionen Euro für Kinder in Not</title>
-<link>https://radar724.de/posts/2026-12-14-morgens.html#artikel-2</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-14-morgens.html#artikel-2</guid>
-<pubDate>Mon, 14 Dec 2026 06:24:00 +0100</pubDate>
-<description>Die ZDF-Spendengala „Ein Herz für Kinder“ hat mit 30.042.683 Euro so viel gesammelt wie nie zuvor in der über 25-jährigen Geschichte der Sendung. Mit dem „Goldenen Herz“ wurde Arche-Gründer Bernd Siggelkow geehrt.</description>
-<category>Kultur &amp; Medien</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.zdfheute.de/panorama/spendengala-kinder-hilfe-promis-rekord-100.html"></r724:quelle>
-<r724:quelle url="https://www.ein-herz-fuer-kinder.de/gala"></r724:quelle>
-<r724:quelle url="https://www.axelspringer.com/de/pressemitteilungen/peak-ueber-30-millionen-euro-fuer-ein-herz-fuer-kinder"></r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Update: Serbien verstärkt Schutz an Militäranlagen — Rettungsarbeiten in Baric gehen weiter</title>
-<link>https://radar724.de/posts/2026-12-14-morgens.html#artikel-3</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-14-morgens.html#artikel-3</guid>
-<pubDate>Mon, 14 Dec 2026 06:24:00 +0100</pubDate>
-<description>Nach der Explosionsserie in der Sprengstofffabrik Prva Iskra mit mindestens 13 Toten und fast 1.800 Verletzten verstärkt Serbien die Sicherheitsvorkehrungen an militärischen und industriellen Einrichtungen. Die Ursache der Detonationen bleibt unklar, Sabotage ist nicht ausgeschlossen.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.tagesschau.de/ausland/europa/serbien-sicherheitsvorkehrungen-sprengstofffabrik-explosionen-100.html"></r724:quelle>
-<r724:quelle url="https://orf.at/stories/3450917/"></r724:quelle>
-<r724:quelle url="https://www.n-tv.de/politik/Drei-Tage-Staatstrauer-in-Serbien-nach-Explosion-in-Munitionsfabrik-id31640315.html"></r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Vorwürfe nach Fabrik-Explosion: Experten kritisieren gelagerte TNT-Mengen</title>
-<link>https://radar724.de/posts/2026-12-14-morgens.html#artikel-4</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-14-morgens.html#artikel-4</guid>
-<pubDate>Mon, 14 Dec 2026 06:24:00 +0100</pubDate>
-<description>Nach dem Unglück in Serbien wächst die Kritik an den Zuständen im Werk: Ungewöhnlich viel fertiger Sprengstoff lagerte nach Expertenangaben in der Nähe der 6.600 Einwohner von Baric. Rund 340 Menschen verloren ihr Zuhause.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.n-tv.de/panorama/Vorwuerfe-nach-Fabrik-Explosion-Hier-hat-man-eine-Bombe-gebaut-id31641142.html"></r724:quelle>
-<r724:quelle url="https://www.derstandard.at/story/3000000353883/explosion-in-serbischer-ruestungsfabrik-ursache-weiter-unklar-elf-tote-und-ueber-1600-verletzte"></r724:quelle>
-<r724:quelle url="https://www.tagesschau.de/ausland/europa/staatstrauer-nach-explosionen-serbien-100.html"></r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Wochenauftakt: EZB-Entscheid und ifo-Prognose bestimmen die Börsenwoche</title>
-<link>https://radar724.de/posts/2026-12-14-morgens.html#artikel-5</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-14-morgens.html#artikel-5</guid>
-<pubDate>Mon, 14 Dec 2026 06:24:00 +0100</pubDate>
-<description>Am Donnerstag entscheidet die EZB über die Zinsen; Volkswirte wie die der DZ Bank erwarten eine Erhöhung des Einlagesatzes um 25 Basispunkte auf 2,75 Prozent. Heute stellt das ifo-Institut seine Konjunkturprognose für den Winter vor, am Dienstag folgen die ZEW-Erwartungen.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.deraktionaer.de/artikel/maerkte-forex-zinsen/der-aktionaer-wochenradar-14-dezember-bis-20-dezember-2026-20468518.html"></r724:quelle>
-<r724:quelle url="https://dzresearchblog.dzbank.de/content/dzresearch/de/2026/12/11/ezb-preview--im-dezember-wird-s-was-geben---25-bp-.html"></r724:quelle>
-<r724:quelle url="https://de.marketscreener.com/boerse-nachrichten/6-termine-die-in-der-woche-wichtig-werden-ce7850d8d08bf325"></r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>OpenAI peilt Börsengang für Anfang 2027 an</title>
-<link>https://radar724.de/posts/2026-12-14-morgens.html#artikel-6</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-14-morgens.html#artikel-6</guid>
-<pubDate>Mon, 14 Dec 2026 06:24:00 +0100</pubDate>
-<description>OpenAI-Präsident Brockman zufolge ist das ChatGPT-Unternehmen für einen Börsengang bereit und erwirtschaftet inzwischen den Großteil des Umsatzes mit Unternehmenskunden. Zuletzt hatte OpenAI Berichten zufolge interne Umsatzziele verfehlt.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.heise.de/news/Montag-OpenAI-Boersengang-2027-trotz-Umsatzbremse-Kiew-Strategiespiel-per-KI-11558885.html"></r724:quelle>
-<r724:quelle url="https://www.businessinsider.de/wirtschaft/chatgpt-unternehmen-openai-plant-boersengang-fuer-anfang-2027/056d96f/"></r724:quelle>
-<r724:quelle url="https://at.marketscreener.com/boerse-nachrichten/openai-laut-brockman-2027-bereit-fuer-boersengang-und-erzielt-inzwischen-den-grossteil-des-umsatzes-mit-ce785fdcd98ef12d"></r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Chrome und Firefox schließen 387 Sicherheitslücken</title>
-<link>https://radar724.de/posts/2026-12-14-morgens.html#artikel-7</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-14-morgens.html#artikel-7</guid>
-<pubDate>Mon, 14 Dec 2026 06:24:00 +0100</pubDate>
-<description>Google (Chrome 159) und Mozilla (Firefox 162) haben kurz vor Jahresende fast 400 Schwachstellen geschlossen, darunter zahlreiche kritische Speicher- und Engine-Fehler. Aktive Angriffe auf die Lücken wurden bislang nicht beobachtet.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.it-daily.net/shortnews/chrome-firefox-sicherheitsluecken"></r724:quelle>
-<r724:quelle url="https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/"></r724:quelle>
-<r724:quelle url="https://s-edv.com/news/chrome-159-firefox-162-thunderbird-162-sicherheitsupdate-dezember-2026"></r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>WhatsApp: Fotos in Originalqualität — aber nur für Plus-Abonnenten</title>
-<link>https://radar724.de/posts/2026-12-14-morgens.html#artikel-8</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-14-morgens.html#artikel-8</guid>
-<pubDate>Mon, 14 Dec 2026 06:24:00 +0100</pubDate>
-<description>In der Android-Beta von WhatsApp lassen sich Fotos und Videos künftig in voller Originalqualität versenden — die Funktion ist aber dem kostenpflichtigen Plus-Abo vorbehalten. Beobachter sehen darin einen weiteren Schritt der Monetarisierung.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.heise.de/news/WhatsApp-erlaubt-Austausch-von-Fotos-in-Originalqualitaet-aber-nur-mit-Plus-Abo-11558871.html"></r724:quelle>
-<r724:quelle url="https://www.mobiflip.de/whatsapp-macht-beste-fotoqualitaet-zum-premium-extra/"></r724:quelle>
-<r724:quelle url="https://www.teltarif.de/whatsapp-originalqualitaet-fotos-android/news/108455.html"></r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
 </channel>
 </rss>
