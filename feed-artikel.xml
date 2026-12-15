@@ -6,8 +6,118 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Tue, 15 Dec 2026 18:22:00 +0100</lastBuildDate>
-    <item>
+<lastBuildDate>Wed, 16 Dec 2026 00:03:39 +0100</lastBuildDate>
+      <item>
+    <title>Update: Erste 500 Kriegsgefangene je Seite auf dem Heimweg — zweite Etappe am Mittwoch</title>
+    <link>https://radar724.de/posts/2026-12-15-nachts.html#artikel-1</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-15-nachts.html#artikel-1</guid>
+    <pubDate>Wed, 16 Dec 2026 00:03:39 +0100</pubDate>
+    <description>In Belarus haben Russland und die Ukraine in der ersten Phase des größten Austauschs seit Kriegsbeginn je 500 Kriegsgefangene freigelassen; bis Mittwoch sollen insgesamt 3.404 Menschen folgen. Unter den Heimkehrern sind Schwerkranke und seit 2022 Gefangene.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-128.html" />
+    <r724:quelle url="https://de.euronews.com/2026/12/15/ukraine-russland-500-kriegsgefangene-austausch" />
+    <r724:quelle url="https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war" />
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>Update: G20-Abschluss in Miami — „Erklärung von Doral“ ohne Ukrainekrieg und Klimaschutz</title>
+    <link>https://radar724.de/posts/2026-12-15-nachts.html#artikel-2</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-15-nachts.html#artikel-2</guid>
+    <pubDate>Wed, 16 Dec 2026 00:03:39 +0100</pubDate>
+    <description>Die Abschlusserklärung des G20-Gipfels in Florida erwähnt weder den Ukraine-Krieg noch den Klimaschutz; Brasilien trägt sie nicht mit. Lawrow nutzte den zweiten Gipfeltag für Angriffe auf Merz und Selenskyj.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.20min.ch/story/miami-g20-gipfel-ukraine-und-klima-fehlen-in-abschlusserklaerung-103686127" />
+    <r724:quelle url="https://www.consilium.europa.eu/de/press/press-releases/2026/12/15/g20-summit-doral-declaration-miami-united-states-14-15-december-2026/" />
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>AfD erreicht im RTL/ntv-Trendbarometer 29 Prozent — Allzeithoch mit zehn Punkten Vorsprung</title>
+    <link>https://radar724.de/posts/2026-12-15-nachts.html#artikel-3</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-15-nachts.html#artikel-3</guid>
+    <pubDate>Wed, 16 Dec 2026 00:03:39 +0100</pubDate>
+    <description>Im RTL/ntv-Trendbarometer steigt die AfD um drei Punkte auf 29 Prozent, die Union fällt auf 19 Prozent. Nur 11 Prozent sind mit Kanzler Merz zufrieden; auch die Kompetenz-Frage führt nun die AfD an.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.n-tv.de/politik/AfD-legt-zu-Union-verliert-der-Abstand-ist-so-gross-wie-nie-id31647053.html" />
+    <r724:quelle url="https://www.focus.de/politik/deutschland/afd-erreicht-neuen-hoechstwert-union-faellt-unter-20-prozent_e7694fb9-102f-434d-a9bc-bbcca5419211.html" />
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>Nato-Länder bestellen Patriot-Raketen für 2,42 Milliarden Euro — produziert wird in Bayern</title>
+    <link>https://radar724.de/posts/2026-12-15-nachts.html#artikel-4</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-15-nachts.html#artikel-4</guid>
+    <pubDate>Wed, 16 Dec 2026 00:03:39 +0100</pubDate>
+    <description>Deutschland, die Niederlande, Spanien und Schweden bestellen Patriot-GEM-T-Raketen im Wert von 2,42 Milliarden Euro über die NSPA; produziert wird im bayerischen Schrobenhausen. Stückzahlen nannte die Agentur nicht.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/ausland/europa/nato-patriot-kauf-100.html" />
+    <r724:quelle url="https://www.br.de/nachrichten/wirtschaft/milliardenauftrag-fuer-produktion-von-patriot-raketen-aus-bayern,VdrVbUM" />
+    <r724:quelle url="https://raytheon.mediaroom.com/2026-12-15-NSPA-awards-COMLOG-a-EUR2-42-billion-contract-for-Patriot-GEM-T-interceptors" />
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>Wall Street schließt schwach: S&amp;P 500 verliert 1,3 Prozent — Oracle als seltene Ausnahme</title>
+    <link>https://radar724.de/posts/2026-12-15-nachts.html#artikel-5</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-15-nachts.html#artikel-5</guid>
+    <pubDate>Wed, 16 Dec 2026 00:03:39 +0100</pubDate>
+    <description>Der S&amp;P 500 schließt 1,3 Prozent tiefer beim niedrigsten Stand seit April, alle elf Sektoren im Minus. Oracle legt nach Quartalszahlen fast 10 Prozent zu, der Dow verliert 1,6 Prozent.</description>
+    <category>Wirtschaft &amp; Finanzen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://portfolio-terminal.com/markets/stock-market-close" />
+    <r724:quelle url="https://wiseview.ai/news/stock-market-close-2026-12-15" />
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>ZEW: Konjunkturerwartungen fallen stärker als erwartet auf 24 Punkte</title>
+    <link>https://radar724.de/posts/2026-12-15-nachts.html#artikel-6</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-15-nachts.html#artikel-6</guid>
+    <pubDate>Wed, 16 Dec 2026 00:03:39 +0100</pubDate>
+    <description>Der ZEW-Indikator fällt um 11,6 Punkte auf 24,0 und damit stärker als erwartet. Das Institut verweist auf ausbleibende Reformen und schwache Industrie- und Exportdaten.</description>
+    <category>Wirtschaft &amp; Finanzen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.zew.de/presse/pressearchiv/konjunkturerwartungen-sinken-zum-jahresende" />
+    <r724:quelle url="https://www.datev.de/web/de/berufsgruppenuebergreifend/nachrichten/ndsr/wirtschaft/ZEW-Konjunkturerwartungen-sinken-zum-Jahresende" />
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>Austrian Airlines fliegt ab Ende 2027 nonstop von Wien nach Australien</title>
+    <link>https://radar724.de/posts/2026-12-15-nachts.html#artikel-7</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-15-nachts.html#artikel-7</guid>
+    <pubDate>Wed, 16 Dec 2026 00:03:39 +0100</pubDate>
+    <description>Ab Dezember 2027 will Austrian als erste Lufthansa-Group-Airline nonstop nach Perth fliegen — dreimal wöchentlich, rund 15 Stunden mit der Boeing 787-9. Wien ist das östlichste Drehkreuz der Gruppe.</description>
+    <category>Wirtschaft &amp; Finanzen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.aerotelegraph.com/airlines/austrian-airlines-fliegt-als-erste-lufthansa-group-airline-nonstop-nach-australien/3jy65vy" />
+    <r724:quelle url="https://www.aero.de/news-54411/Austrian-Airlines-fliegt-2027-nonstop-nach-Australien.html" />
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>Elf Krankenkassen senken zum Jahreswechsel ihre Beiträge — rund 4,6 Millionen Versicherte profitieren</title>
+    <link>https://radar724.de/posts/2026-12-15-nachts.html#artikel-8</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-15-nachts.html#artikel-8</guid>
+    <pubDate>Wed, 16 Dec 2026 00:03:39 +0100</pubDate>
+    <description>Zum 1. Januar senken elf gesetzliche Kassen ihre Beiträge, am stärksten die Knappschaft (18,9 auf 18,1 Prozent). Rund 4,6 Millionen Versicherte profitieren; die drei größten Kassen bleiben stabil.</description>
+    <category>Gesundheit &amp; Medizin</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.n-tv.de/ratgeber/Elf-Krankenkassen-senken-zum-Jahreswechsel-ihre-Beitragssaetze-id31641965.html" />
+    <r724:quelle url="https://www.mdr.de/nachrichten/deutschland/politik/gkv-krankenversicherung-zusatzbeitrag-wechsel-vergleich,krankenkassen-senken-beitraege-100.html" />
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>Tierversuche 2025: rund acht Prozent Rückgang — Grundlagenforschung besonders rückläufig</title>
+    <link>https://radar724.de/posts/2026-12-15-nachts.html#artikel-9</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-15-nachts.html#artikel-9</guid>
+    <pubDate>Wed, 16 Dec 2026 00:03:39 +0100</pubDate>
+    <description>2025 wurden rund 1,2 Millionen Tiere in Versuchen eingesetzt, acht Prozent weniger als im Vorjahr. Die Grundlagenforschung schrumpft um elf Prozent; BfR-Chef Hensel nennt Alternativmethoden und Bürokratie als Ursachen.</description>
+    <category>Gesundheit &amp; Medizin</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.bfr.bund.de/presseinformation/rueckgang-bei-tierversuchen-haelt-an/" />
+    <r724:quelle url="https://www.spektrum.de/news/tierversuche-2025-erneut-weniger-versuchstiere-in-deutschland/2358972" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
     <title>Update: G20-Abschluss in Miami — Trump lehnt globale KI-Aufsicht ab, Dinner mit Xi läuft</title>
     <link>https://radar724.de/posts/2026-12-15-abends.html#artikel-1</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-15-abends.html#artikel-1</guid>
@@ -20,7 +130,7 @@
     <r724:quelle url="https://en.sedaily.com/world/2026/12/15/trump-touts-tariff-boom-as-xi-calls-for-freer-trade-at-g20" />
     <r724:ki>true</r724:ki>
   </item>
-  <item>
+<item>
     <title>Tagesrückblick: DAX schließt 0,85 Prozent tiefer — Anleger resignieren vor dem Jahreswechsel</title>
     <link>https://radar724.de/posts/2026-12-15-abends.html#artikel-2</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-15-abends.html#artikel-2</guid>
@@ -32,7 +142,7 @@
     <r724:quelle url="https://www.finanzen.ch/nachrichten/aktien/xetra-schluss-dax-gibt-nach-heidelberg-materials-klar-schlusslicht-1036842738" />
     <r724:ki>true</r724:ki>
   </item>
-  <item>
+<item>
     <title>EU und Indien unterzeichnen am Mittwoch ihr Freihandelsabkommen in Brüssel</title>
     <link>https://radar724.de/posts/2026-12-15-abends.html#artikel-3</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-15-abends.html#artikel-3</guid>
@@ -45,7 +155,7 @@
     <r724:quelle url="https://brusselsmorning.com/india-and-eu-sign-2-billion-market-trade-deal-brussels-2026/107733/" />
     <r724:ki>true</r724:ki>
   </item>
-  <item>
+<item>
     <title>Update: Zweite VW-Tarifrunde ohne Durchbruch — Friedenspflicht endet am 31. Dezember</title>
     <link>https://radar724.de/posts/2026-12-15-abends.html#artikel-4</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-15-abends.html#artikel-4</guid>
@@ -57,7 +167,7 @@
     <r724:quelle url="https://www.mdr.de/nachrichten/deutschland/wirtschaft/vw-tarifverhandlungen-werke-zwickau-ig-metall,volkswagen-474.html" />
     <r724:ki>true</r724:ki>
   </item>
-  <item>
+<item>
     <title>Oracle verdient an der KI-Nachfrage: Cloud-Umsatz um fast 150 Prozent gestiegen</title>
     <link>https://radar724.de/posts/2026-12-15-abends.html#artikel-5</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-15-abends.html#artikel-5</guid>
@@ -69,7 +179,7 @@
     <r724:quelle url="https://www.cio.de/article/4260854/oracle-sprengt-ki-prognosen-doch-der-gewinn-bricht-ein.html" />
     <r724:ki>true</r724:ki>
   </item>
-  <item>
+<item>
     <title>KI-Finanzierungssorgen belasten die Wall Street — Tech-Werte unter Druck</title>
     <link>https://radar724.de/posts/2026-12-15-abends.html#artikel-6</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-15-abends.html#artikel-6</guid>
@@ -81,7 +191,7 @@
     <r724:quelle url="https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-15-132900279.html" />
     <r724:ki>true</r724:ki>
   </item>
-  <item>
+<item>
     <title>Update: Größter Gefangenenaustausch seit Kriegsbeginn — mehr als 3.000 Menschen sollen freikommen</title>
     <link>https://radar724.de/posts/2026-12-15-abends.html#artikel-7</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-15-abends.html#artikel-7</guid>
@@ -94,7 +204,7 @@
     <r724:quelle url="https://de.euronews.com/2026/12/14/russisches-verteidigungsministerium-bestatigt-waffenstillstand-zu-weihnachten-und-neujahr" />
     <r724:ki>true</r724:ki>
   </item>
-  <item>
+<item>
     <title>Sachsen-Anhalt: AfD-Ministerpräsident Siegmund kündigt Spar- und Verbotskurs an</title>
     <link>https://radar724.de/posts/2026-12-15-abends.html#artikel-8</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-15-abends.html#artikel-8</guid>
@@ -504,105 +614,6 @@
     <category>Weltgeschehen</category>
     <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
     <r724:quelle url="https://www.tagesschau.de/ausland/asien/china-erdbeben-tote-100.html" />
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>UNICEF wird 80: Hilfswerk blickt auf acht Jahrzehnte Einsatz für Kinder</title>
-    <link>https://radar724.de/posts/2026-12-14-mittags.html#artikel-2</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-14-mittags.html#artikel-2</guid>
-    <pubDate>Mon, 14 Dec 2026 12:11:00 +0100</pubDate>
-    <description>Das Kinderhilfswerk der Vereinten Nationen feiert sein 80-jähriges Bestehen — von der Nachkriegshilfe in Europa bis zu weltweiten Programmen in Bildung, Gesundheit und Nothilfe.</description>
-    <category>Weltgeschehen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://news.un.org/" />
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Update: Merz trifft Xi und Modi am G20-Rand — Putin schaltet sich nur per Video zu</title>
-    <link>https://radar724.de/posts/2026-12-14-mittags.html#artikel-3</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-14-mittags.html#artikel-3</guid>
-    <pubDate>Mon, 14 Dec 2026 12:11:00 +0100</pubDate>
-    <description>Am ersten G20-Tag in Miami traf Bundeskanzler Merz Xi Jinping und Narendra Modi. Putin nimmt nur per Videoschalte teil; Burnham will ihn zur Rede stellen.</description>
-    <category>Weltgeschehen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://de.euronews.com/2026/12/14/g20-in-trumps-golfresort-miami-putin-schaltet-sich-zu-ukrainekrieg-bleibt-randthema" />
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Nach Machtwechsel in Israel: Netanjahu stellt sich hinter protestierende Anhänger — 32 Festnahmen</title>
-    <link>https://radar724.de/posts/2026-12-14-mittags.html#artikel-4</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-14-mittags.html#artikel-4</guid>
-    <pubDate>Mon, 14 Dec 2026 12:11:00 +0100</pubDate>
-    <description>Nach gewaltsamen Protesten in Tel Aviv zeigt sich der abgewählte Netanjahu stolz auf seine Anhänger. Die Polizei nahm 32 Menschen fest, fünf Beamte wurden verletzt.</description>
-    <category>Weltgeschehen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.juedische-allgemeine.de/israel/nach-machtwechsel-in-israel-zusammenstoesse-bei-protesten/" />
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Großbritannien warnt: Moskau dürfte Cyberangriffe und Desinformation 2027 ausweiten</title>
-    <link>https://radar724.de/posts/2026-12-14-mittags.html#artikel-5</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-14-mittags.html#artikel-5</guid>
-    <pubDate>Mon, 14 Dec 2026 12:11:00 +0100</pubDate>
-    <description>Eine deklassifizierte britische Geheimdienstbewertung erwartet 2027 mehr russischen Hybriddruck gegen NATO-Staaten — bei gleichzeitig gering eingeschätzter Kriegsgefahr.</description>
-    <category>Weltgeschehen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.independent.co.uk/bulletin/news/russia-cyberattacks-europe-putin-burnham-b3102061.html" />
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Meta-Störung am Morgen behoben: WhatsApp, Instagram und Facebook wieder erreichbar</title>
-    <link>https://radar724.de/posts/2026-12-14-mittags.html#artikel-6</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-14-mittags.html#artikel-6</guid>
-    <pubDate>Mon, 14 Dec 2026 12:11:00 +0100</pubDate>
-    <description>Weltweit meldeten Nutzer Morgen-Störungen bei WhatsApp, Instagram und Facebook. Meta bestätigte einen technischen Fehler und meldete die Dienste wiederhergestellt.</description>
-    <category>Tech &amp; KI</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.tagesschau.de/wirtschaft/unternehmen/meta-stoerungen-100.html" />
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Volkswagen entwickelt eigene Chips: Lambda 51 entsteht in der Gläsernen Manufaktur</title>
-    <link>https://radar724.de/posts/2026-12-14-mittags.html#artikel-7</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-14-mittags.html#artikel-7</guid>
-    <pubDate>Mon, 14 Dec 2026 12:11:00 +0100</pubDate>
-    <description>VW will mit Partnern eigene System-on-Chips für softwaredefinierte Fahrzeuge entwickeln — entwickelt in Dresden, erste Fahrzeuge in den 2030er-Jahren.</description>
-    <category>Tech &amp; KI</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.volkswagen-group.com/en/press-releases/volkswagen-group-plans-to-develop-tailor-made-chips-for-next-generation-vehicles-with-technology-partners-20911" />
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Lufthansa Group startet KI-gestützte Flugsuche</title>
-    <link>https://radar724.de/posts/2026-12-14-mittags.html#artikel-8</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-14-mittags.html#artikel-8</guid>
-    <pubDate>Mon, 14 Dec 2026 12:11:00 +0100</pubDate>
-    <description>Die Lufthansa Group führt eine neue KI-gestützte Flugsuche ein, die Passagierenden besser passende Verbindungen vorschlagen soll.</description>
-    <category>Tech &amp; KI</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://newsroom.lufthansagroup.com/lufthansa-group-startet-neue-ki-gestuetzte-flugsuche/" />
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>NASAs Roman-Teleskop liefert erste Bilder: Milliarden Pixel aus dem tiefen Kosmos</title>
-    <link>https://radar724.de/posts/2026-12-14-mittags.html#artikel-9</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-14-mittags.html#artikel-9</guid>
-    <pubDate>Mon, 14 Dec 2026 12:11:00 +0100</pubDate>
-    <description>Das Roman-Weltraumteleskop hat sieben erste Bilder geliefert — darunter ein Zehn-Gigapixel-Panorama der Carina-Region und 300 Millionen Sterne im Milchstraßenzentrum.</description>
-    <category>Space &amp; Forschung</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/" />
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>BepiColombo vor Merkur-Ankunft: ESA überträgt die Orbit-Einführung live</title>
-    <link>https://radar724.de/posts/2026-12-14-mittags.html#artikel-10</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-14-mittags.html#artikel-10</guid>
-    <pubDate>Mon, 14 Dec 2026 12:11:00 +0100</pubDate>
-    <description>Die Merkur-Sonde BepiColombo tritt am Dienstag in die Umlaufbahn des innersten Planeten ein; die ESA begleitet die Ankunft im Livestream.</description>
-    <category>Space &amp; Forschung</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.esa.int/" />
     <r724:ki>true</r724:ki>
   </item>
 </channel>
