@@ -1,13 +1,13 @@
 {
   "key": "radarmi",
   "job": "RADAR Mittagsausgabe",
-  "runs_total": 84,
+  "runs_total": 85,
   "runs_beweisbar_seit": "2026-09-17",
   "beweis": "Ausgaben-Dateien posts/*-mittags.html je Lauf",
-  "instanzen": 14,
+  "instanzen": 18,
   "instanzen_seit": "2026-09-27 (RK-Inventar-Start)",
-  "laufzeit_gesamt_min": 716,
+  "laufzeit_gesamt_min": 724,
   "laufzeit_erfasst_seit": "2026-09-27",
-  "last_run": "2026-12-14T12:07:00+01:00",
-  "updated": "2026-12-14T11:13:16.724Z"
+  "last_run": "2026-12-15T12:17:00+01:00",
+  "updated": "2026-12-15T12:25:00+01:00"
 }
