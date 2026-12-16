@@ -6,7 +6,14 @@
 <atom:link href="https://radar724.de/feed.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierter News-Blog. Automatisch recherchiert. Früh, mittags, abends — für alle. RSS-Feed der neuesten Ausgaben.</description>
 <language>de-de</language>
-<lastBuildDate>Wed, 16 Dec 2026 19:03:32 +0100</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 23:25:38 +0100</lastBuildDate>
+<item>
+<title>Ausgabe #361 — Schwesig und Heil sollen die SPD als Doppelspitze führen — Wall Street beendet Verlustserie — ESA startet eigene Astronautenflüge</title>
+<link>https://radar724.de/posts/2026-12-16-nachts.html</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-16-nachts.html</guid>
+<pubDate>Wed, 16 Dec 2026 23:25:38 +0100</pubDate>
+<description>Mittwoch, 16. Dezember 2026 · Nachtausgabe · Rubriken: Weltgeschehen / Wirtschaft &amp; Finanzen / Space &amp; Forschung · erstellt um 23:25 Uhr (Europe/Berlin)</description>
+</item>
 <item>
 <title>Ausgabe #360 — Update: Je 502 weitere Gefangene frei — DAX schließt 1,3 Prozent tiefer — EU und Indien unterzeichnen Freihandelsabkommen</title>
 <link>https://radar724.de/posts/2026-12-16-abends.html</link>
@@ -105,12 +112,5 @@
 <pubDate>Sun, 13 Dec 2026 12:50:17 +0100</pubDate>
 <description>Sonntag, 13. Dezember 2026 · Mittags · Rubriken: Tech &amp; KI / Wirtschaft &amp; Finanzen / Weltgeschehen · erstellt um 12:50 Uhr (Europe/Berlin)</description>
 </item>
-<item>
-<title>Ausgabe #346 — Israel: Konfrontationen nach dem Machtwechsel — Hacker-Welle trifft Australien — Geminiden krönen die Sternschnuppen-Nacht</title>
-<link>https://radar724.de/posts/2026-12-13-morgens.html</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-13-morgens.html</guid>
-<pubDate>Sun, 13 Dec 2026 06:48:43 +0100</pubDate>
-<description>Sonntag, 13. Dezember 2026 · Morgens · Rubriken: Weltgeschehen / Tech &amp; KI / Kultur &amp; Medien · erstellt um 06:48 Uhr (Europe/Berlin)</description>
-</item>
-</channel>
+  </channel>
 </rss>
