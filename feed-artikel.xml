@@ -6,7 +6,101 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Thu 17 Dec 2026 12:09 +0100</lastBuildDate>
+<lastBuildDate>Thu 17 Dec 2026 18:26 +0100</lastBuildDate>
+<item>
+    <title>EZB erhöht zum dritten Mal in diesem Jahr die Zinsen — Einlagenzins steigt auf 2,75 Prozent</title>
+    <link>https://radar724.de/posts/2026-12-17-abends.html#artikel-1</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-17-abends.html#artikel-1</guid>
+    <pubDate>Thu 17 Dec 2026 18:26 +0100</pubDate>
+    <description>Der EZB-Rat hat alle drei Leitsätze um 0,25 Prozentpunkte erhöht; der Einlagenzins steigt auf 2,75 Prozent. Grund ist ein hartnäckiger Energieschock, zugleich wurden die Inflationsprognosen angehoben.</description>
+    <category>Wirtschaft &amp; Finanzen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/wirtschaft/finanzen/ezb-sitzung-leitzins-102.html" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>Update: DAX beendet den Handel 1,4 Prozent fester bei 25.176 Punkten</title>
+    <link>https://radar724.de/posts/2026-12-17-abends.html#artikel-2</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-17-abends.html#artikel-2</guid>
+    <pubDate>Thu 17 Dec 2026 18:26 +0100</pubDate>
+    <description>Zum Xetra-Schluss stand der DAX 1,42 Prozent fester bei 25.175,51 Punkten. Halbleiter- und Technologiewerte trieben den Index, die EZB-Entscheidung war weitgehend eingepreist.</description>
+    <category>Wirtschaft &amp; Finanzen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.finanzen.net/nachricht/aktien/freundlicher-handel-dax-klettert-schlussendlich-16123426" />
+    <r724:quelle url="https://de.marketscreener.com/boerse-nachrichten/xetra-schluss-freundlich-dax-wieder-ueber-25-000-punkten-ce7e5cd8d98af32c" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>Offene Aufträge der Industrie wachsen im Oktober um 0,4 Prozent</title>
+    <link>https://radar724.de/posts/2026-12-17-abends.html#artikel-3</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-17-abends.html#artikel-3</guid>
+    <pubDate>Thu 17 Dec 2026 18:26 +0100</pubDate>
+    <description>Der Auftragsbestand im Verarbeitenden Gewerbe legte im Oktober um 0,4 Prozent zum Vormonat zu, gegenüber dem Vorjahr um 10,8 Prozent. Metallerzeugnisse lieferten den größten Beitrag.</description>
+    <category>Wirtschaft &amp; Finanzen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_441_421.html" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>Bank of England lässt ihren Leitzins überraschend unverändert bei 4,0 Prozent</title>
+    <link>https://radar724.de/posts/2026-12-17-abends.html#artikel-4</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-17-abends.html#artikel-4</guid>
+    <pubDate>Thu 17 Dec 2026 18:26 +0100</pubDate>
+    <description>Die Bank of England hat ihren Leitzins überraschend bei 4,0 Prozent belassen. Viele Beobachter hatten mit einer Anhebung gerechnet.</description>
+    <category>Wirtschaft &amp; Finanzen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026" />
+    <r724:quelle url="https://de.euronews.com/2026/12/17/bank-of-england-belasst-leitzins-uberraschend-bei-vier-prozent" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>Philippinisches Senatsgericht entfernt Vizepräsidentin Sara Duterte aus dem Amt</title>
+    <link>https://radar724.de/posts/2026-12-17-abends.html#artikel-5</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-17-abends.html#artikel-5</guid>
+    <pubDate>Thu 17 Dec 2026 18:26 +0100</pubDate>
+    <description>Das Senatsgericht sprach Sara Duterte schuldig und enthob sie mit sofortiger Wirkung des Amtes. Ein dauerhaftes Ämterverbot beendet ihre Präsidentschafts-Ambitionen für 2028.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.n-tv.de/politik/Philippinische-Vizepraesidentin-Duterte-des-Amtes-enthoben-id31656014.html" />
+    <r724:quelle url="https://www.srf.ch/news/international/machtkampf-auf-den-philippinen-vizepraesidentin-sara-duterte-des-amtes-enthoben" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>EU-Gipfel ernennt Pablo Hernández de Cos zum nächsten EZB-Präsidenten</title>
+    <link>https://radar724.de/posts/2026-12-17-abends.html#artikel-6</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-17-abends.html#artikel-6</guid>
+    <pubDate>Thu 17 Dec 2026 18:26 +0100</pubDate>
+    <description>Die EU-Staats- und Regierungschefs haben den Spanier Pablo Hernández de Cos formell zum nächsten EZB-Präsidenten ernannt. Im Februar tritt er die Nachfolge von Christine Lagarde an.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/pablo-hernandez-de-cos-appointed-president-of-the-european-central-bank/" />
+    <r724:quelle url="https://www.tagesschau.de/wirtschaft/weltwirtschaft/ezb-chef-100.html" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>NASA-Sonde IMAP entdeckt faserige Struktur am Rand des Sonnensystems</title>
+    <link>https://radar724.de/posts/2026-12-17-abends.html#artikel-7</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-17-abends.html#artikel-7</guid>
+    <pubDate>Thu 17 Dec 2026 18:26 +0100</pubDate>
+    <description>Die NASA-Sonde IMAP hat am Rand der Heliosphäre ein faseriges Gebilde entdeckt. Es deutet darauf hin, dass die Grenze des Sonnensystems gewellt und ständig im Umbau ist.</description>
+    <category>Space &amp; Forschung</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.derstandard.de/story/3000000354350/nasa-sonde-entdeckt-unbekannte-struktur-am-rand-des-sonnensystems" />
+    <r724:quelle url="https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>BepiColombo getrennt: Erstmals umkreisen zwei Raumsonden gleichzeitig den Merkur</title>
+    <link>https://radar724.de/posts/2026-12-17-abends.html#artikel-8</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-17-abends.html#artikel-8</guid>
+    <pubDate>Thu 17 Dec 2026 18:26 +0100</pubDate>
+    <description>Die europäisch-japanische Mission BepiColombo hat ihre beiden Orbiter MPO und Mio getrennt. Seither umkreisen erstmals zwei Raumsonden den innersten Planeten des Sonnensystems.</description>
+    <category>Space &amp; Forschung</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury" />
+    <r724:quelle url="https://global.jaxa.jp/press/2026/12/20261214-1_e.html" />
+    <r724:ki>true</r724:ki>
+  </item>
 <item>
 <title>BGH stellt dem EuGH Grundsatzfragen zum KI-Training mit Fotografien</title>
 <link>https://radar724.de/posts/2026-12-17-mittags.html#artikel-1</link>
@@ -504,109 +598,6 @@
     <r724:quelle url="https://www.sportschau.de/handball/frauen-em/halbfinale-perfekt-deutschland-fliegt-weiter-durch-die-handball-em,spielbericht-kroatien-deutschland-106.html" />
     <r724:quelle url="https://www.eurosport.de/handball/em/2026/handball-em-deutschland-schlaegt-kroatien-mit-rekordergebnis-3820-dhb-frauen-erstmals-seit-18-jahren-im-halbfinale_sto23365014/story.shtml" />
     <r724:quelle url="https://www.n-tv.de/sport/handball/DHB-Frauen-erreichen-erstmals-seit-18-Jahren-EM-Halbfinale-id31649879.html" />
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Sieben Tote bei russischen Raketenangriffen auf Kiew — Fernwärme beschädigt</title>
-    <link>https://radar724.de/posts/2026-12-16-morgens.html#artikel-3</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-16-morgens.html#artikel-3</guid>
-    <pubDate>Wed, 16 Dec 2026 06:52:21 +0100</pubDate>
-    <description>Bei russischen Raketenangriffen auf Kiew sind am Dienstagabend mindestens sieben Menschen getötet worden, mehr als 20 wurden verletzt, darunter vier Kinder. Ein Toter wurde aus Dnipro gemeldet.</description>
-    <category>Weltgeschehen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-118.html" />
-    <r724:quelle url="https://www.br.de/nachrichten/meldung/sieben-tote-bei-russischen-raketenangriffen-auf-kiew,300833ed9" />
-    <r724:quelle url="https://ch.marketscreener.com/boerse-nachrichten/russischer-raketenangriff-toetet-laut-selenskyj-sieben-menschen-in-kiew-moskau-torpediert-friedensbem-ce7850dfda8ff323" />
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Selenskyj bietet eigenen Rücktritt für ein Kriegsende an — Trump reagiert skeptisch</title>
-    <link>https://radar724.de/posts/2026-12-16-morgens.html#artikel-4</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-16-morgens.html#artikel-4</guid>
-    <pubDate>Wed, 16 Dec 2026 06:52:21 +0100</pubDate>
-    <description>Selenskyj hat im Reuters-Interview seinen Rücktritt für ein Kriegsende angeboten: Wenn ich der Preis bin, werde ich gehen. Merz zeigte Respekt, Trump reagierte skeptisch und verwies auf Putin.</description>
-    <category>Weltgeschehen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html" />
-    <r724:quelle url="https://www.zdfheute.de/politik/ausland/ukraine-trump-einigung-putin-selenskyj-ruecktritt-neuwahl-100.html" />
-    <r724:quelle url="https://www.t-online.de/nachrichten/ukraine/id_101578750/trump-reagiert-selenskyj-bietet-seinen-sofortigen-ruecktritt-an.html" />
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Asiens Börsen schwach in den Mittwoch — Woche mit EZB- und BoJ-Entscheidungen</title>
-    <link>https://radar724.de/posts/2026-12-16-morgens.html#artikel-5</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-16-morgens.html#artikel-5</guid>
-    <pubDate>Wed, 16 Dec 2026 06:52:21 +0100</pubDate>
-    <description>Der Nikkei gibt im frühen Handel rund 1,3 Prozent nach, US-Futures deuten leicht tiefer. Am Donnerstag tagt die EZB, die Bank of Japan schließt ihre Sitzung am Freitag.</description>
-    <category>Wirtschaft &amp; Finanzen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.wsls.com/business/2026/12/16/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/" />
-    <r724:quelle url="https://www.hkmoneyclub.com/en/2026/12/16/japan-south-korea-stocks-open-lower-as-kospi-nikkei-225-drop-over-2-sk-hynix-falls-over-4-kioxia-drops-over-3/" />
-    <r724:quelle url="https://en.kabutan.com/jp/news/n202612160255" />
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Europäischer Gaspreis erstmals seit Ende September unter 70 Euro — Speicher so leer wie nie im Dezember</title>
-    <link>https://radar724.de/posts/2026-12-16-morgens.html#artikel-6</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-16-morgens.html#artikel-6</guid>
-    <pubDate>Wed, 16 Dec 2026 06:52:21 +0100</pubDate>
-    <description>Der TTF-Zukunftskontrakt fällt um 6,5 Prozent auf 69,83 Euro pro Megawattstunde. Rekord-LNG-Lieferungen aus den USA und mildes Wetter drücken die Preise, während die Speicher so leer wie nie im Dezember sind.</description>
-    <category>Wirtschaft &amp; Finanzen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.tagesschau.de/wirtschaft/energie/gaspreise-sinken-wird-heizen-bald-billiger-100.html" />
-    <r724:quelle url="https://www.derstandard.de/story/3000000354183/europ228ischer-erdgaspreis-f228llt-erstmals-seit-september-unter-70-euro" />
-    <r724:quelle url="https://www.cash-online.de/a/erdgaspreis-unter-70-euro-speicherstaende-so-niedrig-wie-nie-im-dezember-733487/" />
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Digitaler Führerschein startet heute in der i-Kfz-App — Karte bleibt gültig</title>
-    <link>https://radar724.de/posts/2026-12-16-morgens.html#artikel-7</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-16-morgens.html#artikel-7</guid>
-    <pubDate>Wed, 16 Dec 2026 06:52:21 +0100</pubDate>
-    <description>Der digitale Führerschein kann ab heute in der i-Kfz-App gespeichert und per Smartphone vorgezeigt werden; nötig ist der Online-Ausweis. Die Plastikkarte bleibt gültig.</description>
-    <category>Tech &amp; KI</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-digitaler-fuehrerschein-startet-was-die-i-kfz-app-ab-mittwoch-kann-100.html" />
-    <r724:quelle url="https://www.heise.de/news/i-Kfz-App-Digitaler-Fuehrerschein-kommt-am-16-Dezember-11557090.html" />
-    <r724:quelle url="https://www.adac.de/verkehr/rund-um-den-fuehrerschein/aktuelles/digitaler-fuehrerschein/" />
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Anthropic: Rund 43.000 interne KI-Agenten — achtmal so viele wie Beschäftigte</title>
-    <link>https://radar724.de/posts/2026-12-16-morgens.html#artikel-8</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-16-morgens.html#artikel-8</guid>
-    <pubDate>Wed, 16 Dec 2026 06:52:21 +0100</pubDate>
-    <description>Anthropic setzt intern rund 43.000 KI-Agenten ein — achtmal so viele wie Beschäftigte. Laut Firmenbericht autorierten die Agenten mehr als 90 Prozent der Code-Änderungen.</description>
-    <category>Tech &amp; KI</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.anthropic.com/institute/scaling-agents" />
-    <r724:quelle url="https://thenextweb.com/news/anthropic-ai-agents-43000-outnumber-employees" />
-    <r724:quelle url="https://tech.yahoo.com/ai/claude/articles/ai-agents-anthropic-now-outnumber-170500002.html" />
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Update: Erste 500 Kriegsgefangene je Seite auf dem Heimweg — zweite Etappe am Mittwoch</title>
-    <link>https://radar724.de/posts/2026-12-15-nachts.html#artikel-1</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-15-nachts.html#artikel-1</guid>
-    <pubDate>Wed, 16 Dec 2026 00:03:39 +0100</pubDate>
-    <description>In Belarus haben Russland und die Ukraine in der ersten Phase des größten Austauschs seit Kriegsbeginn je 500 Kriegsgefangene freigelassen; bis Mittwoch sollen insgesamt 3.404 Menschen folgen. Unter den Heimkehrern sind Schwerkranke und seit 2022 Gefangene.</description>
-    <category>Weltgeschehen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-128.html" />
-    <r724:quelle url="https://de.euronews.com/2026/12/15/ukraine-russland-500-kriegsgefangene-austausch" />
-    <r724:quelle url="https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war" />
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Update: G20-Abschluss in Miami — „Erklärung von Doral“ ohne Ukrainekrieg und Klimaschutz</title>
-    <link>https://radar724.de/posts/2026-12-15-nachts.html#artikel-2</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-15-nachts.html#artikel-2</guid>
-    <pubDate>Wed, 16 Dec 2026 00:03:39 +0100</pubDate>
-    <description>Die Abschlusserklärung des G20-Gipfels in Florida erwähnt weder den Ukraine-Krieg noch den Klimaschutz; Brasilien trägt sie nicht mit. Lawrow nutzte den zweiten Gipfeltag für Angriffe auf Merz und Selenskyj.</description>
-    <category>Weltgeschehen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.20min.ch/story/miami-g20-gipfel-ukraine-und-klima-fehlen-in-abschlusserklaerung-103686127" />
-    <r724:quelle url="https://www.consilium.europa.eu/de/press/press-releases/2026/12/15/g20-summit-doral-declaration-miami-united-states-14-15-december-2026/" />
     <r724:ki>true</r724:ki>
   </item>
   </channel>
