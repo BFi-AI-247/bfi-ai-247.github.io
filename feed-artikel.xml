@@ -6,7 +6,95 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Thu 17 Dec 2026 18:26 +0100</lastBuildDate>
+<lastBuildDate>Thu 17 Dec 2026 23:26 +0100</lastBuildDate>
+<item>
+    <title>Chip-Rally beflügelt die Wall Street: S&amp;P 500 feiert seinen zweitbesten Tag des Jahres</title>
+    <link>https://radar724.de/posts/2026-12-17-nachts.html#artikel-1</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-17-nachts.html#artikel-1</guid>
+    <pubDate>Thu 17 Dec 2026 23:26 +0100</pubDate>
+    <description>Der S&amp;P 500 legt um 3,2 Prozent auf 7.196,60 Punkte zu und verbucht seinen zweitbesten Tagesgewinn des Jahres. Halbleiterwerte wie Nvidia tragen die Rally, auch Dow und Nasdaq ziehen deutlich an.</description>
+    <category>Tech &amp; KI</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>Nvidia-Skandal: Handelsminister Lutnick schiebt im Senat die Verantwortung ab</title>
+    <link>https://radar724.de/posts/2026-12-17-nachts.html#artikel-2</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-17-nachts.html#artikel-2</guid>
+    <pubDate>Thu 17 Dec 2026 23:26 +0100</pubDate>
+    <description>US-Handelsminister Lutnick weist bei seiner Senatsanhörung eine Mitschuld am Nvidia-Chip-Skandal zurück und verlagert die Verantwortung auf Kabinettskollegen. Mit einer baldigen Anklage gegen die frühere Megaspeed-Managerin Alice Huang rechnet er.</description>
+    <category>Tech &amp; KI</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/ausland/nvidia-lutnick-kongress-102.html" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>Micron verdient dank KI-Boom Rekordsummen — Aktie gibt trotzdem nach</title>
+    <link>https://radar724.de/posts/2026-12-17-nachts.html#artikel-3</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-17-nachts.html#artikel-3</guid>
+    <pubDate>Thu 17 Dec 2026 23:26 +0100</pubDate>
+    <description>Micron meldet ein Rekordquartal: Der Umsatz steigt auf 63,61 Milliarden Dollar, getrieben von der KI-Nachfrage nach Speicherchips. Das Aktienrückkauf-Programm wird um 36 Milliarden Dollar aufgestockt.</description>
+    <category>Tech &amp; KI</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>Update: Pfund fällt nach knapper BoE-Entscheidung — Euro auf Zwei-Monats-Hoch</title>
+    <link>https://radar724.de/posts/2026-12-17-nachts.html#artikel-4</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-17-nachts.html#artikel-4</guid>
+    <pubDate>Thu 17 Dec 2026 23:26 +0100</pubDate>
+    <description>Nach dem knappen 5:4-Beschluss der Bank of England gibt das Pfund nach, der Euro notiert gegenüber der britischen Währung auf dem höchsten Stand seit rund zwei Monaten. Für Februar hält der Ausschuss eine Zinserhöhung offen.</description>
+    <category>Wirtschaft &amp; Finanzen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.investingcube.com/deep-analysis/boe-interest-rate-decision-surprise-hold-at-4-sends-pound-lower/" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>Tanker-Angriffe treiben den Ölpreis auf fast 90 Dollar</title>
+    <link>https://radar724.de/posts/2026-12-17-nachts.html#artikel-5</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-17-nachts.html#artikel-5</guid>
+    <pubDate>Thu 17 Dec 2026 23:26 +0100</pubDate>
+    <description>Der Brent-Preis steigt um rund vier Prozent auf fast 90 US-Dollar. Neue Angriffe auf Tanker im Nahen Osten befeuern die Sorgen um Lieferunterbrechungen.</description>
+    <category>Wirtschaft &amp; Finanzen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://economictimes.indiatimes.com/markets/commodities/news/oil-price-today-december-17-brent-crude-rises-to-87-as-fresh-strikes-raise-supply-worries-what-are-experts-saying/articleshow/136806964.cms" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>Cyberangriff auf Orlen: Auch Tankstellen in Deutschland von Störungen betroffen</title>
+    <link>https://radar724.de/posts/2026-12-17-nachts.html#artikel-6</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-17-nachts.html#artikel-6</guid>
+    <pubDate>Thu 17 Dec 2026 23:26 +0100</pubDate>
+    <description>Ein Cyberangriff trifft Polens größten Energiekonzern Orlen; auch die mehr als 600 Tankstellen in Deutschland können von Zahlungsstörungen betroffen sein. Die Raffinerie in Płock wurde vorsorglich von den IT-Systemen getrennt.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://de.euronews.com/2026/12/17/tankstellen-polen-gehackt-cyberangriff-mineralolkonzern-orlen" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>Irans Wirtschaft schrumpft seit Kriegsbeginn um 10,8 Prozent</title>
+    <link>https://radar724.de/posts/2026-12-17-nachts.html#artikel-7</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-17-nachts.html#artikel-7</guid>
+    <pubDate>Thu 17 Dec 2026 23:26 +0100</pubDate>
+    <description>Irans Wirtschaft schrumpft laut Statistikbehörde im Halbjahr nach Kriegsbeginn um 10,8 Prozent. Ohne den Ölsektor beträgt das Minus 4,0 Prozent.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.n-tv.de/ticker/Irans-Wirtschaft-schrumpft-um-10-8-Prozent-id31657122.html" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>Brand auf Tanker vor Dschibuti: Sieben Seeleute weiterhin vermisst</title>
+    <link>https://radar724.de/posts/2026-12-17-nachts.html#artikel-8</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-17-nachts.html#artikel-8</guid>
+    <pubDate>Thu 17 Dec 2026 23:26 +0100</pubDate>
+    <description>Vor der Küste Dschibutis gerät der Tanker Lilac in Brand und sinkt, sieben Menschen werden vermisst. Die Ursache ist unklar; britische Behörden meldeten einen Treffer durch ein unbekanntes Geschoss.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://uk.news.yahoo.com/fire-breaks-oil-tanker-rescuers-152028267.html" />
+    <r724:ki>true</r724:ki>
+  </item>
 <item>
     <title>EZB erhöht zum dritten Mal in diesem Jahr die Zinsen — Einlagenzins steigt auf 2,75 Prozent</title>
     <link>https://radar724.de/posts/2026-12-17-abends.html#artikel-1</link>
@@ -504,101 +592,5 @@
 <r724:quelle url="https://curia.europa.eu/site/jcms/p1_1000090955/de/urteil-c-799/23-kommission/slowakei"></r724:quelle>
 <r724:ki>true</r724:ki>
 </item>
-<item>
-<title>Zehn Jahre nach dem Breitscheidplatz-Anschlag: Bundestag berät über Lehren aus dem Terrorangriff</title>
-<link>https://radar724.de/posts/2026-12-16-mittags.html#artikel-3</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-16-mittags.html#artikel-3</guid>
-<pubDate>Wed, 16 Dec 2026 12:14:00 +0100</pubDate>
-<description>Zehn Jahre nach dem Anschlag vom 19. Dezember 2016, bei dem 13 Menschen starben, berät der Bundestag in einer Aktuellen Stunde über Lehren und Konsequenzen. Auch die Auswirkungen auf Weihnachtsmarktbesuche stehen im Fokus. In Berlin wird der Opfer gedacht.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-aktuelle-stunde-breitscheidplatz-1245300"></r724:quelle>
-<r724:quelle url="https://www.berlin.de/rbmskzl/aktuelles/pressemitteilungen/2026/pressemitteilung.1749420.php"></r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>DAX zur Mittagszeit deutlich unter der 25.000-Punkte-Marke</title>
-<link>https://radar724.de/posts/2026-12-16-mittags.html#artikel-4</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-16-mittags.html#artikel-4</guid>
-<pubDate>Wed, 16 Dec 2026 12:14:00 +0100</pubDate>
-<description>Der DAX steht am Mittwochvormittag bei rund 24.925 Punkten und damit 0,9 Prozent im Minus. Rheinmetall und Volkswagen gehören zu den Verlierern. Als Grund wird Vorsicht vor dem Jahreswechsel genannt.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://live.deutsche-boerse.com/index/DAX?mic=XETR"></r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>EZB entscheidet am Donnerstag voraussichtlich über die dritte Zinserhöhung des Jahres</title>
-<link>https://radar724.de/posts/2026-12-16-mittags.html#artikel-5</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-16-mittags.html#artikel-5</guid>
-<pubDate>Wed, 16 Dec 2026 12:14:00 +0100</pubDate>
-<description>Analysten erwarten am Donnerstag eine Anhebung des Einlagensatzes um 0,25 Punkte auf 2,75 Prozent. Auslöser der Straffung war der Inflationsschub nach dem Iran-Krieg. Die Bank of England tagt am selben Tag.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://global.morningstar.com/de/wirtschaft/zinsentscheidung-der-ezb-was-ist-am-17-dezember-zu-erwarten"></r724:quelle>
-<r724:quelle url="https://www.comdirect.de/inf/news/detail.html?CODE_ARTICLE=7bb71979da688dba"></r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>BP beendet Nordsee-Engagement: Verkauf des Geschäftsbereichs für bis zu 3,6 Milliarden Dollar</title>
-<link>https://radar724.de/posts/2026-12-16-mittags.html#artikel-6</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-16-mittags.html#artikel-6</guid>
-<pubDate>Wed, 16 Dec 2026 12:14:00 +0100</pubDate>
-<description>bp verkauft seine Nordsee-Sparte an Serica Energy; das Volumen kann bis zu 3,6 Milliarden Dollar betragen. Zum Paket gehören vier fördernde Felder, die Rückbauverpflichtungen gehen auf den Käufer über. Es ist Teil der Portfolio-Bereinigung unter Meg O'Neill.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.bp.com/press-and-publications/press-releases/bp-agrees-sale-of-north-sea-business-to-serica-energy"></r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Deutschlands Energieverbrauch sinkt auf den niedrigsten Stand seit der Wiedervereinigung</title>
-<link>https://radar724.de/posts/2026-12-16-mittags.html#artikel-7</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-16-mittags.html#artikel-7</guid>
-<pubDate>Wed, 16 Dec 2026 12:14:00 +0100</pubDate>
-<description>Auswertungen der AGEB zeigen: So wenig Energie verbrauchte Deutschland seit 1990 nicht mehr. Der Rückgang verteilt sich auf mehrere Bereiche, während Erneuerbare anteilig zulegen.</description>
-<category>Klima &amp; Umwelt</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.zeit.de/news/2026-12/16/deutschlands-energieverbrauch-faellt-auf-rekordtief"></r724:quelle>
-<r724:quelle url="https://www.heise.de/news/Deutschlands-Energieverbrauch-faellt-auf-Rekordtief-11562351.html"></r724:quelle>
-<r724:quelle url="https://www.br.de/nachrichten/wirtschaft/energieverbrauch-auf-rekordtief-erneuerbare-legen-zu,VdwKoBC"></r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Studie: Europa erwärmt sich auch bei schwächerer Atlantikströmung weiter</title>
-<link>https://radar724.de/posts/2026-12-16-mittags.html#artikel-8</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-16-mittags.html#artikel-8</guid>
-<pubDate>Wed, 16 Dec 2026 12:14:00 +0100</pubDate>
-<description>Eine Studie mit ETH-Beteiligung zeigt: Selbst eine schwächelnde Atlantische Umwälzströmung stoppt die Erwärmung auf dem europäischen Festland nicht. Der Effekt wurde über zahlreiche Klimamodelle geprüft.</description>
-<category>Klima &amp; Umwelt</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://ethz.ch/de/news-und-veranstaltungen/eth-news/news/2026/12/klima-in-europa-erwaermt-sich-trotz-schwaecherer-atlantikstroemung-weiter.html"></r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-    <title>Update: Zweite Etappe des Gefangenenaustauschs beginnt in Belarus — je 1.002 Gefangene an zwei Tagen</title>
-    <link>https://radar724.de/posts/2026-12-16-morgens.html#artikel-1</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-16-morgens.html#artikel-1</guid>
-    <pubDate>Wed, 16 Dec 2026 06:52:21 +0100</pubDate>
-    <description>In Belarus beginnt die zweite Etappe des größten Gefangenenaustauschs seit Kriegsbeginn: An Dienstag und Mittwoch werden je 1.002 Gefangene übergeben, insgesamt sind 3.404 Menschen geplant. Die USA und die VAE vermitteln, Witkoff und Kushner reisen an.</description>
-    <category>Weltgeschehen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.tagesschau.de/ausland/europa/gefangenenaustausch-ukraine-russland-110.html" />
-    <r724:quelle url="https://de.euronews.com/2026/12/15/ukraine-russland-500-kriegsgefangene-austausch" />
-    <r724:quelle url="https://de.qz.com/russia-ukraine-largest-prisoner-swap-belarus-121526" />
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>DHB-Frauen nach Rekordsieg über Kroatien erstmals seit 18 Jahren im EM-Halbfinale</title>
-    <link>https://radar724.de/posts/2026-12-16-morgens.html#artikel-2</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-16-morgens.html#artikel-2</guid>
-    <pubDate>Wed, 16 Dec 2026 06:52:21 +0100</pubDate>
-    <description>Mit dem 38:20 gegen Kroatien zieht das DHB-Frauenteam erstmals seit 18 Jahren ins EM-Halbfinale ein — der sechste Sieg im sechsten Turnierspiel. Um 18 Uhr folgt das letzte Hauptrundenspiel gegen die Niederlande.</description>
-    <category>Weltgeschehen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.sportschau.de/handball/frauen-em/halbfinale-perfekt-deutschland-fliegt-weiter-durch-die-handball-em,spielbericht-kroatien-deutschland-106.html" />
-    <r724:quelle url="https://www.eurosport.de/handball/em/2026/handball-em-deutschland-schlaegt-kroatien-mit-rekordergebnis-3820-dhb-frauen-erstmals-seit-18-jahren-im-halbfinale_sto23365014/story.shtml" />
-    <r724:quelle url="https://www.n-tv.de/sport/handball/DHB-Frauen-erreichen-erstmals-seit-18-Jahren-EM-Halbfinale-id31649879.html" />
-    <r724:ki>true</r724:ki>
-  </item>
   </channel>
 </rss>
