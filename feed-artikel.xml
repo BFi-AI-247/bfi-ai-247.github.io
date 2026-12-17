@@ -6,7 +6,101 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Wed, 16 Dec 2026 23:25:38 +0100</lastBuildDate>
+<lastBuildDate>Thu 17 Dec 2026 06:53 +0100</lastBuildDate>
+<item>
+<title>Update: EZB-Rat tagt heute — dritte Zinserhöhung des Jahres erwartet</title>
+<link>https://radar724.de/posts/2026-12-17-morgens.html#artikel-1</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-17-morgens.html#artikel-1</guid>
+<pubDate>Thu 17 Dec 2026 06:53 +0100</pubDate>
+<description>Der EZB-Rat entscheidet am Donnerstag über die Geldpolitik. Erwartet wird die dritte Zinserhöhung des Jahres auf 2,75 Prozent Einlagensatz — die Inflation lag im November bei 3,7 Prozent.</description>
+<category>Wirtschaft &amp; Finanzen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://global.morningstar.com/de/wirtschaft/zinsentscheidung-der-ezb-was-ist-am-17-dezember-zu-erwarten" />
+  <r724:quelle url="https://www.n-tv.de/wirtschaft/der_boersen_tag/Der-Boersen-Tag-Donnerstag-17-Dezember-2026-id31654328.html" />
+  <r724:ki>true</r724:ki>
+  </item>
+<item>
+<title>Bank of England: Ökonomen gespalten, Geldmärkte sicher auf Zinsschritt</title>
+<link>https://radar724.de/posts/2026-12-17-morgens.html#artikel-2</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-17-morgens.html#artikel-2</guid>
+<pubDate>Thu 17 Dec 2026 06:53 +0100</pubDate>
+<description>Die Bank of England tagt am Donnerstag ebenfalls: Ökonomen sind gespalten (30 für Pause, 26 für Erhöhung), die Geldmärkte preisen eine Anhebung auf 4,25 Prozent aber fast sicher ein.</description>
+<category>Wirtschaft &amp; Finanzen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://admiralmarkets.com/de/wissen/articles/fundamental-analysys/bank-of-england-entscheidung-17-dezember-2026-vorschau" />
+  <r724:ki>true</r724:ki>
+  </item>
+<item>
+<title>Großer Verfallstag am Freitag: DAX rangiert weiter um die 25.000 Punkte</title>
+<link>https://radar724.de/posts/2026-12-17-morgens.html#artikel-3</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-17-morgens.html#artikel-3</guid>
+<pubDate>Thu 17 Dec 2026 06:53 +0100</pubDate>
+<description>Vor dem Großen Verfallstag am Freitag kämpft der DAX um die 25.000 Punkte. Der Mittwochsschluss lag bei 24.823 Punkten; Händler erwarten erhöhte Volatilität.</description>
+<category>Wirtschaft &amp; Finanzen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.n-tv.de/wirtschaft/der_boersen_tag/Der-Boersen-Tag-Donnerstag-17-Dezember-2026-id31654328.html" />
+  <r724:quelle url="https://www.kagels-trading.de/hexensabbat-boerse/" />
+  <r724:ki>true</r724:ki>
+  </item>
+<item>
+<title>Vier US-Bundesstaaten verklagen OpenAI, Anthropic und weitere KI-Konzerne</title>
+<link>https://radar724.de/posts/2026-12-17-morgens.html#artikel-4</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-17-morgens.html#artikel-4</guid>
+<pubDate>Thu 17 Dec 2026 06:53 +0100</pubDate>
+<description>Rhode Island, Kentucky, New Mexico und New Hampshire klagen gegen OpenAI, Anthropic, Google, Meta, SpaceX und chinesische Anbieter: Riskante KI soll erst nach unabhängigem Sicherheitsnachweis weiterentwickelt werden dürfen.</description>
+<category>Tech &amp; KI</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.heise.de/news/Neue-US-Klage-Vier-Bundesstaaten-fordern-besseren-Schutz-vor-KI-Katastrophen-11563627.html" />
+  <r724:quelle url="https://qz.com/states-sue-openai-anthropic-halt-ai-training-121626" />
+  <r724:ki>true</r724:ki>
+  </item>
+<item>
+<title>Apple fährt den Verkauf des Vision Pro deutlich zurück</title>
+<link>https://radar724.de/posts/2026-12-17-morgens.html#artikel-5</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-17-morgens.html#artikel-5</guid>
+<pubDate>Thu 17 Dec 2026 06:53 +0100</pubDate>
+<description>Apples 3.699-Dollar-Headset ist in fast allen US-Filialen nicht mehr abholbar; Beschäftigte sprechen von einem toten Produkt. Die Ambitionen verlagern sich zu KI-Brillen.</description>
+<category>Tech &amp; KI</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://finance.yahoo.com/technology/articles/apple-scales-back-vision-pro-175731901.html" />
+  <r724:quelle url="https://www.macrumors.com/2026/12/16/vision-pro-in-store-sales-dead/" />
+  <r724:ki>true</r724:ki>
+  </item>
+<item>
+<title>Google zahlt eine Milliarde Dollar und macht KI-Suche für Schulen abschaltbar</title>
+<link>https://radar724.de/posts/2026-12-17-morgens.html#artikel-6</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-17-morgens.html#artikel-6</guid>
+<pubDate>Thu 17 Dec 2026 06:53 +0100</pubDate>
+<description>Google zahlt eine Milliarde Dollar an die FTC und erlaubt Schulen und Eltern, KI-Funktionen der Suche abzuschalten — der größte COPPA-Vergleich der Geschichte.</description>
+<category>Tech &amp; KI</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://finance.yahoo.com/technology/ai/articles/exclusive-google-pay-1-billion-154453529.html" />
+  <r724:quelle url="https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/" />
+  <r724:ki>true</r724:ki>
+  </item>
+<item>
+<title>„Dune: Part Three“ startet heute in deutschen Kinos</title>
+<link>https://radar724.de/posts/2026-12-17-morgens.html#artikel-7</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-17-morgens.html#artikel-7</guid>
+<pubDate>Thu 17 Dec 2026 06:53 +0100</pubDate>
+<description>Denis Villeneuves Trilogie-Abschluss läuft ab dem 17. Dezember in deutschen Kinos. Erste Reaktionen feiern Robert Pattinson als Dunkelmann und die Optik des Films.</description>
+<category>Kultur &amp; Medien</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.warnerbros.de/de-de/filme/dune-part-three" />
+  <r724:quelle url="https://variety.com/2026/film/news/dune-3-first-reactions-chalamet-zendaya-villeneuve-1236961067/" />
+  <r724:ki>true</r724:ki>
+  </item>
+<item>
+<title>ABBA-Komponist Benny Andersson wird 80</title>
+<link>https://radar724.de/posts/2026-12-17-morgens.html#artikel-8</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-17-morgens.html#artikel-8</guid>
+<pubDate>Thu 17 Dec 2026 06:53 +0100</pubDate>
+<description>Der ABBA-Komponist aus Stockholm ist am 16. Dezember 80 Jahre alt geworden; deutsche Radiosender haben den Geburtstag gewürdigt.</description>
+<category>Kultur &amp; Medien</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.ndr.de/903/ndr-903-kulturjournal-vom-16122026,audio-3660888.html" />
+  <r724:ki>true</r724:ki>
+  </item>
 <item>
 <title>Schwesig tritt mit Heil an: SPD-Gremien nominieren einstimmig die Doppelspitze</title>
 <link>https://radar724.de/posts/2026-12-16-nachts.html#artikel-1</link>
@@ -523,106 +617,6 @@
     <r724:quelle url="https://www.france24.com/en/americas/20261215-live-g20-summit-enters-final-day-with-ai-and-trump-xi-talks-in-focus" />
     <r724:quelle url="https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade" />
     <r724:quelle url="https://en.sedaily.com/world/2026/12/15/trump-touts-tariff-boom-as-xi-calls-for-freer-trade-at-g20" />
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Tagesrückblick: DAX schließt 0,85 Prozent tiefer — Anleger resignieren vor dem Jahreswechsel</title>
-    <link>https://radar724.de/posts/2026-12-15-abends.html#artikel-2</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-15-abends.html#artikel-2</guid>
-    <pubDate>Tue, 15 Dec 2026 18:22:00 +0100</pubDate>
-    <description>Der DAX beendet den Dienstag bei 25.141,77 Punkten und verliert 0,85 Prozent; schwache US-Vorgaben und der ZEW-Dämpfer belasten. Das Jahresplus schrumpft auf 2,7 Prozent, der MDAX notiert für 2026 leicht im Minus.</description>
-    <category>Wirtschaft &amp; Finanzen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.finanzen.net/nachricht/aktien/verluste-in-frankfurt-dax-beendet-die-dienstagssitzung-mit-verlusten-16119129" />
-    <r724:quelle url="https://www.finanzen.ch/nachrichten/aktien/xetra-schluss-dax-gibt-nach-heidelberg-materials-klar-schlusslicht-1036842738" />
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>EU und Indien unterzeichnen am Mittwoch ihr Freihandelsabkommen in Brüssel</title>
-    <link>https://radar724.de/posts/2026-12-15-abends.html#artikel-3</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-15-abends.html#artikel-3</guid>
-    <pubDate>Tue, 15 Dec 2026 18:22:00 +0100</pubDate>
-    <description>Nach dem grünen Licht des EU-Rats besiegeln Kommissionspräsidentin von der Leyen und Premierminister Modi am Mittwoch in Brüssel das größte Handelsabkommen beider Seiten — ein Markt mit mehr als zwei Milliarden Menschen.</description>
-    <category>Wirtschaft &amp; Finanzen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.europesays.com/be/53564/" />
-    <r724:quelle url="https://www.consilium.europa.eu/de/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/" />
-    <r724:quelle url="https://brusselsmorning.com/india-and-eu-sign-2-billion-market-trade-deal-brussels-2026/107733/" />
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Update: Zweite VW-Tarifrunde ohne Durchbruch — Friedenspflicht endet am 31. Dezember</title>
-    <link>https://radar724.de/posts/2026-12-15-abends.html#artikel-4</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-15-abends.html#artikel-4</guid>
-    <pubDate>Tue, 15 Dec 2026 18:22:00 +0100</pubDate>
-    <description>Die Tarifverhandlungen bei Volkswagen gehen ohne Ergebnis weiter; Tausende demonstrierten in Zwickau gegen die Sparpläne. Mit dem Ende der Friedenspflicht zum 31. Dezember verschärft sich der Konflikt zum Jahreswechsel.</description>
-    <category>Wirtschaft &amp; Finanzen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.ndr.de/nachrichten/niedersachsen/tausende-demonstrieren-vor-letzter-vw-tarifrunde-des-jahres,vw-1776.html" />
-    <r724:quelle url="https://www.mdr.de/nachrichten/deutschland/wirtschaft/vw-tarifverhandlungen-werke-zwickau-ig-metall,volkswagen-474.html" />
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Oracle verdient an der KI-Nachfrage: Cloud-Umsatz um fast 150 Prozent gestiegen</title>
-    <link>https://radar724.de/posts/2026-12-15-abends.html#artikel-5</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-15-abends.html#artikel-5</guid>
-    <pubDate>Tue, 15 Dec 2026 18:22:00 +0100</pubDate>
-    <description>Oracles Cloud-Umsatz wächst um fast 150 Prozent auf rund zehn Milliarden Dollar; ein großer Teil des Auftragsbestands entfällt auf OpenAI, deren Stargate-Standort in Texas fertig ist. Die Aktie hatte zuvor im Jahr fast die Hälfte verloren.</description>
-    <category>Tech &amp; KI</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.derstandard.at/story/3000000354197/oracle-steigert-erl246se-mit-ki-rechenzentren-st228rker-als-erwartet" />
-    <r724:quelle url="https://www.cio.de/article/4260854/oracle-sprengt-ki-prognosen-doch-der-gewinn-bricht-ein.html" />
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>KI-Finanzierungssorgen belasten die Wall Street — Tech-Werte unter Druck</title>
-    <link>https://radar724.de/posts/2026-12-15-abends.html#artikel-6</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-15-abends.html#artikel-6</guid>
-    <pubDate>Tue, 15 Dec 2026 18:22:00 +0100</pubDate>
-    <description>Der S&amp;P 500 schloss am Montag 1,15 Prozent tiefer bei 6.984,58 Punkten; Sorgen um die Finanzierung des KI-Ausbaus belasten Bank- und Tech-Werte. Auch am Dienstag startete der Index leichter.</description>
-    <category>Tech &amp; KI</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.ideas-daily-us.de/2026/dezember/kw-51/15-dezember/marktueberblick" />
-    <r724:quelle url="https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-15-132900279.html" />
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Update: Größter Gefangenenaustausch seit Kriegsbeginn — mehr als 3.000 Menschen sollen freikommen</title>
-    <link>https://radar724.de/posts/2026-12-15-abends.html#artikel-7</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-15-abends.html#artikel-7</guid>
-    <pubDate>Tue, 15 Dec 2026 18:22:00 +0100</pubDate>
-    <description>Russland und die Ukraine haben in Belarus ihren größten Austausch von Kriegsgefangenen begonnen; mehr als 3.000 Menschen sollen über mehrere Tage hinweg freikommen. Die Operation läuft auf US-Vermittlung.</description>
-    <category>Weltgeschehen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-128.html" />
-    <r724:quelle url="https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war" />
-    <r724:quelle url="https://de.euronews.com/2026/12/14/russisches-verteidigungsministerium-bestatigt-waffenstillstand-zu-weihnachten-und-neujahr" />
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Sachsen-Anhalt: AfD-Ministerpräsident Siegmund kündigt Spar- und Verbotskurs an</title>
-    <link>https://radar724.de/posts/2026-12-15-abends.html#artikel-8</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-15-abends.html#artikel-8</guid>
-    <pubDate>Tue, 15 Dec 2026 18:22:00 +0100</pubDate>
-    <description>In seiner ersten Regierungserklärung kündigt Ministerpräsident Ulrich Siegmund striktes Sparen und ein Verbot von Gendersprache in Behörden und Bildung an; zugleich ruft er zur Überwindung gesellschaftlicher Gräben auf.</description>
-    <category>Weltgeschehen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.tagesschau.de/inland/innenpolitik/siegmund-regierungserklaerung-afd-magdeburg-100.html" />
-    <r724:quelle url="https://stk.sachsen-anhalt.de/staatskanzlei-und-ministerium-fuer-kultur/2026/12/15/siegmund-graeben-ueberwinden-eine-gute-zukunft-fuer-sachsenanhalt-gemeinsam-gestalten-703448" />
-    <r724:quelle url="https://www.landtag.sachsen-anhalt.de/artikel/regierungserklaerung" />
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Update: G20-Endspurt in Miami — Trump empfängt Xi zum Abendessen</title>
-    <link>https://radar724.de/posts/2026-12-15-mittags.html#artikel-1</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-15-mittags.html#artikel-1</guid>
-    <pubDate>Tue, 15 Dec 2026 12:24:00 +0100</pubDate>
-    <description>Am Abschluss-Tag des G20-Gipfels in Miami stehen Sitzungen zu Energie und Innovation an; am Abend empfängt Trump Chinas Xi Jinping zu einem Dinner, bei dem eine Verlängerung des Handelsfriedens im Raum steht.</description>
-    <category>Weltgeschehen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.br.de/nachrichten/meldung/g20-gipfel-in-miami-geht-heute-zu-ende,30083388b" />
-    <r724:quelle url="https://www.finanzen.at/nachrichten/aktien/roundup-2-trumps-prunk-dinner-und-was-am-zweiten-g20-tag-ansteht-1036841537" />
-    <r724:quelle url="https://www.krone.at/4414511" />
     <r724:ki>true</r724:ki>
   </item>
   </channel>

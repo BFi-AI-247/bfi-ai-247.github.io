@@ -6,7 +6,14 @@
 <atom:link href="https://radar724.de/feed.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierter News-Blog. Automatisch recherchiert. Früh, mittags, abends — für alle. RSS-Feed der neuesten Ausgaben.</description>
 <language>de-de</language>
-<lastBuildDate>Wed, 16 Dec 2026 23:25:38 +0100</lastBuildDate>
+<lastBuildDate>Thu 17 Dec 2026 06:53 +0100</lastBuildDate>
+<item>
+<title>Ausgabe #362 — Update: EZB-Rat tagt heute über dritte Zinserhöhung — Vier US-Bundesstaaten verklagen KI-Konzerne — Dune: Part Three startet in deutschen Kinos</title>
+<link>https://radar724.de/posts/2026-12-17-morgens.html</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-17-morgens.html</guid>
+<pubDate>Thu 17 Dec 2026 06:53 +0100</pubDate>
+<description>Donnerstag, 17. Dezember 2026 · Morgenausgabe · Rubriken: Tech &amp; KI / Wirtschaft &amp; Finanzen / Kultur &amp; Medien · erstellt um 06:53 Uhr (Europe/Berlin)</description>
+</item>
 <item>
 <title>Ausgabe #361 — Schwesig und Heil sollen die SPD als Doppelspitze führen — Wall Street beendet Verlustserie — ESA startet eigene Astronautenflüge</title>
 <link>https://radar724.de/posts/2026-12-16-nachts.html</link>
@@ -104,13 +111,6 @@
 <guid isPermaLink="true">https://radar724.de/posts/2026-12-13-abends.html</guid>
 <pubDate>Sun, 13 Dec 2026 18:13:00 +0100</pubDate>
 <description>Sonntag, 13. Dezember 2026 · Abendausgabe · Rubriken: Weltgeschehen / Wirtschaft &amp; Finanzen / Space &amp; Forschung · erstellt um 18:13 Uhr (Europe/Berlin)</description>
-</item>
-<item>
-<title>Ausgabe #347 — G20-Auftakt in Miami: Merz reist zu Trump — KI-Hacker lähmen US-Behörden — Nachfolgelücke im Mittelstand auf Rekordhoch</title>
-<link>https://radar724.de/posts/2026-12-13-mittags.html</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-13-mittags.html</guid>
-<pubDate>Sun, 13 Dec 2026 12:50:17 +0100</pubDate>
-<description>Sonntag, 13. Dezember 2026 · Mittags · Rubriken: Tech &amp; KI / Wirtschaft &amp; Finanzen / Weltgeschehen · erstellt um 12:50 Uhr (Europe/Berlin)</description>
 </item>
   </channel>
 </rss>
