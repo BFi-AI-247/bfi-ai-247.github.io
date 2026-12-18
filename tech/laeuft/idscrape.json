@@ -3,6 +3,12 @@
   "job": "ID-Scrape",
   "laeufe": [
     {
+      "datum": "2026-12-18",
+      "ist_start": "2026-12-18T04:14:16+01:00",
+      "dauer_min": 5,
+      "status": "ok"
+    },
+    {
       "datum": "2026-12-17",
       "ist_start": "2026-12-17T03:52:58+01:00",
       "dauer_min": 2,
@@ -173,12 +179,6 @@
     {
       "datum": "2026-11-19",
       "ist_start": "2026-11-19T03:50:03+01:00",
-      "dauer_min": 3,
-      "status": "ok"
-    },
-    {
-      "datum": "2026-11-18",
-      "ist_start": "2026-11-18T04:23:31+01:00",
       "dauer_min": 3,
       "status": "ok"
     }
