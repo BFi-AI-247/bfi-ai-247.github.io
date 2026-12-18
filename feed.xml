@@ -6,7 +6,14 @@
 <atom:link href="https://radar724.de/feed.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierter News-Blog. Automatisch recherchiert. Früh, mittags, abends — für alle. RSS-Feed der neuesten Ausgaben.</description>
 <language>de-de</language>
-<lastBuildDate>Fri 18 Dec 2026 12:23 +0100</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 18:43:00 +0100</lastBuildDate>
+<item>
+<title>Ausgabe #368 — DAX beendet die Woche bei 25.465 Punkten — Bundesrat startet Prüfung eines AfD-Verbots — RKI meldet Beginn der Grippewelle</title>
+<link>https://radar724.de/posts/2026-12-18-abends.html</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-18-abends.html</guid>
+<pubDate>Fri, 18 Dec 2026 18:43:00 +0100</pubDate>
+<description>Freitag, 18. Dezember 2026 · Abends · Rubriken: Wirtschaft &amp; Finanzen / Weltgeschehen / Gesundheit &amp; Medizin · erstellt um 18:43 Uhr (Europe/Berlin)</description>
+</item>
 <item>
 <title>Ausgabe #367 — Bundesrat macht Weg frei für Spritpreisdeckel — Echtzeit-KI „Inkling“ in Preview — Japans Notenbank auf Zinskurs</title>
 <link>https://radar724.de/posts/2026-12-18-mittags.html</link>
@@ -104,13 +111,6 @@
 <guid isPermaLink="true">https://radar724.de/posts/2026-12-15-morgens.html</guid>
 <pubDate>Tue, 15 Dec 2026 07:02:00 +0100</pubDate>
 <description>Dienstag, 15. Dezember 2026 · Morgens · Rubriken: Tech &amp; KI / Weltgeschehen / Wirtschaft &amp; Finanzen · erstellt um 07:02 Uhr (Europe/Berlin)</description>
-</item>
-<item>
-<title>Ausgabe #353 — Update: Putin beendet G20-Schalte nach eigener Rede — Wall Street schließt schwach — Erdbeben-Suche in China weitgehend abgeschlossen</title>
-<link>https://radar724.de/posts/2026-12-14-nachts-2.html</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-14-nachts-2.html</guid>
-<pubDate>Mon, 14 Dec 2026 23:35:00 +0100</pubDate>
-<description>Montag, 14. Dezember 2026 · Nachts · Rubriken: Weltgeschehen / Wirtschaft &amp; Finanzen / Kultur &amp; Medien · erstellt um 23:35 Uhr (Europe/Berlin)</description>
 </item>
   </channel>
 </rss>

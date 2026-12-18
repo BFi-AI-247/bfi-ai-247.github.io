@@ -6,7 +6,128 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Fri 18 Dec 2026 12:23 +0100</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 18:43:00 +0100</lastBuildDate>
+<item>
+    <title>DAX beendet die Handelswoche 1,15 Prozent fester bei 25.465 Punkten — Wall Street zieht im Freitagshandel an</title>
+    <link>https://radar724.de/posts/2026-12-18-abends.html#artikel-1</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-abends.html#artikel-1</guid>
+    <pubDate>Fri, 18 Dec 2026 18:43:00 +0100</pubDate>
+    <description>Der deutsche Leitindex hat den Xetra-Handel bei 25.464,88 Punkten beendet, rund 290 Punkte über dem Vortag. Die Erholung nach dem EZB-Zinsschritt trug bis in den Wochenschluss; an der Wall Street lief es im Freitagshandel ebenfalls freundlich.</description>
+    <category>Wirtschaft &amp; Finanzen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-wohnungen-bauen-zinsen-100.html" />
+    <r724:quelle url="https://de.finance.yahoo.com/quote/%5EGDAXI/history/" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>Gestohlene Affenbrotbäume finden nach Schmuggel-Fall wieder festen Boden</title>
+    <link>https://radar724.de/posts/2026-12-18-abends.html#artikel-2</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-abends.html#artikel-2</guid>
+    <pubDate>Fri, 18 Dec 2026 18:43:00 +0100</pubDate>
+    <description>Fünf gestohlene und international geschmuggelte Affenbrotbäume sind wieder eingepflanzt worden. Der Fall hatte zuvor weltweit für Aufsehen gesorgt.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/ausland/afrika/baobabs-schmuggel-pflanzung-100.html" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>Baugenehmigungen legen im Oktober kräftig zu — 13,5 Prozent Plus</title>
+    <link>https://radar724.de/posts/2026-12-18-abends.html#artikel-3</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-abends.html#artikel-3</guid>
+    <pubDate>Fri, 18 Dec 2026 18:43:00 +0100</pubDate>
+    <description>Das Statistische Bundesamt meldet für Oktober rund 22.500 genehmigte Wohnungen, 13,5 Prozent mehr als im Vorjahresmonat. Von Januar bis Oktober waren es 212.800.</description>
+    <category>Wirtschaft &amp; Finanzen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_450_3111.html" />
+    <r724:quelle url="https://www.zeit.de/news/2026-12/18/baugenehmigungen-fuer-wohnungen-ziehen-wieder-an" />
+    <r724:quelle url="news-afp-20261218-5e25699a" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>IW-Prognose: Deutlich unter 200.000 neu gebaute Wohnungen in diesem Jahr</title>
+    <link>https://radar724.de/posts/2026-12-18-abends.html#artikel-4</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-abends.html#artikel-4</guid>
+    <pubDate>Fri, 18 Dec 2026 18:43:00 +0100</pubDate>
+    <description>Das Institut der deutschen Wirtschaft erwartet für 2026 nur rund 190.000 Fertigstellungen. Lange Abwicklungsdauern, Projektausfälle und verfallende Genehmigungen bremsen den Neubau.</description>
+    <category>Wirtschaft &amp; Finanzen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="news-afp-20261217-4aca53b3" />
+    <r724:quelle url="https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-wohnungen-bauen-zinsen-100.html" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>Brent nahe 90 Dollar: Ölpreis hält nach Tankerangriffen die Gewinne</title>
+    <link>https://radar724.de/posts/2026-12-18-abends.html#artikel-5</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-abends.html#artikel-5</guid>
+    <pubDate>Fri, 18 Dec 2026 18:43:00 +0100</pubDate>
+    <description>Ein Barrel Brent kostete am Freitagvormittag rund 88,47 US-Dollar, nach einem Kurssprung von gut 4 Prozent am Donnerstag. Für die Woche steuert der Preis auf rund 5 Prozent Plus zu.</description>
+    <category>Wirtschaft &amp; Finanzen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://admiralmarkets.com/de/analysen/traders-blog/oelpreis-brent-90-tanker-angriffe" />
+    <r724:quelle url="https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>Update: Bundesrat beschließt Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens</title>
+    <link>https://radar724.de/posts/2026-12-18-abends.html#artikel-6</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-abends.html#artikel-6</guid>
+    <pubDate>Fri, 18 Dec 2026 18:43:00 +0100</pubDate>
+    <description>Zwölf von 16 Ländern stimmten am Freitag für die Arbeitsgruppe, die bis November ergebnisoffen prüfen soll. Bayern und Sachsen-Anhalt lehnten ab; Dobrindt nannte die Initiative wenig zweckmäßig.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-100.html" />
+    <r724:quelle url="news-afp-20261218-66b0421b" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>Nach tödlichem Angriff auf UN-Posten: Nepal verurteilt israelischen Beschuss scharf</title>
+    <link>https://radar724.de/posts/2026-12-18-abends.html#artikel-7</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-abends.html#artikel-7</guid>
+    <pubDate>Fri, 18 Dec 2026 18:43:00 +0100</pubDate>
+    <description>Vier nepalesische Blauhelmsoldaten waren bei einem nach israelischen Angaben versehentlichen Angriff getötet worden. UN-Generalsekretär Guterres verurteilte die Tötung; der Sicherheitsrat befasst sich mit den Vorfällen.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="news-afp-20261217-0eba4395" />
+    <r724:quelle url="https://news.un.org/" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>Von der Leyen sagt Serbien nach Fabrik-Katastrophe 60 Millionen Euro zu</title>
+    <link>https://radar724.de/posts/2026-12-18-abends.html#artikel-8</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-abends.html#artikel-8</guid>
+    <pubDate>Fri, 18 Dec 2026 18:43:00 +0100</pubDate>
+    <description>Die EU-Kommissionspräsidentin sagte bei einem Besuch vor Ort zusätzliche 60 Millionen Euro für Säuberung, Wiederaufbau und Betroffenen-Hilfe zu.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="news-afp-20261217-9de64f46" />
+    <r724:quelle url="https://www.tagesschau.de/ausland/europa/serbien-explodierte-fabrik-100.html" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>RKI meldet stark steigende Influenza- und Coronafälle — Grippewelle deutet sich an</title>
+    <link>https://radar724.de/posts/2026-12-18-abends.html#artikel-9</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-abends.html#artikel-9</guid>
+    <pubDate>Fri, 18 Dec 2026 18:43:00 +0100</pubDate>
+    <description>Nach RKI-Angaben ist die Zahl der Influenzafälle stark gestiegen, auch Corona nimmt deutlich zu. Atemwegserkrankungen bewegen sich auf sehr hohem, für die Jahreszeit üblichem Niveau.</description>
+    <category>Gesundheit &amp; Medizin</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.rki.de/DE/Themen/Infektionskrankheiten/Akute-respiratorische-Erkrankungen/ARE-Bericht/are-bericht.html" />
+    <r724:quelle url="https://www.tagesschau.de/inland/gesellschaft/grippewelle-112.html" />
+    <r724:quelle url="news-afp-20261217-e653f563" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>1,91 Milliarden Euro Strafe: EU verhängt Buße gegen TikTok wegen Sucht-Design</title>
+    <link>https://radar724.de/posts/2026-12-18-abends.html#artikel-10</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-abends.html#artikel-10</guid>
+    <pubDate>Fri, 18 Dec 2026 18:43:00 +0100</pubDate>
+    <description>Die EU-Kommission bestraft TikTok wegen Verstoßes gegen den Digital Services Act. Das süchtig machende Design schade besonders der psychischen Gesundheit junger Nutzer.</description>
+    <category>Gesundheit &amp; Medizin</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://germany.representation.ec.europa.eu/nachrichten-und-veranstaltungen/pressemitteilungen/dsa-verstoss-von-tiktok-kommission-verhangt-geldbusse-von-191-milliarden-euro-2026-12-17_de" />
+    <r724:quelle url="news-afp-20261217-ecca0a87" />
+    <r724:ki>true</r724:ki>
+  </item>
 <item>
     <title>Bundesrat stimmt Spritpreisdeckel zu — Preisbremse kann im Januar starten</title>
     <link>https://radar724.de/posts/2026-12-18-mittags.html#artikel-1</link>
@@ -459,130 +580,5 @@
 <r724:quelle url="https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-ezb-zinsentscheid-konjunkturdaten-100.html" />
 <r724:ki>true</r724:ki>
 </item>
-<item>
-<title>OpenAI behauptet: KI-Modell hat die Beal-Vermutung bewiesen</title>
-<link>https://radar724.de/posts/2026-12-17-mittags.html#artikel-7</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-17-mittags.html#artikel-7</guid>
-<pubDate>Thu 17 Dec 2026 12:09 +0100</pubDate>
-<description>OpenAI meldet einen KI-Beweis der Beal-Vermutung — bereits die dritte solche Branchen-Behauptung seit September. Unabhängige Prüfungen stehen aus, immerhin soll der Beweis maschinell in Lean überprüfbar sein.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://de.euronews.com/2026/12/16/openai-modell-soll-beal-vermutung-gelost-haben-million-dollar-preis" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Digitalministerium wirbt für Gesundheits-KI Made in Germany</title>
-<link>https://radar724.de/posts/2026-12-17-mittags.html#artikel-8</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-17-mittags.html#artikel-8</guid>
-<pubDate>Thu 17 Dec 2026 12:09 +0100</pubDate>
-<description>Das Digitalministerium sieht in Forschung, Pharma und Universitätsmedizin eine starke Basis für deutsche Gesundheits-KI. Datensilos und fehlende Rechenleistung bremsen aus, fordert das Ministerium besser nutzbare Daten.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.heise.de/news/Digital-Health-Digitalministerium-will-Gesundheits-KI-Made-in-Germany-11561437.html" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Update: EZB-Rat tagt heute — dritte Zinserhöhung des Jahres erwartet</title>
-<link>https://radar724.de/posts/2026-12-17-morgens.html#artikel-1</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-17-morgens.html#artikel-1</guid>
-<pubDate>Thu 17 Dec 2026 06:53 +0100</pubDate>
-<description>Der EZB-Rat entscheidet am Donnerstag über die Geldpolitik. Erwartet wird die dritte Zinserhöhung des Jahres auf 2,75 Prozent Einlagensatz — die Inflation lag im November bei 3,7 Prozent.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://global.morningstar.com/de/wirtschaft/zinsentscheidung-der-ezb-was-ist-am-17-dezember-zu-erwarten" />
-  <r724:quelle url="https://www.n-tv.de/wirtschaft/der_boersen_tag/Der-Boersen-Tag-Donnerstag-17-Dezember-2026-id31654328.html" />
-  <r724:ki>true</r724:ki>
-  </item>
-<item>
-<title>Bank of England: Ökonomen gespalten, Geldmärkte sicher auf Zinsschritt</title>
-<link>https://radar724.de/posts/2026-12-17-morgens.html#artikel-2</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-17-morgens.html#artikel-2</guid>
-<pubDate>Thu 17 Dec 2026 06:53 +0100</pubDate>
-<description>Die Bank of England tagt am Donnerstag ebenfalls: Ökonomen sind gespalten (30 für Pause, 26 für Erhöhung), die Geldmärkte preisen eine Anhebung auf 4,25 Prozent aber fast sicher ein.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://admiralmarkets.com/de/wissen/articles/fundamental-analysys/bank-of-england-entscheidung-17-dezember-2026-vorschau" />
-  <r724:ki>true</r724:ki>
-  </item>
-<item>
-<title>Großer Verfallstag am Freitag: DAX rangiert weiter um die 25.000 Punkte</title>
-<link>https://radar724.de/posts/2026-12-17-morgens.html#artikel-3</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-17-morgens.html#artikel-3</guid>
-<pubDate>Thu 17 Dec 2026 06:53 +0100</pubDate>
-<description>Vor dem Großen Verfallstag am Freitag kämpft der DAX um die 25.000 Punkte. Der Mittwochsschluss lag bei 24.823 Punkten; Händler erwarten erhöhte Volatilität.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.n-tv.de/wirtschaft/der_boersen_tag/Der-Boersen-Tag-Donnerstag-17-Dezember-2026-id31654328.html" />
-  <r724:quelle url="https://www.kagels-trading.de/hexensabbat-boerse/" />
-  <r724:ki>true</r724:ki>
-  </item>
-<item>
-<title>Vier US-Bundesstaaten verklagen OpenAI, Anthropic und weitere KI-Konzerne</title>
-<link>https://radar724.de/posts/2026-12-17-morgens.html#artikel-4</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-17-morgens.html#artikel-4</guid>
-<pubDate>Thu 17 Dec 2026 06:53 +0100</pubDate>
-<description>Rhode Island, Kentucky, New Mexico und New Hampshire klagen gegen OpenAI, Anthropic, Google, Meta, SpaceX und chinesische Anbieter: Riskante KI soll erst nach unabhängigem Sicherheitsnachweis weiterentwickelt werden dürfen.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.heise.de/news/Neue-US-Klage-Vier-Bundesstaaten-fordern-besseren-Schutz-vor-KI-Katastrophen-11563627.html" />
-  <r724:quelle url="https://qz.com/states-sue-openai-anthropic-halt-ai-training-121626" />
-  <r724:ki>true</r724:ki>
-  </item>
-<item>
-<title>Apple fährt den Verkauf des Vision Pro deutlich zurück</title>
-<link>https://radar724.de/posts/2026-12-17-morgens.html#artikel-5</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-17-morgens.html#artikel-5</guid>
-<pubDate>Thu 17 Dec 2026 06:53 +0100</pubDate>
-<description>Apples 3.699-Dollar-Headset ist in fast allen US-Filialen nicht mehr abholbar; Beschäftigte sprechen von einem toten Produkt. Die Ambitionen verlagern sich zu KI-Brillen.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://finance.yahoo.com/technology/articles/apple-scales-back-vision-pro-175731901.html" />
-  <r724:quelle url="https://www.macrumors.com/2026/12/16/vision-pro-in-store-sales-dead/" />
-  <r724:ki>true</r724:ki>
-  </item>
-<item>
-<title>Google zahlt eine Milliarde Dollar und macht KI-Suche für Schulen abschaltbar</title>
-<link>https://radar724.de/posts/2026-12-17-morgens.html#artikel-6</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-17-morgens.html#artikel-6</guid>
-<pubDate>Thu 17 Dec 2026 06:53 +0100</pubDate>
-<description>Google zahlt eine Milliarde Dollar an die FTC und erlaubt Schulen und Eltern, KI-Funktionen der Suche abzuschalten — der größte COPPA-Vergleich der Geschichte.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://finance.yahoo.com/technology/ai/articles/exclusive-google-pay-1-billion-154453529.html" />
-  <r724:quelle url="https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/" />
-  <r724:ki>true</r724:ki>
-  </item>
-<item>
-<title>„Dune: Part Three“ startet heute in deutschen Kinos</title>
-<link>https://radar724.de/posts/2026-12-17-morgens.html#artikel-7</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-17-morgens.html#artikel-7</guid>
-<pubDate>Thu 17 Dec 2026 06:53 +0100</pubDate>
-<description>Denis Villeneuves Trilogie-Abschluss läuft ab dem 17. Dezember in deutschen Kinos. Erste Reaktionen feiern Robert Pattinson als Dunkelmann und die Optik des Films.</description>
-<category>Kultur &amp; Medien</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.warnerbros.de/de-de/filme/dune-part-three" />
-  <r724:quelle url="https://variety.com/2026/film/news/dune-3-first-reactions-chalamet-zendaya-villeneuve-1236961067/" />
-  <r724:ki>true</r724:ki>
-  </item>
-<item>
-<title>ABBA-Komponist Benny Andersson wird 80</title>
-<link>https://radar724.de/posts/2026-12-17-morgens.html#artikel-8</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-17-morgens.html#artikel-8</guid>
-<pubDate>Thu 17 Dec 2026 06:53 +0100</pubDate>
-<description>Der ABBA-Komponist aus Stockholm ist am 16. Dezember 80 Jahre alt geworden; deutsche Radiosender haben den Geburtstag gewürdigt.</description>
-<category>Kultur &amp; Medien</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.ndr.de/903/ndr-903-kulturjournal-vom-16122026,audio-3660888.html" />
-  <r724:ki>true</r724:ki>
-  </item>
-
-
-
-
-
-
-
-
-
   </channel>
 </rss>
