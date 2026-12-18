@@ -6,7 +6,97 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Thu 17 Dec 2026 23:26 +0100</lastBuildDate>
+<lastBuildDate>Fri 18 Dec 2026 06:13 +0100</lastBuildDate>
+<item>
+    <title>Anthropic zahlt bis zu 100 Millionen Dollar für die Prüfung von 270 KI-Forschungsvermutungen</title>
+    <link>https://radar724.de/posts/2026-12-18-morgens.html#artikel-1</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-morgens.html#artikel-1</guid>
+    <pubDate>Fri, 18 Dec 2026 06:13:00 +0100</pubDate>
+    <description>Der KI-Anbieter Anthropic veröffentlicht 270 biologische Vermutungen, die Claude-Agenten in öffentlichen Daten gefunden haben. Für ihre experimentelle Prüfung stellt das Unternehmen bis zu 100 Millionen Dollar bereit. Es sind Hypothesen, keine bewiesenen Entdeckungen.</description>
+    <category>Tech &amp; KI</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:ki>true</r724:ki>
+</item>
+<item>
+    <title>Bundestag schließt Lücke beim Rentenausgleich nach Scheidung</title>
+    <link>https://radar724.de/posts/2026-12-18-morgens.html#artikel-2</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-morgens.html#artikel-2</guid>
+    <pubDate>Fri, 18 Dec 2026 06:13:00 +0100</pubDate>
+    <description>Der Bundestag hat das Recht des Versorgungsausgleichs geändert: Nach einer Scheidung können vergessene Rentenansprüche künftig nachträglich ausgeglichen werden.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:ki>true</r724:ki>
+</item>
+<item>
+    <title>Mistral kündigt Mistral 5 an: Zwei offene Modelle gemeinsam mit Nvidia</title>
+    <link>https://radar724.de/posts/2026-12-18-morgens.html#artikel-3</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-morgens.html#artikel-3</guid>
+    <pubDate>Fri, 18 Dec 2026 06:13:00 +0100</pubDate>
+    <description>Mistral hat zwei offene Modelle in der Vorschau veröffentlicht, die mit Nvidia vortrainiert wurden. Nano kommt mit 95 Milliarden Parametern auf eine einzige Hopper-GPU, Flash auf 422 Milliarden. Die Gewichte sind offen abrufbar.</description>
+    <category>Tech &amp; KI</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:ki>true</r724:ki>
+</item>
+<item>
+    <title>Apple schließt Speicherchip-Partnerschaft mit Micron über 8,5 Milliarden Dollar</title>
+    <link>https://radar724.de/posts/2026-12-18-morgens.html#artikel-4</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-morgens.html#artikel-4</guid>
+    <pubDate>Fri, 18 Dec 2026 06:13:00 +0100</pubDate>
+    <description>Apple und Micron haben eine Speicherchip-Partnerschaft über 8,5 Milliarden Dollar geschlossen. Der Speicher soll in den USA gefertigt werden, Micron investiert zudem in Virginia. Speicheraktien profitierten von der Nachricht.</description>
+    <category>Tech &amp; KI</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:ki>true</r724:ki>
+</item>
+<item>
+    <title>US-Kongress überstimmt Trumps Veto: Epstein-Gesetz kann in Kraft treten</title>
+    <link>https://radar724.de/posts/2026-12-18-morgens.html#artikel-5</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-morgens.html#artikel-5</guid>
+    <pubDate>Fri, 18 Dec 2026 06:13:00 +0100</pubDate>
+    <description>Repräsentantenhaus und Senat haben Trumps Veto gegen das Epstein-Gesetz mit großer Mehrheit überstimmt. Das Gesetz zur Freigabe weiterer Akten kann damit in Kraft treten.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:ki>true</r724:ki>
+</item>
+<item>
+    <title>Zehn Länder beantragen Prüfung eines AfD-Verbotsverfahrens — Bundesrat berät</title>
+    <link>https://radar724.de/posts/2026-12-18-morgens.html#artikel-6</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-morgens.html#artikel-6</guid>
+    <pubDate>Fri, 18 Dec 2026 06:13:00 +0100</pubDate>
+    <description>Zehn Bundesländer beantragen im Bundesrat, die Erfolgsaussichten eines AfD-Verbotsverfahrens prüfen zu lassen. Eine Prüfung wäre der erste mögliche Schritt zu einem Antrag beim Bundesverfassungsgericht.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:ki>true</r724:ki>
+</item>
+<item>
+    <title>Wehrübungen für Reservisten werden künftig verpflichtend</title>
+    <link>https://radar724.de/posts/2026-12-18-morgens.html#artikel-7</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-morgens.html#artikel-7</guid>
+    <pubDate>Fri, 18 Dec 2026 06:13:00 +0100</pubDate>
+    <description>Der Bundestag hat das Reservestärkungsgesetz beschlossen: Reservistinnen und Reservisten können künftig zu Wehrübungen verpflichtet werden. Die Reserve ist zentraler Baustein der personellen Stärkung der Bundeswehr.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:ki>true</r724:ki>
+</item>
+<item>
+    <title>Bundestag beschließt Investitionspflicht für Streamingdienste wie Netflix und Disney</title>
+    <link>https://radar724.de/posts/2026-12-18-morgens.html#artikel-8</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-morgens.html#artikel-8</guid>
+    <pubDate>Fri, 18 Dec 2026 06:13:00 +0100</pubDate>
+    <description>Der Bundestag hat eine Investitionspflicht für Streamingdienste wie Netflix und Disney beschlossen. Die Anbieter sollen einen Teil ihrer Mittel in deutsche und europäische Produktionen stecken. Der Bundesrat muss noch zustimmen.</description>
+    <category>Kultur &amp; Medien</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:ki>true</r724:ki>
+</item>
+<item>
+    <title>Steven Spielberg wird 80 — und plant seinen ersten Western</title>
+    <link>https://radar724.de/posts/2026-12-18-morgens.html#artikel-9</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-morgens.html#artikel-9</guid>
+    <pubDate>Fri, 18 Dec 2026 06:13:00 +0100</pubDate>
+    <description>Steven Spielberg wird 80 Jahre alt. Der Regisseur von „Der weiße Hai“ bis „Schindlers Liste“ plant Berichten zufolge als nächstes seinen ersten Western.</description>
+    <category>Kultur &amp; Medien</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:ki>true</r724:ki>
+</item>
 <item>
     <title>Chip-Rally beflügelt die Wall Street: S&amp;P 500 feiert seinen zweitbesten Tag des Jahres</title>
     <link>https://radar724.de/posts/2026-12-17-nachts.html#artikel-1</link>
@@ -480,116 +570,6 @@
 <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
   <r724:quelle url="https://www.wiwo.de/technologie/digitale-welt/raumfahrt-spacex-darf-eine-million-satelliten-fuer-ki-rechenzentren-ins-all-bringen/100272813.html">https://www.wiwo.de/technologie/digitale-welt/raumfahrt-spacex-darf-eine-million-satelliten-fuer-ki-rechenzentren-ins-all-bringen/100272813.html</r724:quelle>
   <r724:quelle url="https://www.tagesschau.de/wirtschaft/unternehmen/spacex-eine-million-satelliten-100.html">https://www.tagesschau.de/wirtschaft/unternehmen/spacex-eine-million-satelliten-100.html</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Update: Zweite Austauschetappe abgeschlossen — je 502 weitere Gefangene frei</title>
-<link>https://radar724.de/posts/2026-12-16-abends.html#artikel-1</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-16-abends.html#artikel-1</guid>
-<pubDate>Wed, 16 Dec 2026 19:03:32 +0100</pubDate>
-<description>Zum zweiten Tag haben Russland und die Ukraine je 502 Gefangene ausgetauscht. Vor Weihnachten sollen laut US-Vermittlern rund 1.400 weitere je Seite folgen.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-130.html">https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-130.html</r724:quelle>
-  <r724:quelle url="https://de.marketscreener.com/boerse-nachrichten/ukraine-und-russland-tauschen-unter-us-aufsicht-tausende-gefangene-aus-ce7850dfd080f125">https://de.marketscreener.com/boerse-nachrichten/ukraine-und-russland-tauschen-unter-us-aufsicht-tausende-gefangene-aus-ce7850dfd080f125</r724:quelle>
-  <r724:quelle url="https://de.nachrichten.yahoo.com/ukraine-russland-tauschen-hunderte-kriegsgefangene-142705605.html">https://de.nachrichten.yahoo.com/ukraine-russland-tauschen-hunderte-kriegsgefangene-142705605.html</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Thailand nimmt in feierlicher Zeremonie Abschied von Königin Sirikit</title>
-<link>https://radar724.de/posts/2026-12-16-abends.html#artikel-2</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-16-abends.html#artikel-2</guid>
-<pubDate>Wed, 16 Dec 2026 19:03:32 +0100</pubDate>
-<description>Mehr als ein Jahr nach ihrem Tod ist die frühere Königin Sirikit in Bangkok eingeäschert worden. König Vajiralongkorn und Königin Suthida führten den Trauerzug an.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/ausland/asien/thailand-abschied-einaescherung-koenigin-sirikit-100.html">https://www.tagesschau.de/ausland/asien/thailand-abschied-einaescherung-koenigin-sirikit-100.html</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Update: DAX schließt 1,3 Prozent tiefer bei 24.823 Punkten</title>
-<link>https://radar724.de/posts/2026-12-16-abends.html#artikel-3</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-16-abends.html#artikel-3</guid>
-<pubDate>Wed, 16 Dec 2026 19:03:32 +0100</pubDate>
-<description>Zum Xetra-Schluss notierte der DAX bei 24.823,37 Punkten, 1,27 Prozent unter dem Vortagesschluss. Der Index rutschte unter die 200-Tage-Linie.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://live.deutsche-boerse.com/index/DAX?mic=XETR">https://live.deutsche-boerse.com/index/DAX?mic=XETR</r724:quelle>
-  <r724:quelle url="https://www.onvista.de/news/2026/12-16-roundup-aktien-frankfurt-schluss-dax-rutscht-weiter-ab-0-10-26593354">https://www.onvista.de/news/2026/12-16-roundup-aktien-frankfurt-schluss-dax-rutscht-weiter-ab-0-10-26593354</r724:quelle>
-  <r724:quelle url="https://www.finanzen.net/nachricht/aktien/aktien-frankfurt-schluss-dax-rutscht-weiter-ab-16121228">https://www.finanzen.net/nachricht/aktien/aktien-frankfurt-schluss-dax-rutscht-weiter-ab-16121228</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>EU und Indien unterzeichnen Freihandelsabkommen — die ehrgeizigste Marktöffnung, die Indien je gewährt hat</title>
-<link>https://radar724.de/posts/2026-12-16-abends.html#artikel-4</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-16-abends.html#artikel-4</guid>
-<pubDate>Wed, 16 Dec 2026 19:03:32 +0100</pubDate>
-<description>In Brüssel haben die EU und Indien ihr Freihandelsabkommen unterzeichnet. EU-Ausfuhren nach Indien sollen bis 2037 um rund 54 Prozent steigen.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://germany.representation.ec.europa.eu/nachrichten-und-veranstaltungen/pressemitteilungen/eu-und-indien-unterzeichnen-wegweisendes-freihandelsabkommen-2026-12-16_de">https://germany.representation.ec.europa.eu/nachrichten-und-veranstaltungen/pressemitteilungen/eu-und-indien-unterzeichnen-wegweisendes-freihandelsabkommen-2026-12-16_de</r724:quelle>
-  <r724:quelle url="https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html">https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html</r724:quelle>
-  <r724:quelle url="https://www.tagesschau.de/wirtschaft/eu-indien-freihandelsabkommen-102.html">https://www.tagesschau.de/wirtschaft/eu-indien-freihandelsabkommen-102.html</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>ADAC: Gesunkene Rohölpreise kommen an den Zapfsäulen kaum an</title>
-<link>https://radar724.de/posts/2026-12-16-abends.html#artikel-5</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-16-abends.html#artikel-5</guid>
-<pubDate>Wed, 16 Dec 2026 19:03:32 +0100</pubDate>
-<description>Super E10 kostet weiter 1,842 Euro je Liter, Diesel 2,056 Euro. Der ADAC kritisiert, dass günstigeres Rohöl kaum an der Zapfsäule ankommt.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://presse.adac.de/meldungen/adac-ev/verkehr/diesel-weiterhin-zu-teuer.html">https://presse.adac.de/meldungen/adac-ev/verkehr/diesel-weiterhin-zu-teuer.html</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Anthropic: 43.000 KI-Agenten gleichzeitig im Einsatz — acht Agenten je Mitarbeitendem</title>
-<link>https://radar724.de/posts/2026-12-16-abends.html#artikel-6</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-16-abends.html#artikel-6</guid>
-<pubDate>Wed, 16 Dec 2026 19:03:32 +0100</pubDate>
-<description>Auf der meistgenutzten internen Plattform liefen im Oktober rund 43.000 Agenten bei 5.300 Mitarbeitenden. Drei Viertel arbeiten in Teams von zehn oder mehr.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.anthropic.com/institute/scaling-agents">https://www.anthropic.com/institute/scaling-agents</r724:quelle>
-  <r724:quelle url="https://thenextweb.com/news/anthropic-ai-agents-43000-outnumber-employees">https://thenextweb.com/news/anthropic-ai-agents-43000-outnumber-employees</r724:quelle>
-  <r724:quelle url="https://tech.yahoo.com/ai/claude/articles/ai-agents-anthropic-now-outnumber-170500002.html">https://tech.yahoo.com/ai/claude/articles/ai-agents-anthropic-now-outnumber-170500002.html</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Google startet kostenlosen Gemini-Agenten in vier Ländern</title>
-<link>https://radar724.de/posts/2026-12-16-abends.html#artikel-7</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-16-abends.html#artikel-7</guid>
-<pubDate>Wed, 16 Dec 2026 19:03:32 +0100</pubDate>
-<description>Google rolliert seinen Gemini-Agenten kostenlos in den USA, Kanada, Australien und Südkorea aus. Er erledigt Hintergrundaufgaben und verschickt morgens ein Briefing.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.techrepublic.com/article/news-google-gemini-agent-rollout/">https://www.techrepublic.com/article/news-google-gemini-agent-rollout/</r724:quelle>
-  <r724:quelle url="https://ai.info/news/google-gemini-agent-free-four-countries">https://ai.info/news/google-gemini-agent-free-four-countries</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Update: US-Gesandte Kushner und Witkoff zur zweiten Austauschetappe in Belarus eingetroffen</title>
-<link>https://radar724.de/posts/2026-12-16-mittags.html#artikel-1</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-16-mittags.html#artikel-1</guid>
-<pubDate>Wed, 16 Dec 2026 12:14:00 +0100</pubDate>
-<description>Am zweiten Tag des größten Gefangenenaustauschs sind die US-Unterhändler Kushner und Witkoff in Gomel eingetroffen. Insgesamt sind rund 3.400 Gefangene an zwei Tagen geplant. Gleichzeitig gehen russische Angriffe auf die Ukraine weiter.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"></r724:quelle>
-<r724:quelle url="https://www.onvista.de/news/2026/12-16-us-gesandte-zu-russisch-ukrainischem-gefangenenaustausch-in-belarus-eingetroffen-0-20-26593059"></r724:quelle>
-<r724:quelle url="https://www.tagesschau.de/ausland/europa/gefangenenaustausch-ukraine-russland-110.html"></r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>EuGH verkündet Urteil zur Bildungsdiskriminierung von Roma-Kindern in der Slowakei</title>
-<link>https://radar724.de/posts/2026-12-16-mittags.html#artikel-2</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-16-mittags.html#artikel-2</guid>
-<pubDate>Wed, 16 Dec 2026 12:14:00 +0100</pubDate>
-<description>Der Europäische Gerichtshof hat sein Urteil in der Vertragsverletzungsklage der Kommission gegen die Slowakei verkündet. Es geht um die Unterbringung von Roma-Kindern in Sonderschulen und ihre Segregation. Es ist die erste solche Klage zu einer strukturellen Ungleichheit.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://curia.europa.eu/site/jcms/p1_1000090955/de/urteil-c-799/23-kommission/slowakei"></r724:quelle>
 <r724:ki>true</r724:ki>
 </item>
   </channel>
