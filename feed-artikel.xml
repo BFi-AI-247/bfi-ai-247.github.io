@@ -6,7 +6,121 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Fri 18 Dec 2026 06:13 +0100</lastBuildDate>
+<lastBuildDate>Fri 18 Dec 2026 12:23 +0100</lastBuildDate>
+<item>
+    <title>Bundesrat stimmt Spritpreisdeckel zu — Preisbremse kann im Januar starten</title>
+    <link>https://radar724.de/posts/2026-12-18-mittags.html#artikel-1</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-mittags.html#artikel-1</guid>
+    <pubDate>Fri, 18 Dec 2026 12:22:00 +0100</pubDate>
+    <description>Die Länderkammer hat der Preisbremse an der Zapfsäule zugestimmt. Nach Zugeständnissen der Bundesregierung an die Länder wurde ein Vermittlungsausschuss vermieden; der Deckel kann zum Jahreswechsel starten.</description>
+    <category>Wirtschaft &amp; Finanzen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/inland/innenpolitik/bundesrat-spritpreisdeckel-zustimmung-100.html">https://www.tagesschau.de/inland/innenpolitik/bundesrat-spritpreisdeckel-zustimmung-100.html</r724:quelle>
+    <r724:quelle url="https://www.n-tv.de/wirtschaft/Bundesrat-beschliesst-Spritpreisdeckel-ohne-Umweg-id31659781.html">https://www.n-tv.de/wirtschaft/Bundesrat-beschliesst-Spritpreisdeckel-ohne-Umweg-id31659781.html</r724:quelle>
+    <r724:quelle url="https://www.zeit.de/politik/deutschland/2026-12/spritpreisdeckel-benzinpreis-diesel-bundeskartellamt-bundesrat-gxe">https://www.zeit.de/politik/deutschland/2026-12/spritpreisdeckel-benzinpreis-diesel-bundeskartellamt-bundesrat-gxe</r724:quelle>
+    <r724:ki>true</r724:ki>
+</item>
+<item>
+    <title>Thinking Machines Lab öffnet Echtzeit-Modell „Inkling“ für erste Tester</title>
+    <link>https://radar724.de/posts/2026-12-18-mittags.html#artikel-2</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-mittags.html#artikel-2</guid>
+    <pubDate>Fri, 18 Dec 2026 12:22:00 +0100</pubDate>
+    <description>Mira Muratis Thinking Machines Lab hat sein Echtzeit-Modell „Inkling Interaction“ in einer begrenzten Vorschau veröffentlicht. Das Modell hört, spricht und sieht Video und Bildschirm gleichzeitig.</description>
+    <category>Tech &amp; KI</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/">https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/</r724:quelle>
+    <r724:quelle url="https://insight.tmcnet.com/insight/thinking-machines-lab-delivers-on-its-real-time-ai-plans-mxssk9il">https://insight.tmcnet.com/insight/thinking-machines-lab-delivers-on-its-real-time-ai-plans-mxssk9il</r724:quelle>
+    <r724:quelle url="https://trustthebench.com/news/thinking-machines-inkling-interaction-preview">https://trustthebench.com/news/thinking-machines-inkling-interaction-preview</r724:quelle>
+    <r724:ki>true</r724:ki>
+</item>
+<item>
+    <title>Anthropic startet Diktierfunktion „Quick Write“ für den Desktop</title>
+    <link>https://radar724.de/posts/2026-12-18-mittags.html#artikel-3</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-mittags.html#artikel-3</guid>
+    <pubDate>Fri, 18 Dec 2026 12:22:00 +0100</pubDate>
+    <description>Anthropic startet die Beta einer Diktierfunktion für die Desktop-App: „Quick Write“ tippt Gesprochenes direkt in andere Anwendungen, in rund 60 Sprachen.</description>
+    <category>Tech &amp; KI</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://claude.com/resources/articles/talk-instead-of-type">https://claude.com/resources/articles/talk-instead-of-type</r724:quelle>
+    <r724:quelle url="https://www.cnbctv18.com/technology/anthropic-claude-dictation-tool-live-translation-voice-features-20056726.htm">https://www.cnbctv18.com/technology/anthropic-claude-dictation-tool-live-translation-voice-features-20056726.htm</r724:quelle>
+    <r724:quelle url="https://www.straitstimes.com/world/united-states/anthropic-rolls-out-dictation-tool-for-desktop-expands-language-support">https://www.straitstimes.com/world/united-states/anthropic-rolls-out-dictation-tool-for-desktop-expands-language-support</r724:quelle>
+    <r724:ki>true</r724:ki>
+</item>
+<item>
+    <title>DAX zum Handelsmittag moderat im Plus — Erholung nach EZB-Entscheid hält an</title>
+    <link>https://radar724.de/posts/2026-12-18-mittags.html#artikel-4</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-mittags.html#artikel-4</guid>
+    <pubDate>Fri, 18 Dec 2026 12:22:00 +0100</pubDate>
+    <description>Der DAX stand am Freitagsmittag rund ein halbes Prozent im Plus bei etwa 25.301 Punkten. Damit setzt sich die Erholung nach dem EZB-Zinsentscheid vom Vortag fort.</description>
+    <category>Wirtschaft &amp; Finanzen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/wirtschaft/boersenkurse/de0008469008-204422780/">https://www.tagesschau.de/wirtschaft/boersenkurse/de0008469008-204422780/</r724:quelle>
+    <r724:quelle url="https://live.deutsche-boerse.com/index/DAX?mic=XETR">https://live.deutsche-boerse.com/index/DAX?mic=XETR</r724:quelle>
+    <r724:ki>true</r724:ki>
+</item>
+<item>
+    <title>Bank von Japan hebt Leitzins auf 1,5 Prozent — höchstes Niveau seit 31 Jahren</title>
+    <link>https://radar724.de/posts/2026-12-18-mittags.html#artikel-5</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-mittags.html#artikel-5</guid>
+    <pubDate>Fri, 18 Dec 2026 12:22:00 +0100</pubDate>
+    <description>Die Bank of Japan hebt ihren Leitzins von 1,25 auf 1,5 Prozent — der höchste Stand seit 1995 und bereits die dritte Erhöhung in diesem Jahr.</description>
+    <category>Wirtschaft &amp; Finanzen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://de.euronews.com/2026/12/18/bank-von-japan-hebt-leitzins-auf-15-prozent-hochster-stand-seit-31-jahren">https://de.euronews.com/2026/12/18/bank-von-japan-hebt-leitzins-auf-15-prozent-hochster-stand-seit-31-jahren</r724:quelle>
+    <r724:quelle url="https://www.onvista.de/news/2026/12-18-bank-of-japan-erhoeht-zinsen-und-signalisiert-weitere-schritte-0-20-26594179">https://www.onvista.de/news/2026/12-18-bank-of-japan-erhoeht-zinsen-und-signalisiert-weitere-schritte-0-20-26594179</r724:quelle>
+    <r724:quelle url="https://japannews.yomiuri.co.jp/business/economy/20261218-364611/">https://japannews.yomiuri.co.jp/business/economy/20261218-364611/</r724:quelle>
+    <r724:ki>true</r724:ki>
+</item>
+<item>
+    <title>Netflix sichert sich US-Rechte der Fußball-Weltmeisterschaften bis 2034</title>
+    <link>https://radar724.de/posts/2026-12-18-mittags.html#artikel-6</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-mittags.html#artikel-6</guid>
+    <pubDate>Fri, 18 Dec 2026 12:22:00 +0100</pubDate>
+    <description>Netflix sichert sich die US-Rechte an den Fußball-Weltmeisterschaften bis 2034. Laut Branchendienst kostet der größte Sport-Deal der Konzerngeschichte fast vier Milliarden Dollar.</description>
+    <category>Wirtschaft &amp; Finanzen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/wirtschaft/digitales/netflix-wm-uebertragung-usa-100.html">https://www.tagesschau.de/wirtschaft/digitales/netflix-wm-uebertragung-usa-100.html</r724:quelle>
+    <r724:quelle url="https://variety.com/2026/sports/news/netflix-announces-fifa-men-world-cup-deal-2030-2034-1236978381/">https://variety.com/2026/sports/news/netflix-announces-fifa-men-world-cup-deal-2030-2034-1236978381/</r724:quelle>
+    <r724:quelle url="https://de.euronews.com/2026/12/18/netflix-sichert-sich-us-rechte-an-wm-2030-und-2034-der-manner">https://de.euronews.com/2026/12/18/netflix-sichert-sich-us-rechte-an-wm-2030-und-2034-der-manner</r724:quelle>
+    <r724:ki>true</r724:ki>
+</item>
+<item>
+    <title>Krim-Brücke erneut Ziel ukrainischer Angriffe — Verkehr eingestellt</title>
+    <link>https://radar724.de/posts/2026-12-18-mittags.html#artikel-7</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-mittags.html#artikel-7</guid>
+    <pubDate>Fri, 18 Dec 2026 12:22:00 +0100</pubDate>
+    <description>Nach russischen Angaben hat die Ukraine erneut die Krim-Brücke angegriffen; der Verkehr über das Bauwerk wurde eingestellt. Die Armee nutzt die Brücke auch für Militärtransporte.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/ausland/europa/ukraine-russland-krimbruecke-104.html">https://www.tagesschau.de/ausland/europa/ukraine-russland-krimbruecke-104.html</r724:quelle>
+    <r724:quelle url="https://de.euronews.com/2026/12/18/ukraine-angriff-auf-luhansk-drei-tote-explosionen-nahe-krim-brucke">https://de.euronews.com/2026/12/18/ukraine-angriff-auf-luhansk-drei-tote-explosionen-nahe-krim-brucke</r724:quelle>
+    <r724:ki>true</r724:ki>
+</item>
+<item>
+    <title>Acht Staaten beraten in Berlin über sichere Seewege (Format E4-R4)</title>
+    <link>https://radar724.de/posts/2026-12-18-mittags.html#artikel-8</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-mittags.html#artikel-8</guid>
+    <pubDate>Fri, 18 Dec 2026 12:22:00 +0100</pubDate>
+    <description>Acht Staaten beraten in Berlin über Diplomatie und sichere Seewege. Im Format E4-R4 treffen vier europäische Länder auf vier Regionalmächte — Themen sind Schwarzes Meer, Hormuz und das Rote Meer.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/inland/innenpolitik/diplomatie-treffen-berlin-100.html">https://www.tagesschau.de/inland/innenpolitik/diplomatie-treffen-berlin-100.html</r724:quelle>
+    <r724:quelle url="https://www.poppress.de/de/e4-r4-treffen-in-berlin-beraet-ueber-diplomatie-und-sichere-seewege-47656/">https://www.poppress.de/de/e4-r4-treffen-in-berlin-beraet-ueber-diplomatie-und-sichere-seewege-47656/</r724:quelle>
+    <r724:ki>true</r724:ki>
+</item>
+<item>
+    <title>Update: Dobrindt will Richtergremium statt Arbeitsgruppe im AfD-Prüfverfahren</title>
+    <link>https://radar724.de/posts/2026-12-18-mittags.html#artikel-9</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-mittags.html#artikel-9</guid>
+    <pubDate>Fri, 18 Dec 2026 12:22:00 +0100</pubDate>
+    <description>Zehn Länder beantragen eine Arbeitsgruppe zum AfD-Verbotsverfahren — Innenminister Dobrindt schlägt stattdessen ein unabhängiges Richtergremium vor und erntet Kritik.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-gegenvorschlag-dobrindt-100.html">https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-gegenvorschlag-dobrindt-100.html</r724:quelle>
+    <r724:quelle url="https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101583300/debatte-um-afd-verbot-dobrindt-richtergremium-soll-parteien-pruefen.html">https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101583300/debatte-um-afd-verbot-dobrindt-richtergremium-soll-parteien-pruefen.html</r724:quelle>
+    <r724:quelle url="https://www.zeit.de/news/2026-12/18/laender-antrag-zur-afd-kritik-an-dobrindts-gegenvorschlag">https://www.zeit.de/news/2026-12/18/laender-antrag-zur-afd-kritik-an-dobrindts-gegenvorschlag</r724:quelle>
+    <r724:ki>true</r724:ki>
+</item>
 <item>
     <title>Anthropic zahlt bis zu 100 Millionen Dollar für die Prüfung von 270 KI-Forschungsvermutungen</title>
     <link>https://radar724.de/posts/2026-12-18-morgens.html#artikel-1</link>
@@ -461,116 +575,14 @@
   <r724:quelle url="https://www.ndr.de/903/ndr-903-kulturjournal-vom-16122026,audio-3660888.html" />
   <r724:ki>true</r724:ki>
   </item>
-<item>
-<title>Schwesig tritt mit Heil an: SPD-Gremien nominieren einstimmig die Doppelspitze</title>
-<link>https://radar724.de/posts/2026-12-16-nachts.html#artikel-1</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-16-nachts.html#artikel-1</guid>
-<pubDate>Wed, 16 Dec 2026 23:25:38 +0100</pubDate>
-<description>Präsidium und Bundesvorstand der SPD nominieren Manuela Schwesig und Hubertus Heil einstimmig für die Doppelspitze. Der Bundesparteitag entscheidet Mitte Januar.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-100.html">https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-100.html</r724:quelle>
-  <r724:quelle url="https://www.br.de/nachrichten/deutschland-welt/spd-vorsitz-schwesig-will-mit-hubertus-heil-die-partei-fuehren,VdxZGAj">https://www.br.de/nachrichten/deutschland-welt/spd-vorsitz-schwesig-will-mit-hubertus-heil-die-partei-fuehren,VdxZGAj</r724:quelle>
-  <r724:quelle url="https://www.mdr.de/nachrichten/deutschland/politik/schwesig-heil-doppelspitze,spd-858">https://www.mdr.de/nachrichten/deutschland/politik/schwesig-heil-doppelspitze,spd-858</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Afghanistan-Aufnahmeprogramm: Weitere gefährdete Familien erreichen Deutschland</title>
-<link>https://radar724.de/posts/2026-12-16-nachts.html#artikel-2</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-16-nachts.html#artikel-2</guid>
-<pubDate>Wed, 16 Dec 2026 23:25:38 +0100</pubDate>
-<description>Vier Familien und eine Frau durften nach Deutschland einreisen. Mehrere Hundert Menschen aus den Aufnahmeprogrammen warten weiterhin auf ihre Ausreise.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/inland/innenpolitik/afghanistan-aufnahmeprogramm-106.html">https://www.tagesschau.de/inland/innenpolitik/afghanistan-aufnahmeprogramm-106.html</r724:quelle>
-  <r724:quelle url="https://freiheitsrechte.org/ueber-die-gff/presse/pressemitteilungen-der-gesellschaft-fur-freiheitsrechte/druck-auf-dobrindt-rettet-menschenleben-afghanische-familien-reisen-nach-deutschland-ein">https://freiheitsrechte.org/ueber-die-gff/presse/pressemitteilungen-der-gesellschaft-fur-freiheitsrechte/druck-auf-dobrindt-rettet-menschenleben-afghanische-familien-reisen-nach-deutschland-ein</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Vier UN-Soldaten bei israelischem Beschuss im Süden Syriens getötet</title>
-<link>https://radar724.de/posts/2026-12-16-nachts.html#artikel-3</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-16-nachts.html#artikel-3</guid>
-<pubDate>Wed, 16 Dec 2026 23:25:38 +0100</pubDate>
-<description>Bei israelischem Artilleriebeschuss im Süden Syriens sterben vier Blauhelmsoldaten. Israels Militär spricht von einem unabsichtlichen Treffer.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.n-tv.de/politik/Versehen-Israels-Militaer-toetet-vier-UN-Soldaten-in-Syrien-id31653307.html">https://www.n-tv.de/politik/Versehen-Israels-Militaer-toetet-vier-UN-Soldaten-in-Syrien-id31653307.html</r724:quelle>
-  <r724:quelle url="https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html">https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html</r724:quelle>
-  <r724:quelle url="https://orf.at/stories/3451260/">https://orf.at/stories/3451260/</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Sachsen-Anhalt bringt Kündigung der Medienstaatsverträge auf den Weg</title>
-<link>https://radar724.de/posts/2026-12-16-nachts.html#artikel-4</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-16-nachts.html#artikel-4</guid>
-<pubDate>Wed, 16 Dec 2026 23:25:38 +0100</pubDate>
-<description>Mit den Stimmen von AfD und BSW beschließt der Landtag einen ersten Antrag zur Kündigung der medienrechtlichen Staatsverträge.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.zdfheute.de/politik/deutschland/medien-staatsvertraege-sachsen-anhalt-landtag-afd-kuendigung-100.html">https://www.zdfheute.de/politik/deutschland/medien-staatsvertraege-sachsen-anhalt-landtag-afd-kuendigung-100.html</r724:quelle>
-  <r724:quelle url="https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-medienstaatsvertraege-kuendigung-100.html">https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-medienstaatsvertraege-kuendigung-100.html</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Wall Street beendet Verlustserie: Chip-Rally hebt den Dow um 200 Punkte</title>
-<link>https://radar724.de/posts/2026-12-16-nachts.html#artikel-5</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-16-nachts.html#artikel-5</guid>
-<pubDate>Wed, 16 Dec 2026 23:25:38 +0100</pubDate>
-<description>Dow, S&amp;P 500 und Nasdaq schließen deutlich höher. Chipwerte wie AMD führen nach Signalen zu mehr US-Chipexporten nach China.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.aktiencheck.de/artikel/wall-street-schlussstaende-dow-sp-500-nasdaq-16-dezember-2026">https://www.aktiencheck.de/artikel/wall-street-schlussstaende-dow-sp-500-nasdaq-16-dezember-2026</r724:quelle>
-  <r724:quelle url="https://finance.yahoo.com/markets/article/semiconductor-stocks-rise-after-china-says-trump-vows-to-cooperate-in-chip-sector-134537489.html">https://finance.yahoo.com/markets/article/semiconductor-stocks-rise-after-china-says-trump-vows-to-cooperate-in-chip-sector-134537489.html</r724:quelle>
-  <r724:quelle url="https://apnews.com/article/g20-trump-xi-china-chips-lutnick-6a3237aa5d5662e831e13795d972e7eb">https://apnews.com/article/g20-trump-xi-china-chips-lutnick-6a3237aa5d5662e831e13795d972e7eb</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Vor dem Donnerstagstermin: EZB dürfte Zinsen erneut anheben</title>
-<link>https://radar724.de/posts/2026-12-16-nachts.html#artikel-6</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-16-nachts.html#artikel-6</guid>
-<pubDate>Wed, 16 Dec 2026 23:25:38 +0100</pubDate>
-<description>Die Märkte rechnen fest mit der dritten Zinserhöhung des Jahres. Offen ist, ob der Leitzins damit seinen Gipfel erreicht.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/wirtschaft/finanzen/mittags-mb-ezb-100.html">https://www.tagesschau.de/wirtschaft/finanzen/mittags-mb-ezb-100.html</r724:quelle>
-  <r724:quelle url="https://global.morningstar.com/de/wirtschaft/zinsentscheidung-der-ezb-was-ist-am-17-dezember-zu-erwarten">https://global.morningstar.com/de/wirtschaft/zinsentscheidung-der-ezb-was-ist-am-17-dezember-zu-erwarten</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Reiche stockt Gasvorsorge für den Winter auf</title>
-<link>https://radar724.de/posts/2026-12-16-nachts.html#artikel-7</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-16-nachts.html#artikel-7</guid>
-<pubDate>Wed, 16 Dec 2026 23:25:38 +0100</pubDate>
-<description>Wirtschaftsministerin Reiche kündigt eine Sonderausschreibung an, um die Gasversorgung angesichts niedriger Speicherstände abzusichern.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.t-online.de/finanzen/energie/id_101581026/gas-probleme-im-winter-katherina-reiche-greift-in-markt-ein.html">https://www.t-online.de/finanzen/energie/id_101581026/gas-probleme-im-winter-katherina-reiche-greift-in-markt-ein.html</r724:quelle>
-  <r724:quelle url="https://www.tagesschau.de/wirtschaft/energie/gasversorgung-reiche-winter-100.html">https://www.tagesschau.de/wirtschaft/energie/gasversorgung-reiche-winter-100.html</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Update: ESA-Ministerrat in Rom — Startschuss für europäische Astronautenflüge</title>
-<link>https://radar724.de/posts/2026-12-16-nachts.html#artikel-8</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-16-nachts.html#artikel-8</guid>
-<pubDate>Wed, 16 Dec 2026 23:25:38 +0100</pubDate>
-<description>Die ESA-Staaten widmen 260 Millionen Euro um. In zehn Jahren soll ein Europäer mit europäischer Technik ins All fliegen.</description>
-<category>Space &amp; Forschung</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/ausland/europa/esa-raumfahrt-europa-100.html">https://www.tagesschau.de/ausland/europa/esa-raumfahrt-europa-100.html</r724:quelle>
-  <r724:quelle url="https://www.ad-hoc-news.de/wissenschaft/esa-beschliesst-in-rom-260-millionen-euro-fuer-astronautenfluege/70676201">https://www.ad-hoc-news.de/wissenschaft/esa-beschliesst-in-rom-260-millionen-euro-fuer-astronautenfluege/70676201</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>USA erlauben SpaceX eine Million Satelliten für KI-Rechenzentren</title>
-<link>https://radar724.de/posts/2026-12-16-nachts.html#artikel-9</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-16-nachts.html#artikel-9</guid>
-<pubDate>Wed, 16 Dec 2026 23:25:38 +0100</pubDate>
-<description>Die FCC genehmigt Musks Plan für orbitale Rechenzentren. Ziel ist Rechenleistung für Künstliche Intelligenz direkt im All.</description>
-<category>Space &amp; Forschung</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.wiwo.de/technologie/digitale-welt/raumfahrt-spacex-darf-eine-million-satelliten-fuer-ki-rechenzentren-ins-all-bringen/100272813.html">https://www.wiwo.de/technologie/digitale-welt/raumfahrt-spacex-darf-eine-million-satelliten-fuer-ki-rechenzentren-ins-all-bringen/100272813.html</r724:quelle>
-  <r724:quelle url="https://www.tagesschau.de/wirtschaft/unternehmen/spacex-eine-million-satelliten-100.html">https://www.tagesschau.de/wirtschaft/unternehmen/spacex-eine-million-satelliten-100.html</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
+
+
+
+
+
+
+
+
+
   </channel>
 </rss>

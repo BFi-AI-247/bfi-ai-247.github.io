@@ -6,7 +6,14 @@
 <atom:link href="https://radar724.de/feed.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierter News-Blog. Automatisch recherchiert. Früh, mittags, abends — für alle. RSS-Feed der neuesten Ausgaben.</description>
 <language>de-de</language>
-<lastBuildDate>Fri 18 Dec 2026 06:13 +0100</lastBuildDate>
+<lastBuildDate>Fri 18 Dec 2026 12:23 +0100</lastBuildDate>
+<item>
+<title>Ausgabe #367 — Bundesrat macht Weg frei für Spritpreisdeckel — Echtzeit-KI „Inkling“ in Preview — Japans Notenbank auf Zinskurs</title>
+<link>https://radar724.de/posts/2026-12-18-mittags.html</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-18-mittags.html</guid>
+<pubDate>Fri, 18 Dec 2026 12:22:00 +0100</pubDate>
+<description>Freitag, 18. Dezember 2026 · Mittags · Rubriken: Tech &amp; KI / Wirtschaft &amp; Finanzen / Weltgeschehen · erstellt um 12:22 Uhr (Europe/Berlin)</description>
+</item>
 <item>
 <title>Ausgabe #366 — Anthropic bietet 100 Millionen Dollar für KI-Forschungsideen — Kongress überstimmt Trumps Epstein-Veto — Spielberg wird 80</title>
 <link>https://radar724.de/posts/2026-12-18-morgens.html</link>
@@ -104,13 +111,6 @@
 <guid isPermaLink="true">https://radar724.de/posts/2026-12-14-nachts-2.html</guid>
 <pubDate>Mon, 14 Dec 2026 23:35:00 +0100</pubDate>
 <description>Montag, 14. Dezember 2026 · Nachts · Rubriken: Weltgeschehen / Wirtschaft &amp; Finanzen / Kultur &amp; Medien · erstellt um 23:35 Uhr (Europe/Berlin)</description>
-</item>
-<item>
-<title>Ausgabe #352 — Update: G20 startet mit Putin am Videoschirm — Erdbeben-Rettung in China bei Minusgraden — DAX zum Wochenauftakt kaum erholt</title>
-<link>https://radar724.de/posts/2026-12-14-abends.html</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-14-abends.html</guid>
-<pubDate>Mon, 14 Dec 2026 18:15:00 +0100</pubDate>
-<description>Montag, 14. Dezember 2026 · Abends · Rubriken: Weltgeschehen / Wirtschaft &amp; Finanzen / Tech &amp; KI · erstellt um 18:15 Uhr (Europe/Berlin)</description>
 </item>
   </channel>
 </rss>
