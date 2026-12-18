@@ -6,7 +6,106 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Fri, 18 Dec 2026 18:43:00 +0100</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 23:32:00 +0100</lastBuildDate>
+<item>
+    <title>KI-gestützter Angriff auf die Kryptografie des Internets: Forscher aus Peking rüttelt mit kostenlosen KI-Modellen an der Web-Verschlüsselung</title>
+    <link>https://radar724.de/posts/2026-12-18-nachts.html#artikel-1</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-nachts.html#artikel-1</guid>
+    <pubDate>Fri, 18 Dec 2026 23:32:00 +0100</pubDate>
+    <description>Ein Postdoktorand der Tsinghua-Universität hat mit frei verfügbaren KI-Modellen einen neuen klassischen Angriff auf elliptische Kurven entwickeln lassen. Der Algorithmus ist noch rund acht Millionen Mal langsamer als der beste bekannte Angriff — der Forscher warnt dennoch vor der Zukunft der KI.</description>
+    <category>Tech &amp; KI</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>Walross-Dame Antje kehrt ins Fernsehen zurück — der NDR lässt seine Kult-Figur mit Stift und KI neu aufleben</title>
+    <link>https://radar724.de/posts/2026-12-18-nachts.html#artikel-2</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-nachts.html#artikel-2</guid>
+    <pubDate>Fri, 18 Dec 2026 23:32:00 +0100</pubDate>
+    <description>Der NDR holt sein legendäres Pausenfilm-Walross zurück: «Antjes Enkelin», handgezeichnet und KI-animiert, ist seit Donnerstag in weihnachtlichen Trailern zu sehen. Weitere Auftritte sind für 2027 geplant.</description>
+    <category>Kultur &amp; Medien</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.ndr.de/der_ndr/presse/mitteilungen/nachwuchs-beim-ndr-antjes-enkelin-fuehrt-die-geschichte-einer-kultfigur-fort,pressemeldungndr-872.html" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>US-Demokraten legen Zehn-Punkte-Plan für ein «KI-Grundrechtsgesetz» vor — Abstimmung früh im neuen Kongress angekündigt</title>
+    <link>https://radar724.de/posts/2026-12-18-nachts.html#artikel-3</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-nachts.html#artikel-3</guid>
+    <pubDate>Fri, 18 Dec 2026 23:32:00 +0100</pubDate>
+    <description>Fraktionschef Hakeem Jeffries hat ein zehnpunktiges Rahmenwerk zur KI-Regulierung vorgestellt. Kern sind verpflichtende Prüfungen fortschrittlicher Modelle vor dem Einsatz; über eine Resolution soll der neue Kongress früh abstimmen.</description>
+    <category>Tech &amp; KI</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>Amerikaner blicken 2026 deutlich kritischer auf Künstliche Intelligenz als noch vor zwei Jahren</title>
+    <link>https://radar724.de/posts/2026-12-18-nachts.html#artikel-4</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-nachts.html#artikel-4</guid>
+    <pubDate>Fri, 18 Dec 2026 23:32:00 +0100</pubDate>
+    <description>Laut Pew Research Center haben sich die Ansichten der US-Bevölkerung zu KI 2026 verschlechtert. Mehr Menschen als 2024 befürchten, dass sich die Technologie zu schnell entwickelt und Schaden anrichtet.</description>
+    <category>Tech &amp; KI</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>Außenminister beraten in Berlin über sichere Seewege — «Wir brauchen eine diplomatische Lösung»</title>
+    <link>https://radar724.de/posts/2026-12-18-nachts.html#artikel-5</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-nachts.html#artikel-5</guid>
+    <pubDate>Fri, 18 Dec 2026 23:32:00 +0100</pubDate>
+    <description>Acht Nationen aus Europa und der Golf-Region berieten in Berlin über bedrohte Handelsrouten: Schwarzes Meer, Strasse von Hormus und Bab al-Mandab. Bundesaußenminister Wadephul warb für Dialog und Deeskalation.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/inland/aussenministertreffen-berlin-100.html" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>Beitrittskurs beschleunigt sich: EU öffnet der Ukraine und Moldau formell die letzten Verhandlungsblöcke</title>
+    <link>https://radar724.de/posts/2026-12-18-nachts.html#artikel-6</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-nachts.html#artikel-6</guid>
+    <pubDate>Fri, 18 Dec 2026 23:32:00 +0100</pubDate>
+    <description>Am Freitag eröffnete die EU mit der Ukraine und Moldau die letzten offenen Verhandlungscluster. Zuvor hatte Ungarn sein Veto zurückgezogen; Moldau überholt die Ukraine auf dem Zeitplan.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/enlargement-eu-opens-accession-negotiations-with-ukraine-on-the-remaining-two-clusters/" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>UN-Menschenrechtschef Türk schlägt Alarm: Rund eine Million Menschen in der belagerten jemenitischen Stadt Taiz</title>
+    <link>https://radar724.de/posts/2026-12-18-nachts.html#artikel-7</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-nachts.html#artikel-7</guid>
+    <pubDate>Fri, 18 Dec 2026 23:32:00 +0100</pubDate>
+    <description>UN-Menschenrechtschef Volker Türk warnte vor einer humanitären Katastrophe für rund eine Million Menschen in der von Huthi-Milizen eingeschlossenen Stadt Taiz und appellierte für offene Versorgungskorridore.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.ohchr.org/en/press-releases/2026/12/yemen-turk-raises-alarm-trapped-civilians-facing-catastrophic-plight" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>Historischer Doppelschlag geplant: SpaceX will am Sonntag erstmals beide Starship-Stufen zurückholen</title>
+    <link>https://radar724.de/posts/2026-12-18-nachts.html#artikel-8</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-nachts.html#artikel-8</guid>
+    <pubDate>Fri, 18 Dec 2026 23:32:00 +0100</pubDate>
+    <description>Beim sechzehnten Starship-Testflug am Sonntag will SpaceX erstmals beide Raketenstufen wieder einfangen — Booster und Raumschiff. Gelingt es, wäre es die erste vollständige Bergung eines orbitalen Raketensystems. An Bord: 24 Starlink-V3-Satelliten.</description>
+    <category>Space &amp; Forschung</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://aerospaceglobalnews.com/news/spacex-targets-double-starship-catch-flight-16/" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>Update: ESA-Rat beschliesst 7,9-Milliarden-Haushalt für 2027 — Mitgliedstaaten billigen die Ergebnisse des Rom-Treffens zur bemannten Raumfahrt</title>
+    <link>https://radar724.de/posts/2026-12-18-nachts.html#artikel-9</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-nachts.html#artikel-9</guid>
+    <pubDate>Fri, 18 Dec 2026 23:32:00 +0100</pubDate>
+    <description>Die ESA-Mitgliedstaaten haben den Agenturhaushalt für 2027 mit 7,9 Milliarden Euro beschlossen und dabei die Ergebnisse des Rom-Treffens zur bemannten Raumfahrt gebilligt. Ziel bleibt ein europäisches Crew-Raumschiff bis 2036.</description>
+    <category>Space &amp; Forschung</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.esa.int/articles/key-outcomes-of-the-353rd-esa-council-meeting" />
+    <r724:ki>true</r724:ki>
+  </item>
 <item>
     <title>DAX beendet die Handelswoche 1,15 Prozent fester bei 25.465 Punkten — Wall Street zieht im Freitagshandel an</title>
     <link>https://radar724.de/posts/2026-12-18-abends.html#artikel-1</link>
@@ -478,107 +577,5 @@
     <r724:quelle url="https://www.srf.ch/news/international/machtkampf-auf-den-philippinen-vizepraesidentin-sara-duterte-des-amtes-enthoben" />
     <r724:ki>true</r724:ki>
   </item>
-<item>
-    <title>EU-Gipfel ernennt Pablo Hernández de Cos zum nächsten EZB-Präsidenten</title>
-    <link>https://radar724.de/posts/2026-12-17-abends.html#artikel-6</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-17-abends.html#artikel-6</guid>
-    <pubDate>Thu 17 Dec 2026 18:26 +0100</pubDate>
-    <description>Die EU-Staats- und Regierungschefs haben den Spanier Pablo Hernández de Cos formell zum nächsten EZB-Präsidenten ernannt. Im Februar tritt er die Nachfolge von Christine Lagarde an.</description>
-    <category>Weltgeschehen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/pablo-hernandez-de-cos-appointed-president-of-the-european-central-bank/" />
-    <r724:quelle url="https://www.tagesschau.de/wirtschaft/weltwirtschaft/ezb-chef-100.html" />
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>NASA-Sonde IMAP entdeckt faserige Struktur am Rand des Sonnensystems</title>
-    <link>https://radar724.de/posts/2026-12-17-abends.html#artikel-7</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-17-abends.html#artikel-7</guid>
-    <pubDate>Thu 17 Dec 2026 18:26 +0100</pubDate>
-    <description>Die NASA-Sonde IMAP hat am Rand der Heliosphäre ein faseriges Gebilde entdeckt. Es deutet darauf hin, dass die Grenze des Sonnensystems gewellt und ständig im Umbau ist.</description>
-    <category>Space &amp; Forschung</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.derstandard.de/story/3000000354350/nasa-sonde-entdeckt-unbekannte-struktur-am-rand-des-sonnensystems" />
-    <r724:quelle url="https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/" />
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>BepiColombo getrennt: Erstmals umkreisen zwei Raumsonden gleichzeitig den Merkur</title>
-    <link>https://radar724.de/posts/2026-12-17-abends.html#artikel-8</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-17-abends.html#artikel-8</guid>
-    <pubDate>Thu 17 Dec 2026 18:26 +0100</pubDate>
-    <description>Die europäisch-japanische Mission BepiColombo hat ihre beiden Orbiter MPO und Mio getrennt. Seither umkreisen erstmals zwei Raumsonden den innersten Planeten des Sonnensystems.</description>
-    <category>Space &amp; Forschung</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury" />
-    <r724:quelle url="https://global.jaxa.jp/press/2026/12/20261214-1_e.html" />
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-<title>BGH stellt dem EuGH Grundsatzfragen zum KI-Training mit Fotografien</title>
-<link>https://radar724.de/posts/2026-12-17-mittags.html#artikel-1</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-17-mittags.html#artikel-1</guid>
-<pubDate>Thu 17 Dec 2026 12:09 +0100</pubDate>
-<description>Der Bundesgerichtshof will von Luxemburg geklärt wissen, wann die Nutzung von Fotografien für KI-Trainingsdatensätze urheberrechtlich zulässig ist. Es geht um Text-and-Data-Mining-Schranken und die Abgrenzung zur wissenschaftlichen Forschung. Die Entscheidung könnte die Rechtsgrundlage des KI-Trainings in Europa prägen.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026255.html" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>DHB-Frauen drehen Halbfinal-Ticket gegen die Niederlande</title>
-<link>https://radar724.de/posts/2026-12-17-mittags.html#artikel-2</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-17-mittags.html#artikel-2</guid>
-<pubDate>Thu 17 Dec 2026 12:09 +0100</pubDate>
-<description>Deutschlands Handballerinnen bleiben bei der EM ungeschlagen: Nach einem Halbzeitrückstand setzen sie sich mit 31:29 gegen die Niederlande durch. Als Gruppenerster trifft die DHB-Auswahl im Halbfinale auf Ungarn und meidet vorerst Norwegen.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.sportschau.de/handball/frauen-em/deutschland-holt-gruppensieg-und-geht-norwegen-aus-dem-weg,spielbericht-niederlande-deutschland-100.html" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Thailand nimmt mit großer Zeremonie Abschied von Königin Sirikit</title>
-<link>https://radar724.de/posts/2026-12-17-mittags.html#artikel-3</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-17-mittags.html#artikel-3</guid>
-<pubDate>Thu 17 Dec 2026 12:09 +0100</pubDate>
-<description>In Bangkok ist die frühere Königin Sirikit eingeäschert worden. Zehntausende säumten den Trauerzug, die Regierung hatte den Tag zum Feiertag erklärt. Die Trauerfeierlichkeiten dauern bis Samstag an.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.tagesschau.de/ausland/asien/thailand-abschied-einaescherung-koenigin-sirikit-100.html" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Macron stellt sich in Paris hinter Selenskyj — europäische Raketenabwehr nimmt Form an</title>
-<link>https://radar724.de/posts/2026-12-17-mittags.html#artikel-4</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-17-mittags.html#artikel-4</guid>
-<pubDate>Thu 17 Dec 2026 12:09 +0100</pubDate>
-<description>Macron widerspricht Trumps Zweifel am ukrainischen Friedenswillen und leitet mit Selenskyj die Raketenabwehr-Koalition. Das europäische System Freyja könnte Anfang 2027 erste Abfangtests absolvieren.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://de.euronews.com/2026/12/16/macron-kontert-trump-ukraine-kapitulation-souveranitatsverlust" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>ifo-Geschäftsklima steigt im Dezember leicht auf 90,7 Punkte</title>
-<link>https://radar724.de/posts/2026-12-17-mittags.html#artikel-5</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-17-mittags.html#artikel-5</guid>
-<pubDate>Thu 17 Dec 2026 12:09 +0100</pubDate>
-<description>Die deutsche Konjunkturstimmung hat sich minimal verbessert: Der ifo-Index klettert auf 90,7 Punkte. Die Elektroindustrie boomt, die Autoindustrie bleibt in der Krise, die Erholung ist verhalten.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.ifo.de/fakten/2026-12-17/ifo-geschaeftsklimaindex-leicht-gestiegen-dezember-2026" />
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>DAX startet über 25.000 Punkten — Markt wartet auf EZB-Entscheid</title>
-<link>https://radar724.de/posts/2026-12-17-mittags.html#artikel-6</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-17-mittags.html#artikel-6</guid>
-<pubDate>Thu 17 Dec 2026 12:09 +0100</pubDate>
-<description>Gute US-Halbleiter-Vorgaben tragen den DAX zurück über die 25.000-Punkte-Marke. Um 14.15 Uhr fällt der EZB-Zinsentscheid, eine dritte Erhöhung des Jahres gilt als wahrscheinlich.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-ezb-zinsentscheid-konjunkturdaten-100.html" />
-<r724:ki>true</r724:ki>
-</item>
   </channel>
 </rss>
