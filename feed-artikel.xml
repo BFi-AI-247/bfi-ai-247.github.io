@@ -6,7 +6,99 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Sat, 19 Dec 2026 18:31:07 +0100</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 23:41:00 +0100</lastBuildDate>
+  <item>
+    <title>Revolutionsgarden kündigen „neue Phase der Kontrolle“ in der Straße von Hormus an — mehrere Tanker treffen auf Minen</title>
+<link>https://radar724.de/posts/2026-12-19-nachts.html#artikel-1</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-19-nachts.html#artikel-1</guid>
+    <pubDate>Sat, 19 Dec 2026 23:41:00 +0100</pubDate>
+    <description>In und um die Straße von Hormus sind binnen zwei Tagen mindestens sechs Tanker angegriffen worden. Irans Revolutionsgarden sprechen von Minentreffern auf nicht genehmigten Routen — die USA widersprechen.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://de.euronews.com/2026/12/19/ircg-kontrollphase-tanker-strasse-von-hormus-minen">https://de.euronews.com/2026/12/19/ircg-kontrollphase-tanker-strasse-von-hormus-minen</r724:quelle>
+    <r724:ki>true</r724:ki>
+</item>
+  <item>
+    <title>Grundsatzfrage zum KI-Training geht nach Luxemburg: BGH legt den LAION-Streit dem EuGH vor</title>
+<link>https://radar724.de/posts/2026-12-19-nachts.html#artikel-2</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-19-nachts.html#artikel-2</guid>
+    <pubDate>Sat, 19 Dec 2026 23:41:00 +0100</pubDate>
+    <description>Der Bundesgerichtshof hat die entscheidenden Fragen zum KI-Training mit fremden Fotografien dem EuGH vorgelegt. Klärungsbedarf besteht vor allem bei der Wissenschaftsschranke für Text und Data Mining.</description>
+    <category>Tech &amp; KI</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://medien-internet-und-recht.de/volltext.php?mir_dok_id=3621">https://medien-internet-und-recht.de/volltext.php?mir_dok_id=3621</r724:quelle>
+    <r724:quelle url="https://www.otto-schmidt.de/news/wirtschaftsrecht/eugh-vorlage-zur-urheberrechtlichen-zulassigkeit-der-vervielfaeltigung-einer-fotografie-bei-der-erstellung-eines-datensatzes-fur-ki-training-2026-12-18.html">https://www.otto-schmidt.de/news/wirtschaftsrecht/eugh-vorlage-zur-urheberrechtlichen-zulassigkeit-der-vervielfaeltigung-einer-fotografie-bei-der-erstellung-eines-datensatzes-fur-ki-training-2026-12-18.html</r724:quelle>
+    <r724:quelle url="https://dejure.org/dienste/vernetzung/rechtsprechung?Gericht=BGH&amp;Datum=17.12.2026&amp;Aktenzeichen=I%20ZR%20281%2F25">https://dejure.org/dienste/vernetzung/rechtsprechung?Gericht=BGH&amp;Datum=17.12.2026&amp;Aktenzeichen=I%20ZR%20281%2F25</r724:quelle>
+    <r724:ki>true</r724:ki>
+</item>
+  <item>
+    <title>EU-Kommission plant Regeln gegen den „Chef-Algorithmus“ — Quality Jobs Act soll Menschen die letzten Entscheidungen vorbehalten</title>
+<link>https://radar724.de/posts/2026-12-19-nachts.html#artikel-3</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-19-nachts.html#artikel-3</guid>
+    <pubDate>Sat, 19 Dec 2026 23:41:00 +0100</pubDate>
+    <description>Brüssel schlägt Regeln für menschenzentriertes algorithmisches Management vor. Bedeutende Entscheidungen wie Kündigungen sollen Menschen vorbehalten bleiben; rund 48 Millionen Beschäftigte in der EU sind betroffen.</description>
+    <category>Tech &amp; KI</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://employment-social-affairs.ec.europa.eu/news/commission-proposes-quality-jobs-act-strengthen-workers-rights-and-give-businesses-clearer-rules-2026-12-15_en">https://employment-social-affairs.ec.europa.eu/news/commission-proposes-quality-jobs-act-strengthen-workers-rights-and-give-businesses-clearer-rules-2026-12-15_en</r724:quelle>
+    <r724:ki>true</r724:ki>
+</item>
+  <item>
+    <title>Zehn Jahre nach dem Anschlag auf den Breitscheidplatz: Berlin gedenkt der dreizehn Toten</title>
+<link>https://radar724.de/posts/2026-12-19-nachts.html#artikel-4</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-19-nachts.html#artikel-4</guid>
+    <pubDate>Sat, 19 Dec 2026 23:41:00 +0100</pubDate>
+    <description>Bei einer ökumenischen Andacht in der Kaiser-Wilhelm-Gedächtniskirche wurde der 13 Todesopfer von 2016 gedacht. Bundespräsident Steinmeier kritisierte den damaligen Mangel an Hilfsangeboten.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/inland/gesellschaft/gedenken-10-jahre-attentat-breitscheidplatz-100.html">https://www.tagesschau.de/inland/gesellschaft/gedenken-10-jahre-attentat-breitscheidplatz-100.html</r724:quelle>
+    <r724:quelle url="https://www.tagesschau.de/inland/regional/brandenburg/rbb-zehn-jahre-nach-dem-anschlag-gedenken-am-breitscheidplatz-100.html">https://www.tagesschau.de/inland/regional/brandenburg/rbb-zehn-jahre-nach-dem-anschlag-gedenken-am-breitscheidplatz-100.html</r724:quelle>
+    <r724:ki>true</r724:ki>
+</item>
+  <item>
+    <title>Zehnte Protestrunde in Frankreich endet mit fast siebenhundert Festnahmen</title>
+<link>https://radar724.de/posts/2026-12-19-nachts.html#artikel-5</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-19-nachts.html#artikel-5</guid>
+    <pubDate>Sat, 19 Dec 2026 23:41:00 +0100</pubDate>
+    <description>Nach Angaben des Innenministeriums gingen rund 73.000 Menschen gegen soziale Ungleichheit und hohe Preise auf die Straße. 70.000 Sicherheitskräfte waren im Einsatz, 662 Festnahmen wurden gezählt.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/ausland/europa/frankreich-proteste-262.html">https://www.tagesschau.de/ausland/europa/frankreich-proteste-262.html</r724:quelle>
+    <r724:ki>true</r724:ki>
+</item>
+  <item>
+    <title>Mehr als 35 Jahre Haft für Luigi Mangione — Urteil im Fall des getöteten UnitedHealthcare-Chefs</title>
+<link>https://radar724.de/posts/2026-12-19-nachts.html#artikel-6</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-19-nachts.html#artikel-6</guid>
+    <pubDate>Sat, 19 Dec 2026 23:41:00 +0100</pubDate>
+    <description>Ein Bundesgericht in New York verurteilte den 28-Jährigen wegen Stalkings mit Todesfolge zu 35 Jahren und fünf Monaten. Ein weiteres Mordverfahren in New York steht noch aus.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/ausland/amerika/luigi-mangione-haft-100.html">https://www.tagesschau.de/ausland/amerika/luigi-mangione-haft-100.html</r724:quelle>
+    <r724:quelle url="https://de.euronews.com/2026/12/19/luigi-mangione-35-jahre-haft-totung-unitedhealthcare-ceo">https://de.euronews.com/2026/12/19/luigi-mangione-35-jahre-haft-totung-unitedhealthcare-ceo</r724:quelle>
+    <r724:ki>true</r724:ki>
+</item>
+  <item>
+    <title>Update: Atemwegsinfekte auf sehr hohem Niveau — RKI-Wochenbericht zeigt steigende Werte bei Corona und Grippe</title>
+<link>https://radar724.de/posts/2026-12-19-nachts.html#artikel-7</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-19-nachts.html#artikel-7</guid>
+    <pubDate>Sat, 19 Dec 2026 23:41:00 +0100</pubDate>
+    <description>Rund 8,1 Millionen Menschen erkrankten binnen einer Woche neu an einer akuten Atemwegserkrankung. Corona- und Grippewerte steigen deutlich, die Grippewelle gilt offiziell noch nicht als begonnen.</description>
+    <category>Gesundheit &amp; Medizin</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.rki.de/DE/Themen/Forschung-und-Forschungsdaten/Sentinels-Surveillance-Panel/GrippeWeb/Aktueller-Wochenbericht/aktueller-wochenbericht-node.html">https://www.rki.de/DE/Themen/Forschung-und-Forschungsdaten/Sentinels-Surveillance-Panel/GrippeWeb/Aktueller-Wochenbericht/aktueller-wochenbericht-node.html</r724:quelle>
+    <r724:ki>true</r724:ki>
+</item>
+  <item>
+    <title>Vitamin D im Winter messen? Schwedische Studie warnt vor Fehlalarm bei niedrigen Spiegeln</title>
+<link>https://radar724.de/posts/2026-12-19-nachts.html#artikel-8</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-19-nachts.html#artikel-8</guid>
+    <pubDate>Sat, 19 Dec 2026 23:41:00 +0100</pubDate>
+    <description>Niedrige Vitamin-D-Werte im Winter sind einer schwedischen Studie zufolge meist kein behandlungsbedürftiger Mangel. Aussagekräftig ist demnach vor allem eine Messung im Sommer.</description>
+    <category>Gesundheit &amp; Medizin</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://science.orf.at/stories/3238507/">https://science.orf.at/stories/3238507/</r724:quelle>
+    <r724:ki>true</r724:ki>
+</item>
 <item>
     <title>Außenminister beraten in Berlin über Iran-Krieg und sichere Seewege</title>
     <link>https://radar724.de/posts/2026-12-19-abends.html#artikel-1</link>
@@ -499,106 +591,5 @@
     <r724:quelle url="https://news.un.org/" />
     <r724:ki>true</r724:ki>
   </item>
-<item>
-    <title>Von der Leyen sagt Serbien nach Fabrik-Katastrophe 60 Millionen Euro zu</title>
-<link>https://radar724.de/posts/2026-12-18-abends.html#artikel-8</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-abends.html#artikel-8</guid>
-    <pubDate>Fri, 18 Dec 2026 18:43:00 +0100</pubDate>
-    <description>Die EU-Kommissionspräsidentin sagte bei einem Besuch vor Ort zusätzliche 60 Millionen Euro für Säuberung, Wiederaufbau und Betroffenen-Hilfe zu.</description>
-    <category>Weltgeschehen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="news-afp-20261217-9de64f46" />
-    <r724:quelle url="https://www.tagesschau.de/ausland/europa/serbien-explodierte-fabrik-100.html" />
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>RKI meldet stark steigende Influenza- und Coronafälle — Grippewelle deutet sich an</title>
-<link>https://radar724.de/posts/2026-12-18-abends.html#artikel-9</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-abends.html#artikel-9</guid>
-    <pubDate>Fri, 18 Dec 2026 18:43:00 +0100</pubDate>
-    <description>Nach RKI-Angaben ist die Zahl der Influenzafälle stark gestiegen, auch Corona nimmt deutlich zu. Atemwegserkrankungen bewegen sich auf sehr hohem, für die Jahreszeit üblichem Niveau.</description>
-    <category>Gesundheit &amp; Medizin</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.rki.de/DE/Themen/Infektionskrankheiten/Akute-respiratorische-Erkrankungen/ARE-Bericht/are-bericht.html" />
-    <r724:quelle url="https://www.tagesschau.de/inland/gesellschaft/grippewelle-112.html" />
-    <r724:quelle url="news-afp-20261217-e653f563" />
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>1,91 Milliarden Euro Strafe: EU verhängt Buße gegen TikTok wegen Sucht-Design</title>
-<link>https://radar724.de/posts/2026-12-18-abends.html#artikel-10</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-abends.html#artikel-10</guid>
-    <pubDate>Fri, 18 Dec 2026 18:43:00 +0100</pubDate>
-    <description>Die EU-Kommission bestraft TikTok wegen Verstoßes gegen den Digital Services Act. Das süchtig machende Design schade besonders der psychischen Gesundheit junger Nutzer.</description>
-    <category>Gesundheit &amp; Medizin</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://germany.representation.ec.europa.eu/nachrichten-und-veranstaltungen/pressemitteilungen/dsa-verstoss-von-tiktok-kommission-verhangt-geldbusse-von-191-milliarden-euro-2026-12-17_de" />
-    <r724:quelle url="news-afp-20261217-ecca0a87" />
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Bundesrat stimmt Spritpreisdeckel zu — Preisbremse kann im Januar starten</title>
-<link>https://radar724.de/posts/2026-12-18-mittags.html#artikel-1</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-mittags.html#artikel-1</guid>
-    <pubDate>Fri, 18 Dec 2026 12:22:00 +0100</pubDate>
-    <description>Die Länderkammer hat der Preisbremse an der Zapfsäule zugestimmt. Nach Zugeständnissen der Bundesregierung an die Länder wurde ein Vermittlungsausschuss vermieden; der Deckel kann zum Jahreswechsel starten.</description>
-    <category>Wirtschaft &amp; Finanzen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.tagesschau.de/inland/innenpolitik/bundesrat-spritpreisdeckel-zustimmung-100.html">https://www.tagesschau.de/inland/innenpolitik/bundesrat-spritpreisdeckel-zustimmung-100.html</r724:quelle>
-    <r724:quelle url="https://www.n-tv.de/wirtschaft/Bundesrat-beschliesst-Spritpreisdeckel-ohne-Umweg-id31659781.html">https://www.n-tv.de/wirtschaft/Bundesrat-beschliesst-Spritpreisdeckel-ohne-Umweg-id31659781.html</r724:quelle>
-    <r724:quelle url="https://www.zeit.de/politik/deutschland/2026-12/spritpreisdeckel-benzinpreis-diesel-bundeskartellamt-bundesrat-gxe">https://www.zeit.de/politik/deutschland/2026-12/spritpreisdeckel-benzinpreis-diesel-bundeskartellamt-bundesrat-gxe</r724:quelle>
-    <r724:ki>true</r724:ki>
-</item>
-<item>
-    <title>Thinking Machines Lab öffnet Echtzeit-Modell „Inkling“ für erste Tester</title>
-<link>https://radar724.de/posts/2026-12-18-mittags.html#artikel-2</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-mittags.html#artikel-2</guid>
-    <pubDate>Fri, 18 Dec 2026 12:22:00 +0100</pubDate>
-    <description>Mira Muratis Thinking Machines Lab hat sein Echtzeit-Modell „Inkling Interaction“ in einer begrenzten Vorschau veröffentlicht. Das Modell hört, spricht und sieht Video und Bildschirm gleichzeitig.</description>
-    <category>Tech &amp; KI</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/">https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/</r724:quelle>
-    <r724:quelle url="https://insight.tmcnet.com/insight/thinking-machines-lab-delivers-on-its-real-time-ai-plans-mxssk9il">https://insight.tmcnet.com/insight/thinking-machines-lab-delivers-on-its-real-time-ai-plans-mxssk9il</r724:quelle>
-    <r724:quelle url="https://trustthebench.com/news/thinking-machines-inkling-interaction-preview">https://trustthebench.com/news/thinking-machines-inkling-interaction-preview</r724:quelle>
-    <r724:ki>true</r724:ki>
-</item>
-<item>
-    <title>Anthropic startet Diktierfunktion „Quick Write“ für den Desktop</title>
-<link>https://radar724.de/posts/2026-12-18-mittags.html#artikel-3</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-mittags.html#artikel-3</guid>
-    <pubDate>Fri, 18 Dec 2026 12:22:00 +0100</pubDate>
-    <description>Anthropic startet die Beta einer Diktierfunktion für die Desktop-App: „Quick Write“ tippt Gesprochenes direkt in andere Anwendungen, in rund 60 Sprachen.</description>
-    <category>Tech &amp; KI</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://claude.com/resources/articles/talk-instead-of-type">https://claude.com/resources/articles/talk-instead-of-type</r724:quelle>
-    <r724:quelle url="https://www.cnbctv18.com/technology/anthropic-claude-dictation-tool-live-translation-voice-features-20056726.htm">https://www.cnbctv18.com/technology/anthropic-claude-dictation-tool-live-translation-voice-features-20056726.htm</r724:quelle>
-    <r724:quelle url="https://www.straitstimes.com/world/united-states/anthropic-rolls-out-dictation-tool-for-desktop-expands-language-support">https://www.straitstimes.com/world/united-states/anthropic-rolls-out-dictation-tool-for-desktop-expands-language-support</r724:quelle>
-    <r724:ki>true</r724:ki>
-</item>
-<item>
-    <title>DAX zum Handelsmittag moderat im Plus — Erholung nach EZB-Entscheid hält an</title>
-<link>https://radar724.de/posts/2026-12-18-mittags.html#artikel-4</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-mittags.html#artikel-4</guid>
-    <pubDate>Fri, 18 Dec 2026 12:22:00 +0100</pubDate>
-    <description>Der DAX stand am Freitagsmittag rund ein halbes Prozent im Plus bei etwa 25.301 Punkten. Damit setzt sich die Erholung nach dem EZB-Zinsentscheid vom Vortag fort.</description>
-    <category>Wirtschaft &amp; Finanzen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.tagesschau.de/wirtschaft/boersenkurse/de0008469008-204422780/">https://www.tagesschau.de/wirtschaft/boersenkurse/de0008469008-204422780/</r724:quelle>
-    <r724:quelle url="https://live.deutsche-boerse.com/index/DAX?mic=XETR">https://live.deutsche-boerse.com/index/DAX?mic=XETR</r724:quelle>
-    <r724:ki>true</r724:ki>
-</item>
-<item>
-    <title>Bank von Japan hebt Leitzins auf 1,5 Prozent — höchstes Niveau seit 31 Jahren</title>
-<link>https://radar724.de/posts/2026-12-18-mittags.html#artikel-5</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-mittags.html#artikel-5</guid>
-    <pubDate>Fri, 18 Dec 2026 12:22:00 +0100</pubDate>
-    <description>Die Bank of Japan hebt ihren Leitzins von 1,25 auf 1,5 Prozent — der höchste Stand seit 1995 und bereits die dritte Erhöhung in diesem Jahr.</description>
-    <category>Wirtschaft &amp; Finanzen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://de.euronews.com/2026/12/18/bank-von-japan-hebt-leitzins-auf-15-prozent-hochster-stand-seit-31-jahren">https://de.euronews.com/2026/12/18/bank-von-japan-hebt-leitzins-auf-15-prozent-hochster-stand-seit-31-jahren</r724:quelle>
-    <r724:quelle url="https://www.onvista.de/news/2026/12-18-bank-of-japan-erhoeht-zinsen-und-signalisiert-weitere-schritte-0-20-26594179">https://www.onvista.de/news/2026/12-18-bank-of-japan-erhoeht-zinsen-und-signalisiert-weitere-schritte-0-20-26594179</r724:quelle>
-    <r724:quelle url="https://japannews.yomiuri.co.jp/business/economy/20261218-364611/">https://japannews.yomiuri.co.jp/business/economy/20261218-364611/</r724:quelle>
-    <r724:ki>true</r724:ki>
-</item>
   </channel>
 </rss>

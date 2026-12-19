@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ausgabe #373 — Samstag, 19.12.2026 — RADAR 724</title>
+<link rel="stylesheet" href="../styles/v2.css">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon-dark.svg">
+<style>
+/* Ausgaben-Standard (23.09.2026, Design_R3): Support-Zeile + Änderungs-Einzeiler */
+.support-slim{margin:14px 0 4px;padding:8px 14px;border:1px solid var(--line);border-radius:8px;background:var(--bg-raised);font-size:14.5px;line-height:1.5;color:inherit}
+.support-slim a{color:var(--accent)}
+.change-notice{color:var(--accent);font-size:10.5px}
+.change-notice a{color:var(--accent);text-decoration:underline}
+/* KI-Banner (27.09.2026, Betreiber-Vorgabe, Design_R3): WZG-Stil (nüchtern-dunkel #2c3440), kompakt, ZENTRIERT im Header zwischen Kicker und Menü */
+.ki-banner{display:block;width:fit-content;margin:0 auto 4px auto;padding:2px 8px;background:#2c3440;color:#e8ebee;font-size:11px;letter-spacing:1px;border-radius:2px;font-weight:600;text-align:center}
+/* Quellen-Design (24.09.2026, Betreiber-Entscheidung): Primärquelle unter der Überschrift, Zweitquellen unten */
+.source.credit{display:block;margin:2px 0 8px;font-size:11px;letter-spacing:.04em;color:inherit;opacity:.75}
+.source.credit a{font-weight:700}
+.source.secondary{display:block;margin-top:6px;font-size:11px;letter-spacing:.04em;color:inherit;opacity:.75;border-top:1px dotted var(--line);padding-top:4px}
+.source.secondary a{font-weight:700}
+/* Grüner Blink (24.09.2026, Betreiber-Vorgabe Roadmap P.60, Design_R3): statisches
+   Signal-Symbol (eigenes SVG, kein Emoji — font/plattform-unabhängig), 10px,
+   inline DIREKT VOR der "Auch berichtet durch:"-Zeile; Tooltip erklärt A/B. */
+.blink{display:inline-block;width:10px;height:10px;margin-right:5px;vertical-align:baseline;line-height:0}
+.blink svg{display:block}
+/* Ausgaben-Struktur (24.09.2026, Freigabe Björn_0; Design_R3, Testansicht ausgabe34_test.html):
+   1. TOP NEWS (stärkste Meldung, nur oben, Rubrik-Label)
+   2. BuyMeACoffee (GENAU EINMAL, feste Position)
+   3. GOOD NEWS (optional, positiv, Rubrik-Label)
+   4. INFOBOX "AUF EINEN BLICK" — einspaltige Liste, 9 Themen. "Heute ist ...":
+      Tages-Namen OHNE Link (Quelle welcher-tag-ist-heute.org nur in der
+      Quellenzeile unten genannt). ZEITUMSTELLUNG: Hinweis erst ab 7 Tagen
+      vor dem Termin als Zusatz in dieser Zeile.
+   5. Die drei Rubriken */
+.rubrik-ref{display:inline-block;margin:0 0 4px;font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);opacity:.85}
+#topnews .item h3{margin-top:2px}
+#goodnews .item h3{margin-top:2px}
+#goodnews{border-left:3px solid var(--accent);padding-left:14px;margin-left:-17px}
+#goodnews h2{color:var(--accent)}
+/* Infobox "Auf einen Blick" — EINSPALTIGE LISTE (Betreiber-Vorgabe 24.09.):
+   je Thema EINE ZEILE mit Label, Wert (+/-Veränderung) und kurzer Begründung;
+   auf Mobil bricht die Zeile um, max. 3 Zeilen je Thema durch kurze Texte. */
+.glance{margin:18px 0 22px;border:1px solid var(--line);border-radius:8px;background:var(--bg-raised);padding:12px 16px 10px}
+.glance h2{margin:0 0 8px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.glance ul{list-style:none;margin:0;padding:0}
+.glance li{font-size:13px;line-height:1.45;padding:4px 0;border-top:1px dotted var(--line)}
+.glance li:first-child{border-top:none}
+.glance li b{font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:11px;margin-right:6px}
+.glance .pos{color:#2f9e44;font-weight:700}
+.glance .neg{color:#c92a2a;font-weight:700}
+.glance-src{display:block;margin-top:8px;font-size:10px;opacity:.6}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site-header">
+<p class="kicker">RADAR 724 &middot; Ausgabe #373</p>
+<span class="ki-banner">KI-GENERIERT</span>
+<nav>
+<a href="../index.html">&laquo; Übersicht</a>
+<a href="../archive.html">Archiv</a>
+<a href="../about.html">Über diese Seite</a>
+</nav>
+</header>
+<main>
+<!-- Reihenfolge der Meta-Zeilen oben (Pflicht): 1. erstellt, 2. Geändert (nur falls zutreffend, als EINZEILER mit Verweis), 3. Rubriken -->
+<p class="meta">Samstag, 19. Dezember 2026 &middot; Nachts &middot; erstellt um 23:41 Uhr (Europe/Berlin)</p>
+<p class="meta">Rubriken: Tech &amp; KI / Weltgeschehen / Gesundheit &amp; Medizin</p>
+<h1 class="post-title">BGH legt den KI-Trainingsstreit um LAION dem EuGH vor — Revolutionsgarden kündigen neue Kontrollphase in der Straße von Hormus an — RKI meldet sehr hohe Zahl an Atemwegsbedingten Arztbesuchen</h1>
+
+<!-- ============================================================
+     1. TOP NEWS — stärkste Meldung der Ausgabe, NUR hier (erscheint
+     nicht zusätzlich in einer Rubrik), mit Rubrik-Label (rubrik-ref).
+     Blink/Quellenzeilen-Regeln wie bei jedem Beitrag.
+     ============================================================ -->
+<h2 class="section" id="topnews">TOP NEWS</h2>
+<div class="item" id="artikel-1">
+<span class="rubrik-ref">Rubrik: Weltgeschehen</span>
+<h3>Revolutionsgarden kündigen „neue Phase der Kontrolle“ in der Straße von Hormus an — mehrere Tanker treffen auf Minen</h3>
+<span class="source credit">Grundlage dieses Beitrags: <a href="https://de.euronews.com/2026/12/19/ircg-kontrollphase-tanker-strasse-von-hormus-minen" rel="noopener">Original lesen</a> — Euronews, Berichterstattung von Euronews Persian (Zusammenführung von UKMTO-Warnmeldungen und Angaben der iranischen Streitkräfte).</span>
+<p>Die Lage an der wichtigsten Öl-Wasserstraße der Welt spitzt sich weiter zu: In und um die Straße von Hormus sind Mitte der Woche mindestens sechs Tanker angegriffen worden. Die Marine der iranischen Revolutionsgarden erklärte daraufhin, vier Tankschiffe seien in Explosionen geraten, nachdem sie auf Seeminen gestoßen seien — die Schiffe hätten „nicht genehmigte Routen“ durch die Meerenge genutzt. Die US-Streitkräfte wiesen die iranische Darstellung zurück. Unabhängig davon, wer die Angaben im Detail bestätigen kann: Das britische Meldezentrum UKMTO gab innerhalb von zwei Tagen sechs Warnmeldungen zu Vorfällen in der Straße von Hormus, im Persischen Golf und im Golf von Oman heraus; demnach wurden bereits am Donnerstag drei Tanker attackiert. Zusätzlich kündigten die Revolutionsgarden eine „neue Phase der Steuerung und Kontrolle des Schiffsverkehrs“ in der Wasserstraße an. Der Hintergrund des Konflikts: Seit dem Beginn des Krieges zwischen den USA und dem Iran im Februar verlangt Teheran eine Genehmigung für jede Durchfahrt und greift Schiffe an, die sich nicht daran halten; Washington antwortet mit einer Seeblockade iranischer Häfen und geleitet zunehmend Tanker durch die Meerenge. In Friedenszeiten fließt rund ein Fünftel des weltweit gehandelten Öls durch die Straße von Hormus. (Datenstand: Samstag, 19.12.2026.)</p>
+</div>
+
+
+<p class="support-slim">&#9749; Gefällt Dir RADAR 724? Du kannst den Blog unkompliziert unterstützen: <a href="https://buymeacoffee.com/radar724" rel="noopener">buymeacoffee.com/radar724</a></p>
+
+<!-- ============================================================
+     4. INFOBOX "AUF EINEN BLICK" — einspaltige Liste, 9 Themen:
+     Wetter Frankfurt, Sonne (auf/unter), DAX, S&P 500, Öl (Brent),
+     EUR/USD, Gold, Bitcoin, "Heute ist ...".
+     ============================================================ -->
+<div class="glance" id="aufeinenblick">
+<h2>Auf einen Blick</h2>
+<ul>
+<li><b>WETTER FRANKFURT</b>nachts 4 bis 6 &deg;C, am Sonntag 5 bis 9 &deg;C — Tief Gertrud sorgt für mildes, trübes und zeitweise nasses Wetter.</li>
+<li><b>Sonne</b>auf 08:21, unter 16:24 Uhr — Tageslänge rund 8 Stunden; am Montag ist Wintersonnenwende.</li>
+<li><b>DAX</b>25.464,88 Punkte <span class="pos">+1,15 %</span> — Xetra-Schluss vom Freitag; am Wochenende kein Börsenhandel.</li>
+<li><b>S&amp;P 500</b>7.301,33 Punkte <span class="pos">+1,46 %</span> — Freitagsschluss der US-Börsen (Handelsschluss 22:00 Uhr MEZ).</li>
+<li><b>Öl (Brent)</b>90,60 USD <span class="pos">+1,3 %</span> — Stand Samstag; die Angriffe auf Tanker halten den Ölpreis hoch.</li>
+<li><b>EUR / USD</b>1,0704 — EZB-Referenzkurs vom Freitag, praktisch unverändert.</li>
+<li><b>Gold</b>3.659 USD/Unze <span class="neg">&minus;0,5 %</span> — leicht unter dem Freitagsschluss, Edelmetall bleibt unter Druck.</li>
+<li><b>Bitcoin</b>rund 44.100 EUR (6h <span class="pos">+0,1 %</span> &middot; 24h <span class="pos">+2,5 %</span>) — Erholung setzt sich fort; Deltas gegen RADAR #372/#369.</li>
+<li><b>Heute ist ...</b>Samstag, 19. Dezember 2026 — der 353. Tag des Jahres; morgen ist der vierte Advent.</li>
+</ul>
+<span class="glance-src">Datenstand 19.12.2026, ca. 23:41 Uhr &middot; Wetter: wetterdienst.de &middot; Kurse: EZB-Referenzkurs, finanzen.net, spar.gold, Coinbase &middot; Heute ist .../Sonne: welcher-tag-ist-heute.org, timeanddate.de</span>
+</div>
+
+<!-- ============================================================
+     5. DIE RUBRIKEN — die Top-News-Meldung erscheint hier NICHT erneut.
+     Pro Rubrik ein section-Block; je Rubrik 2–4 Items (siehe themen.md)
+     ============================================================ -->
+<h2 class="section">Tech &amp; KI</h2>
+<div class="item" id="artikel-2">
+<h3>Grundsatzfrage zum KI-Training geht nach Luxemburg: BGH legt den LAION-Streit dem EuGH vor</h3>
+<span class="source credit">Grundlage dieses Beitrags: <a href="https://medien-internet-und-recht.de/volltext.php?mir_dok_id=3621" rel="noopener">Original lesen</a> — Medien Internet und Recht (MIR), Fachanalyse von Thomas Ch. Gramespacher (Auswertung des BGH-Beschlusses I ZR 281/25).</span>
+<p>Der Bundesgerichtshof hat im Streit um den offenen KI-Datensatz LAION am 17. Dezember kein eigenes Urteil gesprochen — er hat die entscheidenden Fragen dem Gerichtshof der Europäischen Union zur Vorabentscheidung vorgelegt (Aktenzeichen I ZR 281/25). Im Kern geht es um die Frage, unter welchen Voraussetzungen die Vervielfältigung einer Fotografie beim Aufbau eines Trainingsdatensatzes für generative Künstliche Intelligenz mit dem Urheberrecht des Fotografen vereinbar ist — konkret, ob das als Text und Data Mining unter die Wissenschaftsschranke der EU-Richtlinie 2019/790 fällt. Mit vorgelegt hat der BGH auch eine heikle Detailfrage: Gilt LAION als Forschungsorganisation, wenn ein Vorstandsmitglied des Vereins hauptberuflich als KI-Ingenieur in einem Unternehmen arbeitet — also wann liegt ein bestimmender Einfluss eines Unternehmens vor? Vorlagen dieser Art können den Europäischen Gerichtshof erfahrungsgemäß über ein Jahr beschäftigen; die Vorinstanzen in Hamburg (Landgericht 2024, Oberlandesgericht Dezember 2025) hatten die Frage unterschiedlich beantwortet. Der Ausgang dürfte die Rechtslage für das Training generativer KI in ganz Europa prägen. (Datenstand: Donnerstag, 17.12.2026.)</p>
+<span class="source secondary"><span class="blink" title="Geprüft: mindestens zwei unabhängige Zweitquellen oder Absolute Primärquelle"><svg width="10" height="10" viewBox="0 0 10 10" role="img" aria-label="Geprüfte Quelle"><circle cx="5" cy="5" r="4.4" fill="#2f9e44" stroke="#1e6b2e" stroke-width="1"/></svg></span>Auch berichtet durch: <a href="https://www.otto-schmidt.de/news/wirtschaftsrecht/eugh-vorlage-zur-urheberrechtlichen-zulassigkeit-der-vervielfaeltigung-einer-fotografie-bei-der-erstellung-eines-datensatzes-fur-ki-training-2026-12-18.html" rel="noopener">Verlag Dr. Otto Schmidt</a> — <a href="https://dejure.org/dienste/vernetzung/rechtsprechung?Gericht=BGH&amp;Datum=17.12.2026&amp;Aktenzeichen=I%20ZR%20281%2F25" rel="noopener">dejure.org</a>.</span>
+</div>
+<div class="item" id="artikel-3">
+<h3>EU-Kommission plant Regeln gegen den „Chef-Algorithmus“ — Quality Jobs Act soll Menschen die letzten Entscheidungen vorbehalten</h3>
+<span class="source credit">Grundlage dieses Beitrags: <a href="https://employment-social-affairs.ec.europa.eu/news/commission-proposes-quality-jobs-act-strengthen-workers-rights-and-give-businesses-clearer-rules-2026-12-15_en" rel="noopener">Original lesen</a> — Europäische Kommission, Pressemitteilung der Generaldirektion Beschäftigung, Soziales und Arbeitnehmermobilität (Richtlinienentwurf vom 15. Dezember).</span>
+<p>Brüssel hat einen Gesetzentwurf vorgelegt, der die Rechte von Beschäftigten im digitalisierten Arbeitsleben stärken soll: Der sogenannte Quality Jobs Act sieht Regeln für ein „menschenzentriertes algorithmisches Management“ vor, also für Softwaresysteme, die Arbeit anhand von Daten organisieren, überwachen und bewerten. Bedeutende Entscheidungen — das Setup der Richtlinie nennt hier ausdrücklich auch Kündigungen — sollen Menschen vorbehalten bleiben und nicht mehr allein von Algorithmen getroffen werden. Nach Schätzungen der Kommission sind rund 48 Millionen Beschäftigte in der EU einem intensiven algorithmischen Management ausgesetzt. Der Entwurf enthält außerdem ein Recht auf Unerreichbarkeit außerhalb der Arbeitszeit, erweitert den Arbeitsschutz auf Telearbeit und auf extreme Temperaturen und Wetterlagen und stärkt den Schutz von Beschäftigten in Subunternehmerketten. Nun müssen Rat und Europäisches Parlament den Vorschlag im ordentlichen Gesetzgebungsverfahren beraten. (Datenstand: Dienstag, 15.12.2026.)</p>
+<p><span class="blink" title="Geprüft: mindestens zwei unabhängige Zweitquellen oder Absolute Primärquelle"><svg width="10" height="10" viewBox="0 0 10 10" role="img" aria-label="Geprüfte Quelle"><circle cx="5" cy="5" r="4.4" fill="#2f9e44" stroke="#1e6b2e" stroke-width="1"/></svg></span></p>
+</div>
+<h2 class="section">Weltgeschehen</h2>
+<div class="item" id="artikel-4">
+<h3>Zehn Jahre nach dem Anschlag auf den Breitscheidplatz: Berlin gedenkt der dreizehn Toten</h3>
+<span class="source credit">Grundlage dieses Beitrags: <a href="https://www.tagesschau.de/inland/gesellschaft/gedenken-10-jahre-attentat-breitscheidplatz-100.html" rel="noopener">Original lesen</a> — tagesschau (ARD-aktuell), Berichterstattung von der Gedenkandacht in Berlin.</span>
+<p>Genau zehn Jahre nach dem islamistischen Anschlag auf den Weihnachtsmarkt am Berliner Breitscheidplatz hat die Stadt der dreizehn Todesopfer gedacht. In der Kaiser-Wilhelm-Gedächtniskirche, unmittelbar neben dem damaligen Tatort, fand am Samstag eine ökumenische Andacht mit Hinterbliebenen, Schaustellern und Ersthelfern jener Nacht statt; im Anschluss wurden am Mahnmal die Namen der Opfer verlesen. Pünktlich zum Zeitpunkt des Anschlags um 20:02 Uhr läuteten die Glocken dreizehn Mal — für jede Person ein Schlag. Zwölf Menschen waren am 19. Dezember 2016 getötet worden, als ein Attentäter einen entführten Lkw in die Besuchermenge lenkte; ein dreizehntes Opfer erlag 2021 den Folgen seiner schweren Verletzungen. Bundespräsident Frank-Walter Steinmeier sagte in seiner Ansprache, den Bildern jener Nacht sei für Ersthelfer und Angehörige kaum etwas hinzuzufügen — und kritisierte, dass der Staat Betroffenen damals zu lange keine ausreichenden Hilfsangebote gemacht habe. (Datenstand: Samstag, 19.12.2026.)</p>
+<span class="source secondary">Auch berichtet durch: <a href="https://www.tagesschau.de/inland/regional/brandenburg/rbb-zehn-jahre-nach-dem-anschlag-gedenken-am-breitscheidplatz-100.html" rel="noopener">rbb24 (ARD)</a>.</span>
+</div>
+<div class="item" id="artikel-5">
+<h3>Zehnte Protestrunde in Frankreich endet mit fast siebenhundert Festnahmen</h3>
+<span class="source credit">Grundlage dieses Beitrags: <a href="https://www.tagesschau.de/ausland/europa/frankreich-proteste-262.html" rel="noopener">Original lesen</a> — tagesschau (ARD-aktuell), Berichterstattung unter Berufung auf Angaben des französischen Innenministeriums.</span>
+<p>In Frankreich ist es bei der zehnten großen Protestrunde gegen soziale Ungleichheit und hohe Lebenshaltungskosten erneut zu gewaltsamen Ausschreitungen gekommen. Nach Angaben des Innenministeriums in Paris beteiligten sich landesweit rund 73.000 Menschen an den Demonstrationen, davon etwa 5.500 in der Hauptstadt; die studentische Organisation sprach von deutlich mehr als 100.000 Teilnehmenden. Um die Ordnung zu wahren, waren 70.000 Sicherheitskräfte im Einsatz; Innenminister Laurent Nuñez meldete bis zum Abend 662 Festnahmen, vor allem in Paris — dort kam es unter anderem zu Sachbeschädigungen und versuchten Plünderungen. Seit den schweren Krawallen vom 17. Oktober, bei denen Geschäfte geplündert und öffentliche Gebäude in Brand gesetzt wurden, herrscht im Land Alarmbereitschaft. Die Protestwelle hatte Mitte September mit Schülerdemonstrationen gegen Missstände an Oberschulen begonnen; seit Oktober überlagern zunehmend die Klagen über gestiegene Lebenshaltungskosten die ursprünglichen Anliegen. (Datenstand: Samstag, 19.12.2026.)</p>
+</div>
+<div class="item" id="artikel-6">
+<h3>Mehr als 35 Jahre Haft für Luigi Mangione — Urteil im Fall des getöteten UnitedHealthcare-Chefs</h3>
+<span class="source credit">Grundlage dieses Beitrags: <a href="https://www.tagesschau.de/ausland/amerika/luigi-mangione-haft-100.html" rel="noopener">Original lesen</a> — tagesschau (ARD-aktuell), Berichterstattung von Martin Ganslmeier (ARD-Studio New York).</span>
+<p>Rund zwei Jahre nach den tödlichen Schüssen auf den Chef des US-Gesundheitskonzerns UnitedHealthcare, Brian Thompson, ist in New York das Urteil eines Bundesgerichts gefallen: Der 28-jährige Luigi Mangione wurde zu einer Freiheitsstrafe von 35 Jahren und fünf Monaten verurteilt — wegen Stalking mit Todesfolge nach Bundesrecht, bei dem er sich im August in zwei Anklagepunkten schuldig bekannt hatte. Die Verteidigung hatte 25 Jahre gefordert, die Bundesanklage lebenslange Haft. Bundesrichterin Margaret Garnett nannte den Fall eine „Geschichte voller Leid“; Mangione habe geglaubt, der Gesundheitsbranche mit der Tat einen Schlag versetzen zu müssen. Mangione wies die Solidaritätsbekundungen seiner Anhänger, die in ihm einen Protesthelden sehen wollen, vor Gericht erneut zurück — er sei mit Sicherheit kein Held. Das Verfahren ist damit noch nicht abgeschlossen: In einem separaten Verfahren eines Gerichts des Bundesstaats New York ist Mangione zusätzlich wegen Mordes angeklagt; dort steht auch eine Verurteilung zu lebenslanger Haft im Raum. (Datenstand: Samstag, 19.12.2026.)</p>
+<span class="source secondary"><span class="blink" title="Geprüft: mindestens zwei unabhängige Zweitquellen oder Absolute Primärquelle"><svg width="10" height="10" viewBox="0 0 10 10" role="img" aria-label="Geprüfte Quelle"><circle cx="5" cy="5" r="4.4" fill="#2f9e44" stroke="#1e6b2e" stroke-width="1"/></svg></span>Auch berichtet durch: <a href="https://de.euronews.com/2026/12/19/luigi-mangione-35-jahre-haft-totung-unitedhealthcare-ceo" rel="noopener">Euronews</a>.</span>
+</div>
+<h2 class="section">Gesundheit &amp; Medizin</h2>
+<div class="item" id="artikel-7">
+<h3>Update: Atemwegsinfekte auf sehr hohem Niveau — RKI-Wochenbericht zeigt steigende Werte bei Corona und Grippe</h3>
+<span class="source credit">Grundlage dieses Beitrags: <a href="https://www.rki.de/DE/Themen/Forschung-und-Forschungsdaten/Sentinels-Surveillance-Panel/GrippeWeb/Aktueller-Wochenbericht/aktueller-wochenbericht-node.html" rel="noopener">Original lesen</a> — Robert Koch-Institut, aktueller GrippeWeb-Wochenbericht (Berichtswoche 50/2026, Datenstand 15.12., veröffentlicht 18.12.2026).</span>
+<p>Die Welle der Atemwegserkrankungen in Deutschland erreicht nach den neuen Zahlen des Robert Koch-Instituts ein für die Jahreszeit sehr hohes Niveau: Rund 8,1 Millionen Menschen erkrankten allein in der Berichtswoche vom 7. bis 13. Dezember neu an einer akuten Atemwegserkrankung — das entspricht rund 9.700 Fällen je 100.000 Einwohner. Der Anstieg zieht sich seit der 44. Kalenderwoche hin, beschleunigt sich aber seit Ende November deutlich, besonders unter Erwachsenen. Die Belastung mit dem Coronavirus in der Bevölkerung und die Sars-CoV-2-Viruslast im Abwasser nehmen seit mehreren Wochen deutlich zu. Auch bei der Influenza zeigt der Bericht einen Aufwärtstrend: Die Zahl der gemeldeten Grippewelle-Fälle hat sich im Vorwochenvergleich nahezu verdoppelt, und die Influenza-Viruslast im Abwasser steigt ebenfalls. Nach seiner virologischen Definition — eine Positivenrate von mindestens einem Fünftel der untersuchten Proben über mehrere Wochen — hat das RKI den Beginn der Grippewelle in dieser Berichtswoche noch nicht offiziell festgestellt; schon am Donnerstag hatte die Schweiz ihre Grippewelle für begonnen erklärt. (Datenstand: Freitag, 18.12.2026.)</p>
+<p><span class="blink" title="Geprüft: mindestens zwei unabhängige Zweitquellen oder Absolute Primärquelle"><svg width="10" height="10" viewBox="0 0 10 10" role="img" aria-label="Geprüfte Quelle"><circle cx="5" cy="5" r="4.4" fill="#2f9e44" stroke="#1e6b2e" stroke-width="1"/></svg></span></p>
+</div>
+<div class="item" id="artikel-8">
+<h3>Vitamin D im Winter messen? Schwedische Studie warnt vor Fehlalarm bei niedrigen Spiegeln</h3>
+<span class="source credit">Grundlage dieses Beitrags: <a href="https://science.orf.at/stories/3238507/" rel="noopener">Original lesen</a> — science.orf.at, Fachredaktion Wissen (Aufbereitung einer Studie der Universität Uppsala im Fachjournal PLOS Medicine).</span>
+<p>Niedrige Vitamin-D-Werte im Winter sind nach Erkenntnissen eines schwedischen Forschungsteams meist kein behandlungsbedürftiger Mangel — und eine Messung in der dunklen Jahreszeit kann deshalb in die Irre führen. Die Forschenden der Universität Uppsala hatten die Daten von Studienteilnehmenden über Jahre hinweg verglichen und im Fachjournal PLOS Medicine berichtet: Wer bereits im Sommer niedrige Vitamin-D-Spiegel aufwies, zeigte später ein erhöhtes Risiko für Knochenbrüche und ein erhöhtes Sterberisiko. Bei Menschen, deren Werte nur im Winter niedrig waren, ließ sich ein solcher Zusammenhang dagegen kaum oder gar nicht beobachten. Die Erklärung: Der Körper greift im Winter auf Vitamin-D-Reserven aus dem Fett- und Muskelgewebe zurück, weshalb der Jahreszeitpunkt der Messung entscheidend dafür ist, ob ein dauerhafter Mangel vorliegt. Die Autoren folgern, dass viele auf Winterwerte gestützte Supplement-Empfehlungen wohl überflüssig sind. Einordnung: Es handelt sich um eine Beobachtungsstudie, die Zusammenhänge beschreibt, aber keine kausalen Wirkungen nachweist. (Datenstand: Freitag, 4.12.2026.)</p>
+</div>
+
+<!-- weitere Items/Rubriken folgen hier in gleicher Struktur -->
+
+<!-- Abschlussnote (Pflicht): kurze Fassung, exakt dieser Wortlaut, nach dem letzten Beitrag -->
+<p class="note">&#9749; Gefällt Dir RADAR 724? Du kannst den Blog unkompliziert unterstützen: <a href="https://buymeacoffee.com/radar724" rel="noopener">buymeacoffee.com/radar724</a></p>
+</main>
+<footer class="site-footer">
+<p>RADAR 724 &middot; Ausgabe #373 &middot; <a href="../index.html">Übersicht</a> &middot; <a href="../archive.html">Archiv</a> &middot; <a href="../about.html">Über diese Seite</a></p>
+</footer>
+</div>
+
+<script data-goatcounter="https://bfi-ai-vibe.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

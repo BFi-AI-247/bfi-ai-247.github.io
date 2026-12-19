@@ -6,7 +6,14 @@
 <atom:link href="https://radar724.de/feed.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierter News-Blog. Automatisch recherchiert. Früh, mittags, abends — für alle. RSS-Feed der neuesten Ausgaben.</description>
 <language>de-de</language>
-<lastBuildDate>Sat, 19 Dec 2026 18:31:07 +0100</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 23:41:00 +0100</lastBuildDate>
+<item>
+<title>Ausgabe #373 — BGH legt den KI-Trainingsstreit um LAION dem EuGH vor — Revolutionsgarden kündigen neue Kontrollphase in der Straße von Hormus an — RKI meldet sehr hohe Zahl an Atemwegsinfekten</title>
+<link>https://radar724.de/posts/2026-12-19-nachts.html</link>
+<guid>https://radar724.de/posts/2026-12-19-nachts.html</guid>
+<pubDate>Sat, 19 Dec 2026 23:41:00 +0100</pubDate>
+<description>Samstag, 19. Dezember 2026 · Nachts · Rubriken: Tech &amp; KI / Weltgeschehen / Gesundheit &amp; Medizin · erstellt um 23:41 Uhr (Europe/Berlin)</description>
+</item>
 <item>
 <title>Ausgabe #372 — Außenminister beraten in Berlin über Iran-Krieg und sichere Seewege — Bundesbank erwartet anhaltenden Aufschwung — Deutschland knackt Marke von drei Millionen Batteriespeichern</title>
 <link>https://radar724.de/posts/2026-12-19-abends.html</link>
@@ -104,13 +111,6 @@
 <guid isPermaLink="true">https://radar724.de/posts/2026-12-16-mittags.html</guid>
 <pubDate>Wed, 16 Dec 2026 12:14:00 +0100</pubDate>
 <description>Mittwoch, 16. Dezember 2026 · Mittagsausgabe · Rubriken: Weltgeschehen / Wirtschaft &amp; Finanzen / Klima &amp; Umwelt · erstellt um 12:14 Uhr (Europe/Berlin)</description>
-</item>
-<item>
-<title>Ausgabe #358 — Update: Zweite Etappe des Gefangenenaustauschs — Selenskyj bietet Rücktritt für Kriegsende an — digitaler Führerschein startet</title>
-<link>https://radar724.de/posts/2026-12-16-morgens.html</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-16-morgens.html</guid>
-<pubDate>Wed, 16 Dec 2026 06:52:21 +0100</pubDate>
-<description>Mittwoch, 16. Dezember 2026 · Morgensausgabe · Rubriken: Weltgeschehen / Wirtschaft &amp; Finanzen / Tech &amp; KI · erstellt um 06:52 Uhr (Europe/Berlin)</description>
 </item>
   </channel>
 </rss>
