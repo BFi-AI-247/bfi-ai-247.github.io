@@ -6,10 +6,119 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Fri, 18 Dec 2026 23:32:00 +0100</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 06:32:00 +0100</lastBuildDate>
 <item>
-    <title>KI-gestützter Angriff auf die Kryptografie des Internets: Forscher aus Peking rüttelt mit kostenlosen KI-Modellen an der Web-Verschlüsselung</title>
-    <link>https://radar724.de/posts/2026-12-18-nachts.html#artikel-1</link>
+    <title>ICE erfasst Auto an Bahnübergang — zwei Menschen sterben, Triebfahrzeug entgleist</title>
+    <link>https://radar724.de/posts/2026-12-19-morgens.html#artikel-1</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-19-morgens.html#artikel-1</guid>
+    <pubDate>Sat, 19 Dec 2026 06:32:00 +0100</pubDate>
+    <description>Zwischen Potsdam und Werder ist ein ICE mit einem Auto kollidiert. Beide Insassen des Fahrzeugs starben, das Triebfahrzeug entgleiste. Rund 120 Menschen im Zug blieben unverletzt, die Strecke bleibt gesperrt.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/inland/innenpolitik/bahn-ice-unfall-100.html" />
+    <r724:quelle url="https://www.br.de/nachrichten/meldung/zwei-tote-bei-ice-unfall-in-brandenburg,300835a0a" />
+    <r724:quelle url="https://www.n-tv.de/panorama/Zwei-Tote-bei-ICE-Unfall-in-Brandenburg-id31662788.html" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>Webb-Teleskop findet fernste Spuren der allerersten Sterne des Universums</title>
+    <link>https://radar724.de/posts/2026-12-19-morgens.html#artikel-2</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-19-morgens.html#artikel-2</guid>
+    <pubDate>Sat, 19 Dec 2026 06:32:00 +0100</pubDate>
+    <description>In der rund 440 Millionen Jahre nach dem Urknall entstandenen Galaxie «Hebe» fand ein internationales Team nur Wasserstoff und Helium im Gas — ein Hinweis auf die ersten Sterne. Zwei Sternhaufen stützen zudem die Theorie, dass die ersten Gestirne in Haufen entstanden.</description>
+    <category>Space &amp; Forschung</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/" />
+    <r724:quelle url="http://idw-online.de/de/news883072" />
+    <r724:quelle url="https://www.sciencedaily.com/releases/2026/12/261217005624.htm" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>KI in der Mathematik ist wissenschaftlicher Durchbruch des Jahres 2026</title>
+    <link>https://radar724.de/posts/2026-12-19-morgens.html#artikel-3</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-19-morgens.html#artikel-3</guid>
+    <pubDate>Sat, 19 Dec 2026 06:32:00 +0100</pubDate>
+    <description>Das Fachjournal Science kürt die KI-Revolution in der Mathematik zum Durchbruch des Jahres. OpenAI beanspruchte demnach eine Lösung des Navier-Stokes-Problems; die Auswahl benennt zugleich Kontroversen um Peer-Review und Nachvollziehbarkeit.</description>
+    <category>Tech &amp; KI</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.science.org/doi/epdf/10.1126/science.aep0959" />
+    <r724:quelle url="https://wissenschaft.de/artikel/ki-in-der-mathematik-ist-durchbruch-des-jahres" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>Mistral kündigt offene Modelle «Nano» und «Flash» an — Spitzenniveau bei einem Bruchteil der Größe</title>
+    <link>https://radar724.de/posts/2026-12-19-morgens.html#artikel-4</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-19-morgens.html#artikel-4</guid>
+    <pubDate>Sat, 19 Dec 2026 06:32:00 +0100</pubDate>
+    <description>Die Modelle der Familie Mistral 5 entstehen laut Unternehmensangabe mit NVIDIA. Nano bietet mit 95 Milliarden Parametern Leistung auf Spitzenniveau bei einem Bruchteil der Größe und läuft auf einer einzelnen Hopper-GPU.</description>
+    <category>Tech &amp; KI</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://mistral.ai/news/mistral-5/" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>Update: Dobrindt will Bund-Länder-Arbeitsgruppe zum AfD-Verbotsverfahren offenbar nicht einberufen</title>
+    <link>https://radar724.de/posts/2026-12-19-morgens.html#artikel-5</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-19-morgens.html#artikel-5</guid>
+    <pubDate>Sat, 19 Dec 2026 06:32:00 +0100</pubDate>
+    <description>Laut einem Medienbericht hält Innenminister Dobrindt die vom Bundesrat geforderte Arbeitsgruppe für «wenig sinnvoll». 14 EU-Abgeordnete fordern unterdessen ein Einschreiten gegen die Social-Media-Reichweite von Siegmund.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/inland/innenpolitik/dobrindt-afd-verbotsverfahren-104.html" />
+    <r724:quelle url="https://taz.de/Schritte-gegen-AfD/!6236261/" />
+    <r724:quelle url="https://www.n-tv.de/politik/EU-Abgeordnete-wollen-hohe-Social-Media-Reichweite-Siegmunds-beschraenken-id31662665.html" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>35 Jahre Haft für Luigi Mangione nach dem Mord am UnitedHealthcare-Chef</title>
+    <link>https://radar724.de/posts/2026-12-19-morgens.html#artikel-6</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-19-morgens.html#artikel-6</guid>
+    <pubDate>Sat, 19 Dec 2026 06:32:00 +0100</pubDate>
+    <description>Ein Bundesgericht in New York verhängte 35 Jahre Haft. Mangione gestand, Konzernchef Brian Thompson 2024 erschossen zu haben; im Februar folgt ein separater Prozess des Staates New York.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/ausland/amerika/luigi-mangione-haft-100.html" />
+    <r724:quelle url="https://abcnews.com/US/luigi-mangione-sentenced-killing-unitedhealthcare-ceo/story?id=139006090" />
+    <r724:quelle url="https://qz.com/luigi-mangione-sentenced-35-years-unitedhealthcare-ceo-121826" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>Zehn Jahre nach dem Anschlag: Berlin gedenkt der Opfer vom Breitscheidplatz</title>
+    <link>https://radar724.de/posts/2026-12-19-morgens.html#artikel-7</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-19-morgens.html#artikel-7</guid>
+    <pubDate>Sat, 19 Dec 2026 06:32:00 +0100</pubDate>
+    <description>Zum zehnten Jahrestag des Anschlags auf den Weihnachtsmarkt lädt Berlin zur ökumenische Andacht in die Gedächtniskirche. Die Namen der Todesopfer werden am Denkmal «Der Riss» verlesen.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.rbb-online.de/fernsehen/beitrag/livestream-gedenken-an-den-anschlag-am-breitscheidplatz-10-jahre-danach.html" />
+    <r724:quelle url="https://www.dw.com/de/weihnachtsmarkt-attentat-2016-in-berlin-zehn-jahre-trauer/a-80253225" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>Endabrechnung im ZDF: Böhmermann verabschiedet sich mit der letzten «Magazin Royale»-Ausgabe</title>
+    <link>https://radar724.de/posts/2026-12-19-morgens.html#artikel-8</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-19-morgens.html#artikel-8</guid>
+    <pubDate>Sat, 19 Dec 2026 06:32:00 +0100</pubDate>
+    <description>Jan Böhmermann präsentierte die letzte Ausgabe seiner ZDF-Show als ironische Endabrechnung — mit Bilanz über Recherchen, Provokationen und Prozesse. Die SZ würdigt ihn als Entertainer jenseits der Hassfiguren-Debatte.</description>
+    <category>Kultur &amp; Medien</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.sueddeutsche.de/medien/zdf-magazin-royale-letzte-sendung-boehmermann-kritik-li.3596584" />
+    <r724:quelle url="https://www.zeit.de/news/2026-12/18/boehmermann-verabschiedet-sich-mit-einer-endabrechnung" />
+    <r724:quelle url="https://www.focus.de/kultur/kino-tv/letzte-folge-von-zdf-magazin-royale-jan-boehmermann-teilt-kraeftig-aus_d6171ae1-8e4b-4f4e-9891-79f33cbefdb2.html" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>Hirn aus, Xmas-Mood an: Die neuen Netflix-Weihnachtsfilme 2026</title>
+    <link>https://radar724.de/posts/2026-12-19-morgens.html#artikel-9</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-19-morgens.html#artikel-9</guid>
+    <pubDate>Sat, 19 Dec 2026 06:32:00 +0100</pubDate>
+    <description>Netflix rollt seit November neue Weihnachtsfilme aus, darunter «Guarding Stars» mit Jared Padalecki und Leighton Meester. Esquire empfiehlt die beschaulichen Filme als Flucht vor dem Festtagsstress.</description>
+    <category>Kultur &amp; Medien</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.esquire.de/entertainment/streaming-tv/neue-weihnachtsfilme-netflix" />
+    <r724:ki>true</r724:ki>
+  </item>
+<link>https://radar724.de/posts/2026-12-18-nachts.html#artikel-1</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-nachts.html#artikel-1</guid>
     <pubDate>Fri, 18 Dec 2026 23:32:00 +0100</pubDate>
     <description>Ein Postdoktorand der Tsinghua-Universität hat mit frei verfügbaren KI-Modellen einen neuen klassischen Angriff auf elliptische Kurven entwickeln lassen. Der Algorithmus ist noch rund acht Millionen Mal langsamer als der beste bekannte Angriff — der Forscher warnt dennoch vor der Zukunft der KI.</description>
@@ -20,7 +129,7 @@
   </item>
 <item>
     <title>Walross-Dame Antje kehrt ins Fernsehen zurück — der NDR lässt seine Kult-Figur mit Stift und KI neu aufleben</title>
-    <link>https://radar724.de/posts/2026-12-18-nachts.html#artikel-2</link>
+<link>https://radar724.de/posts/2026-12-18-nachts.html#artikel-2</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-nachts.html#artikel-2</guid>
     <pubDate>Fri, 18 Dec 2026 23:32:00 +0100</pubDate>
     <description>Der NDR holt sein legendäres Pausenfilm-Walross zurück: «Antjes Enkelin», handgezeichnet und KI-animiert, ist seit Donnerstag in weihnachtlichen Trailern zu sehen. Weitere Auftritte sind für 2027 geplant.</description>
@@ -31,7 +140,7 @@
   </item>
 <item>
     <title>US-Demokraten legen Zehn-Punkte-Plan für ein «KI-Grundrechtsgesetz» vor — Abstimmung früh im neuen Kongress angekündigt</title>
-    <link>https://radar724.de/posts/2026-12-18-nachts.html#artikel-3</link>
+<link>https://radar724.de/posts/2026-12-18-nachts.html#artikel-3</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-nachts.html#artikel-3</guid>
     <pubDate>Fri, 18 Dec 2026 23:32:00 +0100</pubDate>
     <description>Fraktionschef Hakeem Jeffries hat ein zehnpunktiges Rahmenwerk zur KI-Regulierung vorgestellt. Kern sind verpflichtende Prüfungen fortschrittlicher Modelle vor dem Einsatz; über eine Resolution soll der neue Kongress früh abstimmen.</description>
@@ -42,7 +151,7 @@
   </item>
 <item>
     <title>Amerikaner blicken 2026 deutlich kritischer auf Künstliche Intelligenz als noch vor zwei Jahren</title>
-    <link>https://radar724.de/posts/2026-12-18-nachts.html#artikel-4</link>
+<link>https://radar724.de/posts/2026-12-18-nachts.html#artikel-4</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-nachts.html#artikel-4</guid>
     <pubDate>Fri, 18 Dec 2026 23:32:00 +0100</pubDate>
     <description>Laut Pew Research Center haben sich die Ansichten der US-Bevölkerung zu KI 2026 verschlechtert. Mehr Menschen als 2024 befürchten, dass sich die Technologie zu schnell entwickelt und Schaden anrichtet.</description>
@@ -53,7 +162,7 @@
   </item>
 <item>
     <title>Außenminister beraten in Berlin über sichere Seewege — «Wir brauchen eine diplomatische Lösung»</title>
-    <link>https://radar724.de/posts/2026-12-18-nachts.html#artikel-5</link>
+<link>https://radar724.de/posts/2026-12-18-nachts.html#artikel-5</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-nachts.html#artikel-5</guid>
     <pubDate>Fri, 18 Dec 2026 23:32:00 +0100</pubDate>
     <description>Acht Nationen aus Europa und der Golf-Region berieten in Berlin über bedrohte Handelsrouten: Schwarzes Meer, Strasse von Hormus und Bab al-Mandab. Bundesaußenminister Wadephul warb für Dialog und Deeskalation.</description>
@@ -64,7 +173,7 @@
   </item>
 <item>
     <title>Beitrittskurs beschleunigt sich: EU öffnet der Ukraine und Moldau formell die letzten Verhandlungsblöcke</title>
-    <link>https://radar724.de/posts/2026-12-18-nachts.html#artikel-6</link>
+<link>https://radar724.de/posts/2026-12-18-nachts.html#artikel-6</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-nachts.html#artikel-6</guid>
     <pubDate>Fri, 18 Dec 2026 23:32:00 +0100</pubDate>
     <description>Am Freitag eröffnete die EU mit der Ukraine und Moldau die letzten offenen Verhandlungscluster. Zuvor hatte Ungarn sein Veto zurückgezogen; Moldau überholt die Ukraine auf dem Zeitplan.</description>
@@ -75,7 +184,7 @@
   </item>
 <item>
     <title>UN-Menschenrechtschef Türk schlägt Alarm: Rund eine Million Menschen in der belagerten jemenitischen Stadt Taiz</title>
-    <link>https://radar724.de/posts/2026-12-18-nachts.html#artikel-7</link>
+<link>https://radar724.de/posts/2026-12-18-nachts.html#artikel-7</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-nachts.html#artikel-7</guid>
     <pubDate>Fri, 18 Dec 2026 23:32:00 +0100</pubDate>
     <description>UN-Menschenrechtschef Volker Türk warnte vor einer humanitären Katastrophe für rund eine Million Menschen in der von Huthi-Milizen eingeschlossenen Stadt Taiz und appellierte für offene Versorgungskorridore.</description>
@@ -86,7 +195,7 @@
   </item>
 <item>
     <title>Historischer Doppelschlag geplant: SpaceX will am Sonntag erstmals beide Starship-Stufen zurückholen</title>
-    <link>https://radar724.de/posts/2026-12-18-nachts.html#artikel-8</link>
+<link>https://radar724.de/posts/2026-12-18-nachts.html#artikel-8</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-nachts.html#artikel-8</guid>
     <pubDate>Fri, 18 Dec 2026 23:32:00 +0100</pubDate>
     <description>Beim sechzehnten Starship-Testflug am Sonntag will SpaceX erstmals beide Raketenstufen wieder einfangen — Booster und Raumschiff. Gelingt es, wäre es die erste vollständige Bergung eines orbitalen Raketensystems. An Bord: 24 Starlink-V3-Satelliten.</description>
@@ -97,7 +206,7 @@
   </item>
 <item>
     <title>Update: ESA-Rat beschliesst 7,9-Milliarden-Haushalt für 2027 — Mitgliedstaaten billigen die Ergebnisse des Rom-Treffens zur bemannten Raumfahrt</title>
-    <link>https://radar724.de/posts/2026-12-18-nachts.html#artikel-9</link>
+<link>https://radar724.de/posts/2026-12-18-nachts.html#artikel-9</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-nachts.html#artikel-9</guid>
     <pubDate>Fri, 18 Dec 2026 23:32:00 +0100</pubDate>
     <description>Die ESA-Mitgliedstaaten haben den Agenturhaushalt für 2027 mit 7,9 Milliarden Euro beschlossen und dabei die Ergebnisse des Rom-Treffens zur bemannten Raumfahrt gebilligt. Ziel bleibt ein europäisches Crew-Raumschiff bis 2036.</description>
@@ -108,7 +217,7 @@
   </item>
 <item>
     <title>DAX beendet die Handelswoche 1,15 Prozent fester bei 25.465 Punkten — Wall Street zieht im Freitagshandel an</title>
-    <link>https://radar724.de/posts/2026-12-18-abends.html#artikel-1</link>
+<link>https://radar724.de/posts/2026-12-18-abends.html#artikel-1</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-abends.html#artikel-1</guid>
     <pubDate>Fri, 18 Dec 2026 18:43:00 +0100</pubDate>
     <description>Der deutsche Leitindex hat den Xetra-Handel bei 25.464,88 Punkten beendet, rund 290 Punkte über dem Vortag. Die Erholung nach dem EZB-Zinsschritt trug bis in den Wochenschluss; an der Wall Street lief es im Freitagshandel ebenfalls freundlich.</description>
@@ -120,7 +229,7 @@
   </item>
 <item>
     <title>Gestohlene Affenbrotbäume finden nach Schmuggel-Fall wieder festen Boden</title>
-    <link>https://radar724.de/posts/2026-12-18-abends.html#artikel-2</link>
+<link>https://radar724.de/posts/2026-12-18-abends.html#artikel-2</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-abends.html#artikel-2</guid>
     <pubDate>Fri, 18 Dec 2026 18:43:00 +0100</pubDate>
     <description>Fünf gestohlene und international geschmuggelte Affenbrotbäume sind wieder eingepflanzt worden. Der Fall hatte zuvor weltweit für Aufsehen gesorgt.</description>
@@ -131,7 +240,7 @@
   </item>
 <item>
     <title>Baugenehmigungen legen im Oktober kräftig zu — 13,5 Prozent Plus</title>
-    <link>https://radar724.de/posts/2026-12-18-abends.html#artikel-3</link>
+<link>https://radar724.de/posts/2026-12-18-abends.html#artikel-3</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-abends.html#artikel-3</guid>
     <pubDate>Fri, 18 Dec 2026 18:43:00 +0100</pubDate>
     <description>Das Statistische Bundesamt meldet für Oktober rund 22.500 genehmigte Wohnungen, 13,5 Prozent mehr als im Vorjahresmonat. Von Januar bis Oktober waren es 212.800.</description>
@@ -144,7 +253,7 @@
   </item>
 <item>
     <title>IW-Prognose: Deutlich unter 200.000 neu gebaute Wohnungen in diesem Jahr</title>
-    <link>https://radar724.de/posts/2026-12-18-abends.html#artikel-4</link>
+<link>https://radar724.de/posts/2026-12-18-abends.html#artikel-4</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-abends.html#artikel-4</guid>
     <pubDate>Fri, 18 Dec 2026 18:43:00 +0100</pubDate>
     <description>Das Institut der deutschen Wirtschaft erwartet für 2026 nur rund 190.000 Fertigstellungen. Lange Abwicklungsdauern, Projektausfälle und verfallende Genehmigungen bremsen den Neubau.</description>
@@ -156,7 +265,7 @@
   </item>
 <item>
     <title>Brent nahe 90 Dollar: Ölpreis hält nach Tankerangriffen die Gewinne</title>
-    <link>https://radar724.de/posts/2026-12-18-abends.html#artikel-5</link>
+<link>https://radar724.de/posts/2026-12-18-abends.html#artikel-5</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-abends.html#artikel-5</guid>
     <pubDate>Fri, 18 Dec 2026 18:43:00 +0100</pubDate>
     <description>Ein Barrel Brent kostete am Freitagvormittag rund 88,47 US-Dollar, nach einem Kurssprung von gut 4 Prozent am Donnerstag. Für die Woche steuert der Preis auf rund 5 Prozent Plus zu.</description>
@@ -168,7 +277,7 @@
   </item>
 <item>
     <title>Update: Bundesrat beschließt Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens</title>
-    <link>https://radar724.de/posts/2026-12-18-abends.html#artikel-6</link>
+<link>https://radar724.de/posts/2026-12-18-abends.html#artikel-6</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-abends.html#artikel-6</guid>
     <pubDate>Fri, 18 Dec 2026 18:43:00 +0100</pubDate>
     <description>Zwölf von 16 Ländern stimmten am Freitag für die Arbeitsgruppe, die bis November ergebnisoffen prüfen soll. Bayern und Sachsen-Anhalt lehnten ab; Dobrindt nannte die Initiative wenig zweckmäßig.</description>
@@ -180,7 +289,7 @@
   </item>
 <item>
     <title>Nach tödlichem Angriff auf UN-Posten: Nepal verurteilt israelischen Beschuss scharf</title>
-    <link>https://radar724.de/posts/2026-12-18-abends.html#artikel-7</link>
+<link>https://radar724.de/posts/2026-12-18-abends.html#artikel-7</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-abends.html#artikel-7</guid>
     <pubDate>Fri, 18 Dec 2026 18:43:00 +0100</pubDate>
     <description>Vier nepalesische Blauhelmsoldaten waren bei einem nach israelischen Angaben versehentlichen Angriff getötet worden. UN-Generalsekretär Guterres verurteilte die Tötung; der Sicherheitsrat befasst sich mit den Vorfällen.</description>
@@ -192,7 +301,7 @@
   </item>
 <item>
     <title>Von der Leyen sagt Serbien nach Fabrik-Katastrophe 60 Millionen Euro zu</title>
-    <link>https://radar724.de/posts/2026-12-18-abends.html#artikel-8</link>
+<link>https://radar724.de/posts/2026-12-18-abends.html#artikel-8</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-abends.html#artikel-8</guid>
     <pubDate>Fri, 18 Dec 2026 18:43:00 +0100</pubDate>
     <description>Die EU-Kommissionspräsidentin sagte bei einem Besuch vor Ort zusätzliche 60 Millionen Euro für Säuberung, Wiederaufbau und Betroffenen-Hilfe zu.</description>
@@ -204,7 +313,7 @@
   </item>
 <item>
     <title>RKI meldet stark steigende Influenza- und Coronafälle — Grippewelle deutet sich an</title>
-    <link>https://radar724.de/posts/2026-12-18-abends.html#artikel-9</link>
+<link>https://radar724.de/posts/2026-12-18-abends.html#artikel-9</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-abends.html#artikel-9</guid>
     <pubDate>Fri, 18 Dec 2026 18:43:00 +0100</pubDate>
     <description>Nach RKI-Angaben ist die Zahl der Influenzafälle stark gestiegen, auch Corona nimmt deutlich zu. Atemwegserkrankungen bewegen sich auf sehr hohem, für die Jahreszeit üblichem Niveau.</description>
@@ -217,7 +326,7 @@
   </item>
 <item>
     <title>1,91 Milliarden Euro Strafe: EU verhängt Buße gegen TikTok wegen Sucht-Design</title>
-    <link>https://radar724.de/posts/2026-12-18-abends.html#artikel-10</link>
+<link>https://radar724.de/posts/2026-12-18-abends.html#artikel-10</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-abends.html#artikel-10</guid>
     <pubDate>Fri, 18 Dec 2026 18:43:00 +0100</pubDate>
     <description>Die EU-Kommission bestraft TikTok wegen Verstoßes gegen den Digital Services Act. Das süchtig machende Design schade besonders der psychischen Gesundheit junger Nutzer.</description>
@@ -229,7 +338,7 @@
   </item>
 <item>
     <title>Bundesrat stimmt Spritpreisdeckel zu — Preisbremse kann im Januar starten</title>
-    <link>https://radar724.de/posts/2026-12-18-mittags.html#artikel-1</link>
+<link>https://radar724.de/posts/2026-12-18-mittags.html#artikel-1</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-mittags.html#artikel-1</guid>
     <pubDate>Fri, 18 Dec 2026 12:22:00 +0100</pubDate>
     <description>Die Länderkammer hat der Preisbremse an der Zapfsäule zugestimmt. Nach Zugeständnissen der Bundesregierung an die Länder wurde ein Vermittlungsausschuss vermieden; der Deckel kann zum Jahreswechsel starten.</description>
@@ -242,7 +351,7 @@
 </item>
 <item>
     <title>Thinking Machines Lab öffnet Echtzeit-Modell „Inkling“ für erste Tester</title>
-    <link>https://radar724.de/posts/2026-12-18-mittags.html#artikel-2</link>
+<link>https://radar724.de/posts/2026-12-18-mittags.html#artikel-2</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-mittags.html#artikel-2</guid>
     <pubDate>Fri, 18 Dec 2026 12:22:00 +0100</pubDate>
     <description>Mira Muratis Thinking Machines Lab hat sein Echtzeit-Modell „Inkling Interaction“ in einer begrenzten Vorschau veröffentlicht. Das Modell hört, spricht und sieht Video und Bildschirm gleichzeitig.</description>
@@ -255,7 +364,7 @@
 </item>
 <item>
     <title>Anthropic startet Diktierfunktion „Quick Write“ für den Desktop</title>
-    <link>https://radar724.de/posts/2026-12-18-mittags.html#artikel-3</link>
+<link>https://radar724.de/posts/2026-12-18-mittags.html#artikel-3</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-mittags.html#artikel-3</guid>
     <pubDate>Fri, 18 Dec 2026 12:22:00 +0100</pubDate>
     <description>Anthropic startet die Beta einer Diktierfunktion für die Desktop-App: „Quick Write“ tippt Gesprochenes direkt in andere Anwendungen, in rund 60 Sprachen.</description>
@@ -268,7 +377,7 @@
 </item>
 <item>
     <title>DAX zum Handelsmittag moderat im Plus — Erholung nach EZB-Entscheid hält an</title>
-    <link>https://radar724.de/posts/2026-12-18-mittags.html#artikel-4</link>
+<link>https://radar724.de/posts/2026-12-18-mittags.html#artikel-4</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-mittags.html#artikel-4</guid>
     <pubDate>Fri, 18 Dec 2026 12:22:00 +0100</pubDate>
     <description>Der DAX stand am Freitagsmittag rund ein halbes Prozent im Plus bei etwa 25.301 Punkten. Damit setzt sich die Erholung nach dem EZB-Zinsentscheid vom Vortag fort.</description>
@@ -280,7 +389,7 @@
 </item>
 <item>
     <title>Bank von Japan hebt Leitzins auf 1,5 Prozent — höchstes Niveau seit 31 Jahren</title>
-    <link>https://radar724.de/posts/2026-12-18-mittags.html#artikel-5</link>
+<link>https://radar724.de/posts/2026-12-18-mittags.html#artikel-5</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-mittags.html#artikel-5</guid>
     <pubDate>Fri, 18 Dec 2026 12:22:00 +0100</pubDate>
     <description>Die Bank of Japan hebt ihren Leitzins von 1,25 auf 1,5 Prozent — der höchste Stand seit 1995 und bereits die dritte Erhöhung in diesem Jahr.</description>
@@ -293,7 +402,7 @@
 </item>
 <item>
     <title>Netflix sichert sich US-Rechte der Fußball-Weltmeisterschaften bis 2034</title>
-    <link>https://radar724.de/posts/2026-12-18-mittags.html#artikel-6</link>
+<link>https://radar724.de/posts/2026-12-18-mittags.html#artikel-6</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-mittags.html#artikel-6</guid>
     <pubDate>Fri, 18 Dec 2026 12:22:00 +0100</pubDate>
     <description>Netflix sichert sich die US-Rechte an den Fußball-Weltmeisterschaften bis 2034. Laut Branchendienst kostet der größte Sport-Deal der Konzerngeschichte fast vier Milliarden Dollar.</description>
@@ -306,7 +415,7 @@
 </item>
 <item>
     <title>Krim-Brücke erneut Ziel ukrainischer Angriffe — Verkehr eingestellt</title>
-    <link>https://radar724.de/posts/2026-12-18-mittags.html#artikel-7</link>
+<link>https://radar724.de/posts/2026-12-18-mittags.html#artikel-7</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-mittags.html#artikel-7</guid>
     <pubDate>Fri, 18 Dec 2026 12:22:00 +0100</pubDate>
     <description>Nach russischen Angaben hat die Ukraine erneut die Krim-Brücke angegriffen; der Verkehr über das Bauwerk wurde eingestellt. Die Armee nutzt die Brücke auch für Militärtransporte.</description>
@@ -318,7 +427,7 @@
 </item>
 <item>
     <title>Acht Staaten beraten in Berlin über sichere Seewege (Format E4-R4)</title>
-    <link>https://radar724.de/posts/2026-12-18-mittags.html#artikel-8</link>
+<link>https://radar724.de/posts/2026-12-18-mittags.html#artikel-8</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-mittags.html#artikel-8</guid>
     <pubDate>Fri, 18 Dec 2026 12:22:00 +0100</pubDate>
     <description>Acht Staaten beraten in Berlin über Diplomatie und sichere Seewege. Im Format E4-R4 treffen vier europäische Länder auf vier Regionalmächte — Themen sind Schwarzes Meer, Hormuz und das Rote Meer.</description>
@@ -330,7 +439,7 @@
 </item>
 <item>
     <title>Update: Dobrindt will Richtergremium statt Arbeitsgruppe im AfD-Prüfverfahren</title>
-    <link>https://radar724.de/posts/2026-12-18-mittags.html#artikel-9</link>
+<link>https://radar724.de/posts/2026-12-18-mittags.html#artikel-9</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-mittags.html#artikel-9</guid>
     <pubDate>Fri, 18 Dec 2026 12:22:00 +0100</pubDate>
     <description>Zehn Länder beantragen eine Arbeitsgruppe zum AfD-Verbotsverfahren — Innenminister Dobrindt schlägt stattdessen ein unabhängiges Richtergremium vor und erntet Kritik.</description>
@@ -343,7 +452,7 @@
 </item>
 <item>
     <title>Anthropic zahlt bis zu 100 Millionen Dollar für die Prüfung von 270 KI-Forschungsvermutungen</title>
-    <link>https://radar724.de/posts/2026-12-18-morgens.html#artikel-1</link>
+<link>https://radar724.de/posts/2026-12-18-morgens.html#artikel-1</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-morgens.html#artikel-1</guid>
     <pubDate>Fri, 18 Dec 2026 06:13:00 +0100</pubDate>
     <description>Der KI-Anbieter Anthropic veröffentlicht 270 biologische Vermutungen, die Claude-Agenten in öffentlichen Daten gefunden haben. Für ihre experimentelle Prüfung stellt das Unternehmen bis zu 100 Millionen Dollar bereit. Es sind Hypothesen, keine bewiesenen Entdeckungen.</description>
@@ -353,7 +462,7 @@
 </item>
 <item>
     <title>Bundestag schließt Lücke beim Rentenausgleich nach Scheidung</title>
-    <link>https://radar724.de/posts/2026-12-18-morgens.html#artikel-2</link>
+<link>https://radar724.de/posts/2026-12-18-morgens.html#artikel-2</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-morgens.html#artikel-2</guid>
     <pubDate>Fri, 18 Dec 2026 06:13:00 +0100</pubDate>
     <description>Der Bundestag hat das Recht des Versorgungsausgleichs geändert: Nach einer Scheidung können vergessene Rentenansprüche künftig nachträglich ausgeglichen werden.</description>
@@ -363,7 +472,7 @@
 </item>
 <item>
     <title>Mistral kündigt Mistral 5 an: Zwei offene Modelle gemeinsam mit Nvidia</title>
-    <link>https://radar724.de/posts/2026-12-18-morgens.html#artikel-3</link>
+<link>https://radar724.de/posts/2026-12-18-morgens.html#artikel-3</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-morgens.html#artikel-3</guid>
     <pubDate>Fri, 18 Dec 2026 06:13:00 +0100</pubDate>
     <description>Mistral hat zwei offene Modelle in der Vorschau veröffentlicht, die mit Nvidia vortrainiert wurden. Nano kommt mit 95 Milliarden Parametern auf eine einzige Hopper-GPU, Flash auf 422 Milliarden. Die Gewichte sind offen abrufbar.</description>
@@ -373,7 +482,7 @@
 </item>
 <item>
     <title>Apple schließt Speicherchip-Partnerschaft mit Micron über 8,5 Milliarden Dollar</title>
-    <link>https://radar724.de/posts/2026-12-18-morgens.html#artikel-4</link>
+<link>https://radar724.de/posts/2026-12-18-morgens.html#artikel-4</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-morgens.html#artikel-4</guid>
     <pubDate>Fri, 18 Dec 2026 06:13:00 +0100</pubDate>
     <description>Apple und Micron haben eine Speicherchip-Partnerschaft über 8,5 Milliarden Dollar geschlossen. Der Speicher soll in den USA gefertigt werden, Micron investiert zudem in Virginia. Speicheraktien profitierten von der Nachricht.</description>
@@ -383,7 +492,7 @@
 </item>
 <item>
     <title>US-Kongress überstimmt Trumps Veto: Epstein-Gesetz kann in Kraft treten</title>
-    <link>https://radar724.de/posts/2026-12-18-morgens.html#artikel-5</link>
+<link>https://radar724.de/posts/2026-12-18-morgens.html#artikel-5</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-morgens.html#artikel-5</guid>
     <pubDate>Fri, 18 Dec 2026 06:13:00 +0100</pubDate>
     <description>Repräsentantenhaus und Senat haben Trumps Veto gegen das Epstein-Gesetz mit großer Mehrheit überstimmt. Das Gesetz zur Freigabe weiterer Akten kann damit in Kraft treten.</description>
@@ -393,7 +502,7 @@
 </item>
 <item>
     <title>Zehn Länder beantragen Prüfung eines AfD-Verbotsverfahrens — Bundesrat berät</title>
-    <link>https://radar724.de/posts/2026-12-18-morgens.html#artikel-6</link>
+<link>https://radar724.de/posts/2026-12-18-morgens.html#artikel-6</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-morgens.html#artikel-6</guid>
     <pubDate>Fri, 18 Dec 2026 06:13:00 +0100</pubDate>
     <description>Zehn Bundesländer beantragen im Bundesrat, die Erfolgsaussichten eines AfD-Verbotsverfahrens prüfen zu lassen. Eine Prüfung wäre der erste mögliche Schritt zu einem Antrag beim Bundesverfassungsgericht.</description>
@@ -403,7 +512,7 @@
 </item>
 <item>
     <title>Wehrübungen für Reservisten werden künftig verpflichtend</title>
-    <link>https://radar724.de/posts/2026-12-18-morgens.html#artikel-7</link>
+<link>https://radar724.de/posts/2026-12-18-morgens.html#artikel-7</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-morgens.html#artikel-7</guid>
     <pubDate>Fri, 18 Dec 2026 06:13:00 +0100</pubDate>
     <description>Der Bundestag hat das Reservestärkungsgesetz beschlossen: Reservistinnen und Reservisten können künftig zu Wehrübungen verpflichtet werden. Die Reserve ist zentraler Baustein der personellen Stärkung der Bundeswehr.</description>
@@ -413,7 +522,7 @@
 </item>
 <item>
     <title>Bundestag beschließt Investitionspflicht für Streamingdienste wie Netflix und Disney</title>
-    <link>https://radar724.de/posts/2026-12-18-morgens.html#artikel-8</link>
+<link>https://radar724.de/posts/2026-12-18-morgens.html#artikel-8</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-morgens.html#artikel-8</guid>
     <pubDate>Fri, 18 Dec 2026 06:13:00 +0100</pubDate>
     <description>Der Bundestag hat eine Investitionspflicht für Streamingdienste wie Netflix und Disney beschlossen. Die Anbieter sollen einen Teil ihrer Mittel in deutsche und europäische Produktionen stecken. Der Bundesrat muss noch zustimmen.</description>
@@ -423,7 +532,7 @@
 </item>
 <item>
     <title>Steven Spielberg wird 80 — und plant seinen ersten Western</title>
-    <link>https://radar724.de/posts/2026-12-18-morgens.html#artikel-9</link>
+<link>https://radar724.de/posts/2026-12-18-morgens.html#artikel-9</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-morgens.html#artikel-9</guid>
     <pubDate>Fri, 18 Dec 2026 06:13:00 +0100</pubDate>
     <description>Steven Spielberg wird 80 Jahre alt. Der Regisseur von „Der weiße Hai“ bis „Schindlers Liste“ plant Berichten zufolge als nächstes seinen ersten Western.</description>
@@ -433,7 +542,7 @@
 </item>
 <item>
     <title>Chip-Rally beflügelt die Wall Street: S&amp;P 500 feiert seinen zweitbesten Tag des Jahres</title>
-    <link>https://radar724.de/posts/2026-12-17-nachts.html#artikel-1</link>
+<link>https://radar724.de/posts/2026-12-17-nachts.html#artikel-1</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-17-nachts.html#artikel-1</guid>
     <pubDate>Thu 17 Dec 2026 23:26 +0100</pubDate>
     <description>Der S&amp;P 500 legt um 3,2 Prozent auf 7.196,60 Punkte zu und verbucht seinen zweitbesten Tagesgewinn des Jahres. Halbleiterwerte wie Nvidia tragen die Rally, auch Dow und Nasdaq ziehen deutlich an.</description>
@@ -444,7 +553,7 @@
   </item>
 <item>
     <title>Nvidia-Skandal: Handelsminister Lutnick schiebt im Senat die Verantwortung ab</title>
-    <link>https://radar724.de/posts/2026-12-17-nachts.html#artikel-2</link>
+<link>https://radar724.de/posts/2026-12-17-nachts.html#artikel-2</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-17-nachts.html#artikel-2</guid>
     <pubDate>Thu 17 Dec 2026 23:26 +0100</pubDate>
     <description>US-Handelsminister Lutnick weist bei seiner Senatsanhörung eine Mitschuld am Nvidia-Chip-Skandal zurück und verlagert die Verantwortung auf Kabinettskollegen. Mit einer baldigen Anklage gegen die frühere Megaspeed-Managerin Alice Huang rechnet er.</description>
@@ -455,7 +564,7 @@
   </item>
 <item>
     <title>Micron verdient dank KI-Boom Rekordsummen — Aktie gibt trotzdem nach</title>
-    <link>https://radar724.de/posts/2026-12-17-nachts.html#artikel-3</link>
+<link>https://radar724.de/posts/2026-12-17-nachts.html#artikel-3</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-17-nachts.html#artikel-3</guid>
     <pubDate>Thu 17 Dec 2026 23:26 +0100</pubDate>
     <description>Micron meldet ein Rekordquartal: Der Umsatz steigt auf 63,61 Milliarden Dollar, getrieben von der KI-Nachfrage nach Speicherchips. Das Aktienrückkauf-Programm wird um 36 Milliarden Dollar aufgestockt.</description>
@@ -466,7 +575,7 @@
   </item>
 <item>
     <title>Update: Pfund fällt nach knapper BoE-Entscheidung — Euro auf Zwei-Monats-Hoch</title>
-    <link>https://radar724.de/posts/2026-12-17-nachts.html#artikel-4</link>
+<link>https://radar724.de/posts/2026-12-17-nachts.html#artikel-4</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-17-nachts.html#artikel-4</guid>
     <pubDate>Thu 17 Dec 2026 23:26 +0100</pubDate>
     <description>Nach dem knappen 5:4-Beschluss der Bank of England gibt das Pfund nach, der Euro notiert gegenüber der britischen Währung auf dem höchsten Stand seit rund zwei Monaten. Für Februar hält der Ausschuss eine Zinserhöhung offen.</description>
@@ -477,105 +586,5 @@
   </item>
 <item>
     <title>Tanker-Angriffe treiben den Ölpreis auf fast 90 Dollar</title>
-    <link>https://radar724.de/posts/2026-12-17-nachts.html#artikel-5</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-17-nachts.html#artikel-5</guid>
-    <pubDate>Thu 17 Dec 2026 23:26 +0100</pubDate>
-    <description>Der Brent-Preis steigt um rund vier Prozent auf fast 90 US-Dollar. Neue Angriffe auf Tanker im Nahen Osten befeuern die Sorgen um Lieferunterbrechungen.</description>
-    <category>Wirtschaft &amp; Finanzen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://economictimes.indiatimes.com/markets/commodities/news/oil-price-today-december-17-brent-crude-rises-to-87-as-fresh-strikes-raise-supply-worries-what-are-experts-saying/articleshow/136806964.cms" />
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Cyberangriff auf Orlen: Auch Tankstellen in Deutschland von Störungen betroffen</title>
-    <link>https://radar724.de/posts/2026-12-17-nachts.html#artikel-6</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-17-nachts.html#artikel-6</guid>
-    <pubDate>Thu 17 Dec 2026 23:26 +0100</pubDate>
-    <description>Ein Cyberangriff trifft Polens größten Energiekonzern Orlen; auch die mehr als 600 Tankstellen in Deutschland können von Zahlungsstörungen betroffen sein. Die Raffinerie in Płock wurde vorsorglich von den IT-Systemen getrennt.</description>
-    <category>Weltgeschehen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://de.euronews.com/2026/12/17/tankstellen-polen-gehackt-cyberangriff-mineralolkonzern-orlen" />
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Irans Wirtschaft schrumpft seit Kriegsbeginn um 10,8 Prozent</title>
-    <link>https://radar724.de/posts/2026-12-17-nachts.html#artikel-7</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-17-nachts.html#artikel-7</guid>
-    <pubDate>Thu 17 Dec 2026 23:26 +0100</pubDate>
-    <description>Irans Wirtschaft schrumpft laut Statistikbehörde im Halbjahr nach Kriegsbeginn um 10,8 Prozent. Ohne den Ölsektor beträgt das Minus 4,0 Prozent.</description>
-    <category>Weltgeschehen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.n-tv.de/ticker/Irans-Wirtschaft-schrumpft-um-10-8-Prozent-id31657122.html" />
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Brand auf Tanker vor Dschibuti: Sieben Seeleute weiterhin vermisst</title>
-    <link>https://radar724.de/posts/2026-12-17-nachts.html#artikel-8</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-17-nachts.html#artikel-8</guid>
-    <pubDate>Thu 17 Dec 2026 23:26 +0100</pubDate>
-    <description>Vor der Küste Dschibutis gerät der Tanker Lilac in Brand und sinkt, sieben Menschen werden vermisst. Die Ursache ist unklar; britische Behörden meldeten einen Treffer durch ein unbekanntes Geschoss.</description>
-    <category>Weltgeschehen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://uk.news.yahoo.com/fire-breaks-oil-tanker-rescuers-152028267.html" />
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>EZB erhöht zum dritten Mal in diesem Jahr die Zinsen — Einlagenzins steigt auf 2,75 Prozent</title>
-    <link>https://radar724.de/posts/2026-12-17-abends.html#artikel-1</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-17-abends.html#artikel-1</guid>
-    <pubDate>Thu 17 Dec 2026 18:26 +0100</pubDate>
-    <description>Der EZB-Rat hat alle drei Leitsätze um 0,25 Prozentpunkte erhöht; der Einlagenzins steigt auf 2,75 Prozent. Grund ist ein hartnäckiger Energieschock, zugleich wurden die Inflationsprognosen angehoben.</description>
-    <category>Wirtschaft &amp; Finanzen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.tagesschau.de/wirtschaft/finanzen/ezb-sitzung-leitzins-102.html" />
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Update: DAX beendet den Handel 1,4 Prozent fester bei 25.176 Punkten</title>
-    <link>https://radar724.de/posts/2026-12-17-abends.html#artikel-2</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-17-abends.html#artikel-2</guid>
-    <pubDate>Thu 17 Dec 2026 18:26 +0100</pubDate>
-    <description>Zum Xetra-Schluss stand der DAX 1,42 Prozent fester bei 25.175,51 Punkten. Halbleiter- und Technologiewerte trieben den Index, die EZB-Entscheidung war weitgehend eingepreist.</description>
-    <category>Wirtschaft &amp; Finanzen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.finanzen.net/nachricht/aktien/freundlicher-handel-dax-klettert-schlussendlich-16123426" />
-    <r724:quelle url="https://de.marketscreener.com/boerse-nachrichten/xetra-schluss-freundlich-dax-wieder-ueber-25-000-punkten-ce7e5cd8d98af32c" />
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Offene Aufträge der Industrie wachsen im Oktober um 0,4 Prozent</title>
-    <link>https://radar724.de/posts/2026-12-17-abends.html#artikel-3</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-17-abends.html#artikel-3</guid>
-    <pubDate>Thu 17 Dec 2026 18:26 +0100</pubDate>
-    <description>Der Auftragsbestand im Verarbeitenden Gewerbe legte im Oktober um 0,4 Prozent zum Vormonat zu, gegenüber dem Vorjahr um 10,8 Prozent. Metallerzeugnisse lieferten den größten Beitrag.</description>
-    <category>Wirtschaft &amp; Finanzen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_441_421.html" />
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Bank of England lässt ihren Leitzins überraschend unverändert bei 4,0 Prozent</title>
-    <link>https://radar724.de/posts/2026-12-17-abends.html#artikel-4</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-17-abends.html#artikel-4</guid>
-    <pubDate>Thu 17 Dec 2026 18:26 +0100</pubDate>
-    <description>Die Bank of England hat ihren Leitzins überraschend bei 4,0 Prozent belassen. Viele Beobachter hatten mit einer Anhebung gerechnet.</description>
-    <category>Wirtschaft &amp; Finanzen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026" />
-    <r724:quelle url="https://de.euronews.com/2026/12/17/bank-of-england-belasst-leitzins-uberraschend-bei-vier-prozent" />
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Philippinisches Senatsgericht entfernt Vizepräsidentin Sara Duterte aus dem Amt</title>
-    <link>https://radar724.de/posts/2026-12-17-abends.html#artikel-5</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-17-abends.html#artikel-5</guid>
-    <pubDate>Thu 17 Dec 2026 18:26 +0100</pubDate>
-    <description>Das Senatsgericht sprach Sara Duterte schuldig und enthob sie mit sofortiger Wirkung des Amtes. Ein dauerhaftes Ämterverbot beendet ihre Präsidentschafts-Ambitionen für 2028.</description>
-    <category>Weltgeschehen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.n-tv.de/politik/Philippinische-Vizepraesidentin-Duterte-des-Amtes-enthoben-id31656014.html" />
-    <r724:quelle url="https://www.srf.ch/news/international/machtkampf-auf-den-philippinen-vizepraesidentin-sara-duterte-des-amtes-enthoben" />
-    <r724:ki>true</r724:ki>
-  </item>
   </channel>
 </rss>
