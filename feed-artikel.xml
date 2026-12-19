@@ -6,7 +6,107 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Sat, 19 Dec 2026 12:39:00 +0100</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 18:31:07 +0100</lastBuildDate>
+<item>
+    <title>Außenminister beraten in Berlin über Iran-Krieg und sichere Seewege</title>
+    <link>https://radar724.de/posts/2026-12-19-abends.html#artikel-1</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-19-abends.html#artikel-1</guid>
+    <pubDate>Sat, 19 Dec 2026 18:31:07 +0100</pubDate>
+    <description>Europäische Außenminister und Golf-Partner haben in Berlin über eine diplomatische Lösung des Iran-Kriegs beraten. Anlass sind anhaltende Angriffe auf Handelsschiffe in der Straße von Hormus. Weitere Gespräche sind für das erste Quartal 2027 in Ägypten geplant.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/inland/aussenministertreffen-berlin-100.html">https://www.tagesschau.de/inland/aussenministertreffen-berlin-100.html</r724:quelle>
+    <r724:quelle url="https://www.br.de/nachrichten/deutschland-welt/aussenministertreffen-in-berlin-iran-krieg-diplomatisch-loesen,VeBA5dF">https://www.br.de/nachrichten/deutschland-welt/aussenministertreffen-in-berlin-iran-krieg-diplomatisch-loesen,VeBA5dF</r724:quelle>
+    <r724:ki>true</r724:ki>
+</item>
+<item>
+    <title>Deutschland knackt Marke von drei Millionen Batteriespeichern</title>
+    <link>https://radar724.de/posts/2026-12-19-abends.html#artikel-2</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-19-abends.html#artikel-2</guid>
+    <pubDate>Sat, 19 Dec 2026 18:31:07 +0100</pubDate>
+    <description>Deutschland hat laut Auswertung des Solar- und Batteriewirtschaftsverbands die Marke von drei Millionen stationären Batteriespeichern überschritten. Der Zubau an Speicherkapazität hat sich gegenüber dem Vorjahreszeitraum in etwa verdoppelt.</description>
+    <category>Klima &amp; Umwelt</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.solarwirtschaft.de/2026/12/19/deutschland-knackt-marke-von-drei-millionen-batteriespeichern/">https://www.solarwirtschaft.de/2026/12/19/deutschland-knackt-marke-von-drei-millionen-batteriespeichern/</r724:quelle>
+    <r724:ki>true</r724:ki>
+</item>
+<item>
+    <title>Feuerpausen im Ukraine-Krieg rücken näher — Selenskyj sieht gute Chancen für dauerhafte Waffenruhe</title>
+    <link>https://radar724.de/posts/2026-12-19-abends.html#artikel-3</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-19-abends.html#artikel-3</guid>
+    <pubDate>Sat, 19 Dec 2026 18:31:07 +0100</pubDate>
+    <description>Über die Feiertage zeichnen sich mehrere zeitlich begrenzte Feuerpausen im Ukraine-Krieg ab. Selenskyj sieht darin eine gute Chance für eine dauerhafte Waffenruhe — sofern Russland sich daran hält.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.zdfheute.de/politik/ausland/trump-putin-waffenruhe-ukraine-krieg-russland-100.html">https://www.zdfheute.de/politik/ausland/trump-putin-waffenruhe-ukraine-krieg-russland-100.html</r724:quelle>
+    <r724:ki>true</r724:ki>
+</item>
+<item>
+    <title>Japan beschließt neue Sicherheitsstrategie — Verteidigungsausgaben um 54 Prozent hoch</title>
+    <link>https://radar724.de/posts/2026-12-19-abends.html#artikel-4</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-19-abends.html#artikel-4</guid>
+    <pubDate>Sat, 19 Dec 2026 18:31:07 +0100</pubDate>
+    <description>Japans Kabinett hat die Sicherheitsstrategie erstmals seit 2022 umgeschrieben: Für fünf Jahre sind Verteidigungsausgaben von umgerechnet rund 384 Milliarden Euro vorgesehen — 54 Prozent mehr als im bisherigen Plan.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.berliner-zeitung.de/article/japan-verteidigungsstrategie-aufruestung-ukrainekrieg-atom-uboote-10715808">https://www.berliner-zeitung.de/article/japan-verteidigungsstrategie-aufruestung-ukrainekrieg-atom-uboote-10715808</r724:quelle>
+    <r724:ki>true</r724:ki>
+</item>
+<item>
+    <title>Trump drängt Südkorea bei Gipfeltreffen — und droht mit Abzug der US-Truppen</title>
+    <link>https://radar724.de/posts/2026-12-19-abends.html#artikel-5</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-19-abends.html#artikel-5</guid>
+    <pubDate>Sat, 19 Dec 2026 18:31:07 +0100</pubDate>
+    <description>Beim Gipfel in Mar-a-Lago hat Trump Südkoreas Präsident Lee zu höheren Zahlungen für die US-Truppen und einem Abbau des Handelsüberschusses gedrängt — sonst drohe der Abzug der Soldaten.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://taz.de/Trump-droht-Suedkorea-mit-Truppenabzug-bei-ausbleibenden-Zahlungen/!6239951/">https://taz.de/Trump-droht-Suedkorea-mit-Truppenabzug-bei-ausbleibenden-Zahlungen/!6239951/</r724:quelle>
+    <r724:ki>true</r724:ki>
+</item>
+<item>
+    <title>Bundesbank erwartet anhaltenden Aufschwung — Inflation bleibt aber hartnäckig</title>
+    <link>https://radar724.de/posts/2026-12-19-abends.html#artikel-6</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-19-abends.html#artikel-6</guid>
+    <pubDate>Sat, 19 Dec 2026 18:31:07 +0100</pubDate>
+    <description>Die Bundesbank prognostiziert für 2026 ein Wachstum von 1,0 Prozent und für 2027 von 1,1 Prozent. Die Inflation steigt wegen teurer Energie im kommenden Jahr aber auf 3,2 Prozent.</description>
+    <category>Wirtschaft &amp; Finanzen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294">https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294</r724:quelle>
+    <r724:ki>true</r724:ki>
+</item>
+<item>
+    <title>Wirecard-Prozess erreicht entscheidende Phase — Plädoyers in München</title>
+    <link>https://radar724.de/posts/2026-12-19-abends.html#artikel-7</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-19-abends.html#artikel-7</guid>
+    <pubDate>Sat, 19 Dec 2026 18:31:07 +0100</pubDate>
+    <description>Im Münchner Wirecard-Prozess haben die Plädoyers begonnen. Für Ex-Chef Markus Braun lässt sich eine Straferwartung von mehr als zehn Jahren aus Gerichtsdokumenten ableiten.</description>
+    <category>Wirtschaft &amp; Finanzen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.br.de/nachrichten/deutschland-welt/endspurt-im-wirecard-prozess-auftakt-der-plaedoyers,VdJBLGm">https://www.br.de/nachrichten/deutschland-welt/endspurt-im-wirecard-prozess-auftakt-der-plaedoyers,VdJBLGm</r724:quelle>
+    <r724:ki>true</r724:ki>
+</item>
+<item>
+    <title>SpaceX darf bis zu eine Million Satelliten für Weltraum-Rechenzentren ins All schicken</title>
+    <link>https://radar724.de/posts/2026-12-19-abends.html#artikel-8</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-19-abends.html#artikel-8</guid>
+    <pubDate>Sat, 19 Dec 2026 18:31:07 +0100</pubDate>
+    <description>Die US-Regulierungsbehörde FCC hat SpaceX grünes Licht für bis zu eine Million Satelliten gegeben, die im All Rechenzentren für Künstliche Intelligenz bilden sollen.</description>
+    <category>Space &amp; Forschung</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/wirtschaft/unternehmen/spacex-eine-million-satelliten-100.html">https://www.tagesschau.de/wirtschaft/unternehmen/spacex-eine-million-satelliten-100.html</r724:quelle>
+    <r724:ki>true</r724:ki>
+</item>
+<item>
+    <title>Merkur-Mission BepiColombo: Sonden erfolgreich getrennt — zwei Raumfahrzeuge erforschen nun den Planeten</title>
+    <link>https://radar724.de/posts/2026-12-19-abends.html#artikel-9</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-19-abends.html#artikel-9</guid>
+    <pubDate>Sat, 19 Dec 2026 18:31:07 +0100</pubDate>
+    <description>Die beiden Teilsonden der ESA/JAXA-Mission BepiColombo haben sich am Merkur getrennt. Erstmals umkreisen zwei Raumsonden den sonnennächsten Planeten.</description>
+    <category>Space &amp; Forschung</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury">https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury</r724:quelle>
+    <r724:ki>true</r724:ki>
+</item>
 <item>
     <title>Rumänien macht Moskau für Drohnenangriffe auf drei Handelsschiffe verantwortlich</title>
     <link>https://radar724.de/posts/2026-12-19-mittags.html#artikel-1</link>
@@ -498,106 +598,6 @@
     <r724:quelle url="https://de.euronews.com/2026/12/18/bank-von-japan-hebt-leitzins-auf-15-prozent-hochster-stand-seit-31-jahren">https://de.euronews.com/2026/12/18/bank-von-japan-hebt-leitzins-auf-15-prozent-hochster-stand-seit-31-jahren</r724:quelle>
     <r724:quelle url="https://www.onvista.de/news/2026/12-18-bank-of-japan-erhoeht-zinsen-und-signalisiert-weitere-schritte-0-20-26594179">https://www.onvista.de/news/2026/12-18-bank-of-japan-erhoeht-zinsen-und-signalisiert-weitere-schritte-0-20-26594179</r724:quelle>
     <r724:quelle url="https://japannews.yomiuri.co.jp/business/economy/20261218-364611/">https://japannews.yomiuri.co.jp/business/economy/20261218-364611/</r724:quelle>
-    <r724:ki>true</r724:ki>
-</item>
-<item>
-    <title>Netflix sichert sich US-Rechte der Fußball-Weltmeisterschaften bis 2034</title>
-<link>https://radar724.de/posts/2026-12-18-mittags.html#artikel-6</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-mittags.html#artikel-6</guid>
-    <pubDate>Fri, 18 Dec 2026 12:22:00 +0100</pubDate>
-    <description>Netflix sichert sich die US-Rechte an den Fußball-Weltmeisterschaften bis 2034. Laut Branchendienst kostet der größte Sport-Deal der Konzerngeschichte fast vier Milliarden Dollar.</description>
-    <category>Wirtschaft &amp; Finanzen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.tagesschau.de/wirtschaft/digitales/netflix-wm-uebertragung-usa-100.html">https://www.tagesschau.de/wirtschaft/digitales/netflix-wm-uebertragung-usa-100.html</r724:quelle>
-    <r724:quelle url="https://variety.com/2026/sports/news/netflix-announces-fifa-men-world-cup-deal-2030-2034-1236978381/">https://variety.com/2026/sports/news/netflix-announces-fifa-men-world-cup-deal-2030-2034-1236978381/</r724:quelle>
-    <r724:quelle url="https://de.euronews.com/2026/12/18/netflix-sichert-sich-us-rechte-an-wm-2030-und-2034-der-manner">https://de.euronews.com/2026/12/18/netflix-sichert-sich-us-rechte-an-wm-2030-und-2034-der-manner</r724:quelle>
-    <r724:ki>true</r724:ki>
-</item>
-<item>
-    <title>Krim-Brücke erneut Ziel ukrainischer Angriffe — Verkehr eingestellt</title>
-<link>https://radar724.de/posts/2026-12-18-mittags.html#artikel-7</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-mittags.html#artikel-7</guid>
-    <pubDate>Fri, 18 Dec 2026 12:22:00 +0100</pubDate>
-    <description>Nach russischen Angaben hat die Ukraine erneut die Krim-Brücke angegriffen; der Verkehr über das Bauwerk wurde eingestellt. Die Armee nutzt die Brücke auch für Militärtransporte.</description>
-    <category>Weltgeschehen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.tagesschau.de/ausland/europa/ukraine-russland-krimbruecke-104.html">https://www.tagesschau.de/ausland/europa/ukraine-russland-krimbruecke-104.html</r724:quelle>
-    <r724:quelle url="https://de.euronews.com/2026/12/18/ukraine-angriff-auf-luhansk-drei-tote-explosionen-nahe-krim-brucke">https://de.euronews.com/2026/12/18/ukraine-angriff-auf-luhansk-drei-tote-explosionen-nahe-krim-brucke</r724:quelle>
-    <r724:ki>true</r724:ki>
-</item>
-<item>
-    <title>Acht Staaten beraten in Berlin über sichere Seewege (Format E4-R4)</title>
-<link>https://radar724.de/posts/2026-12-18-mittags.html#artikel-8</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-mittags.html#artikel-8</guid>
-    <pubDate>Fri, 18 Dec 2026 12:22:00 +0100</pubDate>
-    <description>Acht Staaten beraten in Berlin über Diplomatie und sichere Seewege. Im Format E4-R4 treffen vier europäische Länder auf vier Regionalmächte — Themen sind Schwarzes Meer, Hormuz und das Rote Meer.</description>
-    <category>Weltgeschehen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.tagesschau.de/inland/innenpolitik/diplomatie-treffen-berlin-100.html">https://www.tagesschau.de/inland/innenpolitik/diplomatie-treffen-berlin-100.html</r724:quelle>
-    <r724:quelle url="https://www.poppress.de/de/e4-r4-treffen-in-berlin-beraet-ueber-diplomatie-und-sichere-seewege-47656/">https://www.poppress.de/de/e4-r4-treffen-in-berlin-beraet-ueber-diplomatie-und-sichere-seewege-47656/</r724:quelle>
-    <r724:ki>true</r724:ki>
-</item>
-<item>
-    <title>Update: Dobrindt will Richtergremium statt Arbeitsgruppe im AfD-Prüfverfahren</title>
-<link>https://radar724.de/posts/2026-12-18-mittags.html#artikel-9</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-mittags.html#artikel-9</guid>
-    <pubDate>Fri, 18 Dec 2026 12:22:00 +0100</pubDate>
-    <description>Zehn Länder beantragen eine Arbeitsgruppe zum AfD-Verbotsverfahren — Innenminister Dobrindt schlägt stattdessen ein unabhängiges Richtergremium vor und erntet Kritik.</description>
-    <category>Weltgeschehen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-gegenvorschlag-dobrindt-100.html">https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-gegenvorschlag-dobrindt-100.html</r724:quelle>
-    <r724:quelle url="https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101583300/debatte-um-afd-verbot-dobrindt-richtergremium-soll-parteien-pruefen.html">https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101583300/debatte-um-afd-verbot-dobrindt-richtergremium-soll-parteien-pruefen.html</r724:quelle>
-    <r724:quelle url="https://www.zeit.de/news/2026-12/18/laender-antrag-zur-afd-kritik-an-dobrindts-gegenvorschlag">https://www.zeit.de/news/2026-12/18/laender-antrag-zur-afd-kritik-an-dobrindts-gegenvorschlag</r724:quelle>
-    <r724:ki>true</r724:ki>
-</item>
-<item>
-    <title>Anthropic zahlt bis zu 100 Millionen Dollar für die Prüfung von 270 KI-Forschungsvermutungen</title>
-<link>https://radar724.de/posts/2026-12-18-morgens.html#artikel-1</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-morgens.html#artikel-1</guid>
-    <pubDate>Fri, 18 Dec 2026 06:13:00 +0100</pubDate>
-    <description>Der KI-Anbieter Anthropic veröffentlicht 270 biologische Vermutungen, die Claude-Agenten in öffentlichen Daten gefunden haben. Für ihre experimentelle Prüfung stellt das Unternehmen bis zu 100 Millionen Dollar bereit. Es sind Hypothesen, keine bewiesenen Entdeckungen.</description>
-    <category>Tech &amp; KI</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:ki>true</r724:ki>
-</item>
-<item>
-    <title>Bundestag schließt Lücke beim Rentenausgleich nach Scheidung</title>
-<link>https://radar724.de/posts/2026-12-18-morgens.html#artikel-2</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-morgens.html#artikel-2</guid>
-    <pubDate>Fri, 18 Dec 2026 06:13:00 +0100</pubDate>
-    <description>Der Bundestag hat das Recht des Versorgungsausgleichs geändert: Nach einer Scheidung können vergessene Rentenansprüche künftig nachträglich ausgeglichen werden.</description>
-    <category>Weltgeschehen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:ki>true</r724:ki>
-</item>
-<item>
-    <title>Mistral kündigt Mistral 5 an: Zwei offene Modelle gemeinsam mit Nvidia</title>
-<link>https://radar724.de/posts/2026-12-18-morgens.html#artikel-3</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-morgens.html#artikel-3</guid>
-    <pubDate>Fri, 18 Dec 2026 06:13:00 +0100</pubDate>
-    <description>Mistral hat zwei offene Modelle in der Vorschau veröffentlicht, die mit Nvidia vortrainiert wurden. Nano kommt mit 95 Milliarden Parametern auf eine einzige Hopper-GPU, Flash auf 422 Milliarden. Die Gewichte sind offen abrufbar.</description>
-    <category>Tech &amp; KI</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:ki>true</r724:ki>
-</item>
-<item>
-    <title>Apple schließt Speicherchip-Partnerschaft mit Micron über 8,5 Milliarden Dollar</title>
-<link>https://radar724.de/posts/2026-12-18-morgens.html#artikel-4</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-morgens.html#artikel-4</guid>
-    <pubDate>Fri, 18 Dec 2026 06:13:00 +0100</pubDate>
-    <description>Apple und Micron haben eine Speicherchip-Partnerschaft über 8,5 Milliarden Dollar geschlossen. Der Speicher soll in den USA gefertigt werden, Micron investiert zudem in Virginia. Speicheraktien profitierten von der Nachricht.</description>
-    <category>Tech &amp; KI</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:ki>true</r724:ki>
-</item>
-<item>
-    <title>US-Kongress überstimmt Trumps Veto: Epstein-Gesetz kann in Kraft treten</title>
-<link>https://radar724.de/posts/2026-12-18-morgens.html#artikel-5</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-morgens.html#artikel-5</guid>
-    <pubDate>Fri, 18 Dec 2026 06:13:00 +0100</pubDate>
-    <description>Repräsentantenhaus und Senat haben Trumps Veto gegen das Epstein-Gesetz mit großer Mehrheit überstimmt. Das Gesetz zur Freigabe weiterer Akten kann damit in Kraft treten.</description>
-    <category>Weltgeschehen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
     <r724:ki>true</r724:ki>
 </item>
   </channel>

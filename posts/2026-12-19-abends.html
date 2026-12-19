@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ausgabe #372 — Samstag, 19.12.2026 — RADAR 724</title>
+<link rel="stylesheet" href="../styles/v2.css">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon-dark.svg">
+<style>
+/* Ausgaben-Standard (23.09.2026, Design_R3): Support-Zeile + Änderungs-Einzeiler */
+.support-slim{margin:14px 0 4px;padding:8px 14px;border:1px solid var(--line);border-radius:8px;background:var(--bg-raised);font-size:14.5px;line-height:1.5;color:inherit}
+.support-slim a{color:var(--accent)}
+.change-notice{color:var(--accent);font-size:10.5px}
+.change-notice a{color:var(--accent);text-decoration:underline}
+/* KI-Banner (27.09.2026, Betreiber-Vorgabe, Design_R3): WZG-Stil (nüchtern-dunkel #2c3440), kompakt, ZENTRIERT im Header zwischen Kicker und Menü */
+.ki-banner{display:block;width:fit-content;margin:0 auto 4px auto;padding:2px 8px;background:#2c3440;color:#e8ebee;font-size:11px;letter-spacing:1px;border-radius:2px;font-weight:600;text-align:center}
+/* Quellen-Design (24.09.2026, Betreiber-Entscheidung): Primärquelle unter der Überschrift, Zweitquellen unten */
+.source.credit{display:block;margin:2px 0 8px;font-size:11px;letter-spacing:.04em;color:inherit;opacity:.75}
+.source.credit a{font-weight:700}
+.source.secondary{display:block;margin-top:6px;font-size:11px;letter-spacing:.04em;color:inherit;opacity:.75;border-top:1px dotted var(--line);padding-top:4px}
+.source.secondary a{font-weight:700}
+/* Grüner Blink (24.09.2026, Betreiber-Vorgabe Roadmap P.60, Design_R3): statisches
+   Signal-Symbol (eigenes SVG, kein Emoji — font/plattform-unabhängig), 10px,
+   inline DIREKT VOR der "Auch berichtet durch:"-Zeile; Tooltip erklärt A/B. */
+.blink{display:inline-block;width:10px;height:10px;margin-right:5px;vertical-align:baseline;line-height:0}
+.blink svg{display:block}
+/* Ausgaben-Struktur (24.09.2026, Freigabe Björn_0; Design_R3, Testansicht ausgabe34_test.html):
+   1. TOP NEWS (stärkste Meldung, nur oben, Rubrik-Label)
+   2. BuyMeACoffee (GENAU EINMAL, feste Position)
+   3. GOOD NEWS (optional, positiv, Rubrik-Label)
+   4. INFOBOX "AUF EINEN BLICK" — einspaltige Liste, 9 Themen. "Heute ist ...":
+      Tages-Namen OHNE Link (Quelle welcher-tag-ist-heute.org nur in der
+      Quellenzeile unten genannt). ZEITUMSTELLUNG: Hinweis erst ab 7 Tagen
+      vor dem Termin als Zusatz in dieser Zeile.
+   5. Die drei Rubriken */
+.rubrik-ref{display:inline-block;margin:0 0 4px;font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);opacity:.85}
+#topnews .item h3{margin-top:2px}
+#goodnews .item h3{margin-top:2px}
+#goodnews{border-left:3px solid var(--accent);padding-left:14px;margin-left:-17px}
+#goodnews h2{color:var(--accent)}
+/* Infobox "Auf einen Blick" — EINSPALTIGE LISTE (Betreiber-Vorgabe 24.09.):
+   je Thema EINE ZEILE mit Label, Wert (+/-Veränderung) und kurzer Begründung;
+   auf Mobil bricht die Zeile um, max. 3 Zeilen je Thema durch kurze Texte. */
+.glance{margin:18px 0 22px;border:1px solid var(--line);border-radius:8px;background:var(--bg-raised);padding:12px 16px 10px}
+.glance h2{margin:0 0 8px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.glance ul{list-style:none;margin:0;padding:0}
+.glance li{font-size:13px;line-height:1.45;padding:4px 0;border-top:1px dotted var(--line)}
+.glance li:first-child{border-top:none}
+.glance li b{font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:11px;margin-right:6px}
+.glance .pos{color:#2f9e44;font-weight:700}
+.glance .neg{color:#c92a2a;font-weight:700}
+.glance-src{display:block;margin-top:8px;font-size:10px;opacity:.6}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site-header">
+<p class="kicker">RADAR 724 &middot; Ausgabe #372</p>
+<span class="ki-banner">KI-GENERIERT</span>
+<nav>
+<a href="../index.html">&laquo; Übersicht</a>
+<a href="../archive.html">Archiv</a>
+<a href="../about.html">Über diese Seite</a>
+</nav>
+</header>
+<main>
+<!-- Reihenfolge der Meta-Zeilen oben (Pflicht): 1. erstellt, 2. Geändert (nur falls zutreffend, als EINZEILER mit Verweis), 3. Rubriken -->
+<p class="meta">Samstag, 19. Dezember 2026 &middot; Abends &middot; erstellt um 18:31 Uhr (Europe/Berlin)</p>
+<p class="meta">Rubriken: Weltgeschehen / Wirtschaft &amp; Finanzen / Space &amp; Forschung</p>
+<h1 class="post-title">Außenminister beraten in Berlin über Iran-Krieg und sichere Seewege — Bundesbank erwartet anhaltenden Aufschwung — Deutschland knackt Marke von drei Millionen Batteriespeichern</h1>
+
+<!-- ============================================================
+     1. TOP NEWS — stärkste Meldung der Ausgabe, NUR hier (erscheint
+     nicht zusätzlich in einer Rubrik), mit Rubrik-Label (rubrik-ref).
+     Blink/Quellenzeilen-Regeln wie bei jedem Beitrag.
+     ============================================================ -->
+<h2 class="section" id="topnews">TOP NEWS</h2>
+<div class="item" id="artikel-1">
+<span class="rubrik-ref">Rubrik: Weltgeschehen</span>
+<h3>Außenminister beraten in Berlin über Iran-Krieg und sichere Seewege</h3>
+<span class="source credit">Grundlage dieses Beitrags: <a href="https://www.tagesschau.de/inland/aussenministertreffen-berlin-100.html" rel="noopener">Original lesen</a> — tagesschau (ARD-aktuell), Berichterstattung vom Treffen in Berlin.</span>
+<p>Außenminister aus Europa und aus Partnerstaaten der Golfregion haben sich am Freitag in Berlin über Wege aus dem Iran-Krieg verständigt. Anlass der Beratungen im sogenannten E4-R4-Format, zu dem Bundesaußenminister Johann Wadephul (CDU) eingeladen hatte, sind die anhaltenden Angriffe auf Handelsschiffe in der Straße von Hormus. Großbritanniens Außenminister Ed Miliband nannte bei seinem Eintreffen eine diplomatische Lösung statt einer weiteren Eskalation als Ziel; der Iran müsse erkennen, dass ein Abkommen auch im eigenen Interesse liege. Ägyptens Außenminister Badr Abdel-Atti warnte davor, dass ein Wiederaufflammen des Konflikts zwischen dem Iran und den USA verheerende Folgen weit über die Region hinaus hätte. Italien regte ebenfalls eine baldige Lösung an: Rund 40 Prozent der Öllieferungen nach Italien und 60 Prozent der Exporte nach Asien liefen durch die Meerengen von Hormus und Bab al-Mandab, sagte Außenminister Antonio Tajani. Weitere Beratungen im selben Format sind nach Angaben Ägyptens im ersten Quartal 2027 in Ägypten geplant. (Datenstand: Freitag, 18.12.2026.)</p>
+<span class="source secondary"><span class="blink" title="Geprüft: mindestens zwei unabhängige Zweitquellen oder Absolute Primärquelle"><svg width="10" height="10" viewBox="0 0 10 10" role="img" aria-label="Geprüfte Quelle"><circle cx="5" cy="5" r="4.4" fill="#2f9e44" stroke="#1e6b2e" stroke-width="1"/></svg></span>Auch berichtet durch: <a href="https://www.br.de/nachrichten/deutschland-welt/aussenministertreffen-in-berlin-iran-krieg-diplomatisch-loesen,VeBA5dF" rel="noopener">BR24</a> — <a href="https://www.zdfheute.de/politik/ausland/iran-krieg-aussenminister-treffen-berlin-100.html" rel="noopener">ZDFheute</a>.</span>
+</div>
+
+
+<p class="support-slim">&#9749; Gefällt Dir RADAR 724? Du kannst den Blog unkompliziert unterstützen: <a href="https://buymeacoffee.com/radar724" rel="noopener">buymeacoffee.com/radar724</a></p>
+
+<!-- ============================================================
+     3. GOOD NEWS — OPTIONAL: positiv besetzte Meldung mit Rubrik-Label.
+     Keine passende positive Meldung vorhanden → GESAMTEN Block weglassen
+     (h2 + div), keine Leerstelle. Blink-Regeln gelten auch hier (nur bei
+     Bedingung A/B, sonst ehrlich ohne).
+     ============================================================ -->
+<h2 class="section" id="goodnews">GOOD NEWS</h2>
+<div class="item" id="artikel-2">
+<span class="rubrik-ref">Rubrik: Klima &amp; Umwelt</span>
+<h3>Deutschland knackt Marke von drei Millionen Batteriespeichern</h3>
+<span class="source credit">Grundlage dieses Beitrags: <a href="https://www.solarwirtschaft.de/2026/12/19/deutschland-knackt-marke-von-drei-millionen-batteriespeichern/" rel="noopener">Original lesen</a> — Bundesverband Solar- &amp; Batteriewirtschaft, Pressemitteilung (Auswertung von Registrierungsdaten der Bundesnetzagentur).</span>
+<p>In Deutschland sind inzwischen rund drei Millionen stationäre Batteriespeicher in Betrieb — die Marke wurde dieser Woche überschritten, wie aus Registrierungsdaten der Bundesnetzagentur hervorgeht. In diesem Jahr kamen laut Bundesverband Solar- &amp; Batteriewirtschaft (BSB) bereits mehr als eine halbe Million neue Speicher hinzu; der Zubau an Speicherkapazität hat sich damit gegenüber dem vergleichbaren Vorjahreszeitraum in etwa verdoppelt. Insgesamt speichern die angemeldeten Systeme mehr als 36 Gigawattstunden — rechnerisch mehr, als die Stadt Berlin an einem durchschnittlichen Tag an Strom verbraucht. Den Löwenanteil der Geräte stellen mit rund 2,9 Millionen die Heimspeicher, hinzu kommen über 700 Großspeicher mit jeweils mehr als einer Megawattstunde Kapazität. Besonders dynamisch wächst das Segment der Großbatterien: Rund fünf Gigawattstunden neue Großspeicher-Kapazität wurden in diesem Jahr bislang registriert, etwa viermal so viel wie im Vorjahreszeitraum. Der Verband sieht in flexiblen Speichern ein Milliardenpotenzial, um Stromkosten zu senken. (Datenstand: Samstag, 19.12.2026.)</p>
+<span class="source secondary"><span class="blink" title="Geprüft: mindestens zwei unabhängige Zweitquellen oder Absolute Primärquelle"><svg width="10" height="10" viewBox="0 0 10 10" role="img" aria-label="Geprüfte Quelle"><circle cx="5" cy="5" r="4.4" fill="#2f9e44" stroke="#1e6b2e" stroke-width="1"/></svg></span>Auch berichtet durch: <a href="https://www.tga-fachplaner.de/meldungen/marktdaten-dezember-2026-deutschland-hat-jetzt-3-mio-batteriespeicher" rel="noopener">TGA Fachplaner</a>.</span>
+</div>
+
+
+<!-- ============================================================
+     4. INFOBOX "AUF EINEN BLICK" — einspaltige Liste, 9 Themen:
+     Wetter Frankfurt, Sonne (auf/unter), DAX, S&P 500, Öl (Brent),
+     EUR/USD, Gold, Bitcoin, "Heute ist ...".
+     Format je Zeile: LABEL + WERT (+/-Veränderung: .pos grün / .neg rot)
+     + kurze Begründung. "Heute ist ...": Tages-Namen OHNE Link — Quelle
+     welcher-tag-ist-heute.org nur in der Quellenzeile (glance-src) unten
+     nennen. ZEITUMSTELLUNG: Hinweis erst ab 7 Tagen vor dem Termin
+     (25.10.) als Zusatz in der "Heute ist ..."-Zeile — NICHT: "Zeitwechsel".
+     BITCOIN-DELTAS (27.09.2026, Betreiber-Beschluss): 6h-Delta = BTC-Zahl
+     der vorherigen Slot-Ausgabe (Kette morgens-mittags-abends-nachts),
+     24h-Delta = Vortags-Ausgabe desselben Slots — beide aus EIGENEN
+     veroeffentlichten Ausgaben (Blob-API) errechnet, KEIN Wochen-Delta.
+     Fehlt eine Referenz: nur Kurs + Vermerk "Referenz fehlt", nie raten.
+     Details: boersen-regeln.md "Bitcoin-Deltas in der Markt-Box".
+     VERIFIKATIONSPFLICHT BOX-KOMMENTARE (27.09.2026): qualitative
+     Einordnungen ("nahe Rekord", "Allzeithoch", "Erholung haelt an" ...)
+     nur mit aktuellem Beleg aus der Recherche-Quelle, sonst nur die Zahl;
+     rechnerisch konsistent mit den eigenen Box-Werten/Deltas. Kontext-
+     Zahlen nur mit Ursprungsquellen-Verweis, nie aus dem Gedaechtnis.
+     Quellen der Box NUR in der EINEN glance-src-Zeile (kompakt,
+     mobil-tauglich) — keine Quellen je Box-Zeile, kein Verzeichnis.
+     ============================================================ -->
+<div class="glance" id="aufeinenblick">
+<h2>Auf einen Blick</h2>
+<ul>
+<li><b>WETTER FRANKFURT</b>abends 3 bis 6 &deg;C — Regen lässt im Tagesverlauf nach, der Wind flaut ab.</li>
+<li><b>Sonne</b>auf 08:20, unter 16:24 Uhr — Tageslänge rund 8 Stunden und 4 Minuten; am Montag ist Wintersonnenwende.</li>
+<li><b>DAX</b>25.464,88 Punkte <span class="pos">+1,15 %</span> — Xetra-Schluss vom Freitag; heute kein Börsenhandel (Samstag).</li>
+<li><b>S&amp;P 500</b>7.301,33 Punkte <span class="pos">+1,46 %</span> — Freitagsschluss, beste Dreitages-Serie seit Frühjahr 2025.</li>
+<li><b>Öl (Brent)</b>90,60 USD <span class="pos">+1,3 %</span> — Öl bleibt nach den Angriffen auf Handelsschiffe hoch (Stand 19.12.).</li>
+<li><b>EUR / USD</b>1,0704 — EZB-Referenzkurs vom Freitag, praktisch unverändert.</li>
+<li><b>Gold</b>3.659 USD/Unze <span class="neg">&minus;0,5 %</span> — leicht unter dem Freitagsschluss, Edelmetall bleibt unter Druck.</li>
+<li><b>Bitcoin</b>rund 44.055 EUR (6h <span class="neg">&minus;0,4 %</span> &middot; 24h <span class="pos">+3,8 %</span>) — Erholung zum Vortag hält an; Deltas gegen RADAR #371/#368.</li>
+<li><b>Heute ist ...</b>Samstag, 19. Dezember 2026 — der 353. Tag des Jahres; morgen ist vierter Advent.</li>
+</ul>
+<span class="glance-src">Datenstand 19.12.2026, ca. 18:31 Uhr &middot; Wetter: wetterdienst.de &middot; Kurse: EZB-Referenzkurs, finanzen.net, AP/prix-carburant.eu, spar.gold, GOLD.DE &middot; Heute ist .../Sonne: welcher-tag-ist-heute.org, timeanddate.de</span>
+</div>
+
+<!-- ============================================================
+     5. DIE RUBRIKEN — die Top-News-Meldung erscheint hier NICHT erneut.
+     Pro Rubrik ein section-Block; je Rubrik 2–4 Items (siehe themen.md)
+     ============================================================ -->
+<h2 class="section">Weltgeschehen</h2>
+<div class="item" id="artikel-3">
+<h3>Feuerpausen im Ukraine-Krieg rücken näher — Selenskyj sieht gute Chancen für dauerhafte Waffenruhe</h3>
+<span class="source credit">Grundlage dieses Beitrags: <a href="https://www.zdfheute.de/politik/ausland/trump-putin-waffenruhe-ukraine-krieg-russland-100.html" rel="noopener">Original lesen</a> — ZDFheute, Berichterstattung.</span>
+<p>Im Ukraine-Krieg zeichnet sich eine Reihe zeitlich begrenzter Feuerpausen über die Feiertage ab. US-Präsident Donald Trump verkündete, dass Russlands Präsident Wladimir Putin zwei kurze Waffenruhen zugesagt habe: vom 31. Dezember bis 2. Januar sowie vom 6. bis 8. Januar über das orthodoxe Weihnachtsfest. Die US-Regierung hat darüber hinaus um eine Waffenruhe vom 24. bis 26. Dezember gebeten. Russlands Verteidigungsministerium kündigte wenigstens eine begrenzte Waffenruhe über das westliche Weihnachten an — ausdrücklich unter der Bedingung, dass sich auch die ukrainische Seite daran hält; jeweils 48 Stunden sollen die Waffen schweigen. Ukrainas Präsident Wolodymyr Selenskyj bewertete die Feuerpausen in seiner abendlichen Videobotschaft als "sehr gute Chance" für eine dauerhafte Waffenruhe — sofern Russland sich daran halte. Bereits in dieser Woche tauschten Kiew und Moskau unter Vermittlung der Vereinigten Arabischen Emirate hunderte Kriegsgefangene aus. (Datenstand: Samstag, 19.12.2026.)</p>
+<span class="source secondary"><span class="blink" title="Geprüft: mindestens zwei unabhängige Zweitquellen oder Absolute Primärquelle"><svg width="10" height="10" viewBox="0 0 10 10" role="img" aria-label="Geprüfte Quelle"><circle cx="5" cy="5" r="4.4" fill="#2f9e44" stroke="#1e6b2e" stroke-width="1"/></svg></span>Auch berichtet durch: <a href="https://www.tagesschau.de/ausland/europa/russland-feuerpause-feiertage-ukraine-100.html" rel="noopener">tagesschau</a> — <a href="https://www.rnz.de/politik/panorama_artikel,-Die-Lage-im-Ueberblick-Ukraine-Krieg-Feuerpausen-ueber-die-Feiertage-_arid,2509642.html" rel="noopener">Rhein-Neckar-Zeitung</a>.</span>
+</div>
+<div class="item" id="artikel-4">
+<h3>Japan beschließt neue Sicherheitsstrategie — Verteidigungsausgaben um 54 Prozent hoch</h3>
+<span class="source credit">Grundlage dieses Beitrags: <a href="https://www.berliner-zeitung.de/article/japan-verteidigungsstrategie-aufruestung-ukrainekrieg-atom-uboote-10715808" rel="noopener">Original lesen</a> — Berliner Zeitung, Recherche von Sophie Barkey.</span>
+<p>Angesichts wachsender Spannungen mit seinen Nachbarstaaten stellt Japan seine Sicherheitspolitik grundlegend um: Das Kabinett von Ministerpräsidentin Sanae Takaichi verabschiedete am Freitag die erste umfassende Überarbeitung der drei zentralen Strategiedokumente seit 2022 — die eigentlich erst für das kommende Jahr geplante Prüfung hatte Takaichi vorgezogen. Für die fünf Jahre ab April 2027 sind Verteidigungsausgaben von 66,3 Billionen Yen (rund 384 Milliarden Euro) vorgesehen, ein Anstieg um rund 54 Prozent gegenüber dem bisherigen Fünfjahresplan; das Verteidigungsministerium hatte sogar 80 Billionen Yen gefordert. Begründet wird der Schritt mit der zunehmenden militärischen Zusammenarbeit zwischen China, Russland und Nordkorea sowie dem rasanten technologischen Wandel in der Kriegsführung. Über die reine Aufrüstung hinaus sieht die Strategie eine deutlich stärkere Einbindung von Industrie und Zivilbevölkerung in die Landesverteidigung vor — etwa die Umrüstung ziviler Fabriken im Kriegsfall. (Datenstand: Freitag, 18.12.2026.)</p>
+<span class="source secondary"><span class="blink" title="Geprüft: mindestens zwei unabhängige Zweitquellen oder Absolute Primärquelle"><svg width="10" height="10" viewBox="0 0 10 10" role="img" aria-label="Geprüfte Quelle"><circle cx="5" cy="5" r="4.4" fill="#2f9e44" stroke="#1e6b2e" stroke-width="1"/></svg></span>Auch berichtet durch: <a href="https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy" rel="noopener">Al Jazeera</a> — <a href="https://www.independent.co.uk/news/japan-china-sanae-takaichi-cabinet-tokyo-b3105258.html" rel="noopener">The Independent</a>.</span>
+</div>
+<div class="item" id="artikel-5">
+<h3>Trump drängt Südkorea bei Gipfeltreffen — und droht mit Abzug der US-Truppen</h3>
+<span class="source credit">Grundlage dieses Beitrags: <a href="https://taz.de/Trump-droht-Suedkorea-mit-Truppenabzug-bei-ausbleibenden-Zahlungen/!6239951/" rel="noopener">Original lesen</a> — taz, Berichterstattung.</span>
+<p>US-Präsident Donald Trump hat seinen südkoreanischen Amtskollegen Lee Jae-myung beim Treffen in Mar-a-Lago unter Druck gesetzt: Sollte Seoul weder höhere Zahlungen für die Stationierung US-amerikanischer Soldaten leisten noch seinen Handelsüberschuss gegenüber den USA abbauen, drohte Trump mit dem Abzug der rund 28.500 in Südkorea stationierten US-Soldaten. "Wir arbeiten an einer Vereinbarung, bei der unser Militär bleibt und alle zufrieden sind", sagte Trump vor Journalisten — es sei jedoch nicht fair, eine große Zahl von Soldaten im Land zu haben, wenn die USA im Gegenzug nichts bekämen. Südkoreas Sicherheitsberater Wi Sung-lac teilte mit, beide Seiten hätten vereinbart, die Gespräche fortzusetzen; Lee habe betont, sein Land baue die eigenen Verteidigungsfähigkeiten aus. Beiläufig ließ Trump erneut ein Treffen mit Nordkoreas Machthaber Kim Jong Un für das kommende Jahr anklingen. (Datenstand: Samstag, 19.12.2026.)</p>
+<span class="source secondary"><span class="blink" title="Geprüft: mindestens zwei unabhängige Zweitquellen oder Absolute Primärquelle"><svg width="10" height="10" viewBox="0 0 10 10" role="img" aria-label="Geprüfte Quelle"><circle cx="5" cy="5" r="4.4" fill="#2f9e44" stroke="#1e6b2e" stroke-width="1"/></svg></span>Auch berichtet durch: <a href="https://www.derstandard.at/story/3000000355115/wir-sind-nicht-dumm-trump-droht-s252dkorea-mit-truppenabzug" rel="noopener">derStandard</a> — <a href="https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit" rel="noopener">Al Jazeera</a>.</span>
+</div>
+<h2 class="section">Wirtschaft &amp; Finanzen</h2>
+<div class="item" id="artikel-6">
+<h3>Bundesbank erwartet anhaltenden Aufschwung — Inflation bleibt aber hartnäckig</h3>
+<span class="source credit">Grundlage dieses Beitrags: <a href="https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294" rel="noopener">Original lesen</a> — Deutsche Bundesbank, Pressemitteilung zur neuen Deutschland-Prognose.</span>
+<p>Die Deutsche Bundesbank rechnet für die kommenden Jahre mit einem anhaltenden Aufschwung in Deutschland. Das kalenderbereinigte reale Bruttoinlandsprodukt soll in diesem Jahr um 1,0 Prozent wachsen, 2027 um 1,1 Prozent, 2028 um 1,0 Prozent und 2029 noch um 0,9 Prozent — jeweils stärker als in der Juni-Prognose angenommen, wie Bundesbankpräsident Joachim Nagel bei der Vorstellung erklärte. Den Aufschwung tragen demnach höhere Staatsausgaben, steigende Exporte und eine sich allmählich erholende private Binnennachfrage. Die Inflation bleibt allerdings hartnäckiger als gedacht: Gemessen am Harmonisierten Verbraucherpreisindex steigt sie von 2,7 Prozent in diesem Jahr auf 3,2 Prozent im kommenden Jahr, vor allem weil gestiegene Energiepreise auf andere Güter durchschlagen. Dämpfend wirken demografischer Wandel, Bürokratie und die wachsende Konkurrenz im Exportgeschäft, insbesondere durch China; die Zahl der Erwerbspersonen dürfte jährlich um rund 0,3 Prozent schrumpfen. Einen Lichtblick sieht die Bundesbank in der generativen Künstlichen Intelligenz, die ab Ende des Jahrzehnts die Produktivität spürbar stärken könnte. (Datenstand: Freitag, 18.12.2026.)</p>
+<p><span class="blink" title="Geprüft: mindestens zwei unabhängige Zweitquellen oder Absolute Primärquelle"><svg width="10" height="10" viewBox="0 0 10 10" role="img" aria-label="Geprüfte Quelle"><circle cx="5" cy="5" r="4.4" fill="#2f9e44" stroke="#1e6b2e" stroke-width="1"/></svg></span></p>
+</div>
+<div class="item" id="artikel-7">
+<h3>Wirecard-Prozess erreicht entscheidende Phase — Plädoyers in München</h3>
+<span class="source credit">Grundlage dieses Beitrags: <a href="https://www.br.de/nachrichten/deutschland-welt/endspurt-im-wirecard-prozess-auftakt-der-plaedoyers,VdJBLGm" rel="noopener">Original lesen</a> — BR24, Berichterstattung aus München.</span>
+<p>Vier Jahre nach Prozessbeginn steuert der Münchner Wirecard-Strafprozess auf seinen Höhepunkt zu: Die Plädoyers haben begonnen, den Auftakt machte die Staatsanwaltschaft. Seit dem 8. Dezember 2022 müssen sich der frühere Vorstandschef Markus Braun, Ex-Chefbuchhalter Stephan von Erffa und der einstige Dubai-Statthalter Oliver Bellenhaus wegen bandenmäßigen Betrugs verantworten — es geht um den mutmaßlich größten Betrugsfall der deutschen Nachkriegsgeschichte. Mit Spannung wird das Strafmaß erwartet: Aus der Begründung des Oberlandesgerichts München zu Haftprüfungsanträgen Brauns lässt sich herauslesen, dass die Staatsanwaltschaft von einer Straferwartung von mehr als zehn Jahren Freiheitsstrafe ausgeht. Braun sitzt als einziger der drei Angeklagten weiter in Untersuchungshaft — seit Juli 2020; das Gericht hält die lange U-Haft wegen des außergewöhnlich hohen wirtschaftlichen Schadens für verhältnismäßig. Bellenhaus hatte in der Hauptverhandlung umfassend ausgesagt und Belastungen eingeräumt. (Datenstand: Freitag, 18.12.2026.)</p>
+<span class="source secondary">Auch berichtet durch: <a href="https://www.zeit.de/news/2026-12/17/wirecard-verteidigung-fordert-freispruch-fuer-ex-chef-braun" rel="noopener">ZEIT ONLINE</a>.</span>
+</div>
+<h2 class="section">Space &amp; Forschung</h2>
+<div class="item" id="artikel-8">
+<h3>SpaceX darf bis zu eine Million Satelliten für Weltraum-Rechenzentren ins All schicken</h3>
+<span class="source credit">Grundlage dieses Beitrags: <a href="https://www.tagesschau.de/wirtschaft/unternehmen/spacex-eine-million-satelliten-100.html" rel="noopener">Original lesen</a> — tagesschau (ARD-aktuell), Berichterstattung.</span>
+<p>Das Raumfahrtunternehmen SpaceX von Elon Musk darf bis zu eine Million Satelliten in den Erdorbit bringen, um dort Rechenzentren für Künstliche Intelligenz zu errichten. Die US-Regulierungsbehörde FCC erteilte dem Projekt mit dem Namen "Starmind" eine Genehmigung. Zum Vergleich: Derzeit kreisen rund 17.000 Satelliten um die Erde, mehr als die Hälfte davon von SpaceX. Die Satelliten sollen in niedriger Umlaufbahn eng zueinander positioniert werden und über das bestehende Starlink-Netz Daten zur Erde übertragen; der Chiphersteller Nvidia will eigens für den Weltraum konzipierte Prozessoren der neuesten Generation liefern. Technisch bleibt vieles offen: Die Satelliten brauchen riesige Solarmodule — ausgeklappt jeweils mit 75 Metern Spannweite —, ausgefeilte Kühlung und Prozessoren, die der Strahlung im All standhalten; auch Weltraumschrott und Mikrometeoriten sind Risiken. (Datenstand: Mittwoch, 16.12.2026.)</p>
+<span class="source secondary">Auch berichtet durch: <a href="https://www.srf.ch/news/international/usa/weltraum-rechenzentren-spacex-darf-eine-million-satelliten-ins-all-schicken" rel="noopener">SRF</a>.</span>
+</div>
+<div class="item" id="artikel-9">
+<h3>Merkur-Mission BepiColombo: Sonden erfolgreich getrennt — zwei Raumfahrzeuge erforschen nun den Planeten</h3>
+<span class="source credit">Grundlage dieses Beitrags: <a href="https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury" rel="noopener">Original lesen</a> — ESA, Pressemitteilung.</span>
+<p>Nachtarbeit am Merkur: In der Nacht zum 10. Dezember haben sich die beiden Teilsonden der ESA/JAXA-Mission BepiColombo voneinander getrennt — der europäische Mercury Planetary Orbiter und der japanische Mio-Orbiter umkreisen den Planeten nun unabhängig voneinander. Damit ist BepiColombo nach acht Jahren Reise durch das innere Sonnensystem die erste Mission, die mit zwei Raumsonden gleichzeitig einen Merkur-Orbit erreicht. "Heute können wir eine außergewöhnliche Leistung feiern: zwei Raumfahrzeuge an einem der anspruchsvollsten Ziele unseres Sonnensystems", sagte ESA-Generaldirektor Josef Aschbacher und würdigte die Partnerschaft mit der japanischen Raumfahrtagentur JAXA. Künftig wollen die Sonden unter anderem klären, warum der sonnennächste Planet ein Magnetfeld besitzt und wie Eis in seinen Polarkratern überlebt. (Datenstand: Donnerstag, 10.12.2026.)</p>
+<span class="source secondary"><span class="blink" title="Geprüft: mindestens zwei unabhängige Zweitquellen oder Absolute Primärquelle"><svg width="10" height="10" viewBox="0 0 10 10" role="img" aria-label="Geprüfte Quelle"><circle cx="5" cy="5" r="4.4" fill="#2f9e44" stroke="#1e6b2e" stroke-width="1"/></svg></span>Auch berichtet durch: <a href="https://www.tagesschau.de/wissen/weltraum/weltraumsonde-bepicolombo-getrennt-100.html" rel="noopener">tagesschau</a>.</span>
+</div>
+
+<!-- weitere Items/Rubriken folgen hier in gleicher Struktur -->
+
+<!-- Abschlussnote (Pflicht): kurze Fassung, exakt dieser Wortlaut, nach dem letzten Beitrag -->
+<p class="note">&#9749; Gefällt Dir RADAR 724? Du kannst den Blog unkompliziert unterstützen: <a href="https://buymeacoffee.com/radar724" rel="noopener">buymeacoffee.com/radar724</a></p>
+</main>
+<footer class="site-footer">
+<p>RADAR 724 &middot; Ausgabe #372 &middot; <a href="../index.html">Übersicht</a> &middot; <a href="../archive.html">Archiv</a> &middot; <a href="../about.html">Über diese Seite</a></p>
+</footer>
+</div>
+
+<script data-goatcounter="https://bfi-ai-vibe.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
