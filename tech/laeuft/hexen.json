@@ -3,6 +3,12 @@
   "job": "Hexen",
   "laeufe": [
     {
+      "datum": "2026-12-20",
+      "ist_start": "2026-12-20T06:10:13+01:00",
+      "dauer_min": 4,
+      "status": "ok"
+    },
+    {
       "datum": "2026-12-19",
       "ist_start": "2026-12-19T06:03:51+01:00",
       "dauer_min": 4,
@@ -174,48 +180,6 @@
       "datum": "2026-11-21",
       "ist_start": "2026-11-21T05:56:10+01:00",
       "dauer_min": 6,
-      "status": "ok"
-    },
-    {
-      "datum": "2026-11-20",
-      "ist_start": "2026-11-20T06:06:04+01:00",
-      "dauer_min": 8,
-      "status": "ok"
-    },
-    {
-      "datum": "2026-11-19",
-      "ist_start": "2026-11-19T06:11:11+01:00",
-      "dauer_min": 8,
-      "status": "ok"
-    },
-    {
-      "datum": "2026-11-18",
-      "ist_start": "2026-11-18T05:36:51+01:00",
-      "dauer_min": 3,
-      "status": "ok"
-    },
-    {
-      "datum": "2026-11-17",
-      "ist_start": "2026-11-17T06:10:01+01:00",
-      "dauer_min": 4,
-      "status": "ok"
-    },
-    {
-      "datum": "2026-11-16",
-      "ist_start": "2026-11-16T06:09:48+01:00",
-      "dauer_min": 3,
-      "status": "ok"
-    },
-    {
-      "datum": "2026-11-15",
-      "ist_start": "2026-11-15T06:14:54+01:00",
-      "dauer_min": 4,
-      "status": "ok"
-    },
-    {
-      "datum": "2026-11-14",
-      "ist_start": "2026-11-14T06:06:21+01:00",
-      "dauer_min": 3,
       "status": "ok"
     }
   ]
