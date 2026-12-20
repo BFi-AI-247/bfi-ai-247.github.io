@@ -6,8 +6,88 @@
     <atom:link href="https://radar724.de/dossier/ukraine/feed.xml" rel="self" type="application/rss+xml" />
     <description>KI-generierte Dossier-Beiträge zum Ukraine-Krieg (RADAR 724).</description>
     <language>de-de</language>
-    <lastBuildDate>Sat, 19 Dec 2026 06:15:53 +0100</lastBuildDate>
-        <item>
+    <lastBuildDate>Sun, 20 Dec 2026 06:09:10 +0100</lastBuildDate>
+    <item>
+      <title>Russische Luftangriffe auf Saporischschja: drei Tote, rund 20 Verletzte</title>
+      <link>https://radar724.de/dossier/ukraine/posts/2026-12-20.html#artikel-1</link>
+      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-20.html#artikel-1</guid>
+      <pubDate>Sun, 20 Dec 2026 06:09:10 +0100</pubDate>
+      <description>Russische Luftangriffe haben in Saporischschja drei Menschen getötet und rund 20 verletzt; Wohngebäude wurden beschädigt, acht Autos gingen in Brand (Angaben des ukrainischen Innenministeriums).</description>
+      <category>Front</category>
+      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://kyivindependent.com/russian-airstrikes-kill-3-injure-20-in-zaporizhzhia/">Kyiv Independent</r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+    <item>
+      <title>Krim-Brücke: Explosionen bei vermutetem weiteren Angriff — nicht unabhängig bestätigt</title>
+      <link>https://radar724.de/dossier/ukraine/posts/2026-12-20.html#artikel-2</link>
+      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-20.html#artikel-2</guid>
+      <pubDate>Sun, 20 Dec 2026 06:09:10 +0100</pubDate>
+      <description>Nahe der Krim-Brücke wurden in der Nacht Explosionen und Luftabwehr gemeldet; Beobachter vermuten einen weiteren ukrainischen Angriff. Die Meldung ist nicht unabhängig bestätigt.</description>
+      <category>Front</category>
+      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://kyivindependent.com/explosions-reported-near-crimean-bridge-amid-suspected-renewed-attack/">Kyiv Independent</r724:quelle>
+      <r724:quelle url="https://www.hartpunkt.de/">hartpunkt</r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+    <item>
+      <title>Drohnen-Kommandeur Magyar warnt vor verdeckter russischer Mobilisierung — Partei-Claim</title>
+      <link>https://radar724.de/dossier/ukraine/posts/2026-12-20.html#artikel-3</link>
+      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-20.html#artikel-3</guid>
+      <pubDate>Sun, 20 Dec 2026 06:09:10 +0100</pubDate>
+      <description>Der ukrainische Drohnen-Kommandeur Brovdi warnt vor einer verdeckten Zwangsmobilisierung in Russland und stellt den Plan zur Isolierung der Krim vor. Einseitige Partei-Einschätzung ohne Zweitbestätigung.</description>
+      <category>Front</category>
+      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://kyivindependent.com/russias-hidden-draft-kremlin-already-conducting-forced-mobilization-monthly-losses-could-reach-100-000-in-2027-drone-chief-says/">Kyiv Independent</r724:quelle>
+      <r724:quelle url="https://kyivindependent.com/exclusive-drone-chief-magyar-unveils-operation-griffins-claws-kyivs-master-plan-to-cut-off-crimea/">Kyiv Independent (Interview)</r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+    <item>
+      <title>Rumänien: F-16 schießen Drohne über dem Schwarzen Meer ab</title>
+      <link>https://radar724.de/dossier/ukraine/posts/2026-12-20.html#artikel-4</link>
+      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-20.html#artikel-4</guid>
+      <pubDate>Sun, 20 Dec 2026 06:09:10 +0100</pubDate>
+      <description>Rumänische F-16-Piloten haben eine Drohne über dem Schwarzen Meer abgefangen — einen Tag nach Drohnenangriffen auf drei Handelsschiffe vor der rumänischen Küste, für die Bukarest Russland verantwortlich macht.</description>
+      <category>Luftangriffe</category>
+      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://kyivindependent.com/romanian-f-16-pilots-shoot-down-drone-over-black-sea/">Kyiv Independent</r724:quelle>
+      <r724:quelle url="https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html">tagesschau</r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+    <item>
+      <title>Ukraine will 2.000 von Russland gefangene Zivilisten zurückholen</title>
+      <link>https://radar724.de/dossier/ukraine/posts/2026-12-20.html#artikel-5</link>
+      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-20.html#artikel-5</guid>
+      <pubDate>Sun, 20 Dec 2026 06:09:10 +0100</pubDate>
+      <description>Ombudsmann Lubinets sagt, Kiew habe Moskau eine Liste mit 2.000 Namen gefangener Zivilisten übergeben; rechtlich sei eine Rückführung außerhalb der Kriegsgefangenen-Austausche kaum möglich.</description>
+      <category>Politik</category>
+      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://kyivindependent.com/ukraine-wants-to-return-2-000-civilians-imprisoned-by-russia-ombudsman-says/">Kyiv Independent</r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+    <item>
+      <title>Japan sagt 3,5 Milliarden Dollar Weltbank-Hilfe für 2027 zu</title>
+      <link>https://radar724.de/dossier/ukraine/posts/2026-12-20.html#artikel-6</link>
+      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-20.html#artikel-6</guid>
+      <pubDate>Sun, 20 Dec 2026 06:09:10 +0100</pubDate>
+      <description>Japan hat der Ukraine 3,5 Milliarden Dollar Budgethilfe für 2027 über die Weltbank zugesagt; die Zusage wurde bei einem G7-Finanzministertreffen getroffen, wie Selenskyj verkündete.</description>
+      <category>Politik</category>
+      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://kyivindependent.com/japan-pledges-3-5-billion-world-bank-2027-budget-support-to-ukraine-zelensky-says/">Kyiv Independent</r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+    <item>
+      <title>Verlustzahlen: keine neuen Oryx-Belege im Datenfenster</title>
+      <link>https://radar724.de/dossier/ukraine/posts/2026-12-20.html#artikel-7</link>
+      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-20.html#artikel-7</guid>
+      <pubDate>Sun, 20 Dec 2026 06:09:10 +0100</pubDate>
+      <description>Der Block Verlustzahlen entfällt heute: Es liegen keine neuen foto- oder videobewiesenen Verlustbelege nach Oryx-Standard vor.</description>
+      <category>Verlustzahlen</category>
+      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.oryxspioenkop.com/">Oryx</r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+<item>
       <title>Update Krim-Brücke: Russland meldet neuen Drohnenangriff — Zugverkehr ausgesetzt</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-12-19.html#artikel-1</link>
       <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-19.html#artikel-1</guid>
@@ -20,7 +100,8 @@
       <r724:quelle url="https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea">Al Jazeera</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+    
+<item>
       <title>Frontlage ohne bestätigte Geländeveränderung</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-12-19.html#artikel-2</link>
       <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-19.html#artikel-2</guid>
@@ -31,7 +112,8 @@
       <r724:quelle url="https://www.understandingwar.org/backgrounder">ISW</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+    
+<item>
       <title>Russland meldet Abfang von 341 Drohnen — Partei-Claim</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-12-19.html#artikel-3</link>
       <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-19.html#artikel-3</guid>
@@ -42,7 +124,8 @@
       <r724:quelle url="https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea">Al Jazeera</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+    
+<item>
       <title>Drohnen treffen drei Handelsschiffe in rumänischen Gewässern — Kapitän vermisst</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-12-19.html#artikel-4</link>
       <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-19.html#artikel-4</guid>
@@ -54,7 +137,8 @@
       <r724:quelle url="https://www.straitstimes.com/world/europe/romania-searching-for-missing-captain-of-cargo-ship">The Straits Times (Reuters)</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+    
+<item>
       <title>Russischer Angriff auf Saporischschja: ein Toter, drei Verletzte</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-12-19.html#artikel-5</link>
       <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-19.html#artikel-5</guid>
@@ -66,7 +150,8 @@
       <r724:quelle url="https://kyivindependent.com/russian-attack-on-zaporizhzhia-kills-1-injures-3-including-5-year-old-child/">Kyiv Independent</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+    
+<item>
       <title>Luhansk und Rostow am Don: Gegenschläge laut russischen Angaben</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-12-19.html#artikel-6</link>
       <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-19.html#artikel-6</guid>
@@ -77,7 +162,8 @@
       <r724:quelle url="https://www.n-tv.de/politik/04-19-Ein-Toter-bei-russischen-Angriffen-auf-Saporischschja-id30859357.html">n-tv</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+    
+<item>
       <title>Saluschnyj reicht Rücktritt als Botschafter in London ein</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-12-19.html#artikel-7</link>
       <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-19.html#artikel-7</guid>
@@ -89,7 +175,8 @@
       <r724:quelle url="https://meduza.io/en/news/2026/12/18/valerii-zaluzhnyi-ukraine-s-former-commander-in-chief-tenders-his-resignation-as-ukraine-s-ambassador-to-britain-according-to-ukrainska-pravda">Meduza</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+    
+<item>
       <title>Selenskyj wirbt für Verlängerung der Feiertags-Feuerpausen</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-12-19.html#artikel-8</link>
       <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-19.html#artikel-8</guid>
@@ -101,7 +188,8 @@
       <r724:quelle url="https://www.ukrinform.net/rubric-polytics/4196821-zelensky-confirms-agreement-on-ceasefire-for-christmas-and-new-year-holidays.html">Ukrinform</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+    
+<item>
       <title>Putin stockt Armee per Dekret auf — fünfte Erhöhung 2026</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-12-19.html#artikel-9</link>
       <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-19.html#artikel-9</guid>
@@ -114,7 +202,8 @@
       <r724:quelle url="https://efe.com/english/latest-news/2026-12-18/putin-approves-5th-increase-in-russian-army-size-this-year/">EFE</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+    
+<item>
       <title>Verlustzahlen: keine neuen Oryx-Belege im Datenfenster</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-12-19.html#artikel-10</link>
       <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-19.html#artikel-10</guid>
@@ -137,7 +226,8 @@
       <r724:quelle url="https://en.interfax.com.ua/news/general/1254169.html">RADAR 724</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+    
+<item>
       <title>Frontlage ohne bestätigte Geländeveränderung</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-12-18.html#artikel-2</link>
       <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-18.html#artikel-2</guid>
@@ -148,7 +238,8 @@
       <r724:quelle url="https://www.understandingwar.org/backgrounder">RADAR 724</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+    
+<item>
       <title>Recherche: Tausende rekrutierte Ukrainer unter russischen Verlusten</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-12-18.html#artikel-3</link>
       <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-18.html#artikel-3</guid>
@@ -159,7 +250,8 @@
       <r724:quelle url="https://kyivindependent.com/exclusive-russian-losses-in-ukraine-include-thousands-of-ukrainians-from-occupied-territories-research-shows/">RADAR 724</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+    
+<item>
       <title>Krim-Brücke erneut Ziel: Explosionen, Eisenbahnverkehr ausgesetzt</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-12-18.html#artikel-4</link>
       <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-18.html#artikel-4</guid>
@@ -171,7 +263,8 @@
       <r724:quelle url="https://www.kyivpost.com/post/93304">RADAR 724</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+    
+<item>
       <title>Putin kündigt Ausbau von Militär- und Atomstreitkräften an</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-12-18.html#artikel-5</link>
       <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-18.html#artikel-5</guid>
@@ -183,7 +276,8 @@
       <r724:quelle url="https://www.themoscowtimes.com/2026/12/17/putin-orders-military-infrastructure-expansion-near-nato-borders-a812558">RADAR 724</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+    
+<item>
       <title>EU verabschiedet 22. Sanktionspaket bis 2029</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-12-18.html#artikel-6</link>
       <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-18.html#artikel-6</guid>
@@ -195,7 +289,8 @@
       <r724:quelle url="https://euromaidanpress.com/2026/12/17/eu-locks-sanctions-on-russias-war-economy-until-2029-and-closes-crypto-loophole-for-first-time/">RADAR 724</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+    
+<item>
       <title>Laut Kiew: Freigelassene Gefangene erneut an die Front</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-12-18.html#artikel-7</link>
       <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-18.html#artikel-7</guid>
@@ -206,7 +301,8 @@
       <r724:quelle url="https://www.n-tv.de/politik/Russland-schickt-freigelassene-Kriegsgefangene-in-den-Tod-id31657371.html">RADAR 724</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+    
+<item>
       <title>Analyse (LibMod): Moskau militarisiert das Hochschulwesen</title>
       <link>https://radar724.de/dossier/ukraine/posts/2026-12-18.html#artikel-8</link>
       <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-18.html#artikel-8</guid>
@@ -506,86 +602,6 @@
       <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
       <r724:quelle url="https://www.tagesschau.de/ausland/amerika/g20-merz-attackiert-lawrow-100.html">tagesschau</r724:quelle>
       <r724:quelle url="https://www.zdfheute.de/politik/ausland/g20-gipfel-ukraine-hauptthema-russland-trump-putin-merz-100.html">ZDFheute</r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Drei Feiertags-Feuerpausen und Gefangenenaustausch von je 1.702 Menschen verkündet</title>
-      <link>https://radar724.de/dossier/ukraine/posts/2026-12-15.html#artikel-7</link>
-      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-15.html#artikel-7</guid>
-      <pubDate>Tue, 15 Dec 2026 05:56:00 +0100</pubDate>
-      <description>Trump kündigte drei kurze Feuerpausen an (24.–26.12., 31.12.–2.1., 6.–8.1.) sowie einen Gefangenenaustausch von je 1.702 Menschen. Der Status steht auf Stufe „angekündigt“; eine Überwachung ist nicht dokumentiert.</description>
-      <category>Politik</category>
-      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://apnews.com/article/president-donald-trump-g20-democrats-congress-c8c425776213ff2c2cdde0eba92aeed1">AP</r724:quelle>
-      <r724:quelle url="https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-11-2026/">ISW</r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>UN-Menschenrechtschef Türk: „Ein Krieg gegen Zivilisten“ — Opferzahlen auf Höchststand seit 2022</title>
-      <link>https://radar724.de/dossier/ukraine/posts/2026-12-15.html#artikel-8</link>
-      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-15.html#artikel-8</guid>
-      <pubDate>Tue, 15 Dec 2026 05:56:00 +0100</pubDate>
-      <description>Volker Türk erklärte dem Menschenrechtsrat, der Krieg werde gegen Zivilisten geführt. Sein Büro verifizierte von Juni bis November 2.087 getötete und rund 12.400 verletzte Zivilisten auf regierungskontrolliertem Gebiet — ein Plus von 76 Prozent.</description>
-      <category>Politik</category>
-      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.ohchr.org/en/statements-and-speeches/2026/12/high-commissioner-turk-ukraine-war-against-civilians">OHCHR</r724:quelle>
-      <r724:quelle url="https://news.un.org/en/story/2026/12/1169001">UN News</r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Britische Aufklärung erwartet 2027 russische Intensivierung — Zircon-Einsätze massiv gestiegen</title>
-      <link>https://radar724.de/dossier/ukraine/posts/2026-12-15.html#artikel-9</link>
-      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-15.html#artikel-9</guid>
-      <pubDate>Tue, 15 Dec 2026 05:56:00 +0100</pubDate>
-      <description>Generalstabschef Knighton legte eine deklassifizierte JIC-Bewertung vor: 2027 sei eine Intensivierung gegen die Ukraine sehr wahrscheinlich, zugleich wahrscheinlich mehr sub-schwellige Angriffe gegen NATO-Staaten. Russland wolle fast sicher keinen NATO-Krieg.</description>
-      <category>Politik</category>
-      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://news.sky.com/story/uk-says-highly-likely-russia-will-intensify-war-in-ukraine-and-ramp-up-attacks-on-europe-13623561">Sky News</r724:quelle>
-      <r724:quelle url="https://apnews.com/article/russia-escalate-ukraine-war-nato-intelligence-cfb9b9cb8f9743284b4db78fe8a37f8f">AP</r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Verlustzahlen: heute ohne Ausgabe — keine neuen Oryx-Belege</title>
-      <link>https://radar724.de/dossier/ukraine/posts/2026-12-15.html#artikel-10</link>
-      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-15.html#artikel-10</guid>
-      <pubDate>Tue, 15 Dec 2026 05:56:00 +0100</pubDate>
-      <description>Der optionale Verlustzahlen-Block entfällt heute: Oryx hat im Fenster keine neuen foto- oder videobewiesenen Belege veröffentlicht.</description>
-      <category>Verlustzahlen</category>
-      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.oryxspioenkop.com/">Oryx</r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Medienrecherche identifiziert fast 292.000 getötete russische Soldaten</title>
-      <link>https://radar724.de/dossier/ukraine/posts/2026-12-14.html#artikel-1</link>
-      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-14.html#artikel-1</guid>
-      <pubDate>Mon, 14 Dec 2026 06:39:00 +0100</pubDate>
-      <description>Mediazona und der BBC Russian Service haben 291.929 getötete russische Militärangehörige namentlich bestätigt, 2.793 mehr als Ende November, erfasst bis zum 7. Dezember 2026. Die tatsächlichen Verluste dürften deutlich höher liegen. Zur Geländefront gibt es im Fenster keine bestätigte neue Entwicklung.</description>
-      <category>Front</category>
-      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://kyivindependent.com/media-investigation-identifies-nearly-292-000-russian-soldiers-killed-in-ukraine/">Kyiv Independent</r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Putin erklärt Interkontinentalrakete Sarmat für „im aktiven Dienst“ — nicht unabhängig bestätigt</title>
-      <link>https://radar724.de/dossier/ukraine/posts/2026-12-14.html#artikel-2</link>
-      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-14.html#artikel-2</guid>
-      <pubDate>Mon, 14 Dec 2026 06:39:00 +0100</pubDate>
-      <description>Putin zufolge ist die RS-28 Sarmat von Armee und Industrie in den aktiven Dienst übernommen worden; eine unabhängige Bestätigung fehlt. Das System für bis zu 16 thermonukleare Gefechtsköpfe war seit 2011 von Verzögerungen und fehlgeschlagenen Tests begleitet.</description>
-      <category>Front</category>
-      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://kyivindependent.com/russias-most-powerful-missile-sarmat-enters-active-service-putin-claims/">Kyiv Independent</r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Ukrainische Luftwaffe meldet 80 von 105 russischen Drohnen abgeschossen — Partei-Angabe</title>
-      <link>https://radar724.de/dossier/ukraine/posts/2026-12-14.html#artikel-3</link>
-      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-14.html#artikel-3</guid>
-      <pubDate>Mon, 14 Dec 2026 06:39:00 +0100</pubDate>
-      <description>Laut ukrainischer Luftwaffe wurden 80 von 105 eingesetzten Drohnen abgeschossen; die Abfangquote ist eine Partei-Angabe ohne russische Gegenprobe. Die Angriffe richteten sich den Meldungen zufolge erneut gegen Energie- und Infrastrukturziele.</description>
-      <category>Luftangriffe</category>
-      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.dw.com/es/fuerza-aérea-de-ucrania-derriba-80-de-105-drones-lanzados-por-rusia/a-80212257">Deutsche Welle (spanische Ausgabe)</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
   </channel>
