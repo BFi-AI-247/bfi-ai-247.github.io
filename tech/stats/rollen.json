@@ -3,10 +3,10 @@
     {
       "rolle": "PM_R1.4",
       "dienstbeginn": "30.10.2026",
-      "letzte_aktivitaet": "24.11.2026, 21:33 Uhr",
-      "antworten": 32,
+      "letzte_aktivitaet": "21.12.2026, 15:16 Uhr",
+      "antworten": 34,
       "quelle": "Eigenmessung laut Aktivitäts-Log",
-      "stand": "24.11.2026, 21:33 Uhr"
+      "stand": "21.12.2026, 15:16 Uhr"
     },
     {
       "rolle": "Architektur_R2.3",
@@ -65,5 +65,5 @@
       "stand": "01.10.2026, 08:51 Uhr"
     }
   ],
-  "updated": "2026-12-19T04:42:04+01:00"
+  "updated": "2026-12-21T19:05:25.481+01:00"
 }
