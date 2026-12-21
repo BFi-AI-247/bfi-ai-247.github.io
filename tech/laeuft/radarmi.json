@@ -3,6 +3,12 @@
   "job": "RadarMi — Mittagsausgabe RADAR 724",
   "laeufe": [
     {
+      "datum": "2026-12-21",
+      "ist_start": "2026-12-21T12:35:24+01:00",
+      "dauer_min": 6,
+      "status": "ok"
+    },
+    {
       "datum": "2026-12-20",
       "ist_start": "2026-12-20T12:50:50+01:00",
       "dauer_min": 5,
@@ -174,18 +180,6 @@
       "datum": "2026-11-21",
       "ist_start": "2026-11-21T12:15:34+01:00",
       "dauer_min": 7,
-      "status": "ok"
-    },
-    {
-      "datum": "2026-11-20",
-      "ist_start": "2026-11-20T13:43:00+01:00",
-      "dauer_min": 15,
-      "status": "ok"
-    },
-    {
-      "datum": "2026-11-19",
-      "ist_start": "2026-11-19T12:19:00+01:00",
-      "dauer_min": 10,
       "status": "ok"
     }
   ]
