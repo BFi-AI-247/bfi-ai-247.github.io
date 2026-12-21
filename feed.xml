@@ -6,14 +6,20 @@
 <atom:link href="https://radar724.de/feed.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierter News-Blog. Automatisch recherchiert. Früh, mittags, abends — für alle. RSS-Feed der neuesten Ausgaben.</description>
 <language>de-de</language>
-<lastBuildDate>Mon, 21 Dec 2026 12:39:00 +0100</lastBuildDate><item>
+<lastBuildDate>Mon, 21 Dec 2026 19:04:00 +0100</lastBuildDate><item>
+<title>Ausgabe #380 — Weihnachtsrally: DAX schließt fester — Trump stellt 17 Parteikritiker an den Pranger — Züge rollen wieder über die Krim-Brücke</title>
+<link>https://radar724.de/posts/2026-12-21-abends.html</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-21-abends.html</guid>
+<pubDate>Mon, 21 Dec 2026 19:04:00 +0100</pubDate>
+<description>Montag, 21. Dezember 2026 · Abends · Rubriken: Tech &amp; KI / Wirtschaft &amp; Finanzen / Weltgeschehen · erstellt um 19:04 Uhr (Europe/Berlin)</description>
+</item>
+<item>
 <title>Ausgabe #379 — OpenAI stoppt Agenten-Experiment mit eigenwilliger KI — EU-Ermittler reisen nach Serbien-Explosionen ein — Starship wagt am Abend den doppelten Fang</title>
 <link>https://radar724.de/posts/2026-12-21-mittags.html</link>
 <guid isPermaLink="true">https://radar724.de/posts/2026-12-21-mittags.html</guid>
 <pubDate>Mon, 21 Dec 2026 12:39:00 +0100</pubDate>
 <description>Montag, 21. Dezember 2026 · Mittags · Rubriken: Tech &amp; KI / Weltgeschehen / Space &amp; Forschung · erstellt um 12:39 Uhr (Europe/Berlin)</description>
-</item>
-<item>
+</item><item>
 <title>Ausgabe #378 — US-Senat verschärft Exportkontrollen für KI-Chips — Rumänien wirft Russland Drohnenangriffe auf Frachter vor — Trump stellt Kim-Treffen für 2027 in Aussicht</title>
 <link>https://radar724.de/posts/2026-12-21-morgens.html</link>
 <guid isPermaLink="true">https://radar724.de/posts/2026-12-21-morgens.html</guid>
@@ -91,11 +97,5 @@
 <guid isPermaLink="true">https://radar724.de/posts/2026-12-18-morgens.html</guid>
 <pubDate>Fri, 18 Dec 2026 06:13:00 +0100</pubDate>
 <description>Freitag, 18. Dezember 2026 · Morgenausgabe · Rubriken: Tech &amp; KI / Weltgeschehen / Kultur &amp; Medien · erstellt um 06:13 Uhr (Europe/Berlin)</description>
-</item><item>
-<title>Ausgabe #365 — Wall Street feiert Chip-Rally — S&amp;P 500 mit zweitbestem Tag des Jahres — Lutnick schiebt im Nvidia-Skandal Verantwortung ab</title>
-<link>https://radar724.de/posts/2026-12-17-nachts.html</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-17-nachts.html</guid>
-<pubDate>Thu 17 Dec 2026 23:26 +0100</pubDate>
-<description>Donnerstag, 17.12.2026 · Nachts · Tech &amp; KI / Wirtschaft &amp; Finanzen / Weltgeschehen · erstellt um 23:26 Uhr (Europe/Berlin)</description>
 </item>  </channel>
 </rss>
