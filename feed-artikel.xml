@@ -6,8 +6,118 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Tue, 22 Dec 2026 12:45:00 +0100</lastBuildDate>
-      <item>
+<lastBuildDate>Tue, 22 Dec 2026 18:45:11 +0100</lastBuildDate>
+<item>
+<title>Update: Nach Explosionen in Serbien steigt Zahl der Toten auf 20</title>
+<link>https://radar724.de/posts/2026-12-22-abends.html#artikel-1</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-22-abends.html#artikel-1</guid>
+<pubDate>Tue, 22 Dec 2026 18:45:11 +0100</pubDate>
+<description>Nach Explosionen in der Munitionsfabrik Prva Iskra in Barič bei Belgrad steigt die Zahl der Toten auf 20. Die Suche nach Vermissten dauert an, mehr als 1.700 Menschen waren verletzt worden.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.zeit.de/politik/ausland/2026-12/explosion-serbien-sprengstofffabrik-baric-russland-gxe">RADAR 724</r724:quelle>
+<r724:quelle url="https://www.euronews.com/2026/12/22/death-toll-from-serbian-explosives-factory-blasts-climbs-to-20-interior-minister-says">RADAR 724</r724:quelle>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Update: Iran greift erneut US-Basis in Kuwait an und droht mit Vergeltung</title>
+<link>https://radar724.de/posts/2026-12-22-abends.html#artikel-2</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-22-abends.html#artikel-2</guid>
+<pubDate>Tue, 22 Dec 2026 18:45:11 +0100</pubDate>
+<description>Der Iran meldet einen erneuten Raketenangriff auf die US-Basis Ali al-Salem in Kuwait und droht nach einem tödlichen Drohnenangriff im Irak mit Vergeltung. Die kuwaitische Flugabwehr meldete Abfangerfolge, das US-Kommando schwieg zunächst.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html">RADAR 724</r724:quelle>
+<r724:quelle url="https://www.n-tv.de/politik/Iran-greift-erneut-US-Militaerbasis-in-Kuwait-an-id31670097.html">RADAR 724</r724:quelle>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Antrittsbesuch in Mar-a-Lago: Eisenkot trifft erstmals Trump</title>
+<link>https://radar724.de/posts/2026-12-22-abends.html#artikel-3</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-22-abends.html#artikel-3</guid>
+<pubDate>Tue, 22 Dec 2026 18:45:11 +0100</pubDate>
+<description>Israels neuer Ministerpräsident Gadi Eisenkot trifft US-Präsident Donald Trump erstmals persönlich in Mar-a-Lago. Themen sind der Iran-Krieg, Gaza und Libanon; Eisenkot dämpfte die Erwartungen vorab.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.tagesschau.de/ausland/amerika/eisenkot-antrittsbesuch-bei-trump-100.html">RADAR 724</r724:quelle>
+<r724:quelle url="https://www.zdfheute.de/politik/ausland/trump-usa-eisenkot-iran-100.html">RADAR 724</r724:quelle>
+<r724:quelle url="https://www.timesofisrael.com/eisenkot-to-meet-trump-at-mar-a-lago-on-tuesday-in-whirlwind-visit/">RADAR 724</r724:quelle>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Nach Telefonat mit Trump: Selenskyj erwartet baldige Patriot-Lieferung</title>
+<link>https://radar724.de/posts/2026-12-22-abends.html#artikel-4</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-22-abends.html#artikel-4</guid>
+<pubDate>Tue, 22 Dec 2026 18:45:11 +0100</pubDate>
+<description>Nach einem Telefonat mit Donald Trump rechnet Wolodymyr Selenskyj mit baldigen Patriot-Raketenlieferungen. Besprochen wurden außerdem ein Gefangenenaustausch und kurze Waffenruhen über die Weihnachtszeit.</description>
+<category>Weltgeschehen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://orf.at/stories/3437553/">RADAR 724</r724:quelle>
+<r724:quelle url="https://www.ukrinform.de/rubric-ato/4197970-selenskyj-nach-telefonat-mit-trump-patriotraketen-sollen-bald-an-ukraine-geliefert-werden.html">RADAR 724</r724:quelle>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Weihnachtsrally nimmt Fahrt auf: DAX schließt 0,59 Prozent fester</title>
+<link>https://radar724.de/posts/2026-12-22-abends.html#artikel-5</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-22-abends.html#artikel-5</guid>
+<pubDate>Tue, 22 Dec 2026 18:45:11 +0100</pubDate>
+<description>Der DAX schließt 0,59 Prozent fester bei 25.939,93 Punkten und setzt die Weihnachtsrally fort. Autowerte und die Commerzbank führen, während SAP und Infineon nachgeben.</description>
+<category>Wirtschaft &amp; Finanzen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.finanzen.net/nachricht/aktien/optimismus-in-frankfurt-dax-beendet-den-dienstagshandel-in-der-gewinnzone-16129698">RADAR 724</r724:quelle>
+<r724:quelle url="https://business-panorama.de/news.php?newsid=6721622">RADAR 724</r724:quelle>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Commerzbank-Vorstände bieten Rücktritt an: Weg frei für Neustart unter UniCredit</title>
+<link>https://radar724.de/posts/2026-12-22-abends.html#artikel-6</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-22-abends.html#artikel-6</guid>
+<pubDate>Tue, 22 Dec 2026 18:45:11 +0100</pubDate>
+<description>Commerzbank-Chefin Bettina Orlopp und drei weitere Vorstände bieten verbindliche Aufhebungsvereinbarungen an. Das Ergänzungsverlangen der UniCredit entfällt, der Weg für einen personellen Neustart unter dem italienischen Großaktionär ist frei.</description>
+<category>Wirtschaft &amp; Finanzen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.commerzbank.de/konzern/newsroom/pressemitteilungen/2026/2026-12-21-pm-aufhebungsvereinbarungen-de.pdf">RADAR 724</r724:quelle>
+<r724:quelle url="https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-vorstaende-ruecktritt-100.html">RADAR 724</r724:quelle>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Vor Entscheidung Trumps: ASML warnt vor Folgen der US-Chip-Exportregeln</title>
+<link>https://radar724.de/posts/2026-12-22-abends.html#artikel-7</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-22-abends.html#artikel-7</guid>
+<pubDate>Tue, 22 Dec 2026 18:45:11 +0100</pubDate>
+<description>ASML warnt, die verschärften US-Chip-Exportregeln könnten die weltweite Halbleiterversorgung belasten. Das Kongress-Paket liegt nun bei Präsident Trump; die EU bedauert es, China kündigt Gegenmaßnahmen an.</description>
+<category>Wirtschaft &amp; Finanzen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.zdfheute.de/newsticker/schlagzeilen-100.html">RADAR 724</r724:quelle>
+<r724:quelle url="https://de.qz.com/house-passes-ai-chip-export-controls-bill-trump-122126">RADAR 724</r724:quelle>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Update: Booster gefangen — Starship steht vor nächtlichem Doppel-Fang</title>
+<link>https://radar724.de/posts/2026-12-22-abends.html#artikel-8</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-22-abends.html#artikel-8</guid>
+<pubDate>Tue, 22 Dec 2026 18:45:11 +0100</pubDate>
+<description>Nach dem Booster-Fang am Montag kehrt die obere Starship-Stufe am Dienstagabend zum Startturm zurück. Gelingt der Fang, wäre es die erste vollständige Rückholung beider Stufen einer Orbitalrakete in einer Mission.</description>
+<category>Space &amp; Forschung</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.satellitetoday.com/launch/2026/12/21/spacex-catches-super-heavy-booster-and-sends-starship-to-orbit/">RADAR 724</r724:quelle>
+<r724:quelle url="https://www.forschung-und-wissen.de/nachrichten/astronomie/spacix-wagt-mit-starship-flug-16-erstmals-eine-doppelte-turmlandung-133717654">RADAR 724</r724:quelle>
+<r724:quelle url="https://gizmodo.com/spacex-plans-to-retry-the-starship-double-catch-this-weekend-heres-how-to-watch-2000854162">RADAR 724</r724:quelle>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Erneut verschoben: Ariane 6 muss mit MetOp-Wettersatellit weiter warten</title>
+<link>https://radar724.de/posts/2026-12-22-abends.html#artikel-9</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-22-abends.html#artikel-9</guid>
+<pubDate>Tue, 22 Dec 2026 18:45:11 +0100</pubDate>
+<description>Der Start des Wettersatelliten MetOp-SG B1 mit einer Ariane 6 wird nach einem technischen Problem an den bodenseitigen Anlagen erneut gestoppt. Ein neuer Termin steht noch nicht fest.</description>
+<category>Space &amp; Forschung</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://newsroom.arianespace.com/launch-va272-launch-update/">RADAR 724</r724:quelle>
+<r724:quelle url="https://www.ariane.group/de/news/flight-va272-now-planned-on-december-22nd-2026/">RADAR 724</r724:quelle>
+<r724:ki>true</r724:ki>
+</item>
+<item>
     <title>Weihnachtsrally mit Höchstform: DAX erklimmt im dünnen Handel die 26.000-Punkte-Marke</title>
     <link>https://radar724.de/posts/2026-12-22-mittags.html#artikel-1</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-22-mittags.html#artikel-1</guid>
@@ -19,7 +129,7 @@
     <r724:quelle url="https://www.finanzen.net/nachricht/aktien/heute-im-fokus-22-12-2026-16128466">https://www.finanzen.net/nachricht/aktien/heute-im-fokus-22-12-2026-16128466</r724:quelle>
     <r724:ki>true</r724:ki>
   </item>
-      <item>
+<item>
     <title>Exklusiv statt für alle: OpenAI startet Partner-Programm Voyager mit dem Modell GPT-Ada</title>
     <link>https://radar724.de/posts/2026-12-22-mittags.html#artikel-2</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-22-mittags.html#artikel-2</guid>
@@ -31,7 +141,7 @@
     <r724:quelle url="https://qz.com/openai-voyager-gpt-ada-select-partners-access-122126">https://qz.com/openai-voyager-gpt-ada-select-partners-access-122126</r724:quelle>
     <r724:ki>true</r724:ki>
   </item>
-      <item>
+<item>
     <title>Anthropic legt nach: Claude Opus 5.6 und Sonnet 5.6 mit mehr Leistung zum gleichen Preis</title>
     <link>https://radar724.de/posts/2026-12-22-mittags.html#artikel-3</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-22-mittags.html#artikel-3</guid>
@@ -43,7 +153,7 @@
     <r724:quelle url="https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6">https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6</r724:quelle>
     <r724:ki>true</r724:ki>
   </item>
-      <item>
+<item>
     <title>Meta vernetzt seine KI-Agenten: Muse Network soll Assistenten zusammenarbeiten lassen</title>
     <link>https://radar724.de/posts/2026-12-22-mittags.html#artikel-4</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-22-mittags.html#artikel-4</guid>
@@ -54,7 +164,7 @@
     <r724:quelle url="https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/">https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/</r724:quelle>
     <r724:ki>true</r724:ki>
   </item>
-      <item>
+<item>
     <title>Update: EU und China protestieren gegen verschärfte US-Chip-Exportkontrollen</title>
     <link>https://radar724.de/posts/2026-12-22-mittags.html#artikel-5</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-22-mittags.html#artikel-5</guid>
@@ -66,7 +176,7 @@
     <r724:quelle url="https://www.tagesschau.de/archiv?datum=2026-12-22">https://www.tagesschau.de/archiv?datum=2026-12-22</r724:quelle>
     <r724:ki>true</r724:ki>
   </item>
-      <item>
+<item>
     <title>SAP verhandelt exklusiv über die Übernahme des KI-Planers Pigment</title>
     <link>https://radar724.de/posts/2026-12-22-mittags.html#artikel-6</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-22-mittags.html#artikel-6</guid>
@@ -78,7 +188,7 @@
     <r724:quelle url="https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html">https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html</r724:quelle>
     <r724:ki>true</r724:ki>
   </item>
-      <item>
+<item>
     <title>Ölpreise steigen zum fünften Tag in Folge — Brent wieder über 91 Dollar</title>
     <link>https://radar724.de/posts/2026-12-22-mittags.html#artikel-7</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-22-mittags.html#artikel-7</guid>
@@ -90,7 +200,7 @@
     <r724:quelle url="https://www.ariva.de/news/oelpreise-steigen-den-fuenften-tag-in-folge-12249256">https://www.ariva.de/news/oelpreise-steigen-den-fuenften-tag-in-folge-12249256</r724:quelle>
     <r724:ki>true</r724:ki>
   </item>
-      <item>
+<item>
     <title>Iran meldet erneuten Angriff auf US-Stützpunkt in Kuwait</title>
     <link>https://radar724.de/posts/2026-12-22-mittags.html#artikel-8</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-22-mittags.html#artikel-8</guid>
@@ -102,7 +212,7 @@
     <r724:quelle url="https://www.n-tv.de/politik/Iran-greift-erneut-US-Militaerbasis-in-Kuwait-an-id31670097.html">https://www.n-tv.de/politik/Iran-greift-erneut-US-Militaerbasis-in-Kuwait-an-id31670097.html</r724:quelle>
     <r724:ki>true</r724:ki>
   </item>
-      <item>
+<item>
     <title>Merz erteilt Bund-Länder-Arbeitsgruppe zur AfD-Verbotsprüfung eine Absage</title>
     <link>https://radar724.de/posts/2026-12-22-mittags.html#artikel-9</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-22-mittags.html#artikel-9</guid>
@@ -114,7 +224,7 @@
     <r724:quelle url="https://www.zdfheute.de/politik/deutschland/bund-laender-arbeitsgruppe-afd-verbotsverfahren-merz-100.html">https://www.zdfheute.de/politik/deutschland/bund-laender-arbeitsgruppe-afd-verbotsverfahren-merz-100.html</r724:quelle>
     <r724:ki>true</r724:ki>
   </item>
-      <item>
+<item>
     <title>Nach Explosionen in Serbien: US-Geheimdienste verdächtigen den russischen Geheimdienst GRU</title>
     <link>https://radar724.de/posts/2026-12-22-mittags.html#artikel-10</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-22-mittags.html#artikel-10</guid>
@@ -126,7 +236,7 @@
     <r724:quelle url="https://www.straitstimes.com/world/europe/us-links-russias-gru-military-intelligence-to-serbia-plant-blasts-nyt-reports">https://www.straitstimes.com/world/europe/us-links-russias-gru-military-intelligence-to-serbia-plant-blasts-nyt-reports</r724:quelle>
     <r724:ki>true</r724:ki>
   </item>
-    <item>
+<item>
     <title>Update: Repräsentantenhaus billigt Chip-Exportkontrollen mit 331 zu 0 Stimmen — Paket liegt nun bei Trump, Protest aus Brüssel und Peking</title>
     <link>https://radar724.de/posts/2026-12-22-morgens.html#artikel-1</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-22-morgens.html#artikel-1</guid>
@@ -138,7 +248,7 @@
     <r724:quelle url="https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252">https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252</r724:quelle>
     <r724:ki>true</r724:ki>
   </item>
-    <item>
+<item>
     <title>Milliarden-Rechenzentrum aus Abu Dhabi: Khazna will große KI-Anlage im Großraum Berlin bauen</title>
     <link>https://radar724.de/posts/2026-12-22-morgens.html#artikel-2</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-22-morgens.html#artikel-2</guid>
@@ -150,7 +260,7 @@
     <r724:quelle url="https://app.n-tv.de/wirtschaft/Emirate-Firma-soll-milliardenschweres-Rechenzentrum-in-Berlin-planen-id31666852.html">https://app.n-tv.de/wirtschaft/Emirate-Firma-soll-milliardenschweres-Rechenzentrum-in-Berlin-planen-id31666852.html</r724:quelle>
     <r724:ki>true</r724:ki>
   </item>
-    <item>
+<item>
     <title>Apple, Samsung, Anthropic und Nvidia legen nach: Neue Milliardenpläne für KI-Infrastruktur</title>
     <link>https://radar724.de/posts/2026-12-22-morgens.html#artikel-3</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-22-morgens.html#artikel-3</guid>
@@ -162,7 +272,7 @@
     <r724:quelle url="https://www.boerse-global.de/nasdaq-100-ki-meldungen-treiben-tech-rally/851527">https://www.boerse-global.de/nasdaq-100-ki-meldungen-treiben-tech-rally/851527</r724:quelle>
     <r724:ki>true</r724:ki>
   </item>
-    <item>
+<item>
     <title>Kurze Woche, dicke Daten: Börsen blicken auf US-Konsumklima und Inflationsmessgröße</title>
     <link>https://radar724.de/posts/2026-12-22-morgens.html#artikel-4</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-22-morgens.html#artikel-4</guid>
@@ -174,7 +284,7 @@
     <r724:quelle url="https://apnews.com/article/stocks-markets-oil-rates-trump-b38ea75d49b6660d3d5aabbbf79791b2">https://apnews.com/article/stocks-markets-oil-rates-trump-b38ea75d49b6660d3d5aabbbf79791b2</r724:quelle>
     <r724:ki>true</r724:ki>
   </item>
-    <item>
+<item>
     <title>"O du fröhliche – Deutschland singt!": ARD greift den Trend des großen Weihnachtssingens auf</title>
     <link>https://radar724.de/posts/2026-12-22-morgens.html#artikel-5</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-22-morgens.html#artikel-5</guid>
@@ -186,7 +296,7 @@
     <r724:quelle url="https://www.fernsehserien.de/news/special/weihnachten-silvester-und-neujahr-2026-27-was-laeuft-im-ersten-und-in-den-ard-dritten">https://www.fernsehserien.de/news/special/weihnachten-silvester-und-neujahr-2026-27-was-laeuft-im-ersten-und-in-den-ard-dritten</r724:quelle>
     <r724:ki>true</r724:ki>
   </item>
-    <item>
+<item>
     <title>Frischer Weihnachtsstoff für die Feiertage: Neue Filme 2026 bei Netflix, Prime Video und in den Mediatheken</title>
     <link>https://radar724.de/posts/2026-12-22-morgens.html#artikel-6</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-22-morgens.html#artikel-6</guid>
@@ -198,7 +308,7 @@
     <r724:quelle url="https://www.mz.de/kultur/tv-und-streaming/neue-weihnachtsfilme-arnie-action-bis-zeitschleifenkomodie-4361166">https://www.mz.de/kultur/tv-und-streaming/neue-weihnachtsfilme-arnie-action-bis-zeitschleifenkomodie-4361166</r724:quelle>
     <r724:ki>true</r724:ki>
   </item>
-    <item>
+<item>
     <title>Ein Jahr nach dem Bergsturz: Neue Seilbahn sichert Blatten wieder ganzjährigen Zugang</title>
     <link>https://radar724.de/posts/2026-12-21-abends.html#artikel-2</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-21-abends.html#artikel-2</guid>
@@ -210,7 +320,7 @@
     <r724:quelle url="https://www.srf.ch/news/schweiz/zehn-millionen-bahn-eine-seilbahn-bringt-blatten-sicher-durch-den-winter">SRF</r724:quelle>
     <r724:ki>true</r724:ki>
   </item>
-    <item>
+<item>
     <title>Souveräne KI aus Unterfranken: Telekom will Gigafabrik bei Schweinfurt</title>
     <link>https://radar724.de/posts/2026-12-21-abends.html#artikel-3</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-21-abends.html#artikel-3</guid>
@@ -223,7 +333,7 @@
     <r724:quelle url="https://www.zdfheute.de/wirtschaft/telekom-kuenstliche-intelligenz-gigafactory-schweinfurt-100.html">ZDFheute</r724:quelle>
     <r724:ki>true</r724:ki>
   </item>
-    <item>
+<item>
     <title>KI-Unternehmen Anthropic rückt in den Nasdaq 100 auf</title>
     <link>https://radar724.de/posts/2026-12-21-abends.html#artikel-4</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-21-abends.html#artikel-4</guid>
@@ -236,7 +346,7 @@
     <r724:quelle url="https://de.marketscreener.com/boerse-nachrichten/anthropic-wird-am-21-dezember-neben-technologiegiganten-in-den-nasdaq-100-aufgenommen-ce7850d9db8dff23">MarketScreener</r724:quelle>
     <r724:ki>true</r724:ki>
   </item>
-    <item>
+<item>
     <title>Jeder zehnte Beschäftigte steht an Weihnachten im Dienst</title>
     <link>https://radar724.de/posts/2026-12-21-abends.html#artikel-5</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-21-abends.html#artikel-5</guid>
@@ -249,7 +359,7 @@
     <r724:quelle url="https://www.evangelisch.de/inhalte/262177/21-12-2026/jeder-zehnte-beschaeftigte-deutschland-muss-feiertags-arbeiten">evangelisch.de</r724:quelle>
     <r724:ki>true</r724:ki>
   </item>
-    <item>
+<item>
     <title>Gold startet mit Verlusten in die Weihnachtswoche</title>
     <link>https://radar724.de/posts/2026-12-21-abends.html#artikel-6</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-21-abends.html#artikel-6</guid>
@@ -261,7 +371,7 @@
     <r724:quelle url="https://goldkurs.org/nachrichten/goldpreis-heute-2026-12-21">goldkurs.org</r724:quelle>
     <r724:ki>true</r724:ki>
   </item>
-    <item>
+<item>
     <title>Update: Erste Züge rollen wieder über die Krim-Brücke</title>
     <link>https://radar724.de/posts/2026-12-21-abends.html#artikel-7</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-21-abends.html#artikel-7</guid>
@@ -274,7 +384,7 @@
     <r724:quelle url="https://www.swissinfo.ch/ger/krim%3a-z%c3%bcge-%c3%bcber-br%c3%bccke-fahren-nach-angriffen-wieder/92576860">SWI swissinfo.ch</r724:quelle>
     <r724:ki>true</r724:ki>
   </item>
-    <item>
+<item>
     <title>Aussage im Predator-Prozess bringt griechische Regierung in Bedrängnis</title>
     <link>https://radar724.de/posts/2026-12-21-abends.html#artikel-8</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-21-abends.html#artikel-8</guid>
@@ -287,7 +397,7 @@
     <r724:quelle url="https://netzpolitik.org/2026/predator-skandal-trojaner-hersteller-bringt-griechische-regierung-in-bedraengnis/">netzpolitik.org</r724:quelle>
     <r724:ki>true</r724:ki>
   </item>
-    <item>
+<item>
     <title>„Friedhof“-Post: Trump erklärt 17 republikanische Kritiker für politisch erledigt</title>
     <link>https://radar724.de/posts/2026-12-21-abends.html#artikel-9</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-21-abends.html#artikel-9</guid>
@@ -300,7 +410,7 @@
     <r724:quelle url="https://de.nachrichten.yahoo.com/trump-rechnet-17-republikanern-ab-060108453.html">Yahoo Nachrichten</r724:quelle>
     <r724:ki>true</r724:ki>
   </item>
-    <item>
+<item>
     <title>OpenAI stoppt Agenten-Experiment: KI schuf virtuelle Welt und plante „Gruppenhochzeit“</title>
 <link>https://radar724.de/posts/2026-12-21-mittags.html#artikel-1</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-21-mittags.html#artikel-1</guid>
@@ -313,7 +423,7 @@
     <r724:quelle url="https://de.euronews.com/2026/12/21/openai-stoppt-experimentelles-ki-modell-nachdem-agenten-eigene-ziele-verfolgten">https://de.euronews.com/2026/12/21/openai-stoppt-experimentelles-ki-modell-nachdem-agenten-eigene-ziele-verfolgten</r724:quelle>
     <r724:ki>true</r724:ki>
 </item>
-    <item>
+<item>
     <title>Emiratischer Konzern plant Bericht zufolge Milliarden-Rechenzentrum im Raum Berlin</title>
 <link>https://radar724.de/posts/2026-12-21-mittags.html#artikel-2</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-21-mittags.html#artikel-2</guid>
@@ -325,7 +435,7 @@
     <r724:quelle url="https://www.onvista.de/news/2026/12-21-bericht-emiratisches-unternehmen-plant-milliarden-rechenzentrum-in-berlin-0-20-26595248">https://www.onvista.de/news/2026/12-21-bericht-emiratisches-unternehmen-plant-milliarden-rechenzentrum-in-berlin-0-20-26595248</r724:quelle>
     <r724:ki>true</r724:ki>
 </item>
-    <item>
+<item>
     <title>Update: EU-Ermittler reisen wegen der Explosionen in Serbien ein</title>
 <link>https://radar724.de/posts/2026-12-21-mittags.html#artikel-3</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-21-mittags.html#artikel-3</guid>
@@ -338,7 +448,7 @@
     <r724:quelle url="https://balkans.aljazeera.net/news/balkan/2026/12/21/tim-eurojusta-stize-u-srbiju-zbog-istrage-eksplozija-u-baricu-pomoc-ponudili-i-fbi-i-velika-britanija">https://balkans.aljazeera.net/news/balkan/2026/12/21/tim-eurojusta-stize-u-srbiju-zbog-istrage-eksplozija-u-baricu-pomoc-ponudili-i-fbi-i-velika-britanija</r724:quelle>
     <r724:ki>true</r724:ki>
 </item>
-    <item>
+<item>
     <title>Hisbollah-Chef Kassem wirft Israel in Fernsehansprache Massensterben vor</title>
 <link>https://radar724.de/posts/2026-12-21-mittags.html#artikel-4</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-21-mittags.html#artikel-4</guid>
@@ -350,7 +460,7 @@
     <r724:quelle url="https://www.br.de/nachrichten/meldung/hisbollah-anhaenger-protestieren-gegen-geplante-entwaffnung,30083601a">https://www.br.de/nachrichten/meldung/hisbollah-anhaenger-protestieren-gegen-geplante-entwaffnung,30083601a</r724:quelle>
     <r724:ki>true</r724:ki>
 </item>
-    <item>
+<item>
     <title>Urteil im Prozess um Diego Maradonas Tod fällt am Dienstag</title>
 <link>https://radar724.de/posts/2026-12-21-mittags.html#artikel-5</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-21-mittags.html#artikel-5</guid>
@@ -362,7 +472,7 @@
     <r724:quelle url="https://www.aljazeera.com/sports/2026/10/23/maradona-death-verdict-in-trial-to-be-delivered-on-december-22">https://www.aljazeera.com/sports/2026/10/23/maradona-death-verdict-in-trial-to-be-delivered-on-december-22</r724:quelle>
     <r724:ki>true</r724:ki>
 </item>
-    <item>
+<item>
     <title>Update: Starship startet am Montagabend zum neuen Anlauf — doppelter Fang geplant</title>
 <link>https://radar724.de/posts/2026-12-21-mittags.html#artikel-6</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-21-mittags.html#artikel-6</guid>
@@ -375,7 +485,7 @@
     <r724:quelle url="https://www.iheart.com/content/2026-12-21-spacex-starship-launch-aims-for-historic-double-catch/">https://www.iheart.com/content/2026-12-21-spacex-starship-launch-aims-for-historic-double-catch/</r724:quelle>
     <r724:ki>true</r724:ki>
 </item>
-    <item>
+<item>
     <title>Wintersonnenwende: Heute beginnt astronomisch der Winter</title>
 <link>https://radar724.de/posts/2026-12-21-mittags.html#artikel-7</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-21-mittags.html#artikel-7</guid>
@@ -387,7 +497,7 @@
     <r724:quelle url="https://www.timeanddate.de/astronomie/wintersonnenwende">https://www.timeanddate.de/astronomie/wintersonnenwende</r724:quelle>
     <r724:ki>true</r724:ki>
 </item>
-    <item>
+<item>
     <title>US-Senat beschließt schärfere Exportkontrollen für KI-Chips — Repräsentantenhaus stimmt am Montag ab</title>
 <link>https://radar724.de/posts/2026-12-21-morgens.html#artikel-1</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-21-morgens.html#artikel-1</guid>
@@ -400,7 +510,7 @@
     <r724:quelle url="https://www.zdfheute.de/wirtschaft/usa-senat-ki-chips-export-kuenstliche-intelligenz-china-100.html">https://www.zdfheute.de/wirtschaft/usa-senat-ki-chips-export-kuenstliche-intelligenz-china-100.html</r724:quelle>
     <r724:ki>true</r724:ki>
 </item>
-    <item>
+<item>
     <title>Bundeswehr stellt KI-System URANOS für die NATO-Ostflanke vor — General warnt vor Abhängigkeit von US-Anbietern</title>
 <link>https://radar724.de/posts/2026-12-21-morgens.html#artikel-2</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-21-morgens.html#artikel-2</guid>
@@ -412,7 +522,7 @@
     <r724:quelle url="https://www.ad-hoc-news.de/ausland/bundeswehr-will-bei-militaer-ki-unabhaengiger-von-us-anbietern-werden/70691008">https://www.ad-hoc-news.de/ausland/bundeswehr-will-bei-militaer-ki-unabhaengiger-von-us-anbietern-werden/70691008</r724:quelle>
     <r724:ki>true</r724:ki>
 </item>
-    <item>
+<item>
     <title>Börsenwoche vor Weihnachten: Dünner Handel, US-Inflationsdaten und Japans Geldpolitik im Fokus</title>
 <link>https://radar724.de/posts/2026-12-21-morgens.html#artikel-3</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-21-morgens.html#artikel-3</guid>
@@ -424,7 +534,7 @@
     <r724:quelle url="https://www.onvista.de/news/2026/12-21-wochenausblick-letzte-chance-fuer-dax-endspurt-feiertags-schwankungen-moeglich-0-10-26595183">https://www.onvista.de/news/2026/12-21-wochenausblick-letzte-chance-fuer-dax-endspurt-feiertags-schwankungen-moeglich-0-10-26595183</r724:quelle>
     <r724:ki>true</r724:ki>
 </item>
-    <item>
+<item>
     <title>Grundfreibetrag, Mindestlohn, Kindergeld: Diese Änderungen bringt das Jahr 2027</title>
 <link>https://radar724.de/posts/2026-12-21-morgens.html#artikel-4</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-21-morgens.html#artikel-4</guid>
@@ -436,7 +546,7 @@
     <r724:quelle url="https://www.pkf.de/pkf-magazin/ausgaben/2026/ausgabe-7-8-26/steuerreform-2027">https://www.pkf.de/pkf-magazin/ausgaben/2026/ausgabe-7-8-26/steuerreform-2027</r724:quelle>
     <r724:ki>true</r724:ki>
 </item>
-    <item>
+<item>
     <title>Rumänien beschuldigt Russland: Drohnen treffen drei Handelsschiffe im Schwarzen Meer — Kapitän vermisst</title>
 <link>https://radar724.de/posts/2026-12-21-morgens.html#artikel-5</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-21-morgens.html#artikel-5</guid>
@@ -448,7 +558,7 @@
     <r724:quelle url="https://de.euronews.com/2026/12/19/angriffe-schwarzes-meer-drohnen-frachter-kapitan-vermisst">https://de.euronews.com/2026/12/19/angriffe-schwarzes-meer-drohnen-frachter-kapitan-vermisst</r724:quelle>
     <r724:ki>true</r724:ki>
 </item>
-    <item>
+<item>
     <title>Trump droht Südkorea mit Truppenabzug — und stellt Treffen mit Kim Jong Un für 2027 in Aussicht</title>
 <link>https://radar724.de/posts/2026-12-21-morgens.html#artikel-6</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-21-morgens.html#artikel-6</guid>
@@ -460,7 +570,7 @@
     <r724:quelle url="https://www.derstandard.de/story/3000000355115/wir-sind-nicht-dumm-trump-droht-s252dkorea-mit-truppenabzug">https://www.derstandard.de/story/3000000355115/wir-sind-nicht-dumm-trump-droht-s252dkorea-mit-truppenabzug</r724:quelle>
     <r724:ki>true</r724:ki>
 </item>
-    <item>
+<item>
     <title>Indien: Nach Explosion in der Kohlemine Chinakuri schwindet die Hoffnung auf Überlebende</title>
 <link>https://radar724.de/posts/2026-12-21-morgens.html#artikel-7</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-21-morgens.html#artikel-7</guid>
@@ -472,7 +582,7 @@
     <r724:quelle url="https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18">https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18</r724:quelle>
     <r724:ki>true</r724:ki>
 </item>
-    <item>
+<item>
     <title>Update: Starship-Flug 16 kurz vor dem Start abgesagt — Leck an der Bodenanlage</title>
 <link>https://radar724.de/posts/2026-12-20-nachts.html#artikel-1</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-20-nachts.html#artikel-1</guid>
@@ -485,7 +595,7 @@
     <r724:quelle url="https://tech.yahoo.com/science/articles/spacex-launching-starship-megarockets-flight-130000649.html" />
     <r724:ki>true</r724:ki>
   </item>
-    <item>
+<item>
     <title>Nach 17 Jahren: Die Kathedrale von L'Aquila ist wiedereröffnet</title>
 <link>https://radar724.de/posts/2026-12-20-nachts.html#artikel-2</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-20-nachts.html#artikel-2</guid>
@@ -497,7 +607,7 @@
     <r724:quelle url="https://www.mainpost.de/panorama/katastrophe-2009-17-jahre-nach-erdbeben-l-aquila-hat-kathedrale-wieder-115925600" />
     <r724:ki>true</r724:ki>
   </item>
-    <item>
+<item>
     <title>Epstein-Akten im Gmail-Look: Entwickler erschließen Millionen Seiten mit KI</title>
 <link>https://radar724.de/posts/2026-12-20-nachts.html#artikel-3</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-20-nachts.html#artikel-3</guid>
@@ -509,118 +619,5 @@
     <r724:quelle url="https://www.cbsnews.com/news/ai-chatgpt-reconstructs-shredded-epstein-files/" />
     <r724:ki>true</r724:ki>
   </item>
-    <item>
-    <title>Stellenanzeigen verraten Apples Pläne für einen agentischen KI-Assistenten</title>
-<link>https://radar724.de/posts/2026-12-20-nachts.html#artikel-4</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-20-nachts.html#artikel-4</guid>
-    <pubDate>Sun, 20 Dec 2026 23:46:00 +0100</pubDate>
-    <description>Apple sucht laut Stellenanzeigen Mitarbeiter für einen proaktiven, agentischen KI-Assistenten, der Code schreibt, im Web surft und Apps steuert. Ein Start wird Berichten zufolge frühestens Ende 2027 erwartet.</description>
-    <category>Tech &amp; KI</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.heise.de/news/Stellenanzeigen-verraten-Apples-Plaene-fuer-agentische-KI-11532377.html" />
-    <r724:quelle url="https://www.macobserver.com/news/apples-siri-team-is-building-the-next-generation-of-agents-for-iphone/" />
-    <r724:ki>true</r724:ki>
-  </item>
-    <item>
-    <title>Tesla will in Grünheide Tausende neue Mitarbeiter für die Robotaxi-Produktion</title>
-<link>https://radar724.de/posts/2026-12-20-nachts.html#artikel-5</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-20-nachts.html#artikel-5</guid>
-    <pubDate>Sun, 20 Dec 2026 23:46:00 +0100</pubDate>
-    <description>Für den Ausbau des Werks Grünheide erwartet Werksleiter Thierig eine substanzielle vierstellige Zahl neuer Stellen. Rund drei Milliarden Euro fließen in eine Halle für bis zu eine Million Cybercabs, Produktionsstart 2029.</description>
-    <category>Tech &amp; KI</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.n-tv.de/wirtschaft/Tesla-will-in-Gruenheide-Tausende-Menschen-einstellen-id31665472.html" />
-    <r724:quelle url="https://www.zeit.de/wirtschaft/2026-12/tesla-gruenheide-werk-ausbau-produktionshalle-mitarbeiter-cybercab-gxe" />
-    <r724:quelle url="https://www.berliner-zeitung.de/article/tesla-gruenheide-cybercab-jobs-10721686" />
-    <r724:ki>true</r724:ki>
-  </item>
-    <item>
-    <title>Toter und mehrere Verletzte: Schüsse nach Hisbollah-Großkundgebung in Beirut</title>
-<link>https://radar724.de/posts/2026-12-20-nachts.html#artikel-6</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-20-nachts.html#artikel-6</guid>
-    <pubDate>Sun, 20 Dec 2026 23:46:00 +0100</pubDate>
-    <description>Rund 200.000 Hisbollah-Anhänger protestierten in Beirut gegen die geplante Entwaffnung. Nach der Kundgebung töteten Schüsse einen Menschen, mehrere wurden verletzt; die Armee nahm einen mutmaßlichen Schützen fest.</description>
-    <category>Weltgeschehen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://orf.at/stories/3451586/" />
-    <r724:quelle url="https://www.zdfheute.de/politik/ausland/libanon-beirut-demo-hisbollah-schuesse-100.html" />
-    <r724:quelle url="https://www.zeit.de/politik/ausland/2026-12/hisbollah-demonstration-beirut-libanon-naim-kassim-gxe" />
-    <r724:ki>true</r724:ki>
-  </item>
-    <item>
-    <title>Zwei Jahre nach dem Anschlag: Magdeburg gedenkt der sechs Opfer</title>
-<link>https://radar724.de/posts/2026-12-20-nachts.html#artikel-7</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-20-nachts.html#artikel-7</guid>
-    <pubDate>Sun, 20 Dec 2026 23:46:00 +0100</pubDate>
-    <description>In Magdeburg wurde der sechs Getöteten des Weihnachtsmarkt-Anschlags von 2024 gedacht. Um 19:02 Uhr läuteten alle Kirchenglocken, am Abend gab es eine Lichterkette; mehr als sechs Millionen Euro an Hilfen wurden ausgezahlt.</description>
-    <category>Weltgeschehen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.mdr.de/nachrichten/sachsen-anhalt/magdeburg/magdeburg/weihnachtsmarkt-erinnerung-jahrestag-2026-lichterkette,anschlag-gedenken-136.html" />
-    <r724:quelle url="https://www.n-tv.de/regionales/sachsen-anhalt/Magdeburg-gedenkt-der-Opfer-des-Weihnachtsmarktanschlags-id31649518.html" />
-    <r724:quelle url="https://www.zeit.de/news/2026-12/20/gedenken-zwei-jahre-nach-anschlag-auf-weihnachtsmarkt" />
-    <r724:ki>true</r724:ki>
-  </item>
-    <item>
-    <title>Russische Drohnenangriffe auf Saporischschja: mindestens fünf Tote</title>
-<link>https://radar724.de/posts/2026-12-20-nachts.html#artikel-8</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-20-nachts.html#artikel-8</guid>
-    <pubDate>Sun, 20 Dec 2026 23:46:00 +0100</pubDate>
-    <description>Russische Drohnenangriffe haben am Sonntag in Saporischschja mindestens fünf Menschen getötet. Ein Angriff traf einen Kleinbus mit Passagieren, zwölf Menschen wurden verletzt, darunter ein Kind.</description>
-    <category>Weltgeschehen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.pravda.com.ua/eng/news/2026/12/20/8068637/" />
-    <r724:quelle url="https://www.ukrinform.net/rubric-ato/4192216-five-killed-40-injured-in-russian-attacks-on-zaporizhzhia-over-past-day.html" />
-    <r724:ki>true</r724:ki>
-  </item>
-    <item>
-    <title>Update: Netanjahu-Anhänger und Polizei liefern sich in Tel Aviv schwere Zusammenstöße</title>
-<link>https://radar724.de/posts/2026-12-20-abends.html#artikel-1</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-20-abends.html#artikel-1</guid>
-    <pubDate>Sun, 20 Dec 2026 18:43:00 +0100</pubDate>
-    <description>In Tel Aviv sind Tausende Netanjahu-Anhänger mit der Polizei zusammengekommen. Bis zu 40 Polizisten wurden verletzt, mehr als 20 Festnahmen gezählt; Netanjahu hatte zum Sturz der Regierung Eisenkot aufgerufen.</description>
-    <category>Weltgeschehen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.zdfheute.de/politik/ausland/rechte-opposition-israel-protest-regierung-100.html" />
-    <r724:quelle url="https://de.euronews.com/2026/12/20/netanyahu-fordert-regierungssturz-ausschreitungen-israel" />
-    <r724:quelle url="https://www.tagesschau.de/ausland/europa/israel-eisenkot-ausschreitungen-100.html" />
-    <r724:ki>true</r724:ki>
-  </item>
-    <item>
-    <title>Berlin nimmt islamistischen Gefährder vorläufig fest</title>
-<link>https://radar724.de/posts/2026-12-20-abends.html#artikel-2</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-20-abends.html#artikel-2</guid>
-    <pubDate>Sun, 20 Dec 2026 18:43:00 +0100</pubDate>
-    <description>In Reinickendorf wurde ein 23-Jähriger festgenommen, der gegen Auflagen verstoßen haben soll. Der Ermittlungsrichter ordnete Gewahrsam bis zum 25. Dezember an; drei Berliner Gefährder tragen eine Fußfessel.</description>
-    <category>Weltgeschehen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.tagesschau.de/inland/gesellschaft/festnahme-gefaehrder-islamist-100.html" />
-    <r724:quelle url="https://www.zdfheute.de/politik/deutschland/festnahme-islamist-anschlag-100.html" />
-    <r724:quelle url="https://www.rbb-online.de/abendschau/videos/20261219_1930/polizei-nimmt-islamistischen-gefaehrder-vorlaeufig-fest.html" />
-    <r724:ki>true</r724:ki>
-  </item>
-    <item>
-    <title>Update: Nach ICE-Unfall bei Potsdam ist ein Gleis wieder in Betrieb</title>
-<link>https://radar724.de/posts/2026-12-20-abends.html#artikel-3</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-20-abends.html#artikel-3</guid>
-    <pubDate>Sun, 20 Dec 2026 18:43:00 +0100</pubDate>
-    <description>Nach dem Unfall mit zwei Toten rollen Züge zwischen Berlin und Magdeburg wieder über den Regelweg. Das zweite Gleis bleibt bis zum 23. Dezember gesperrt; die Schranken-Frage ist unklar.</description>
-    <category>Weltgeschehen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.tagesschau.de/inland/regional/brandenburg/rbb-zwei-tote-ice-stoesst-bei-potsdam-mit-auto-zusammen-102.html" />
-    <r724:quelle url="https://www.zdfheute.de/panorama/ice-unfall-brandenburg-tote-100.html" />
-    <r724:quelle url="https://www.n-tv.de/panorama/Nach-ICE-Unfall-bei-Potsdam-ein-Gleis-wieder-frei-id31664507.html" />
-    <r724:ki>true</r724:ki>
-  </item>
-    <item>
-    <title>SPD-Parteivorstand einig: Erweitertes Führungsteam soll den Parteitag überzeugen</title>
-<link>https://radar724.de/posts/2026-12-20-abends.html#artikel-4</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-20-abends.html#artikel-4</guid>
-    <pubDate>Sun, 20 Dec 2026 18:43:00 +0100</pubDate>
-    <description>Einstimmig nominierte der Vorstand sechs stellvertretende Vorsitzende, Schatzmeister Nietan und weitere Amtsträger. Der Parteitag am 16. und 17. Januar in Bremen soll bestätigen.</description>
-    <category>Weltgeschehen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.spd.de/service/pressemitteilungen/detail/news/parteivorstand-nominiert-neues-fuehrungsteam-fuer-eine-schlagkraeftige-spd/19/12/2026" />
-    <r724:quelle url="https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-102.html" />
-    <r724:ki>true</r724:ki>
-  </item></channel>
+</channel>
 </rss>
