@@ -6,20 +6,19 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Mon, 21 Dec 2026 19:04:00 +0100</lastBuildDate>    <item>
-    <title>Weihnachtsrally zum Wochenstart: DAX schließt 1,26 Prozent fester</title>
-    <link>https://radar724.de/posts/2026-12-21-abends.html#artikel-1</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-21-abends.html#artikel-1</guid>
-    <pubDate>Mon, 21 Dec 2026 19:04:00 +0100</pubDate>
-    <description>Der DAX hat zum Auftakt der verkürzten Handelswoche deutlich zugelegt und schloss beim Xetra-Schluss bei 25.786,97 Punkten. Autos und Industrietitel waren gefragt, die Umsätze blieben gering.</description>
-    <category>Wirtschaft &amp; Finanzen</category>
+<lastBuildDate>Tue, 22 Dec 2026 07:01:00 +0100</lastBuildDate>
+    <item>
+    <title>Update: Repräsentantenhaus billigt Chip-Exportkontrollen mit 331 zu 0 Stimmen — Paket liegt nun bei Trump, Protest aus Brüssel und Peking</title>
+    <link>https://radar724.de/posts/2026-12-22-morgens.html#artikel-1</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-22-morgens.html#artikel-1</guid>
+    <pubDate>Tue, 22 Dec 2026 07:01:00 +0100</pubDate>
+    <description>Das US-Repräsentantenhaus hat die verschärften Exportkontrollen für KI-Chips mit 331 zu 0 Stimmen angenommen, einen Tag nach dem Senat. Das Paket geht an Präsident Trump; Brüssel und Peking kritisieren die Regeln, die auch Verbündete wie die Niederlande und Japan zu härteren Beschränkungen drängen.</description>
+    <category>Tech &amp; KI</category>
     <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.finanzen.net/nachricht/aktien/aktien-frankfurt-schluss-die-weihnachtsrally-laeuft-16127906">finanzen.net</r724:quelle>
-    <r724:quelle url="https://www.aktiencheck.de/artikel/dax-analyse-des-tages-2026-12-21">AktienCheck</r724:quelle>
-    <r724:quelle url="https://de.marketscreener.com/kurs/index/DAX-7395/kurse/">MarketScreener</r724:quelle>
+    <r724:quelle url="https://www.streetinsider.com/Reuters/US+House+of+Representatives+approves+chips+export-control+legislation/27502582.html">https://www.streetinsider.com/Reuters/US+House+of+Representatives+approves+chips+export-control+legislation/27502582.html</r724:quelle>
+    <r724:quelle url="https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252">https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252</r724:quelle>
     <r724:ki>true</r724:ki>
-  </item>
-  <item>
+  </item><item>
     <title>Ein Jahr nach dem Bergsturz: Neue Seilbahn sichert Blatten wieder ganzjährigen Zugang</title>
     <link>https://radar724.de/posts/2026-12-21-abends.html#artikel-2</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-21-abends.html#artikel-2</guid>
