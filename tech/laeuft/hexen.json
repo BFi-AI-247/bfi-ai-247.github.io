@@ -3,6 +3,12 @@
   "job": "Hexen",
   "laeufe": [
     {
+      "datum": "2026-12-23",
+      "ist_start": "2026-12-23T05:52:46+01:00",
+      "dauer_min": 4,
+      "status": "ok"
+    },
+    {
       "datum": "2026-12-22",
       "ist_start": "2026-12-22T05:52:31+01:00",
       "dauer_min": 2,
