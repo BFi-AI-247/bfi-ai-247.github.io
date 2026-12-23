@@ -6,7 +6,14 @@
 <atom:link href="https://radar724.de/feed.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierter News-Blog. Automatisch recherchiert. Früh, mittags, abends — für alle. RSS-Feed der neuesten Ausgaben.</description>
 <language>de-de</language>
-<lastBuildDate>Wed, 23 Dec 2026 06:50:30 +0100</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 12:35:00 +0100</lastBuildDate>
+<item>
+<title>Ausgabe #386 — Tote in Kiew und Saporischschja vor Weihnachtswaffenruhe — Tesla-Fahrassistent in Deutschland zugelassen — Hollywood trauert um Clint Eastwood</title>
+<link>https://radar724.de/posts/2026-12-23-mittags.html</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-23-mittags.html</guid>
+<pubDate>Wed, 23 Dec 2026 12:35:00 +0100</pubDate>
+<description>Mittwoch, 23. Dezember 2026 · Mittags · Rubriken: Tech &amp; KI / Weltgeschehen / Kultur &amp; Medien · erstellt um 12:35 Uhr (Europe/Berlin)</description>
+</item>
 <item>
 <title>Ausgabe #385 — Intel sichert sich KI-Chip-Milliarden in China — S&amp;P stuft Nvidia herab — „Dunesday“ schreibt Kinogeschichte</title>
 <link>https://radar724.de/posts/2026-12-23-morgens.html</link>
@@ -105,12 +112,5 @@
 <pubDate>Sat, 19 Dec 2026 18:31:07 +0100</pubDate>
 <description>Samstag, 19. Dezember 2026 · Abends · Weltgeschehen / Wirtschaft &amp; Finanzen / Space &amp; Forschung · erstellt um 18:31 Uhr (Europe/Berlin)</description>
 </item>
-<item>
-<title>Ausgabe #371 — Rumänien macht Russland für Drohnenangriffe auf Handelsschiffe verantwortlich — Bund erwirbt die Hälfte von Panzerbauer KNDS — Google startet Effizienzmodell Gemini Helium</title>
-<link>https://radar724.de/posts/2026-12-19-mittags.html</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-19-mittags.html</guid>
-<pubDate>Sat, 19 Dec 2026 12:39:00 +0100</pubDate>
-<description>Samstag, 19. Dezember 2026 · Mittags · Rubriken: Wirtschaft &amp; Finanzen / Weltgeschehen / Tech &amp; KI · erstellt um 12:39 Uhr (Europe/Berlin)</description>
-</item>
-</channel>
+  </channel>
 </rss>
