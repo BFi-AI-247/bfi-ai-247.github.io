@@ -6,7 +6,106 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Wed, 23 Dec 2026 12:35:00 +0100</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 18:15:00 +0100</lastBuildDate>
+<item>
+  <title>Update: Massive Angriffe auf die Ukraine bis kurz vor der Weihnachtswaffenruhe — 330.000 Haushalte in Kiew ohne Strom</title>
+  <link>https://radar724.de/posts/2026-12-23-abends.html#artikel-1</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-23-abends.html#artikel-1</guid>
+  <pubDate>Wed, 23 Dec 2026 18:15:00 +0100</pubDate>
+  <description>Wenige Stunden vor der Weihnachtswaffenruhe greift Russland die Ukraine weiter an: Mindestens 17 Tote, in Kiew stehen mehr als 330.000 Haushalte ohne Strom. Moskau meldet zugleich den Abschuss von 852 ukrainischen Drohnen.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.swissinfo.ch/ger/selenskyj-berichtet-von-schweren-angriffen-vor-waffenruhe/92587989" />
+  <r724:quelle url="https://www.deutschlandfunk.de/nachrichten-100.rss" />
+  <r724:quelle url="https://de.nachrichten.yahoo.com/ukraine-krieg-heftige-angriffe-kurz-153700466.html" />
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Weihnachtsrally: DAX schließt 1,41 Prozent fester — letzter Handelstag der Woche</title>
+  <link>https://radar724.de/posts/2026-12-23-abends.html#artikel-2</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-23-abends.html#artikel-2</guid>
+  <pubDate>Wed, 23 Dec 2026 18:15:00 +0100</pubDate>
+  <description>Der DAX beendet die Woche vor Weihnachten bei 26.305,62 Punkten, 1,41 Prozent fester. Es ist der fünfte Gewinntag in Folge, zum Rekordhoch fehlen nur noch rund 700 Punkte.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.finanzen.net/nachricht/aktien/handel-in-frankfurt-dax-steigt-zum-handelsende-16131526" />
+  <r724:quelle url="https://www.ariva.de/news/aktien-frankfurt-schluss-weihnachtsrally-treibt-dax-in-12250775" />
+  <r724:quelle url="https://www.finanzen.at/nachrichten/aktien/xetra-schluss-fest-dax-in-weihnachtsstimmung-1036852036" />
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>US-Kerninflation erreicht Dreijahreshoch: PCE-Bericht überrascht mit 3,4 Prozent</title>
+  <link>https://radar724.de/posts/2026-12-23-abends.html#artikel-3</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-23-abends.html#artikel-3</guid>
+  <pubDate>Wed, 23 Dec 2026 18:15:00 +0100</pubDate>
+  <description>Der Kern-PCE-Index stieg im November auf 3,4 Prozent, den höchsten Stand seit drei Jahren, der Gesamtindex auf 3,8 Prozent. Beide Werte liegen weit über dem Ziel von 2 Prozent.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.cnbc.com/2026/12/23/pce-inflation-november.html" />
+  <r724:quelle url="https://www.morningstar.com/economy/november-pce-report-pce-inflation-index-up-38-stronger-than-expected" />
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Erstmals seit zwei Jahren: Wohnimmobilien in Deutschland werden günstiger</title>
+  <link>https://radar724.de/posts/2026-12-23-abends.html#artikel-4</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-23-abends.html#artikel-4</guid>
+  <pubDate>Wed, 23 Dec 2026 18:15:00 +0100</pubDate>
+  <description>Häuser und Wohnungen kosteten im dritten Quartal 0,3 Prozent weniger als ein Jahr zuvor, wie Destatis meldet — der erste Preisrückgang seit zwei Jahren. In den Großstädten fällt er deutlich stärker aus.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_457_61262.html" />
+  <r724:quelle url="https://www.zeit.de/wirtschaft/2026-12/wohnimmobilienpreise-deutschland-staedte-eigentumswohnungen-bauzinsen-gxe" />
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Schluss mit Arc: The Browser Company deaktiviert seinen Kult-Browser endgültig</title>
+  <link>https://radar724.de/posts/2026-12-23-abends.html#artikel-5</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-23-abends.html#artikel-5</guid>
+  <pubDate>Wed, 23 Dec 2026 18:15:00 +0100</pubDate>
+  <description>Die Versionen des Design-Browsers Arc für macOS, Windows und Android sind abgeschaltet. Das Unternehmen lenkt seine Nutzer auf den KI-Browser Dia um.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.heise.de/news/Mac-Windows-Android-Arc-Browser-wird-heute-deaktiviert-11568904.html" />
+  <r724:quelle url="https://techcrunch.com/2026/10/22/arc-browser-sunsets-december-22-as-the-browser-company-doubles-down-on-dia/" />
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Update: Teslas Fahr-Assistent — Details zur Freischaltung in Deutschland</title>
+  <link>https://radar724.de/posts/2026-12-23-abends.html#artikel-6</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-23-abends.html#artikel-6</guid>
+  <pubDate>Wed, 23 Dec 2026 18:15:00 +0100</pubDate>
+  <description>Das Bundesverkehrsministerium hat die niederländische Typgenehmigung für Tesla Assisted Driving anerkannt. Deutschland ist das dreizehnte EU-Land, die Freischaltung kommt per Software-Update.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.electrive.net/2026/12/23/tesla-assisted-driving-deutschland/" />
+  <r724:quelle url="https://www.adac.de/news/auto-tesla-assisted-driving-deutschland/" />
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Update: „New York Times“ — Drohnen auf russischen Befehl hinter der Explosionskatastrophe in Serbien</title>
+  <link>https://radar724.de/posts/2026-12-23-abends.html#artikel-7</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-23-abends.html#artikel-7</guid>
+  <pubDate>Wed, 23 Dec 2026 18:15:00 +0100</pubDate>
+  <description>Vorläufige Beweise deuten laut einem Bericht der „New York Times“ auf Drohnen hin, die auf russischen Befehl gestartet wurden. Moskau weist das zurück. Bei den Explosionen waren 20 Menschen getötet worden.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://de.euronews.com/2026/12/23/todliche-explosion-in-serbien-neue-hinweise-auf-russische-drohnen" />
+  <r724:quelle url="https://taz.de/Sprengstofffabrik-in-Serbien/!6240867/" />
+  <r724:quelle url="https://www.n-tv.de/politik/Sprengstofffabrik-in-Serbien-soll-mit-Drohnen-angegriffen-worden-sein-id31673770.html" />
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Nordkorea droht Japan: Ganze Inselkette könne „ins Visier“ geraten</title>
+  <link>https://radar724.de/posts/2026-12-23-abends.html#artikel-8</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-23-abends.html#artikel-8</guid>
+  <pubDate>Wed, 23 Dec 2026 18:15:00 +0100</pubDate>
+  <description>Pjöngjang reagiert mit scharfer Rhetorik auf Japans neue Sicherheitsstrategie: Die gesamte Inselkette könne ins Visier geraten, warnt eine Sprecherin des Außenministeriums.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://de.euronews.com/2026/12/23/nordkorea-droht-japan-wegen-leichtsinniger-aufrustung-als-ziel-seiner-waffen" />
+  <r724:quelle url="https://www.channelnewsasia.com/east-asia/north-korea-threatens-target-japan-military-buildup-6733381" />
+  <r724:ki>true</r724:ki>
+</item>
 <item>
   <title>Tote in Kiew und Saporischschja — Russland greift die Ukraine massiv vor der Weihnachtswaffenruhe an</title>
   <link>https://radar724.de/posts/2026-12-23-mittags.html#artikel-1</link>
@@ -521,102 +620,6 @@
     <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
     <r724:quelle url="https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html">https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html</r724:quelle>
     <r724:quelle url="https://www.n-tv.de/politik/Iran-greift-erneut-US-Militaerbasis-in-Kuwait-an-id31670097.html">https://www.n-tv.de/politik/Iran-greift-erneut-US-Militaerbasis-in-Kuwait-an-id31670097.html</r724:quelle>
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Merz erteilt Bund-Länder-Arbeitsgruppe zur AfD-Verbotsprüfung eine Absage</title>
-    <link>https://radar724.de/posts/2026-12-22-mittags.html#artikel-9</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-22-mittags.html#artikel-9</guid>
-    <pubDate>Tue, 22 Dec 2026 12:45:00 +0100</pubDate>
-    <description>Bundeskanzler Merz lehnt die vom Bundesrat beschlossene Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens ab. Eine solche Bund-Länder-Gruppe werde es nicht geben, sagte er.</description>
-    <category>Weltgeschehen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html">https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html</r724:quelle>
-    <r724:quelle url="https://www.zdfheute.de/politik/deutschland/bund-laender-arbeitsgruppe-afd-verbotsverfahren-merz-100.html">https://www.zdfheute.de/politik/deutschland/bund-laender-arbeitsgruppe-afd-verbotsverfahren-merz-100.html</r724:quelle>
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Nach Explosionen in Serbien: US-Geheimdienste verdächtigen den russischen Geheimdienst GRU</title>
-    <link>https://radar724.de/posts/2026-12-22-mittags.html#artikel-10</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-22-mittags.html#artikel-10</guid>
-    <pubDate>Tue, 22 Dec 2026 12:45:00 +0100</pubDate>
-    <description>Laut einem NYT-Bericht gehen US-Geheimdienste davon aus, dass der GRU hinter den Explosionen in der serbischen Sprengstofffabrik steckt, bei denen 16 Menschen starben. Unterdessen bot Russlands Wirtschaftsminister Katastrophenhilfe an.</description>
-    <category>Weltgeschehen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html">https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html</r724:quelle>
-    <r724:quelle url="https://www.straitstimes.com/world/europe/us-links-russias-gru-military-intelligence-to-serbia-plant-blasts-nyt-reports">https://www.straitstimes.com/world/europe/us-links-russias-gru-military-intelligence-to-serbia-plant-blasts-nyt-reports</r724:quelle>
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Update: Repräsentantenhaus billigt Chip-Exportkontrollen mit 331 zu 0 Stimmen — Paket liegt nun bei Trump, Protest aus Brüssel und Peking</title>
-    <link>https://radar724.de/posts/2026-12-22-morgens.html#artikel-1</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-22-morgens.html#artikel-1</guid>
-    <pubDate>Tue, 22 Dec 2026 07:01:00 +0100</pubDate>
-    <description>Das US-Repräsentantenhaus hat die verschärften Exportkontrollen für KI-Chips mit 331 zu 0 Stimmen angenommen, einen Tag nach dem Senat. Das Paket geht an Präsident Trump; Brüssel und Peking kritisieren die Regeln, die auch Verbündete wie die Niederlande und Japan zu härteren Beschränkungen drängen.</description>
-    <category>Tech &amp; KI</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.streetinsider.com/Reuters/US+House+of+Representatives+approves+chips+export-control+legislation/27502582.html">https://www.streetinsider.com/Reuters/US+House+of+Representatives+approves+chips+export-control+legislation/27502582.html</r724:quelle>
-    <r724:quelle url="https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252">https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252</r724:quelle>
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Milliarden-Rechenzentrum aus Abu Dhabi: Khazna will große KI-Anlage im Großraum Berlin bauen</title>
-    <link>https://radar724.de/posts/2026-12-22-morgens.html#artikel-2</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-22-morgens.html#artikel-2</guid>
-    <pubDate>Tue, 22 Dec 2026 07:01:00 +0100</pubDate>
-    <description>Das emiratische Rechenzentrums-Unternehmen Khazna plant einem Handelsblatt-Bericht zufolge eine Anlage im Großraum Berlin: zunächst 2,4 Milliarden Euro, 240 Megawatt in der ersten Stufe, später bis zu fünf Milliarden Euro. Siemens ist dem Bericht nach als Ausrüster im Gespräch.</description>
-    <category>Wirtschaft &amp; Finanzen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.onvista.de/news/2026/12-21-bericht-emiratisches-unternehmen-plant-milliarden-rechenzentrum-in-berlin-0-20-26595248">https://www.onvista.de/news/2026/12-21-bericht-emiratisches-unternehmen-plant-milliarden-rechenzentrum-in-berlin-0-20-26595248</r724:quelle>
-    <r724:quelle url="https://app.n-tv.de/wirtschaft/Emirate-Firma-soll-milliardenschweres-Rechenzentrum-in-Berlin-planen-id31666852.html">https://app.n-tv.de/wirtschaft/Emirate-Firma-soll-milliardenschweres-Rechenzentrum-in-Berlin-planen-id31666852.html</r724:quelle>
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Apple, Samsung, Anthropic und Nvidia legen nach: Neue Milliardenpläne für KI-Infrastruktur</title>
-    <link>https://radar724.de/posts/2026-12-22-morgens.html#artikel-3</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-22-morgens.html#artikel-3</guid>
-    <pubDate>Tue, 22 Dec 2026 07:01:00 +0100</pubDate>
-    <description>Anthropic will Medienberichten zufolge rund 17 Milliarden US-Dollar an Krediten für Nvidia-Hardware aufnehmen; Apple und Micron kooperieren für US-Speicherchips, Samsung könnte Texas-Investitionen aufstocken. Die Ankündigungen stützen die Erholung der Tech-Börsen, Analysten warnen weiter über offene Ertragsfragen.</description>
-    <category>Tech &amp; KI</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://de.euronews.com/2026/12/17/tech-aktien-legen-wieder-zu-neue-ki-milliarden-schuren-anlegerhoffnung">https://de.euronews.com/2026/12/17/tech-aktien-legen-wieder-zu-neue-ki-milliarden-schuren-anlegerhoffnung</r724:quelle>
-    <r724:quelle url="https://www.boerse-global.de/nasdaq-100-ki-meldungen-treiben-tech-rally/851527">https://www.boerse-global.de/nasdaq-100-ki-meldungen-treiben-tech-rally/851527</r724:quelle>
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Kurze Woche, dicke Daten: Börsen blicken auf US-Konsumklima und Inflationsmessgröße</title>
-    <link>https://radar724.de/posts/2026-12-22-morgens.html#artikel-4</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-22-morgens.html#artikel-4</guid>
-    <pubDate>Tue, 22 Dec 2026 07:01:00 +0100</pubDate>
-    <description>Nach dem Rally-Auftakt steht in der kurzen Handelswoche US-Wirtschaftsdaten im Fokus: das Conference Board veröffentlicht am Dienstag sein letztes Konsumvertrauen des Jahres, am Mittwoch folgt der PCE-Preisindex. Der DAX hatte am Montag 1,26 Prozent zugelegt.</description>
-    <category>Wirtschaft &amp; Finanzen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.fuw.ch/boerse/newsticker/202612210701/aktien-frankfurt-ausblick-dax-duerfte-an-juengste-erholung-anknuepfen">https://www.fuw.ch/boerse/newsticker/202612210701/aktien-frankfurt-ausblick-dax-duerfte-an-juengste-erholung-anknuepfen</r724:quelle>
-    <r724:quelle url="https://apnews.com/article/stocks-markets-oil-rates-trump-b38ea75d49b6660d3d5aabbbf79791b2">https://apnews.com/article/stocks-markets-oil-rates-trump-b38ea75d49b6660d3d5aabbbf79791b2</r724:quelle>
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>"O du fröhliche – Deutschland singt!": ARD greift den Trend des großen Weihnachtssingens auf</title>
-    <link>https://radar724.de/posts/2026-12-22-morgens.html#artikel-5</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-22-morgens.html#artikel-5</guid>
-    <pubDate>Tue, 22 Dec 2026 07:01:00 +0100</pubDate>
-    <description>Die ARD setzt ihr Format "Wir singen! vor acht" fort und richtet am Mittwoch die Eventshow "O du fröhliche – Deutschland singt!" aus, mit Sarah Connor und Jonas Kaufmann samt Publikum im Düsseldorfer Stadium. Der Sender greift damit den Trend des gemeinsamen Weihnachtssingens in Stadien auf.</description>
-    <category>Kultur &amp; Medien</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.ard.de/die-ard/ard-programmdirektion/programmpresse/pressemeldungen/20261112-feiertagsprogramm-pm-100.html">https://www.ard.de/die-ard/ard-programmdirektion/programmpresse/pressemeldungen/20261112-feiertagsprogramm-pm-100.html</r724:quelle>
-    <r724:quelle url="https://www.fernsehserien.de/news/special/weihnachten-silvester-und-neujahr-2026-27-was-laeuft-im-ersten-und-in-den-ard-dritten">https://www.fernsehserien.de/news/special/weihnachten-silvester-und-neujahr-2026-27-was-laeuft-im-ersten-und-in-den-ard-dritten</r724:quelle>
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Frischer Weihnachtsstoff für die Feiertage: Neue Filme 2026 bei Netflix, Prime Video und in den Mediatheken</title>
-    <link>https://radar724.de/posts/2026-12-22-morgens.html#artikel-6</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-22-morgens.html#artikel-6</guid>
-    <pubDate>Tue, 22 Dec 2026 07:01:00 +0100</pubDate>
-    <description>Als Zugstück der Weihnachtsfilm-Saison gilt "Geklaute Weihnachten" mit Arnold Schwarzenegger bei Prime Video; Netflix bringt die Zeitschleifen-Romanze "In a Holidaze". Auch ARD und ZDF haben neue deutsche Weihnachtsfilme in ihren Mediatheken.</description>
-    <category>Kultur &amp; Medien</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.moviepilot.de/news/weihnachtsfilme-2026-netflix-amazon-disney+-1165516">https://www.moviepilot.de/news/weihnachtsfilme-2026-netflix-amazon-disney+-1165516</r724:quelle>
-    <r724:quelle url="https://www.mz.de/kultur/tv-und-streaming/neue-weihnachtsfilme-arnie-action-bis-zeitschleifenkomodie-4361166">https://www.mz.de/kultur/tv-und-streaming/neue-weihnachtsfilme-arnie-action-bis-zeitschleifenkomodie-4361166</r724:quelle>
     <r724:ki>true</r724:ki>
   </item>
 </channel>
