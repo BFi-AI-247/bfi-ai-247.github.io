@@ -6,63 +6,76 @@
     <atom:link href="https://radar724.de/borkum_kurier/feed.xml" rel="self" type="application/rss+xml" />
     <description>KI-generierte Lokalnachrichten für die Nordsee-Insel Borkum (Ableger von RADAR 724).</description>
     <language>de-de</language>
-    <lastBuildDate>Tue, 22 Dec 2026 05:50:00 +0100</lastBuildDate>
-    <item>
-      <title>Borkums Rat bewilligt Finanzspritze für den Alten Leuchtturm</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-22-morgens.html#artikel-1</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-22-morgens.html#artikel-1</guid>
-      <pubDate>Tue, 22 Dec 2026 05:50:00 +0100</pubDate>
-      <description>Wattpost Borkum, Morgenausgabe #87 vom 22.12.2026: Borkums Rat bewilligt Finanzspritze für den Alten Leuchtturm.</description>
+    <lastBuildDate>Wed, 23 Dec 2026 06:04:06 +0100</lastBuildDate>
+        <item>
+      <title>Friedenslicht zum 40. Mal auf Borkum angekommen</title>
+      <link>https://radar724.de/borkum_kurier/posts/2026-12-23-morgens.html#tagesmeldung</link>
+      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-23-morgens.html#tagesmeldung</guid>
+      <pubDate>Wed, 23 Dec 2026 06:04:06 +0100</pubDate>
+      <description>Wattpost Borkum, Morgenausgabe #88 vom 23.12.2026: Zum 40. Mal ist das Friedenslicht aus Bethlehem auf Borkum angekommen; unter dem Motto „Gemeinsam Frieden wachsen lassen“ wurde es auf der Insel verteilt.</description>
       <category>Meldung des Tages</category>
       <category>Borkum</category>
       <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-    <item>
-      <title>Friedhofskapelle: Gebühr halbiert sich zum Jahreswechsel</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-22-morgens.html#artikel-2</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-22-morgens.html#artikel-2</guid>
-      <pubDate>Tue, 22 Dec 2026 05:50:00 +0100</pubDate>
-      <description>Wattpost Borkum, Morgenausgabe #87 vom 22.12.2026: Friedhofskapelle: Gebühr halbiert sich zum Jahreswechsel.</description>
-      <category>Aus dem Rathaus</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-    <item>
-      <title>Stadtwerke erhöhen Wasserpreise zum 1. Januar</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-22-morgens.html#artikel-3</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-22-morgens.html#artikel-3</guid>
-      <pubDate>Tue, 22 Dec 2026 05:50:00 +0100</pubDate>
-      <description>Wattpost Borkum, Morgenausgabe #87 vom 22.12.2026: Stadtwerke erhöhen Wasserpreise zum 1. Januar.</description>
-      <category>Aus dem Rathaus</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
       <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
     <item>
-      <title>Gasbohrungen vor Borkum: Bürgerinitiative kritisiert neue Plattform-Pläne</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-22-morgens.html#artikel-4</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-22-morgens.html#artikel-4</guid>
-      <pubDate>Tue, 22 Dec 2026 05:50:00 +0100</pubDate>
-      <description>Wattpost Borkum, Morgenausgabe #87 vom 22.12.2026: Gasbohrungen vor Borkum: Bürgerinitiative kritisiert neue Plattform-Pläne.</description>
-      <category>Nationalpark &amp; Natur</category>
+      <title>Verwandten-Jahresgästekarte: vereinfachter Online-Antrag ab heute</title>
+      <link>https://radar724.de/borkum_kurier/posts/2026-12-23-morgens.html#artikel-2</link>
+      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-23-morgens.html#artikel-2</guid>
+      <pubDate>Wed, 23 Dec 2026 06:04:06 +0100</pubDate>
+      <description>Wattpost Borkum, Morgenausgabe #88 vom 23.12.2026: Die Verwandten-Jahresgästekarte kann ab heute mit vereinfachtem Online-Antrag beantragt werden; Voraussetzung bleibt der Hauptwohnsitz Borkum.</description>
+      <category>Aus dem Rathaus</category>
+      <category>Borkum</category>
+      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
+      <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+    <item>
+      <title>Love-Scamming: 68-Jähriger verliert vierstelligen Betrag — Polizei warnt</title>
+      <link>https://radar724.de/borkum_kurier/posts/2026-12-23-morgens.html#artikel-3</link>
+      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-23-morgens.html#artikel-3</guid>
+      <pubDate>Wed, 23 Dec 2026 06:04:06 +0100</pubDate>
+      <description>Wattpost Borkum, Morgenausgabe #88 vom 23.12.2026: Ein 68-Jähriger wurde auf Borkum Opfer von Love-Scamming und verlor einen niedrigen vierstelligen Betrag; die Polizei warnt vor falschen Online-Flirts.</description>
+      <category>Blaulicht</category>
       <category>Borkum</category>
       <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
       <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
+      <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
       <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
     <item>
-      <title>Atomkraft-Protest gegen niederländische Pläne geht weiter</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-22-morgens.html#artikel-5</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-22-morgens.html#artikel-5</guid>
-      <pubDate>Tue, 22 Dec 2026 05:50:00 +0100</pubDate>
-      <description>Wattpost Borkum, Morgenausgabe #87 vom 22.12.2026: Atomkraft-Protest gegen niederländische Pläne geht weiter.</description>
+      <title>Nordseeheilbad warnt vor WhatsApp-Betrug mit Feratel-Buchungsdaten</title>
+      <link>https://radar724.de/borkum_kurier/posts/2026-12-23-morgens.html#artikel-4</link>
+      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-23-morgens.html#artikel-4</guid>
+      <pubDate>Wed, 23 Dec 2026 06:04:06 +0100</pubDate>
+      <description>Wattpost Borkum, Morgenausgabe #88 vom 23.12.2026: Das Nordseeheilbad Borkum warnt vor WhatsApp-Betrügern, die mit echten Feratel-Buchungsdaten Zahlungen erpressen wollen.</description>
+      <category>Blaulicht</category>
+      <category>Borkum</category>
+      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+    <item>
+      <title>Geflügelpest: Aufstallpflicht gilt auch für Borkumer Tierhaltungen</title>
+      <link>https://radar724.de/borkum_kurier/posts/2026-12-23-morgens.html#artikel-5</link>
+      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-23-morgens.html#artikel-5</guid>
+      <pubDate>Wed, 23 Dec 2026 06:04:06 +0100</pubDate>
+      <description>Wattpost Borkum, Morgenausgabe #88 vom 23.12.2026: Der Landkreis Leer ordnet wegen der Geflügelpest eine Aufstallpflicht für Bestände mit mehr als 50 Tieren an — auch für Borkum relevant.</description>
+      <category>Nationalpark &amp; Natur</category>
+      <category>Borkum</category>
+      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+    <item>
+      <title>Kundgebung am Rathaus: Inselbewohner protestieren gegen niederländische AKW-Pläne</title>
+      <link>https://radar724.de/borkum_kurier/posts/2026-12-23-morgens.html#artikel-6</link>
+      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-23-morgens.html#artikel-6</guid>
+      <pubDate>Wed, 23 Dec 2026 06:04:06 +0100</pubDate>
+      <description>Wattpost Borkum, Morgenausgabe #88 vom 23.12.2026: Unter dem Motto „Genoeg is Genoeg“ demonstrierten Inselbewohner am Rathaus gegen die niederländischen AKW-Pläne.</description>
       <category>Insel-Politik</category>
       <category>Borkum</category>
       <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
@@ -72,35 +85,49 @@
       <r724:ki>true</r724:ki>
     </item>
     <item>
-      <title>Neue Hausarztpraxis: Grünes Licht bleibt</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-22-morgens.html#artikel-6</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-22-morgens.html#artikel-6</guid>
-      <pubDate>Tue, 22 Dec 2026 05:50:00 +0100</pubDate>
-      <description>Wattpost Borkum, Morgenausgabe #87 vom 22.12.2026: Neue Hausarztpraxis: Grünes Licht bleibt.</description>
-      <category>Insel &amp; Soziales</category>
+      <title>Gasbohrungen: Bürgerinitiative kritisiert aktualisierte Plattform-Pläne</title>
+      <link>https://radar724.de/borkum_kurier/posts/2026-12-23-morgens.html#artikel-7</link>
+      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-23-morgens.html#artikel-7</guid>
+      <pubDate>Wed, 23 Dec 2026 06:04:06 +0100</pubDate>
+      <description>Wattpost Borkum, Morgenausgabe #88 vom 23.12.2026: Die Bürgerinitiative kritisiert aktualisierte Pläne für Bohrplattformen vor Borkum; Umwelt- und Urlaubsrisiken bleiben Streitpunkte.</description>
+      <category>Insel-Politik</category>
+      <category>Borkum</category>
+      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+    <item>
+      <title>Stadtwerke erhöhen die Wasserpreise zum 1. Januar 2027</title>
+      <link>https://radar724.de/borkum_kurier/posts/2026-12-23-morgens.html#artikel-8</link>
+      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-23-morgens.html#artikel-8</guid>
+      <pubDate>Wed, 23 Dec 2026 06:04:06 +0100</pubDate>
+      <description>Wattpost Borkum, Morgenausgabe #88 vom 23.12.2026: Die Stadtwerke Borkum erhöhen zum 1. Januar 2027 die Wasserpreise; höhere Energie- und Betriebskosten werden als Grund genannt.</description>
+      <category>Aus dem Rathaus</category>
+      <category>Borkum</category>
+      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
+      <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
+      <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+    <item>
+      <title>Hausarztpraxis/MVZ: Widerspruch abgewiesen — Versorgungsdebatte bleibt offen</title>
+      <link>https://radar724.de/borkum_kurier/posts/2026-12-23-morgens.html#artikel-9</link>
+      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-23-morgens.html#artikel-9</guid>
+      <pubDate>Wed, 23 Dec 2026 06:04:06 +0100</pubDate>
+      <description>Wattpost Borkum, Morgenausgabe #88 vom 23.12.2026: Der Widerspruch gegen die planungsrechtliche Entscheidung zur hausärztlichen Versorgung (MVZ) ist abgewiesen; die Versorgungsdebatte bleibt offen.</description>
+      <category>Gesundheit</category>
       <category>Borkum</category>
       <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
       <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
     <item>
-      <title>Insel-Bahnen gehen bei E-Lok-Förderung leer aus</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-22-morgens.html#artikel-7</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-22-morgens.html#artikel-7</guid>
-      <pubDate>Tue, 22 Dec 2026 05:50:00 +0100</pubDate>
-      <description>Wattpost Borkum, Morgenausgabe #87 vom 22.12.2026: Insel-Bahnen gehen bei E-Lok-Förderung leer aus.</description>
-      <category>Insel &amp; Verkehr</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-    <item>
-      <title>Grundschule: Projektwoche endet mit trommelndem Finale</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-22-morgens.html#artikel-8</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-22-morgens.html#artikel-8</guid>
-      <pubDate>Tue, 22 Dec 2026 05:50:00 +0100</pubDate>
-      <description>Wattpost Borkum, Morgenausgabe #87 vom 22.12.2026: Grundschule: Projektwoche endet mit trommelndem Finale.</description>
+      <title>„Karamba!“: 126 Trommellöwen der Grundschule begeisterten in der Kulturinsel</title>
+      <link>https://radar724.de/borkum_kurier/posts/2026-12-23-morgens.html#artikel-10</link>
+      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-23-morgens.html#artikel-10</guid>
+      <pubDate>Wed, 23 Dec 2026 06:04:06 +0100</pubDate>
+      <description>Wattpost Borkum, Morgenausgabe #88 vom 23.12.2026: Die Grundschule Borkum zeigte in der Projektwoche „Karamba!“ ein Trommelkonzert mit 126 Kindern in der Kulturinsel.</description>
       <category>Insel &amp; Vereine</category>
       <category>Borkum</category>
       <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
@@ -108,528 +135,501 @@
       <r724:ki>true</r724:ki>
     </item>
     <item>
-      <title>Sportlerehrung: Borkum würdigt sieben Persönlichkeiten</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-22-morgens.html#artikel-9</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-22-morgens.html#artikel-9</guid>
-      <pubDate>Tue, 22 Dec 2026 05:50:00 +0100</pubDate>
-      <description>Wattpost Borkum, Morgenausgabe #87 vom 22.12.2026: Sportlerehrung: Borkum würdigt sieben Persönlichkeiten.</description>
-      <category>Insel &amp; Vereine</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-    <item>
-      <title>Nordseeheilbad warnt vor WhatsApp-Betrug nach Feratel-Vorfall</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-22-morgens.html#artikel-10</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-22-morgens.html#artikel-10</guid>
-      <pubDate>Tue, 22 Dec 2026 05:50:00 +0100</pubDate>
-      <description>Wattpost Borkum, Morgenausgabe #87 vom 22.12.2026: Nordseeheilbad warnt vor WhatsApp-Betrug nach Feratel-Vorfall.</description>
-      <category>Verbraucherhinweis</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-    <item>
-      <title>BEACH DAYS BORKUM 2027: Tickets für das Leony-Open-Air ab sofort erhältlich</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-22-morgens.html#artikel-11</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-22-morgens.html#artikel-11</guid>
-      <pubDate>Tue, 22 Dec 2026 05:50:00 +0100</pubDate>
-      <description>Wattpost Borkum, Morgenausgabe #87 vom 22.12.2026: BEACH DAYS BORKUM 2027: Tickets für das Leony-Open-Air ab sofort erhältlich.</description>
-      <category>Termine &amp; Kurioses</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.borkum.de/aktuelles/"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-    <item>
-      <title>100.000-Euro-Lottogewinn aus Borkum noch nicht abgeholt</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-22-morgens.html#artikel-12</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-22-morgens.html#artikel-12</guid>
-      <pubDate>Tue, 22 Dec 2026 05:50:00 +0100</pubDate>
-      <description>Wattpost Borkum, Morgenausgabe #87 vom 22.12.2026: 100.000-Euro-Lottogewinn aus Borkum noch nicht abgeholt.</description>
-      <category>Termine &amp; Kurioses</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
-      <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Atomkraft-Protest: Borkumer Initiativen blicken nach Terneuzen</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-21-morgens.html#artikel-1</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-21-morgens.html#artikel-1</guid>
-      <pubDate>Mon, 21 Dec 2026 05:58:00 +0100</pubDate>
-      <description>Der Protest gegen die niederländischen Atomkraft-Pläne geht weiter. Terneuzen rückt als möglicher Standort in den Fokus.</description>
-      <category>Meldung des Tages</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
-      <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Friedhofskapelle: Gebühr wird ab 2027 halbiert</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-21-morgens.html#artikel-2</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-21-morgens.html#artikel-2</guid>
-      <pubDate>Mon, 21 Dec 2026 05:58:00 +0100</pubDate>
-      <description>Die Stadt Borkum halbiert die Gebühr für die Friedhofskapelle zum 1. Januar 2027. Der Beschluss ist beschlossene Sache.</description>
-      <category>Aus dem Rathaus</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Stadtwerke erhöhen Wasserpreise – Kritik aus der Inselpolitik</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-21-morgens.html#artikel-3</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-21-morgens.html#artikel-3</guid>
-      <pubDate>Mon, 21 Dec 2026 05:58:00 +0100</pubDate>
-      <description>Die Stadtwerke erhöhen die Wasserpreise. Inselpolitiker kritisieren die Pläne, Höhe und Zeitpunkt bleiben umstritten.</description>
-      <category>Aus dem Rathaus</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
-      <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Hausarztpraxis: Berufungsausschuss weist Widersprüche zurück</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-21-morgens.html#artikel-4</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-21-morgens.html#artikel-4</guid>
-      <pubDate>Mon, 21 Dec 2026 05:58:00 +0100</pubDate>
-      <description>Der Berufungsausschuss hat Widersprüche gegen die Vergabe der neuen Hausarztpraxis zurückgewiesen. Die Praxis soll 2027 öffnen.</description>
-      <category>Gesundheit &amp; Versorgung</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>One-Dyas: Drei Plattformen vor Borkum im Gespräch</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-21-morgens.html#artikel-5</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-21-morgens.html#artikel-5</guid>
-      <pubDate>Mon, 21 Dec 2026 05:58:00 +0100</pubDate>
-      <description>One-Dyas plant Berichten zufolge drei Plattformen und ein größeres Förderprojekt vor Borkum. Behörden prüfen Genehmigungen.</description>
-      <category>Wirtschaft &amp; Energie</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
-      <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Grundschule: Projektwoche mit Vielfalt an Themen</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-21-morgens.html#artikel-6</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-21-morgens.html#artikel-6</guid>
-      <pubDate>Mon, 21 Dec 2026 05:58:00 +0100</pubDate>
-      <description>Die Borkumer Grundschule hat eine Projektwoche abgeschlossen. Kinder präsentierten Ergebnisse aus Umwelt, Sport und Kultur.</description>
-      <category>Schule &amp; Jugend</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>BEACH DAYS 2027: Leony am 13. August auf der Insel</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-21-morgens.html#artikel-8</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-21-morgens.html#artikel-8</guid>
-      <pubDate>Mon, 21 Dec 2026 05:58:00 +0100</pubDate>
-      <description>Für die BEACH DAYS 2027 ist Leony am 13. August 2027 auf Borkum angekündigt.</description>
-      <category>Kultur &amp; Termine</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.borkum.de/"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Sportlerehrung: Die Insel würdigt ihre Erfolge</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-21-morgens.html#artikel-9</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-21-morgens.html#artikel-9</guid>
-      <pubDate>Mon, 21 Dec 2026 05:58:00 +0100</pubDate>
-      <description>Die Stadt Borkum hat erfolgreiche Sportlerinnen und Sportler geehrt.</description>
+      <title>Stadt ehrte die erfolgreichen Sportlerinnen und Sportler des Jahres 2026</title>
+      <link>https://radar724.de/borkum_kurier/posts/2026-12-23-morgens.html#artikel-11</link>
+      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-23-morgens.html#artikel-11</guid>
+      <pubDate>Wed, 23 Dec 2026 06:04:06 +0100</pubDate>
+      <description>Wattpost Borkum, Morgenausgabe #88 vom 23.12.2026: Die Stadt hat die erfolgreichen Sportlerinnen und Sportler des Jahres 2026 geehrt.</description>
       <category>Insel-Sport</category>
       <category>Borkum</category>
       <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>WSA: Dörpener Schleuse instandgesetzt</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-21-morgens.html#artikel-10</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-21-morgens.html#artikel-10</guid>
-      <pubDate>Mon, 21 Dec 2026 05:58:00 +0100</pubDate>
-      <description>Das WSA Ems-Nordsee meldet die abgeschlossene Instandsetzung der Dörpener Schleuse. Wegen Niedrigwassers am Rhein werden DEK-Verbände umgeleitet.</description>
-      <category>Schifffahrt &amp; Wasser</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.wsa-ems-nordsee.wsv.de/"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Sechsstelliger Lottogewinn wartet noch auf Abholung</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-21-morgens.html#artikel-7</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-21-morgens.html#artikel-7</guid>
-      <pubDate>Mon, 21 Dec 2026 05:58:00 +0100</pubDate>
-      <description>Ein 100.000-Euro-Gewinn aus Borkum ist noch nicht abgeholt. Lotto Niedersachsen bittet um Meldung.</description>
-      <category>Insel &amp; Kurioses</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
-      <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>„Genoeg is Genoeg“: Borkumer Protest gegen Atomkraft-Pläne geht weiter</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-20-morgens.html#artikel-1</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-20-morgens.html#artikel-1</guid>
-      <pubDate>Sun, 20 Dec 2026 06:35:18 +0100</pubDate>
-      <description>Der grenzüberschreitende Protest gegen die niederländischen Atomkraft-Pläne geht weiter. Terneuzen statt Eemshaven gilt als erster Erfolg, nicht aber als Grund zur Entspannung.</description>
-      <category>Meldung des Tages</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
-      <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
-      <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Stadtwerke erhöhen die Wasserpreise zum 1. Januar</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-20-morgens.html#artikel-2</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-20-morgens.html#artikel-2</guid>
-      <pubDate>Sun, 20 Dec 2026 06:35:18 +0100</pubDate>
-      <description>Die Stadtwerke Borkum passen zum Jahreswechsel die Wasserpreise an. Grund und Umfang nennt die Nordseeheilbad Borkum GmbH.</description>
-      <category>Aus dem Rathaus</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
-      <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Neue Hausarztpraxis: Widersprüche endgültig abgewiesen</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-20-morgens.html#artikel-3</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-20-morgens.html#artikel-3</guid>
-      <pubDate>Sun, 20 Dec 2026 06:35:18 +0100</pubDate>
-      <description>Der Berufungsausschuss der Kassenärztlichen Vereinigung hat die Widersprüche gegen das neue MVZ endgültig zurückgewiesen. Ein Erfolg für die ärztliche Versorgung der Insel.</description>
-      <category>Gesundheit und Versorgung</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Gasbohrungen vor Borkum: Kritik an 22 geplanten Bohrungen wächst</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-20-morgens.html#artikel-4</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-20-morgens.html#artikel-4</guid>
-      <pubDate>Sun, 20 Dec 2026 06:35:18 +0100</pubDate>
-      <description>BI Saubere Luft Ostfriesland, Deutsche Umwelthilfe und Borkumer Grüne warnen vor einer Industrialisierung des Meeresschutzgebiets Borkum Riffgrund. Die Sorgen gelten auch den Schweinswalen.</description>
-      <category>Nationalpark und Natur</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
       <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-<item>
-      <title>Vermisster Surfer wohlbehalten wiedergefunden</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-20-morgens.html#artikel-5</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-20-morgens.html#artikel-5</guid>
-      <pubDate>Sun, 20 Dec 2026 06:35:18 +0100</pubDate>
-      <description>Ein am Donnerstag als vermisst gemeldeter Surfer ist nach ausgedehnter Suche wohlbehalten aufgetaucht. Rettungskreuzer, Hubschrauber und Freiwillige hatten die Nordsee abgesucht.</description>
-      <category>Blaulicht</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Telekom startet Glasfaserausbau auf Borkum</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-20-morgens.html#artikel-6</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-20-morgens.html#artikel-6</guid>
-      <pubDate>Sun, 20 Dec 2026 06:35:18 +0100</pubDate>
-      <description>Die Telekom hat den Glasfaserausbau auf der Insel begonnen. Mehr als 2.200 Haushalte und Unternehmen können angeschlossen werden.</description>
-      <category>Infrastruktur</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Nancy Mensah hat in Ghana geheiratet</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-20-morgens.html#artikel-7</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-20-morgens.html#artikel-7</guid>
-      <pubDate>Sun, 20 Dec 2026 06:35:18 +0100</pubDate>
-      <description>Die von Borkum abgeschobene Nancy Mensah hat in Ghana ihren Lebensgefährten Heiko Becker geheiratet. Ihre Rückkehr auf die Insel rückt ein Stück näher.</description>
-      <category>Insel und Menschen</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Beach Days 2027: Leony-Open-Air am 13. August am Nordbad</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-20-morgens.html#artikel-8</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-20-morgens.html#artikel-8</guid>
-      <pubDate>Sun, 20 Dec 2026 06:35:18 +0100</pubDate>
-      <description>Die Beach Days Borkum 2027 haben mit Leony einen musikalischen Top-Act. Das Open-Air findet am Freitag, 13. August 2027, am Nordbad statt, Tickets im Vorverkauf.</description>
+    <item>
+      <title>BEACH DAYS 2027: Leony-Open-Air steht für den 13. August 2027 fest</title>
+      <link>https://radar724.de/borkum_kurier/posts/2026-12-23-morgens.html#artikel-12</link>
+      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-23-morgens.html#artikel-12</guid>
+      <pubDate>Wed, 23 Dec 2026 06:04:06 +0100</pubDate>
+      <description>Wattpost Borkum, Morgenausgabe #88 vom 23.12.2026: Für die BEACH DAYS 2027 steht mit Leony ein Open-Air-Konzert am 13. August 2027 fest.</description>
       <category>Termine</category>
       <category>Borkum</category>
       <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
       <r724:quelle url="https://www.borkum.de/aktuelles/"></r724:quelle>
-      <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-<item>
-      <title>Sechsstelliger Lottogewinn auf Borkum noch nicht abgeholt</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-20-morgens.html#artikel-9</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-20-morgens.html#artikel-9</guid>
-      <pubDate>Sun, 20 Dec 2026 06:35:18 +0100</pubDate>
-      <description>Ein auf Borkum gespielter Sechsstelliger Lottogewinn wurde noch nicht abgeholt und droht zum Jahresende zu verfallen. Ein weiterer Gewinn im Landkreis Harburg ist ebenfalls offen.</description>
-      <category>Insel und Kurioses</category>
+    <item>
+      <title>100.000-Euro-Lottogewinn aus dem Raum Borkum noch nicht abgeholt</title>
+      <link>https://radar724.de/borkum_kurier/posts/2026-12-23-morgens.html#artikel-13</link>
+      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-23-morgens.html#artikel-13</guid>
+      <pubDate>Wed, 23 Dec 2026 06:04:06 +0100</pubDate>
+      <description>Wattpost Borkum, Morgenausgabe #88 vom 23.12.2026: Ein 100.000-Euro-Gewinn aus dem Raum Borkum ist noch nicht abgeholt; die Suche nach dem Gewinner läuft weiter.</description>
+      <category>Panorama</category>
       <category>Borkum</category>
       <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
       <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
       <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-<item>
-      <title>„Genoeg is Genoeg“: Anti-AKW-Protest auf Borkum geht weiter</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-19-morgens.html#artikel-1</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-19-morgens.html#artikel-1</guid>
-      <pubDate>Sat, 19 Dec 2026 05:38:21 +0100</pubDate>
-      <description>Nach den gelben Kreuzen vor dem Rathaus setzt die Initiative ihren Widerstand gegen die niederländischen Atomkraft-Pläne fort. Terneuzen statt Eemshaven ändert für viele Insulaner wenig an der Sorge.</description>
-      <category>Meldung des Tages</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
-      <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Stadtwerke Borkum erhöhen Wasserpreise zum 1. Januar 2027</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-19-morgens.html#artikel-2</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-19-morgens.html#artikel-2</guid>
-      <pubDate>Sat, 19 Dec 2026 05:38:21 +0100</pubDate>
-      <description>Die Stadtwerke passen die Wasserpreise zum Jahreswechsel an. Grund und Höhe nennt die Nordseeheilbad Borkum GmbH.</description>
-      <category>Aus dem Rathaus</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
-      <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Hausarztpraxis: Widersprüche endgültig abgewiesen</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-19-morgens.html#artikel-3</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-19-morgens.html#artikel-3</guid>
-      <pubDate>Sat, 19 Dec 2026 05:38:21 +0100</pubDate>
-      <description>Die Widersprüche gegen das neue Medizinische Versorgungszentrum sind endgültig abgewiesen. Die Hausarztpraxis auf der Insel kommt.</description>
-      <category>Gesundheit und Versorgung</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Telekom startet Glasfaserausbau auf Borkum</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-19-morgens.html#artikel-4</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-19-morgens.html#artikel-4</guid>
-      <pubDate>Sat, 19 Dec 2026 05:38:21 +0100</pubDate>
-      <description>Mit einem ersten Spatenstich beginnt der offizielle Glasfaserausbau. Mehr als 2.200 Haushalte und Unternehmen können angeschlossen werden.</description>
-      <category>Infrastruktur</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Alpha ventus: Offshore-Windpark vor Borkum mit neuem Besitzer</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-19-morgens.html#artikel-5</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-19-morgens.html#artikel-5</guid>
-      <pubDate>Sat, 19 Dec 2026 05:38:21 +0100</pubDate>
-      <description>Der älteste deutsche Offshore-Windpark vor der Insel ist verkauft. Die NWZ berichtet über die überraschende Wende inklusive Rückbau-Perspektive.</description>
-      <category>Wirtschaft und Energie</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Nancy Mensah hat in Ghana geheiratet</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-19-morgens.html#artikel-6</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-19-morgens.html#artikel-6</guid>
-      <pubDate>Sat, 19 Dec 2026 05:38:21 +0100</pubDate>
-      <description>Die von Borkum Abgeschobene hat ihren Lebensgefährten Heiko Becker in Ghana geheiratet. Eine Rückkehr auf die Insel rückt näher.</description>
-      <category>Mensch und Gesellschaft</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>100.000-Euro-Lottogewinn auf Borkum noch nicht abgeholt</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-19-morgens.html#artikel-7</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-19-morgens.html#artikel-7</guid>
-      <pubDate>Sat, 19 Dec 2026 05:38:21 +0100</pubDate>
-      <description>Der sechsstellige Gewinn aus Borkum liegt weiter unabgeholt. Die Frist bei Lotto Niedersachsen läuft in Kürze ab.</description>
-      <category>Was daraus wurde</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
-      <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Leony-Open-Air und Beach Days 2027: Vorverkauf läuft</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-19-morgens.html#artikel-8</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-19-morgens.html#artikel-8</guid>
-      <pubDate>Sat, 19 Dec 2026 05:38:21 +0100</pubDate>
-      <description>Tickets für das Open-Air von Leony am Strand sind ab sofort erhältlich. Die Beach Days Borkum laufen vom 12. bis 15. August 2027.</description>
-      <category>Termine und Tourismus</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.borkum.de/aktuelles/"></r724:quelle>
-      <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>POL Leer/Emden: keine neue Borkum-Meldung</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-19-morgens.html#artikel-9</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-19-morgens.html#artikel-9</guid>
-      <pubDate>Sat, 19 Dec 2026 05:38:21 +0100</pubDate>
-      <description>Die Tagesmeldung der Polizeiinspektion enthält keinen Inselbezug. Für Borkum bleibt es eine ruhige Lage.</description>
-      <category>Blaulicht</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.presseportal.de/blaulicht/nr/104235"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Anti-AKW-Protest bleibt Thema: Kundgebung vor dem Borkumer Rathaus</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-18-morgens.html#artikel-1</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-18-morgens.html#artikel-1</guid>
-      <pubDate>Fri, 18 Dec 2026 06:31:25 +0100</pubDate>
-      <description>Nach der Kundgebung „Genug ist genug“ bleibt der Protest gegen die niederländischen Atomkraft-Pläne das Top-Thema der Insel. Borkumer Zeitung und NWZ führen ihn prominent.</description>
-      <category>Meldung des Tages</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
-      <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Weiteres Bohr-Projekt vor Borkum in Planung</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-18-morgens.html#artikel-2</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-18-morgens.html#artikel-2</guid>
-      <pubDate>Fri, 18 Dec 2026 06:31:25 +0100</pubDate>
-      <description>Die Debatte um neue Gasplattformen geht weiter: Ein weiteres Bohr-Projekt ist in Planung, die Bürgerinitiative übt Kritik.</description>
-      <category>Nationalpark &amp; Natur</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
-      <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Hausarztpraxis: Widersprüche endgültig abgewiesen</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-18-morgens.html#artikel-3</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-18-morgens.html#artikel-3</guid>
-      <pubDate>Fri, 18 Dec 2026 06:31:25 +0100</pubDate>
-      <description>Der Berufungsausschuss der Kassenärztlichen Vereinigung hat die Widersprüche gegen das MVZ endgültig zurückgewiesen. Der Weg für die Hausarztpraxis auf Borkum ist frei.</description>
-      <category>Insel &amp; Leben</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Leony-Open-Air am Strand und Beach Days 2027 im Vorverkauf</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-18-morgens.html#artikel-4</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-18-morgens.html#artikel-4</guid>
-      <pubDate>Fri, 18 Dec 2026 06:31:25 +0100</pubDate>
-      <description>borkum.de startet den Vorverkauf für das Leony-Open-Air am Strand; die Beach Days Borkum laufen vom 12. bis 15. August 2027.</description>
-      <category>Termine &amp; Tourismus</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.borkum.de/aktuelles/"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Sportlerehrung: Insel ehrt Fairness und Vereinsarbeit</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-18-morgens.html#artikel-5</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-18-morgens.html#artikel-5</guid>
-      <pubDate>Fri, 18 Dec 2026 06:31:25 +0100</pubDate>
-      <description>Die Borkumer Sportlerehrung bleibt in der Lokalberichterstattung gelistet; geehrt wurden Fairness und Vereinsarbeit.</description>
-      <category>Insel-Sport</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Was daraus wurde: 100.000-Euro-Lottogewinn noch offen</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-18-morgens.html#artikel-6</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-18-morgens.html#artikel-6</guid>
-      <pubDate>Fri, 18 Dec 2026 06:31:25 +0100</pubDate>
-      <description>Der auf Borkum gekaufte Lottogewinn über 100.000 Euro ist weiterhin nicht abgeholt; die Frist läuft bald ab.</description>
-      <category>Was daraus wurde</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
-      <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>WhatsApp-Betrug: Nordseeheilbad warnt nach Feratel-Vorfall</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-18-morgens.html#artikel-7</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-18-morgens.html#artikel-7</guid>
-      <pubDate>Fri, 18 Dec 2026 06:31:25 +0100</pubDate>
-      <description>Das Nordseeheilbad warnt erneut vor WhatsApp-Zahlungsaufforderungen nach einem Sicherheitsvorfall bei Feratel. Neue POL-LER-Meldungen mit Borkum-Bezug gab es nicht.</description>
-      <category>Blaulicht</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Anti-AKW-Protest bleibt: Kundgebung zog Borkumer vor das Rathaus</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-17-morgens.html#artikel-1</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-17-morgens.html#artikel-1</guid>
-      <pubDate>Thu, 17 Dec 2026 06:06:44 +0100</pubDate>
-      <description>Mit der Kundgebung „Genug ist genug“ haben Borkumer vor dem Rathaus gegen die Atomkraft-Pläne für Eemshaven protestiert. Auch nach der Entscheidung für Terneuzen bleibt der Protest laut Organisatoren bestehen.</description>
-      <category>Meldung des Tages</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.borkumer-zeitung.de/lokales/genug-ist-genug-borkumer-protest-gegen-atomkraftplaene.html"></r724:quelle>
-      <r724:quelle url="https://borkum.news/2026/12/16/genoeg-is-genoeg-protest/"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>One Dyas plant weiteres Gas-Bohrprojekt vor Borkum</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-17-morgens.html#artikel-2</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-17-morgens.html#artikel-2</guid>
-      <pubDate>Thu, 17 Dec 2026 06:06:44 +0100</pubDate>
-      <description>Nach NWZ-Informationen plant One Dyas ein weiteres Bohrprojekt vor Borkum. Die Bürgerinitiative kritisiert die Pläne für zusätzliche Gasplattformen in der Nordsee scharf.</description>
-      <category>Nationalpark, Natur &amp; Küstenschutz</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.nwzonline.de/wirtschaft/weiteres-bohr-projekt-vor-borkum-in-planung"></r724:quelle>
-      <r724:quelle url="https://www.borkumer-zeitung.de/lokales/bi-kritisiert-plaene-fuer-neue-gasplattformen.html"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Hausarztversorgung: Widersprüche zurückgewiesen, Praxis darf starten</title>
-      <link>https://radar724.de/borkum_kurier/posts/2026-12-17-morgens.html#artikel-3</link>
-      <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-17-morgens.html#artikel-3</guid>
-      <pubDate>Thu, 17 Dec 2026 06:06:44 +0100</pubDate>
-      <description>Die Widersprüche gegen die Hausarztpraxis-Neugründung sind zurückgewiesen, die Praxis darf mit MVZ-Beteiligung starten. Für Borkum verbessert sich damit perspektivisch die hausärztliche Versorgung.</description>
-      <category>Insel &amp; Leben</category>
-      <category>Borkum</category>
-      <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.nwzonline.de/lokales/gruenes-licht-fuer-neue-hausarztpraxis-borkum"></r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-  </channel>
+    <item>
+          <title>Borkums Rat bewilligt Finanzspritze für den Alten Leuchtturm</title>
+          <link>https://radar724.de/borkum_kurier/posts/2026-12-22-morgens.html#artikel-1</link>
+          <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-22-morgens.html#artikel-1</guid>
+          <pubDate>Tue, 22 Dec 2026 05:50:00 +0100</pubDate>
+          <description>Wattpost Borkum, Morgenausgabe #87 vom 22.12.2026: Borkums Rat bewilligt Finanzspritze für den Alten Leuchtturm.</description>
+          <category>Meldung des Tages</category>
+          <category>Borkum</category>
+          <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+          <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
+          <r724:ki>true</r724:ki>
+        </item>
+    <item>
+          <title>Friedhofskapelle: Gebühr halbiert sich zum Jahreswechsel</title>
+          <link>https://radar724.de/borkum_kurier/posts/2026-12-22-morgens.html#artikel-2</link>
+          <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-22-morgens.html#artikel-2</guid>
+          <pubDate>Tue, 22 Dec 2026 05:50:00 +0100</pubDate>
+          <description>Wattpost Borkum, Morgenausgabe #87 vom 22.12.2026: Friedhofskapelle: Gebühr halbiert sich zum Jahreswechsel.</description>
+          <category>Aus dem Rathaus</category>
+          <category>Borkum</category>
+          <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+          <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
+          <r724:ki>true</r724:ki>
+        </item>
+    <item>
+          <title>Stadtwerke erhöhen Wasserpreise zum 1. Januar</title>
+          <link>https://radar724.de/borkum_kurier/posts/2026-12-22-morgens.html#artikel-3</link>
+          <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-22-morgens.html#artikel-3</guid>
+          <pubDate>Tue, 22 Dec 2026 05:50:00 +0100</pubDate>
+          <description>Wattpost Borkum, Morgenausgabe #87 vom 22.12.2026: Stadtwerke erhöhen Wasserpreise zum 1. Januar.</description>
+          <category>Aus dem Rathaus</category>
+          <category>Borkum</category>
+          <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+          <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
+          <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
+          <r724:ki>true</r724:ki>
+        </item>
+    <item>
+          <title>Gasbohrungen vor Borkum: Bürgerinitiative kritisiert neue Plattform-Pläne</title>
+          <link>https://radar724.de/borkum_kurier/posts/2026-12-22-morgens.html#artikel-4</link>
+          <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-22-morgens.html#artikel-4</guid>
+          <pubDate>Tue, 22 Dec 2026 05:50:00 +0100</pubDate>
+          <description>Wattpost Borkum, Morgenausgabe #87 vom 22.12.2026: Gasbohrungen vor Borkum: Bürgerinitiative kritisiert neue Plattform-Pläne.</description>
+          <category>Nationalpark &amp; Natur</category>
+          <category>Borkum</category>
+          <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+          <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
+          <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
+          <r724:ki>true</r724:ki>
+        </item>
+    <item>
+          <title>Atomkraft-Protest gegen niederländische Pläne geht weiter</title>
+          <link>https://radar724.de/borkum_kurier/posts/2026-12-22-morgens.html#artikel-5</link>
+          <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-22-morgens.html#artikel-5</guid>
+          <pubDate>Tue, 22 Dec 2026 05:50:00 +0100</pubDate>
+          <description>Wattpost Borkum, Morgenausgabe #87 vom 22.12.2026: Atomkraft-Protest gegen niederländische Pläne geht weiter.</description>
+          <category>Insel-Politik</category>
+          <category>Borkum</category>
+          <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+          <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
+          <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
+          <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
+          <r724:ki>true</r724:ki>
+        </item>
+    <item>
+          <title>Neue Hausarztpraxis: Grünes Licht bleibt</title>
+          <link>https://radar724.de/borkum_kurier/posts/2026-12-22-morgens.html#artikel-6</link>
+          <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-22-morgens.html#artikel-6</guid>
+          <pubDate>Tue, 22 Dec 2026 05:50:00 +0100</pubDate>
+          <description>Wattpost Borkum, Morgenausgabe #87 vom 22.12.2026: Neue Hausarztpraxis: Grünes Licht bleibt.</description>
+          <category>Insel &amp; Soziales</category>
+          <category>Borkum</category>
+          <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+          <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
+          <r724:ki>true</r724:ki>
+        </item>
+    <item>
+          <title>Insel-Bahnen gehen bei E-Lok-Förderung leer aus</title>
+          <link>https://radar724.de/borkum_kurier/posts/2026-12-22-morgens.html#artikel-7</link>
+          <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-22-morgens.html#artikel-7</guid>
+          <pubDate>Tue, 22 Dec 2026 05:50:00 +0100</pubDate>
+          <description>Wattpost Borkum, Morgenausgabe #87 vom 22.12.2026: Insel-Bahnen gehen bei E-Lok-Förderung leer aus.</description>
+          <category>Insel &amp; Verkehr</category>
+          <category>Borkum</category>
+          <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+          <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
+          <r724:ki>true</r724:ki>
+        </item>
+    <item>
+          <title>Grundschule: Projektwoche endet mit trommelndem Finale</title>
+          <link>https://radar724.de/borkum_kurier/posts/2026-12-22-morgens.html#artikel-8</link>
+          <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-22-morgens.html#artikel-8</guid>
+          <pubDate>Tue, 22 Dec 2026 05:50:00 +0100</pubDate>
+          <description>Wattpost Borkum, Morgenausgabe #87 vom 22.12.2026: Grundschule: Projektwoche endet mit trommelndem Finale.</description>
+          <category>Insel &amp; Vereine</category>
+          <category>Borkum</category>
+          <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+          <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
+          <r724:ki>true</r724:ki>
+        </item>
+    <item>
+          <title>Sportlerehrung: Borkum würdigt sieben Persönlichkeiten</title>
+          <link>https://radar724.de/borkum_kurier/posts/2026-12-22-morgens.html#artikel-9</link>
+          <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-22-morgens.html#artikel-9</guid>
+          <pubDate>Tue, 22 Dec 2026 05:50:00 +0100</pubDate>
+          <description>Wattpost Borkum, Morgenausgabe #87 vom 22.12.2026: Sportlerehrung: Borkum würdigt sieben Persönlichkeiten.</description>
+          <category>Insel &amp; Vereine</category>
+          <category>Borkum</category>
+          <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+          <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
+          <r724:ki>true</r724:ki>
+        </item>
+    <item>
+          <title>Nordseeheilbad warnt vor WhatsApp-Betrug nach Feratel-Vorfall</title>
+          <link>https://radar724.de/borkum_kurier/posts/2026-12-22-morgens.html#artikel-10</link>
+          <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-22-morgens.html#artikel-10</guid>
+          <pubDate>Tue, 22 Dec 2026 05:50:00 +0100</pubDate>
+          <description>Wattpost Borkum, Morgenausgabe #87 vom 22.12.2026: Nordseeheilbad warnt vor WhatsApp-Betrug nach Feratel-Vorfall.</description>
+          <category>Verbraucherhinweis</category>
+          <category>Borkum</category>
+          <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+          <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
+          <r724:ki>true</r724:ki>
+        </item>
+    <item>
+          <title>BEACH DAYS BORKUM 2027: Tickets für das Leony-Open-Air ab sofort erhältlich</title>
+          <link>https://radar724.de/borkum_kurier/posts/2026-12-22-morgens.html#artikel-11</link>
+          <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-22-morgens.html#artikel-11</guid>
+          <pubDate>Tue, 22 Dec 2026 05:50:00 +0100</pubDate>
+          <description>Wattpost Borkum, Morgenausgabe #87 vom 22.12.2026: BEACH DAYS BORKUM 2027: Tickets für das Leony-Open-Air ab sofort erhältlich.</description>
+          <category>Termine &amp; Kurioses</category>
+          <category>Borkum</category>
+          <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+          <r724:quelle url="https://www.borkum.de/aktuelles/"></r724:quelle>
+          <r724:ki>true</r724:ki>
+        </item>
+    <item>
+          <title>100.000-Euro-Lottogewinn aus Borkum noch nicht abgeholt</title>
+          <link>https://radar724.de/borkum_kurier/posts/2026-12-22-morgens.html#artikel-12</link>
+          <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-22-morgens.html#artikel-12</guid>
+          <pubDate>Tue, 22 Dec 2026 05:50:00 +0100</pubDate>
+          <description>Wattpost Borkum, Morgenausgabe #87 vom 22.12.2026: 100.000-Euro-Lottogewinn aus Borkum noch nicht abgeholt.</description>
+          <category>Termine &amp; Kurioses</category>
+          <category>Borkum</category>
+          <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+          <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
+          <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
+          <r724:ki>true</r724:ki>
+        </item>
+    <item>
+          <title>Atomkraft-Protest: Borkumer Initiativen blicken nach Terneuzen</title>
+          <link>https://radar724.de/borkum_kurier/posts/2026-12-21-morgens.html#artikel-1</link>
+          <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-21-morgens.html#artikel-1</guid>
+          <pubDate>Mon, 21 Dec 2026 05:58:00 +0100</pubDate>
+          <description>Der Protest gegen die niederländischen Atomkraft-Pläne geht weiter. Terneuzen rückt als möglicher Standort in den Fokus.</description>
+          <category>Meldung des Tages</category>
+          <category>Borkum</category>
+          <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+          <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
+          <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
+          <r724:ki>true</r724:ki>
+        </item>
+    <item>
+          <title>Friedhofskapelle: Gebühr wird ab 2027 halbiert</title>
+          <link>https://radar724.de/borkum_kurier/posts/2026-12-21-morgens.html#artikel-2</link>
+          <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-21-morgens.html#artikel-2</guid>
+          <pubDate>Mon, 21 Dec 2026 05:58:00 +0100</pubDate>
+          <description>Die Stadt Borkum halbiert die Gebühr für die Friedhofskapelle zum 1. Januar 2027. Der Beschluss ist beschlossene Sache.</description>
+          <category>Aus dem Rathaus</category>
+          <category>Borkum</category>
+          <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+          <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
+          <r724:ki>true</r724:ki>
+        </item>
+    <item>
+          <title>Stadtwerke erhöhen Wasserpreise – Kritik aus der Inselpolitik</title>
+          <link>https://radar724.de/borkum_kurier/posts/2026-12-21-morgens.html#artikel-3</link>
+          <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-21-morgens.html#artikel-3</guid>
+          <pubDate>Mon, 21 Dec 2026 05:58:00 +0100</pubDate>
+          <description>Die Stadtwerke erhöhen die Wasserpreise. Inselpolitiker kritisieren die Pläne, Höhe und Zeitpunkt bleiben umstritten.</description>
+          <category>Aus dem Rathaus</category>
+          <category>Borkum</category>
+          <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+          <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
+          <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
+          <r724:ki>true</r724:ki>
+        </item>
+    <item>
+          <title>Hausarztpraxis: Berufungsausschuss weist Widersprüche zurück</title>
+          <link>https://radar724.de/borkum_kurier/posts/2026-12-21-morgens.html#artikel-4</link>
+          <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-21-morgens.html#artikel-4</guid>
+          <pubDate>Mon, 21 Dec 2026 05:58:00 +0100</pubDate>
+          <description>Der Berufungsausschuss hat Widersprüche gegen die Vergabe der neuen Hausarztpraxis zurückgewiesen. Die Praxis soll 2027 öffnen.</description>
+          <category>Gesundheit &amp; Versorgung</category>
+          <category>Borkum</category>
+          <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+          <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
+          <r724:ki>true</r724:ki>
+        </item>
+    <item>
+          <title>One-Dyas: Drei Plattformen vor Borkum im Gespräch</title>
+          <link>https://radar724.de/borkum_kurier/posts/2026-12-21-morgens.html#artikel-5</link>
+          <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-21-morgens.html#artikel-5</guid>
+          <pubDate>Mon, 21 Dec 2026 05:58:00 +0100</pubDate>
+          <description>One-Dyas plant Berichten zufolge drei Plattformen und ein größeres Förderprojekt vor Borkum. Behörden prüfen Genehmigungen.</description>
+          <category>Wirtschaft &amp; Energie</category>
+          <category>Borkum</category>
+          <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+          <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
+          <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
+          <r724:ki>true</r724:ki>
+        </item>
+    <item>
+          <title>Grundschule: Projektwoche mit Vielfalt an Themen</title>
+          <link>https://radar724.de/borkum_kurier/posts/2026-12-21-morgens.html#artikel-6</link>
+          <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-21-morgens.html#artikel-6</guid>
+          <pubDate>Mon, 21 Dec 2026 05:58:00 +0100</pubDate>
+          <description>Die Borkumer Grundschule hat eine Projektwoche abgeschlossen. Kinder präsentierten Ergebnisse aus Umwelt, Sport und Kultur.</description>
+          <category>Schule &amp; Jugend</category>
+          <category>Borkum</category>
+          <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+          <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
+          <r724:ki>true</r724:ki>
+        </item>
+    <item>
+          <title>BEACH DAYS 2027: Leony am 13. August auf der Insel</title>
+          <link>https://radar724.de/borkum_kurier/posts/2026-12-21-morgens.html#artikel-8</link>
+          <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-21-morgens.html#artikel-8</guid>
+          <pubDate>Mon, 21 Dec 2026 05:58:00 +0100</pubDate>
+          <description>Für die BEACH DAYS 2027 ist Leony am 13. August 2027 auf Borkum angekündigt.</description>
+          <category>Kultur &amp; Termine</category>
+          <category>Borkum</category>
+          <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+          <r724:quelle url="https://www.borkum.de/"></r724:quelle>
+          <r724:ki>true</r724:ki>
+        </item>
+    <item>
+          <title>Sportlerehrung: Die Insel würdigt ihre Erfolge</title>
+          <link>https://radar724.de/borkum_kurier/posts/2026-12-21-morgens.html#artikel-9</link>
+          <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-21-morgens.html#artikel-9</guid>
+          <pubDate>Mon, 21 Dec 2026 05:58:00 +0100</pubDate>
+          <description>Die Stadt Borkum hat erfolgreiche Sportlerinnen und Sportler geehrt.</description>
+          <category>Insel-Sport</category>
+          <category>Borkum</category>
+          <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+          <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
+          <r724:ki>true</r724:ki>
+        </item>
+    <item>
+          <title>WSA: Dörpener Schleuse instandgesetzt</title>
+          <link>https://radar724.de/borkum_kurier/posts/2026-12-21-morgens.html#artikel-10</link>
+          <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-21-morgens.html#artikel-10</guid>
+          <pubDate>Mon, 21 Dec 2026 05:58:00 +0100</pubDate>
+          <description>Das WSA Ems-Nordsee meldet die abgeschlossene Instandsetzung der Dörpener Schleuse. Wegen Niedrigwassers am Rhein werden DEK-Verbände umgeleitet.</description>
+          <category>Schifffahrt &amp; Wasser</category>
+          <category>Borkum</category>
+          <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+          <r724:quelle url="https://www.wsa-ems-nordsee.wsv.de/"></r724:quelle>
+          <r724:ki>true</r724:ki>
+        </item>
+    <item>
+          <title>Sechsstelliger Lottogewinn wartet noch auf Abholung</title>
+          <link>https://radar724.de/borkum_kurier/posts/2026-12-21-morgens.html#artikel-7</link>
+          <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-21-morgens.html#artikel-7</guid>
+          <pubDate>Mon, 21 Dec 2026 05:58:00 +0100</pubDate>
+          <description>Ein 100.000-Euro-Gewinn aus Borkum ist noch nicht abgeholt. Lotto Niedersachsen bittet um Meldung.</description>
+          <category>Insel &amp; Kurioses</category>
+          <category>Borkum</category>
+          <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+          <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
+          <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
+          <r724:ki>true</r724:ki>
+        </item>
+    <item>
+          <title>„Genoeg is Genoeg“: Borkumer Protest gegen Atomkraft-Pläne geht weiter</title>
+          <link>https://radar724.de/borkum_kurier/posts/2026-12-20-morgens.html#artikel-1</link>
+          <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-20-morgens.html#artikel-1</guid>
+          <pubDate>Sun, 20 Dec 2026 06:35:18 +0100</pubDate>
+          <description>Der grenzüberschreitende Protest gegen die niederländischen Atomkraft-Pläne geht weiter. Terneuzen statt Eemshaven gilt als erster Erfolg, nicht aber als Grund zur Entspannung.</description>
+          <category>Meldung des Tages</category>
+          <category>Borkum</category>
+          <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+          <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
+          <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
+          <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
+          <r724:ki>true</r724:ki>
+        </item>
+    <item>
+          <title>Stadtwerke erhöhen die Wasserpreise zum 1. Januar</title>
+          <link>https://radar724.de/borkum_kurier/posts/2026-12-20-morgens.html#artikel-2</link>
+          <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-20-morgens.html#artikel-2</guid>
+          <pubDate>Sun, 20 Dec 2026 06:35:18 +0100</pubDate>
+          <description>Die Stadtwerke Borkum passen zum Jahreswechsel die Wasserpreise an. Grund und Umfang nennt die Nordseeheilbad Borkum GmbH.</description>
+          <category>Aus dem Rathaus</category>
+          <category>Borkum</category>
+          <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+          <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
+          <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
+          <r724:ki>true</r724:ki>
+        </item>
+    <item>
+          <title>Neue Hausarztpraxis: Widersprüche endgültig abgewiesen</title>
+          <link>https://radar724.de/borkum_kurier/posts/2026-12-20-morgens.html#artikel-3</link>
+          <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-20-morgens.html#artikel-3</guid>
+          <pubDate>Sun, 20 Dec 2026 06:35:18 +0100</pubDate>
+          <description>Der Berufungsausschuss der Kassenärztlichen Vereinigung hat die Widersprüche gegen das neue MVZ endgültig zurückgewiesen. Ein Erfolg für die ärztliche Versorgung der Insel.</description>
+          <category>Gesundheit und Versorgung</category>
+          <category>Borkum</category>
+          <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+          <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
+          <r724:ki>true</r724:ki>
+        </item>
+    <item>
+          <title>Gasbohrungen vor Borkum: Kritik an 22 geplanten Bohrungen wächst</title>
+          <link>https://radar724.de/borkum_kurier/posts/2026-12-20-morgens.html#artikel-4</link>
+          <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-20-morgens.html#artikel-4</guid>
+          <pubDate>Sun, 20 Dec 2026 06:35:18 +0100</pubDate>
+          <description>BI Saubere Luft Ostfriesland, Deutsche Umwelthilfe und Borkumer Grüne warnen vor einer Industrialisierung des Meeresschutzgebiets Borkum Riffgrund. Die Sorgen gelten auch den Schweinswalen.</description>
+          <category>Nationalpark und Natur</category>
+          <category>Borkum</category>
+          <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+          <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
+          <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
+          <r724:ki>true</r724:ki>
+        </item>
+    <item>
+          <title>Vermisster Surfer wohlbehalten wiedergefunden</title>
+          <link>https://radar724.de/borkum_kurier/posts/2026-12-20-morgens.html#artikel-5</link>
+          <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-20-morgens.html#artikel-5</guid>
+          <pubDate>Sun, 20 Dec 2026 06:35:18 +0100</pubDate>
+          <description>Ein am Donnerstag als vermisst gemeldeter Surfer ist nach ausgedehnter Suche wohlbehalten aufgetaucht. Rettungskreuzer, Hubschrauber und Freiwillige hatten die Nordsee abgesucht.</description>
+          <category>Blaulicht</category>
+          <category>Borkum</category>
+          <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+          <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
+          <r724:ki>true</r724:ki>
+        </item>
+    <item>
+          <title>Telekom startet Glasfaserausbau auf Borkum</title>
+          <link>https://radar724.de/borkum_kurier/posts/2026-12-20-morgens.html#artikel-6</link>
+          <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-20-morgens.html#artikel-6</guid>
+          <pubDate>Sun, 20 Dec 2026 06:35:18 +0100</pubDate>
+          <description>Die Telekom hat den Glasfaserausbau auf der Insel begonnen. Mehr als 2.200 Haushalte und Unternehmen können angeschlossen werden.</description>
+          <category>Infrastruktur</category>
+          <category>Borkum</category>
+          <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+          <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
+          <r724:ki>true</r724:ki>
+        </item>
+    <item>
+          <title>Nancy Mensah hat in Ghana geheiratet</title>
+          <link>https://radar724.de/borkum_kurier/posts/2026-12-20-morgens.html#artikel-7</link>
+          <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-20-morgens.html#artikel-7</guid>
+          <pubDate>Sun, 20 Dec 2026 06:35:18 +0100</pubDate>
+          <description>Die von Borkum abgeschobene Nancy Mensah hat in Ghana ihren Lebensgefährten Heiko Becker geheiratet. Ihre Rückkehr auf die Insel rückt ein Stück näher.</description>
+          <category>Insel und Menschen</category>
+          <category>Borkum</category>
+          <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+          <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
+          <r724:ki>true</r724:ki>
+        </item>
+    <item>
+          <title>Beach Days 2027: Leony-Open-Air am 13. August am Nordbad</title>
+          <link>https://radar724.de/borkum_kurier/posts/2026-12-20-morgens.html#artikel-8</link>
+          <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-20-morgens.html#artikel-8</guid>
+          <pubDate>Sun, 20 Dec 2026 06:35:18 +0100</pubDate>
+          <description>Die Beach Days Borkum 2027 haben mit Leony einen musikalischen Top-Act. Das Open-Air findet am Freitag, 13. August 2027, am Nordbad statt, Tickets im Vorverkauf.</description>
+          <category>Termine</category>
+          <category>Borkum</category>
+          <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+          <r724:quelle url="https://www.borkum.de/aktuelles/"></r724:quelle>
+          <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
+          <r724:ki>true</r724:ki>
+        </item>
+    <item>
+          <title>Sechsstelliger Lottogewinn auf Borkum noch nicht abgeholt</title>
+          <link>https://radar724.de/borkum_kurier/posts/2026-12-20-morgens.html#artikel-9</link>
+          <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-20-morgens.html#artikel-9</guid>
+          <pubDate>Sun, 20 Dec 2026 06:35:18 +0100</pubDate>
+          <description>Ein auf Borkum gespielter Sechsstelliger Lottogewinn wurde noch nicht abgeholt und droht zum Jahresende zu verfallen. Ein weiterer Gewinn im Landkreis Harburg ist ebenfalls offen.</description>
+          <category>Insel und Kurioses</category>
+          <category>Borkum</category>
+          <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+          <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
+          <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
+          <r724:ki>true</r724:ki>
+        </item>
+    <item>
+          <title>„Genoeg is Genoeg“: Anti-AKW-Protest auf Borkum geht weiter</title>
+          <link>https://radar724.de/borkum_kurier/posts/2026-12-19-morgens.html#artikel-1</link>
+          <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-19-morgens.html#artikel-1</guid>
+          <pubDate>Sat, 19 Dec 2026 05:38:21 +0100</pubDate>
+          <description>Nach den gelben Kreuzen vor dem Rathaus setzt die Initiative ihren Widerstand gegen die niederländischen Atomkraft-Pläne fort. Terneuzen statt Eemshaven ändert für viele Insulaner wenig an der Sorge.</description>
+          <category>Meldung des Tages</category>
+          <category>Borkum</category>
+          <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+          <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
+          <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
+          <r724:ki>true</r724:ki>
+        </item>
+    <item>
+          <title>Stadtwerke Borkum erhöhen Wasserpreise zum 1. Januar 2027</title>
+          <link>https://radar724.de/borkum_kurier/posts/2026-12-19-morgens.html#artikel-2</link>
+          <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-19-morgens.html#artikel-2</guid>
+          <pubDate>Sat, 19 Dec 2026 05:38:21 +0100</pubDate>
+          <description>Die Stadtwerke passen die Wasserpreise zum Jahreswechsel an. Grund und Höhe nennt die Nordseeheilbad Borkum GmbH.</description>
+          <category>Aus dem Rathaus</category>
+          <category>Borkum</category>
+          <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+          <r724:quelle url="https://www.borkumer-zeitung.de/ressort/borkum"></r724:quelle>
+          <r724:quelle url="https://www.borkum-news.de/"></r724:quelle>
+          <r724:ki>true</r724:ki>
+        </item>
+    <item>
+          <title>Hausarztpraxis: Widersprüche endgültig abgewiesen</title>
+          <link>https://radar724.de/borkum_kurier/posts/2026-12-19-morgens.html#artikel-3</link>
+          <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-19-morgens.html#artikel-3</guid>
+          <pubDate>Sat, 19 Dec 2026 05:38:21 +0100</pubDate>
+          <description>Die Widersprüche gegen das neue Medizinische Versorgungszentrum sind endgültig abgewiesen. Die Hausarztpraxis auf der Insel kommt.</description>
+          <category>Gesundheit und Versorgung</category>
+          <category>Borkum</category>
+          <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+          <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
+          <r724:ki>true</r724:ki>
+        </item>
+    <item>
+          <title>Telekom startet Glasfaserausbau auf Borkum</title>
+          <link>https://radar724.de/borkum_kurier/posts/2026-12-19-morgens.html#artikel-4</link>
+          <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-19-morgens.html#artikel-4</guid>
+          <pubDate>Sat, 19 Dec 2026 05:38:21 +0100</pubDate>
+          <description>Mit einem ersten Spatenstich beginnt der offizielle Glasfaserausbau. Mehr als 2.200 Haushalte und Unternehmen können angeschlossen werden.</description>
+          <category>Infrastruktur</category>
+          <category>Borkum</category>
+          <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+          <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
+          <r724:ki>true</r724:ki>
+        </item>
+    <item>
+          <title>Alpha ventus: Offshore-Windpark vor Borkum mit neuem Besitzer</title>
+          <link>https://radar724.de/borkum_kurier/posts/2026-12-19-morgens.html#artikel-5</link>
+          <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-19-morgens.html#artikel-5</guid>
+          <pubDate>Sat, 19 Dec 2026 05:38:21 +0100</pubDate>
+          <description>Der älteste deutsche Offshore-Windpark vor der Insel ist verkauft. Die NWZ berichtet über die überraschende Wende inklusive Rückbau-Perspektive.</description>
+          <category>Wirtschaft und Energie</category>
+          <category>Borkum</category>
+          <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+          <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
+          <r724:ki>true</r724:ki>
+        </item>
+    <item>
+          <title>Nancy Mensah hat in Ghana geheiratet</title>
+          <link>https://radar724.de/borkum_kurier/posts/2026-12-19-morgens.html#artikel-6</link>
+          <guid isPermaLink="true">https://radar724.de/borkum_kurier/posts/2026-12-19-morgens.html#artikel-6</guid>
+          <pubDate>Sat, 19 Dec 2026 05:38:21 +0100</pubDate>
+          <description>Die von Borkum Abgeschobene hat ihren Lebensgefährten Heiko Becker in Ghana geheiratet. Eine Rückkehr auf die Insel rückt näher.</description>
+          <category>Mensch und Gesellschaft</category>
+          <category>Borkum</category>
+          <dc:creator>Wattpost Borkum Redaktion – KI-generiert</dc:creator>
+          <r724:quelle url="https://www.nwzonline.de/borkum"></r724:quelle>
+          <r724:ki>true</r724:ki>
+        </item>  </channel>
 </rss>
