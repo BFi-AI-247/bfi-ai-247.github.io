@@ -1,13 +1,13 @@
 {
   "key": "radarm",
   "job": "RADAR Morgenausgabe",
-  "runs_total": 97,
+  "runs_total": 98,
   "runs_beweisbar_seit": "2026-09-17",
   "beweis": "Ausgaben-Dateien posts/*-morgens.html je Lauf (inkl. -2-Neuanlage = erneuter Lauf)",
-  "instanzen": 22,
+  "instanzen": 27,
   "instanzen_seit": "2026-09-27 (RK-Inventar-Start)",
-  "laufzeit_gesamt_min": 735,
+  "laufzeit_gesamt_min": 741,
   "laufzeit_erfasst_seit": "2026-09-27",
-  "last_run": "2026-12-23T06:44:57+01:00",
-  "updated": "2026-12-23T06:52:16.445+01:00"
+  "last_run": "2026-12-24T06:36:46+01:00",
+  "updated": "2026-12-24T06:43:21+01:00"
 }
