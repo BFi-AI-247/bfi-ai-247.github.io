@@ -6,7 +6,87 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Thu, 24 Dec 2026 12:12:00 +0100</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 19:07:00 +0100</lastBuildDate>
+<item>
+  <title>Update: Weihnachts-Waffenruhe weitgehend intakt — Selenskyj will Verlängerung, Peskow bremst</title>
+  <link>https://radar724.de/posts/2026-12-24-abends.html#artikel-1</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-24-abends.html#artikel-1</guid>
+  <pubDate>Thu, 24 Dec 2026 19:07:00 +0100</pubDate>
+  <description>Die 48-Stunden-Feuerpause übersteht den Feiertag weitgehend. Selenskyj schlägt eine Verlängerung bis Anfang Januar vor, der Kreml hält sich damit zurück; die EU-Chefs unterstützen die Ausweitung.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://brf.be/international/2136155/">RADAR 724</r724:quelle>
+  <r724:quelle url="https://www.swissinfo.ch/ger/selenskyj-schl%C3%A4gt-verl%C3%A4ngerung-der-waffenruhe-vor/92592720">RADAR 724</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Niederlande: Gericht verbietet Verkauf von Meta-Brillen — Datenschutz vor Kamerabrille</title>
+  <link>https://radar724.de/posts/2026-12-24-abends.html#artikel-2</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-24-abends.html#artikel-2</guid>
+  <pubDate>Thu, 24 Dec 2026 19:07:00 +0100</pubDate>
+  <description>Ein Amsterdamer Gericht untersagt Meta den Verkauf seiner Kamerabrillen in den Niederlanden und verbietet die Nutzung dortiger Aufnahmen fürs KI-Training. Drohen soll eine Zahlung von bis zu 100.000 Euro pro Tag; Meta geht in Berufung.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/ausland/europa/niederlande-meta-glasses-100.html">RADAR 724</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Nvidia rüstet sich für den Ernstfall: Übergangsteam für die Zeit nach Huang</title>
+  <link>https://radar724.de/posts/2026-12-24-abends.html#artikel-3</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-24-abends.html#artikel-3</guid>
+  <pubDate>Thu, 24 Dec 2026 19:07:00 +0100</pubDate>
+  <description>Nach Huangs kurzzeitigem Rücktritt stellt Nvidia ein Übergangsteam aus Finanz-, Vertriebs- und Lieferketten-Spitze auf und legt einen schriftlichen Nachfolgeplan vor. Zusätzlich stellt der Konzern Ex-Geheimdienstler ein.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-uebergangsteam-100.html">RADAR 724</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Feiertagsruhiges Börsen-Jahresende: Frankfurt bleibt zu, Wall Street handelt verkürzt</title>
+  <link>https://radar724.de/posts/2026-12-24-abends.html#artikel-4</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-24-abends.html#artikel-4</guid>
+  <pubDate>Thu, 24 Dec 2026 19:07:00 +0100</pubDate>
+  <description>Am Heiligabend bleibt die Frankfurter Börse zu, der DAX steht beim Mittwochsschluss von 26.306 Punkten. An der Wall Street endet die verkürzte Weihnachtssitzung um 19 Uhr MEZ; die Nasdaq-Nachtsitzung pausiert über die Feiertage.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.deraktionaer.de/artikel/indizes/boerse-an-weihnachten-und-silvester-2026-handelszeiten-im-ueberblick-20478488.html">RADAR 724</r724:quelle>
+  <r724:quelle url="https://www.aktiencheck.de/artikel/boerse-an-weihnachten-wann-dax-dow-jones-und-nasdaq-handeln">RADAR 724</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Ukrainische Angriffe zeigen Wirkung: Russlands Ölförderung auf tiefstem Stand seit 17 Jahren</title>
+  <link>https://radar724.de/posts/2026-12-24-abends.html#artikel-5</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-24-abends.html#artikel-5</guid>
+  <pubDate>Thu, 24 Dec 2026 19:07:00 +0100</pubDate>
+  <description>Die russische Ölförderung sinkt 2026 auf rund 494 Millionen Tonnen — der niedrigste Stand seit 2009. Ukrainische Angriffe auf Raffinerien gelten als Hauptgrund, im Land selbst gibt es Treibstoff-Engpässe.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/wirtschaft/energie/russland-oelfoerderung-100.html">RADAR 724</r724:quelle>
+  <r724:quelle url="https://orf.at/stories/3444251/">RADAR 724</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Pakistan: Mindestens 27 Tote bei Selbstmordanschlag auf Trauergesellschaft</title>
+  <link>https://radar724.de/posts/2026-12-24-abends.html#artikel-6</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-24-abends.html#artikel-6</guid>
+  <pubDate>Thu, 24 Dec 2026 19:07:00 +0100</pubDate>
+  <description>Ein Selbstmordanschlag auf eine Trauergesellschaft im Distrikt Khyber fordert mindestens 27 Tote und Dutzende Verletzte. Keine Gruppe bekannte sich zu der Tat; Pakistan und Afghanistan stehen ohnehin in neuer Eskalation.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.srf.ch/news/international/pakistan-mindestens-27-tote-bei-selbstmordanschlag-in-pakistan">RADAR 724</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Historischer Personalwechsel: Catherine Pollard führt ab Neujahr die Vereinten Nationen</title>
+  <link>https://radar724.de/posts/2026-12-24-abends.html#artikel-7</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-24-abends.html#artikel-7</guid>
+  <pubDate>Thu, 24 Dec 2026 19:07:00 +0100</pubDate>
+  <description>Die UN-Generalversammlung ernennt Catherine Pollard aus Guyana zur kommissarischen Generalsekretärin ab 1. Januar. Erstmals führt damit eine Frau die Vereinten Nationen — bis ein Nachfolger für Guterres gefunden ist.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.un.org/en/desa-en/un-general-assembly-appoints-catherine-pollard-caretaker-secretary-general">RADAR 724</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
 <item>
   <title>Update: Waffenruhe hält ersten Vormittag durch — Selenskyj plädiert für zwei Wochen Ruhe</title>
   <link>https://radar724.de/posts/2026-12-24-mittags.html#artikel-1</link>
@@ -540,94 +620,6 @@
 <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
 <r724:quelle url="https://www.ad-hoc-news.de/wirtschaft/d-you-startet-am-2-januar-trotz-erwarteter-cyberangriffe/70695577">RADAR 724</r724:quelle>
 <r724:quelle url="https://www.it-journal.de/224090-bsi-rechnet-mit-cyberangriffen-auf-digitale-brieftasche-des-bundes.html">RADAR 724</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Update: DAX streift die 26.000er-Marke — kurze Woche wartet auf US-Inflationsdaten</title>
-<link>https://radar724.de/posts/2026-12-23-morgens.html#artikel-5</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-23-morgens.html#artikel-5</guid>
-<pubDate>Wed, 23 Dec 2026 06:50:30 +0100</pubDate>
-<description>Der DAX schloss am Dienstag 0,6 Prozent höher bei 25.940 Punkten und notierte zwischenzeitlich über 26.000 Punkten. Am Mittwoch stehen deutsche Im- und Exportpreise und der US-PCE-Preisindex an. Bei dünnen Feiertagsumsätzen wird erhöhte Volatilität erwartet.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.n-tv.de/wirtschaft/der_boersen_tag/Der-Boersen-Tag-Mittwoch-23-Dezember-2026-id31673985.html">RADAR 724</r724:quelle>
-<r724:quelle url="https://finanzmarktwelt.de/dax-im-weihnachtsendspurt-angriff-auf-26-000-punkte-415322/">RADAR 724</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>EZB-Aufseherin rät zu Bargeld für den Notfall: Gemeldete Cybervorfälle bei Banken haben sich verdoppelt</title>
-<link>https://radar724.de/posts/2026-12-23-morgens.html#artikel-6</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-23-morgens.html#artikel-6</guid>
-<pubDate>Wed, 23 Dec 2026 06:50:30 +0100</pubDate>
-<description>Die gemeldeten Cybervorfälle bei Banken haben sich 2026 von 45 auf 90 verdoppelt, sagt EZB-Aufseherin Anneli Tuominen. Spareinlagen seien nicht gefährdet. Verbraucher sollten für den Notfall aber genug Bargeld im Haus haben.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.tagesschau.de/wirtschaft/finanzen/bargeld-cyberangriffe-banken-100.html">RADAR 724</r724:quelle>
-<r724:quelle url="https://www.bankingsupervision.europa.eu/press/interviews/date/2026/html/ssm.in261221~7ac61f793e.de.html">RADAR 724</r724:quelle>
-<r724:quelle url="https://www.heise.de/news/EZB-Bankenaufsicht-raet-wegen-Cyberangriffen-zu-einem-Bargeldvorrat-11568676.html">RADAR 724</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Erster Trailer zum Zelda-Kinofilm: Nintendo zeigt die Realverfilmung von „The Legend of Zelda“</title>
-<link>https://radar724.de/posts/2026-12-23-morgens.html#artikel-7</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-23-morgens.html#artikel-7</guid>
-<pubDate>Wed, 23 Dec 2026 06:50:30 +0100</pubDate>
-<description>Nintendo hat den ersten Trailer zur Realverfilmung von The Legend of Zelda veröffentlicht und weitere Besetzungsmitteilungen angekündigt. Der Film startet am 29. April 2027 in den Kinos.</description>
-<category>Kultur &amp; Medien</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.nintendo.co.jp/corporate/release/en/2026/261222.html">RADAR 724</r724:quelle>
-<r724:quelle url="https://www.youtube.com/watch?v=_JEOtn1i8ew">RADAR 724</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Fernsehen zum Fest: ARD und ZDF zeigen sieben neue Weihnachtsfilme — von „24 Türchen zu Dir“ bis „Prange 2“</title>
-<link>https://radar724.de/posts/2026-12-23-morgens.html#artikel-8</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-23-morgens.html#artikel-8</guid>
-<pubDate>Wed, 23 Dec 2026 06:50:30 +0100</pubDate>
-<description>Zu den Feiertagen laufen sieben neue Weihnachtsproduktionen von ARD und ZDF. Die ARD steuerte unter anderem drei neue Degeto-Filme und die Fortsetzung „Prange 2 — Man ist ja jetzt Paar“ bei.</description>
-<category>Kultur &amp; Medien</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.ard.de/die-ard/ard-programmdirektion/programmpresse/pressemeldungen/20261112-feiertagsprogramm-pm-100.html">RADAR 724</r724:quelle>
-<r724:quelle url="https://www.zeit.de/news/2026-11/22/tuerchen-wuensche-luegen-weihnachtsfilme-26-bei-ard-und-zdf">RADAR 724</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Update: SpaceX gelingt der erste Doppelfang — beide Starship-Stufen zurück am Startturm</title>
-<link>https://radar724.de/posts/2026-12-22-nachts.html#artikel-1</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-22-nachts.html#artikel-1</guid>
-<pubDate>Tue, 22 Dec 2026 23:53:25 +0100</pubDate>
-<description>Rund 22,5 Stunden nach dem Start ist die Oberstufe Ship 43 in die Fangarme des Startturms in Starbase zurückgekehrt. Bereits am Montag war die Erststufe gefangen worden. Erstmals barg SpaceX beide Stufen einer Orbitalrakete aus derselben Mission.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.drohnen.de/112905/starship-flight-16-doppelfang/">RADAR 724</r724:quelle>
-<r724:quelle url="https://gsmglobalnews.com/article/d20261222-starship16catch1.html">RADAR 724</r724:quelle>
-<r724:quelle url="https://cosmiclog.com/2026/12/22/spacex-completes-full-starship-recovery-for-the-first-time/">RADAR 724</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Moonshot AI stellt Kimi K3.2 Flash vor — KI-Modell für chinesische Chips optimiert</title>
-<link>https://radar724.de/posts/2026-12-22-nachts.html#artikel-2</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-22-nachts.html#artikel-2</guid>
-<pubDate>Tue, 22 Dec 2026 23:53:25 +0100</pubDate>
-<description>Das Pekinger Start-up Moonshot AI hat eine schlanke, günstige Modellvariante vorgestellt, die auch auf chinesischen Chips von Huawei und Alibaba laufen soll. Der Start kommt einen Tag nach verschärften US-Exportkontrollen.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://de.euronews.com/2026/12/22/moonshot-ai-in-china-neues-modell-kimi-k32-lauft-auf-heimischen-chips-ohne-qualitatsverlus">RADAR 724</r724:quelle>
-<r724:quelle url="https://www.straitstimes.com/asia/east-asia/chinas-moonshot-ai-says-new-model-can-run-on-domestic-chips">RADAR 724</r724:quelle>
-<r724:quelle url="https://www.kimi.ai/blog/kimi-k3-2-flash">RADAR 724</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Meta wegen KI-Assistent Muse verklagt — Vorwurf: Mitlesen verschlüsselter Signal-Nachrichten</title>
-<link>https://radar724.de/posts/2026-12-22-nachts.html#artikel-3</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-22-nachts.html#artikel-3</guid>
-<pubDate>Tue, 22 Dec 2026 23:53:25 +0100</pubDate>
-<description>Ein Kalifornier verklagt Meta: Der Muse-Assistent soll über Android-Push-Benachrichtigungen verschlüsselte Signal-Nachrichten mitgelesen haben. Die Vorwürfe sind nicht gerichtlich geklärt.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://news.bloomberglaw.com/privacy-and-data-security/meta-platforms-sued-after-muse-ai-agent-accessed-signal-app">RADAR 724</r724:quelle>
-<r724:quelle url="https://aiweekly.co/alerts/meta-sued-over-muse-ai-scanning-signal-push-notifications">RADAR 724</r724:quelle>
-<r724:quelle url="https://cyphrex.io/news/meta-muse-ai-agent-class-action-signal-messages-wiretap-claims">RADAR 724</r724:quelle>
 <r724:ki>true</r724:ki>
 </item>
 </channel>
