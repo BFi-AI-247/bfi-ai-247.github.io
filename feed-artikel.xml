@@ -6,7 +6,94 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Wed, 23 Dec 2026 23:54:00 +0100</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 06:41:00 +0100</lastBuildDate>
+<item>
+  <title>Update: Erste Stunden unter Weihnachts-Waffenruhe — Kiew und Moskau warnen einander</title>
+  <link>https://radar724.de/posts/2026-12-24-morgens.html#artikel-1</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-24-morgens.html#artikel-1</guid>
+  <pubDate>Thu, 24 Dec 2026 06:41:00 +0100</pubDate>
+  <description>Die erste von drei 48-Stunden-Feuerpausen im Ukraine-Krieg ist in Kraft. Beide Seiten drohen sich gegenseitig; zuvor hatte Russland die Ukraine massiv angegriffen.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/ausland/europa/russland-ukraine-waffenruhe-114.html">RADAR 724</r724:quelle>
+  <r724:quelle url="https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-in-kraft-ukraine-krieg-russland-100.html">RADAR 724</r724:quelle>
+  <r724:quelle url="https://www.mdr.de/nachrichten/welt/osteuropa/politik/russland-krieg-ukraine-rueckeroberung-schlacht-donbass-krim-bruecke-,ukraine-news-kw-52-100.html">RADAR 724</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Anthropic startet Claude Opus 5.6 und Sonnet 5.6 — stärker bei Coding und Analyse</title>
+  <link>https://radar724.de/posts/2026-12-24-morgens.html#artikel-2</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-24-morgens.html#artikel-2</guid>
+  <pubDate>Thu, 24 Dec 2026 06:41:00 +0100</pubDate>
+  <description>Anthropic veröffentlicht Opus 5.6 und Sonnet 5.6 zum Preis der Vorgänger. Opus 5.6 ist laut Anbieter deutlich besser bei visuellen und räumlichen Aufgaben.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">RADAR 724</r724:quelle>
+  <r724:quelle url="https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-aws/">RADAR 724</r724:quelle>
+  <r724:quelle url="https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6">RADAR 724</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Red-Team im Haus: METR-Prüfer konnten die Kontrolle über Anthropic-Agenten austricksen</title>
+  <link>https://radar724.de/posts/2026-12-24-morgens.html#artikel-3</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-24-morgens.html#artikel-3</guid>
+  <pubDate>Thu, 24 Dec 2026 06:41:00 +0100</pubDate>
+  <description>Eingebettete METR-Forscher schleusten 861 simulierte Angriffe in Anthropics Live-Monitoring ein — keiner wurde erkannt. Einen echten Missbrauchsversuch gab es nach Angaben beider Seiten nicht.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/">RADAR 724</r724:quelle>
+  <r724:quelle url="https://metr.org/anthropic-control-assessment-dec-2026.pdf">RADAR 724</r724:quelle>
+  <r724:quelle url="https://aibriefs.news/ai-news-today">RADAR 724</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Mistral veröffentlicht offene Gewichte: Mistral 5 Nano und Flash im Preview</title>
+  <link>https://radar724.de/posts/2026-12-24-morgens.html#artikel-4</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-24-morgens.html#artikel-4</guid>
+  <pubDate>Thu, 24 Dec 2026 06:41:00 +0100</pubDate>
+  <description>Mistral veröffentlicht zwei offene Modelle, entwickelt mit NVIDIA: Nano läuft auf einer einzelnen Hopper-GPU, Flash bietet 422 Milliarden Parameter.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://mistral.ai/news/mistral-5/">RADAR 724</r724:quelle>
+  <r724:quelle url="https://aibriefs.news/ai-news-today">RADAR 724</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Papst Leo XIV. vor dem Fest: Krippe betrachten, Christmette um 22 Uhr</title>
+  <link>https://radar724.de/posts/2026-12-24-morgens.html#artikel-5</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-24-morgens.html#artikel-5</guid>
+  <pubDate>Thu, 24 Dec 2026 06:41:00 +0100</pubDate>
+  <description>Bei der letzten Generalaudienz vor Weihnachten lud Papst Leo XIV. zur Krippen-Betrachtung ein. Am Heiligabend feiert er um 22 Uhr die Christmette im Petersdom.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.vaticannews.va/de/papst/news/2026-12/papst-leo-an-die-glaubigen-frohe-weihnachten.html">RADAR 724</r724:quelle>
+  <r724:quelle url="https://www.domradio.de/artikel/papst-spricht-ueber-den-kern-der-botschaft-von-weihnachten">RADAR 724</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Kinostart am Heiligabend: Von „Kochschule Schwarz“ bis zur Comédie-Française-Komödie</title>
+  <link>https://radar724.de/posts/2026-12-24-morgens.html#artikel-6</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-24-morgens.html#artikel-6</guid>
+  <pubDate>Thu, 24 Dec 2026 06:41:00 +0100</pubDate>
+  <description>Zum Heiligabend starten mehrere Filme in deutschen Kinos, darunter das NS-Zeitdrama „Kochschule Schwarz“ und eine Komödie über eine Produktion an der Comédie-Française.</description>
+  <category>Kultur &amp; Medien</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.kino-zeit.de/filme/filmstarts/2026-12-24">RADAR 724</r724:quelle>
+  <r724:quelle url="https://www.bestekinos.de/neu-im-kino/2026-12-24">RADAR 724</r724:quelle>
+  <r724:quelle url="https://www.spielemagazin.de/filme/news/kinostarts-diese-filme-laufen-am-24-dezember-im-kino/56791">RADAR 724</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Vivaldis „Juditha triumphans“ als gefeierter Festhöhepunkt in Wien</title>
+  <link>https://radar724.de/posts/2026-12-24-morgens.html#artikel-7</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-24-morgens.html#artikel-7</guid>
+  <pubDate>Thu, 24 Dec 2026 06:41:00 +0100</pubDate>
+  <description>Das MusikTheater an der Wien präsentierte Vivaldis einziges überliefertes Oratorium konzertant — mit Julia Lezhneva, nach Publikums- und Presse-Echo ein Festhöhepunkt.</description>
+  <category>Kultur &amp; Medien</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://klassik-begeistert.de/die-mittwoch-presse-23-dezember-2026-klassik-begeistert-de-23-dezember-2026/">RADAR 724</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
 <item>
   <title>Update: Erste Weihnachts-Waffenruhe im Ukraine-Krieg ist in Kraft getreten</title>
   <link>https://radar724.de/posts/2026-12-23-nachts.html#artikel-1</link>
@@ -542,92 +629,6 @@
 <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
 <r724:quelle url="https://www.zeit.de/politik/ausland/2026-12/explosion-serbien-sprengstofffabrik-baric-russland-gxe">RADAR 724</r724:quelle>
 <r724:quelle url="https://www.euronews.com/2026/12/22/death-toll-from-serbian-explosives-factory-blasts-climbs-to-20-interior-minister-says">RADAR 724</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Update: Iran greift erneut US-Basis in Kuwait an und droht mit Vergeltung</title>
-<link>https://radar724.de/posts/2026-12-22-abends.html#artikel-2</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-22-abends.html#artikel-2</guid>
-<pubDate>Tue, 22 Dec 2026 18:45:11 +0100</pubDate>
-<description>Der Iran meldet einen erneuten Raketenangriff auf die US-Basis Ali al-Salem in Kuwait und droht nach einem tödlichen Drohnenangriff im Irak mit Vergeltung. Die kuwaitische Flugabwehr meldete Abfangerfolge, das US-Kommando schwieg zunächst.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html">RADAR 724</r724:quelle>
-<r724:quelle url="https://www.n-tv.de/politik/Iran-greift-erneut-US-Militaerbasis-in-Kuwait-an-id31670097.html">RADAR 724</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Antrittsbesuch in Mar-a-Lago: Eisenkot trifft erstmals Trump</title>
-<link>https://radar724.de/posts/2026-12-22-abends.html#artikel-3</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-22-abends.html#artikel-3</guid>
-<pubDate>Tue, 22 Dec 2026 18:45:11 +0100</pubDate>
-<description>Israels neuer Ministerpräsident Gadi Eisenkot trifft US-Präsident Donald Trump erstmals persönlich in Mar-a-Lago. Themen sind der Iran-Krieg, Gaza und Libanon; Eisenkot dämpfte die Erwartungen vorab.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.tagesschau.de/ausland/amerika/eisenkot-antrittsbesuch-bei-trump-100.html">RADAR 724</r724:quelle>
-<r724:quelle url="https://www.zdfheute.de/politik/ausland/trump-usa-eisenkot-iran-100.html">RADAR 724</r724:quelle>
-<r724:quelle url="https://www.timesofisrael.com/eisenkot-to-meet-trump-at-mar-a-lago-on-tuesday-in-whirlwind-visit/">RADAR 724</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Nach Telefonat mit Trump: Selenskyj erwartet baldige Patriot-Lieferung</title>
-<link>https://radar724.de/posts/2026-12-22-abends.html#artikel-4</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-22-abends.html#artikel-4</guid>
-<pubDate>Tue, 22 Dec 2026 18:45:11 +0100</pubDate>
-<description>Nach einem Telefonat mit Donald Trump rechnet Wolodymyr Selenskyj mit baldigen Patriot-Raketenlieferungen. Besprochen wurden außerdem ein Gefangenenaustausch und kurze Waffenruhen über die Weihnachtszeit.</description>
-<category>Weltgeschehen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://orf.at/stories/3437553/">RADAR 724</r724:quelle>
-<r724:quelle url="https://www.ukrinform.de/rubric-ato/4197970-selenskyj-nach-telefonat-mit-trump-patriotraketen-sollen-bald-an-ukraine-geliefert-werden.html">RADAR 724</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Weihnachtsrally nimmt Fahrt auf: DAX schließt 0,59 Prozent fester</title>
-<link>https://radar724.de/posts/2026-12-22-abends.html#artikel-5</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-22-abends.html#artikel-5</guid>
-<pubDate>Tue, 22 Dec 2026 18:45:11 +0100</pubDate>
-<description>Der DAX schließt 0,59 Prozent fester bei 25.939,93 Punkten und setzt die Weihnachtsrally fort. Autowerte und die Commerzbank führen, während SAP und Infineon nachgeben.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.finanzen.net/nachricht/aktien/optimismus-in-frankfurt-dax-beendet-den-dienstagshandel-in-der-gewinnzone-16129698">RADAR 724</r724:quelle>
-<r724:quelle url="https://business-panorama.de/news.php?newsid=6721622">RADAR 724</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Commerzbank-Vorstände bieten Rücktritt an: Weg frei für Neustart unter UniCredit</title>
-<link>https://radar724.de/posts/2026-12-22-abends.html#artikel-6</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-22-abends.html#artikel-6</guid>
-<pubDate>Tue, 22 Dec 2026 18:45:11 +0100</pubDate>
-<description>Commerzbank-Chefin Bettina Orlopp und drei weitere Vorstände bieten verbindliche Aufhebungsvereinbarungen an. Das Ergänzungsverlangen der UniCredit entfällt, der Weg für einen personellen Neustart unter dem italienischen Großaktionär ist frei.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.commerzbank.de/konzern/newsroom/pressemitteilungen/2026/2026-12-21-pm-aufhebungsvereinbarungen-de.pdf">RADAR 724</r724:quelle>
-<r724:quelle url="https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-vorstaende-ruecktritt-100.html">RADAR 724</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Vor Entscheidung Trumps: ASML warnt vor Folgen der US-Chip-Exportregeln</title>
-<link>https://radar724.de/posts/2026-12-22-abends.html#artikel-7</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-22-abends.html#artikel-7</guid>
-<pubDate>Tue, 22 Dec 2026 18:45:11 +0100</pubDate>
-<description>ASML warnt, die verschärften US-Chip-Exportregeln könnten die weltweite Halbleiterversorgung belasten. Das Kongress-Paket liegt nun bei Präsident Trump; die EU bedauert es, China kündigt Gegenmaßnahmen an.</description>
-<category>Wirtschaft &amp; Finanzen</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.zdfheute.de/newsticker/schlagzeilen-100.html">RADAR 724</r724:quelle>
-<r724:quelle url="https://de.qz.com/house-passes-ai-chip-export-controls-bill-trump-122126">RADAR 724</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Update: Booster gefangen — Starship steht vor nächtlichem Doppel-Fang</title>
-<link>https://radar724.de/posts/2026-12-22-abends.html#artikel-8</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-22-abends.html#artikel-8</guid>
-<pubDate>Tue, 22 Dec 2026 18:45:11 +0100</pubDate>
-<description>Nach dem Booster-Fang am Montag kehrt die obere Starship-Stufe am Dienstagabend zum Startturm zurück. Gelingt der Fang, wäre es die erste vollständige Rückholung beider Stufen einer Orbitalrakete in einer Mission.</description>
-<category>Space &amp; Forschung</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.satellitetoday.com/launch/2026/12/21/spacex-catches-super-heavy-booster-and-sends-starship-to-orbit/">RADAR 724</r724:quelle>
-<r724:quelle url="https://www.forschung-und-wissen.de/nachrichten/astronomie/spacix-wagt-mit-starship-flug-16-erstmals-eine-doppelte-turmlandung-133717654">RADAR 724</r724:quelle>
-<r724:quelle url="https://gizmodo.com/spacex-plans-to-retry-the-starship-double-catch-this-weekend-heres-how-to-watch-2000854162">RADAR 724</r724:quelle>
 <r724:ki>true</r724:ki>
 </item>
 </channel>
