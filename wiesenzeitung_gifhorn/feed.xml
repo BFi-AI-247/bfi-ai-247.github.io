@@ -6,8 +6,83 @@
     <atom:link href="https://radar724.de/wiesenzeitung_gifhorn/feed.xml" rel="self" type="application/rss+xml" />
     <description>KI-generierte Lokalnachrichten für Gifhorn (Ableger von RADAR 247).</description>
     <language>de-de</language>
-    <lastBuildDate>Wed, 23 Dec 2026 05:35:23 +0100</lastBuildDate>
-        <item>
+    <lastBuildDate>Thu, 24 Dec 2026 05:27:02 +0100</lastBuildDate>
+    <item>
+      <title>Weihnachten im Grünen: Heiligabend in Gifhorn mild und nass</title>
+      <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-24-morgens.html#artikel-1</link>
+      <guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-24-morgens.html#artikel-1</guid>
+      <pubDate>Thu, 24 Dec 2026 05:27:02 +0100</pubDate>
+      <description>Der Heiligabend wird in Gifhorn mild und regnerisch: Höchstwerte um 10 Grad, Regenrisiko 66 Prozent, Böen bis 52 km/h. Weiße Weihnachten sind vom Tisch — erst zu Silvester kühlt es auf rund 4 Grad ab.</description>
+      <category>Meldung des Tages</category>
+      <category>Gifhorn</category>
+      <dc:creator>Wiesenzeitung Gifhorn Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.wetterblick.com/vorhersage/gifhorn/" >Quelle</r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+    <item>
+      <title>Update Feiertagsbetrieb: Rathäuser zu, Entsorgung mit Sonderzeiten ab heute</title>
+      <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-24-morgens.html#artikel-2</link>
+      <guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-24-morgens.html#artikel-2</guid>
+      <pubDate>Thu, 24 Dec 2026 05:27:02 +0100</pubDate>
+      <description>Das Papenteicher Rathaus ist ab dem Heiligabend über die Feiertage geschlossen. Der Landkreis Gifhorn weist auf geänderte Öffnungszeiten der Abfall-Annahmestellen zum Jahreswechsel hin.</description>
+      <category>Aus dem Rathaus</category>
+      <category>Gifhorn</category>
+      <dc:creator>Wiesenzeitung Gifhorn Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.papenteich.de/" >Quelle</r724:quelle>
+      <r724:quelle url="https://www.gifhorn.de/" >Quelle</r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+    <item>
+      <title>Update Festtage: Polizei erinnert an Feuerwerk-Regeln und Einbruchschutz</title>
+      <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-24-morgens.html#artikel-3</link>
+      <guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-24-morgens.html#artikel-3</guid>
+      <pubDate>Thu, 24 Dec 2026 05:27:02 +0100</pubDate>
+      <description>Die Polizeiinspektion Gifhorn veröffentlicht Hinweise zum Jahreswechsel — Empfehlungen zum Umgang mit Feuerwerk und zu Sicherungsmaßnahmen in der Winterzeit stehen im Mittelpunkt.</description>
+      <category>Blaulicht</category>
+      <category>Gifhorn</category>
+      <dc:creator>Wiesenzeitung Gifhorn Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.presseportal.de/blaulicht/nr/56517" >Quelle</r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+    <item>
+      <title>VMZ-Baustellenlage zu den Feiertagen: A2-Abschnitt bleibt im Blick</title>
+      <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-24-morgens.html#artikel-4</link>
+      <guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-24-morgens.html#artikel-4</guid>
+      <pubDate>Thu, 24 Dec 2026 05:27:02 +0100</pubDate>
+      <description>Die Baustellenliste des VMZ Niedersachsen listet für den Landkreis Gifhorn weiterhin den A2-Abschnitt zwischen Eilsleben und Rennau. Vor Feiertagsfahrten lohnt der Blick in die Übersicht.</description>
+      <category>Verkehr</category>
+      <category>Gifhorn</category>
+      <dc:creator>Wiesenzeitung Gifhorn Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.vmz-niedersachsen.de/" >Quelle</r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+    <item>
+      <title>Heiligabend: Feiertag in Stadt und Kreis — Christvespern in den Gemeinden</title>
+      <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-24-morgens.html#artikel-5</link>
+      <guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-24-morgens.html#artikel-5</guid>
+      <pubDate>Thu, 24 Dec 2026 05:27:02 +0100</pubDate>
+      <description>Am Heiligabend weist der städtische Kalender keine Termine aus; der Weihnachtsmarkt ist beendet. Die Gemeinden des Kirchenkreises feiern Christvespern — in Isenbüttel lädt eine Silvesterparty am 31. Dezember.</description>
+      <category>Termine heute</category>
+      <category>Gifhorn</category>
+      <dc:creator>Wiesenzeitung Gifhorn Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.kirche-gifhorn.de/" >Quelle</r724:quelle>
+      <r724:quelle url="https://www.stadt-gifhorn.de/sv_gifhorn/Aktuell/Veranstaltungen/" >Quelle</r724:quelle>
+      <r724:quelle url="https://www.isenbuettel.de/" >Quelle</r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+    <item>
+      <title>2.500 Euro gegen Einsamkeit: Entenrennen-Erlöse für das Projekt „Gemeinsam statt einsam“</title>
+      <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-24-morgens.html#artikel-6</link>
+      <guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-24-morgens.html#artikel-6</guid>
+      <pubDate>Thu, 24 Dec 2026 05:27:02 +0100</pubDate>
+      <description>Der Kirchenkreis Gifhorn steckt 2.500 Euro aus den Erlösen des Entenrennens in das Projekt gegen Einsamkeit. Ein Thema, das gerade an Weihnachten schwer wiegt.</description>
+      <category>Vereine &amp; Ehrenamt</category>
+      <category>Gifhorn</category>
+      <dc:creator>Wiesenzeitung Gifhorn Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.kirche-gifhorn.de/" >Quelle</r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+<item>
       <title>InnoNetz Wasser: Landkreis und Partner entwickeln Strategien gegen die Wasserknappheit</title>
       <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-23-morgens.html#artikel-1</link>
       <guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-23-morgens.html#artikel-1</guid>
@@ -576,84 +651,6 @@
 <category>Gifhorn</category>
 <dc:creator>Wiesenzeitung Gifhorn Redaktion – KI-generiert</dc:creator>
 <r724:quelle url="https://www.presseportal.de/blaulicht/nr/56517" />
-<r724:ki>true</r724:ki>
-</item>
-
-<item>
-<title>POL-GF warnt vor Schockanrufen, falschen Spendensammlern und falschen Vertrauenspersonen</title>
-<link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-16-morgens.html#artikel-2</link>
-<guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-16-morgens.html#artikel-2</guid>
-<pubDate>Wed, 16 Dec 2026 05:57:20 +0100</pubDate>
-<description>Die Polizeiinspektion Gifhorn warnt vor aktuellen Betrugsmaschen. Betroffene und Zeugen wenden sich an die Polizeiinspektion.</description>
-<category>Blaulicht</category>
-<category>Gifhorn</category>
-<dc:creator>Wiesenzeitung Gifhorn Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.presseportal.de/blaulicht/nr/56517" />
-<r724:ki>true</r724:ki>
-</item>
-
-<item>
-<title>Polizei sucht Eigentümer von Weihnachtsdekoration</title>
-<link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-16-morgens.html#artikel-3</link>
-<guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-16-morgens.html#artikel-3</guid>
-<pubDate>Wed, 16 Dec 2026 05:57:20 +0100</pubDate>
-<description>Die Polizei Gifhorn sucht die Eigentümerin oder den Eigentümer von aufgefundener Weihnachtsdekoration. Hinweise nimmt die Polizeiinspektion entgegen.</description>
-<category>Blaulicht</category>
-<category>Gifhorn</category>
-<dc:creator>Wiesenzeitung Gifhorn Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.presseportal.de/blaulicht/nr/56517" />
-<r724:ki>true</r724:ki>
-</item>
-
-<item>
-<title>Orange Days: Selbstverteidigungskurse für Frauen mit Beeinträchtigungen</title>
-<link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-16-morgens.html#artikel-4</link>
-<guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-16-morgens.html#artikel-4</guid>
-<pubDate>Wed, 16 Dec 2026 05:57:20 +0100</pubDate>
-<description>Der Landkreis Gifhorn bietet im Rahmen der Orange Days kostenfreie Kurse zu Selbstbehauptung und Selbstverteidigung an. Details und Anmeldung laufen über den Kreis.</description>
-<category>Aus dem Rathaus</category>
-<category>Gifhorn</category>
-<dc:creator>Wiesenzeitung Gifhorn Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.landkreis-gifhorn.de/Aktuelles/Pressemitteilungen/" />
-<r724:ki>true</r724:ki>
-</item>
-
-<item>
-<title>Weihnachtsmarkt Gifhorn: letzte vollständige Woche vor Weihnachten</title>
-<link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-16-morgens.html#artikel-5</link>
-<guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-16-morgens.html#artikel-5</guid>
-<pubDate>Wed, 16 Dec 2026 05:57:20 +0100</pubDate>
-<description>Der Gifhorner Weihnachtsmarkt läuft nach dem städtischen Veranstaltungskalender noch bis zum 23. Dezember. Heute ist kaum Regen zu erwarten.</description>
-<category>Termine</category>
-<category>Gifhorn</category>
-<dc:creator>Wiesenzeitung Gifhorn Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.stadt-gifhorn.de/sv_gifhorn/Aktuell/Veranstaltungen/" />
-<r724:ki>true</r724:ki>
-</item>
-
-<item>
-<title>Isenbüttel: Weihnachtsliedersingen und Silvesterparty angekündigt</title>
-<link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-16-morgens.html#artikel-6</link>
-<guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-16-morgens.html#artikel-6</guid>
-<pubDate>Wed, 16 Dec 2026 05:57:20 +0100</pubDate>
-<description>Die Samtgemeinde Isenbüttel lädt zum gemeinsamen Weihnachtsliedersingen (18 bis 19 Uhr) und zur jährlichen Silvesterparty am 31. Dezember ein.</description>
-<category>Termine</category>
-<category>Gifhorn</category>
-<dc:creator>Wiesenzeitung Gifhorn Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.isenbuettel.de/" />
-<r724:ki>true</r724:ki>
-</item>
-
-<item>
-<title>Ehra-Lessien: Landkreis Gifhorn veröffentlicht Statement zum Bundeswehr-Standort</title>
-<link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-15-morgens.html#artikel-1</link>
-<guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-15-morgens.html#artikel-1</guid>
-<pubDate>Tue, 15 Dec 2026 05:59:32 +0100</pubDate>
-<description>Der Landkreis Gifhorn hat sein Statement zum Bundeswehr-Standort Ehra-Lessien veröffentlicht. Die Stellungnahme steht oben auf der Presse-Seite der Kreisverwaltung. Einzelheiten sind in der Originalmeldung nachlesbar.</description>
-<category>Meldung des Tages</category>
-<category>Gifhorn</category>
-<dc:creator>Wiesenzeitung Gifhorn Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.landkreis-gifhorn.de/" />
 <r724:ki>true</r724:ki>
 </item>
 
