@@ -6,7 +6,108 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Thu, 24 Dec 2026 19:07:00 +0100</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 23:51:00 +0100</lastBuildDate>
+<item>
+  <title>Update: Waffenruhe hält über Weihnachten — EU-Spitzen fordern Verlängerung bis zum 8. Januar</title>
+  <link>https://radar724.de/posts/2026-12-24-nachts.html#artikel-1</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-24-nachts.html#artikel-1</guid>
+  <pubDate>Thu, 24 Dec 2026 23:51:00 +0100</pubDate>
+  <description>Die Weihnachtswaffenruhe in der Ukraine hält nach ersten Berichten stand. Fünf EU-Regierungschefs samt Rats- und Kommissionspräsident fordern in einer gemeinsamen Erklärung eine vollständige Feuerpause bis zum 8. Januar — mit Überwachung und Prüfung von Verstößen.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-100.html"/>
+  <r724:quelle url="https://de.euronews.com/2026/12/24/ukraine-verbundete-fordern-verlangerung-weihnachtswaffenruhe-russland"/>
+  <r724:quelle url="https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-in-kraft-ukraine-krieg-russland-100.html"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>OpenAI verlangt für jeden Rechenlauf einen genehmigten Sicherheitsnachweis</title>
+  <link>https://radar724.de/posts/2026-12-24-nachts.html#artikel-2</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-24-nachts.html#artikel-2</guid>
+  <pubDate>Thu, 24 Dec 2026 23:51:00 +0100</pubDate>
+  <description>OpenAI macht Safety Cases zur Pflicht: Jeder Recherche-Job mit Inferenz-Rechenzeit braucht künftig einen genehmigten Sicherheitsnachweis, automatisch erzwungen über das System Control Room. Das Unternehmen räumt ein, dass die Forschung dadurch langsamer wird.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://openai.com/index/openai-safety-cases-update/"/>
+  <r724:quelle url="https://ai.info/daily/2026-12-24"/>
+  <r724:quelle url="https://decisioninsights.ai/openai-requires-safety-cases-before-research-jobs-run/"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Claude-Modelle ziehen in Microsoft-Office ein: Opus 5.6 und Sonnet 5.6 für Copilot, Word und Excel</title>
+  <link>https://radar724.de/posts/2026-12-24-nachts.html#artikel-3</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-24-nachts.html#artikel-3</guid>
+  <pubDate>Thu, 24 Dec 2026 23:51:00 +0100</pubDate>
+  <description>Microsoft rollt Claude Opus 5.6 und Sonnet 5.6 an Copilot-Nutzer aus, inklusive Word, Excel und PowerPoint. Zuvor waren die Anthropic-Modelle schon in GitHub Copilot und der Foundry-Plattform verfügbar.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-anthropics-claude-opus-5-6-and"/>
+  <r724:quelle url="https://9to5windows.com/claude-opus-56-and-sonnet-56-in-microsoft-copilot/"/>
+  <r724:quelle url="https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Angriff mit KI-Hilfe: Ivanti legt Cloud-Plattform für IT-Services still — Kunden sollen Zugangsdaten erneuern</title>
+  <link>https://radar724.de/posts/2026-12-24-nachts.html#artikel-4</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-24-nachts.html#artikel-4</guid>
+  <pubDate>Thu, 24 Dec 2026 23:51:00 +0100</pubDate>
+  <description>Nach einem Angriff mit KI-gestützten Werkzeugen hat Ivanti seine Cloud-Plattform für IT-Service-Management stillgelegt. Angreifer sollen an eine Datenbank mit Kunden-Zugangsdaten gelangt sein; Ivanti empfiehlt allen Kunden, Credentials zu erneuern.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"/>
+  <r724:quelle url="https://www.csoonline.com/article/4264675/ivanti-takes-itsm-cloud-service-offline-urges-customers-to-rotate-cr"/>
+  <r724:quelle url="https://www.scworld.com/news/ivanti-suspends-itsm-help-desk-cloud-service-after-suspicious-activity"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Tanker-Krieg im Golf: Angriffe auf Schiffe im Hormuz erreichen neuen Höchststand</title>
+  <link>https://radar724.de/posts/2026-12-24-nachts.html#artikel-5</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-24-nachts.html#artikel-5</guid>
+  <pubDate>Thu, 24 Dec 2026 23:51:00 +0100</pubDate>
+  <description>Im Golf eskaliert der Tanker-Krieg weiter: Ein Tanker und ein Frachter gerieten nach Treffern in Brand, die Revolutionsgarde meldete bis zu acht Angriffe an einem Tag. Die USA halten ihre Blockade iranischer Häfen aufrecht.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant"/>
+  <r724:quelle url="https://news.usni.org/2026/09/04/u-s-iran-trade-strikes-in-strait-of-hormuz-as-both-battle-on-social-media"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Explosion in Damaskus: Mindestens drei Tote im Stadtteil Mezzeh</title>
+  <link>https://radar724.de/posts/2026-12-24-nachts.html#artikel-6</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-24-nachts.html#artikel-6</guid>
+  <pubDate>Thu, 24 Dec 2026 23:51:00 +0100</pubDate>
+  <description>In Damaskus ist am Heiligabend ein Fahrzeug explodiert — mindestens drei Tote, sieben Verletzte im Stadtteil Mezzeh. Täter waren zunächst unklar.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus"/>
+  <r724:quelle url="https://www.euronews.com/2026/12/24/three-dead-seven-injured-in-damascus-taxi-explosion"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Kinshasa nach Starkregen: Mindestens 115 Tote — Behörden fürchten Cholera-Ausbruch</title>
+  <link>https://radar724.de/posts/2026-12-24-nachts.html#artikel-7</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-24-nachts.html#artikel-7</guid>
+  <pubDate>Thu, 24 Dec 2026 23:51:00 +0100</pubDate>
+  <description>Nach tagelangen Regenfällen sind in Kinshasa mindestens 115 Menschen gestorben, zwölf werden vermisst. Die Behörden warnen: Überflutete Latrinen und beschädigte Gesundheitsstationen könnten eine Cholera-Epidemie auslösen.</description>
+  <category>Klima &amp; Umwelt</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.abc.net.au/news/2026-12-25/kinshasa-congo-flooding/107536422"/>
+  <r724:quelle url="https://www.nbcnews.com/world/africa/least-115-people-killed-congo-days-flooding-capital-kinshasa-rcna616344"/>
+  <r724:quelle url="https://www.usnews.com/news/world/articles/2026-12-24/floods-kill-115-in-congos-capital-this-week-health-minis"/>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>El-Niño-Regenfälle: Todeszahl in Ecuador auf 19 gestiegen</title>
+  <link>https://radar724.de/posts/2026-12-24-nachts.html#artikel-8</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-24-nachts.html#artikel-8</guid>
+  <pubDate>Thu, 24 Dec 2026 23:51:00 +0100</pubDate>
+  <description>Durch El Niño verstärkte Regenfälle haben an Ecuads Küste mindestens 19 Menschen das Leben gekostet. Rettungskräfte suchen weiter nach Vermissten.</description>
+  <category>Klima &amp; Umwelt</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino"/>
+  <r724:quelle url="https://www.nbcnews.com/world/ecuador/ecuador-searches-missing-heavy-rains-turbocharged-el-nino-cause-deadly-rcna615542"/>
+  <r724:ki>true</r724:ki>
+</item>
 <item>
   <title>Update: Weihnachts-Waffenruhe weitgehend intakt — Selenskyj will Verlängerung, Peskow bremst</title>
   <link>https://radar724.de/posts/2026-12-24-abends.html#artikel-1</link>
@@ -525,102 +626,5 @@
   <r724:quelle url="https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-uebergangsteam-100.html" />
   <r724:ki>true</r724:ki>
 </item>
-<item>
-  <title>Update: Trump und Israels Premier Eisenkot wollen den Iran-Krieg vorerst ruhen lassen</title>
-  <link>https://radar724.de/posts/2026-12-23-mittags.html#artikel-5</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-23-mittags.html#artikel-5</guid>
-  <pubDate>Wed, 23 Dec 2026 12:35:00 +0100</pubDate>
-  <description>Beim ersten Treffen in Mar-a-Lago sagte Trump nach dem Gespräch, es gebe keinen unmittelbaren Plan für erneutes militärisches Vorgehen gegen Iran.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html" />
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Serbiens Studentenbewegung nominiert Ex-Notenbankchef Dejan Soskic als Regierungschef</title>
-  <link>https://radar724.de/posts/2026-12-23-mittags.html#artikel-6</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-23-mittags.html#artikel-6</guid>
-  <pubDate>Wed, 23 Dec 2026 12:35:00 +0100</pubDate>
-  <description>Der 59-jährige Wirtschaftsprofessor soll künftiger Ministerpräsident werden. Ein Wahltermin steht noch nicht fest.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/ausland/europa/serbien-ministerpraesident-100.html" />
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Clint Eastwood ist tot — der Regisseur und Schauspieler starb im Alter von 96 Jahren</title>
-  <link>https://radar724.de/posts/2026-12-23-mittags.html#artikel-7</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-23-mittags.html#artikel-7</guid>
-  <pubDate>Wed, 23 Dec 2026 12:35:00 +0100</pubDate>
-  <description>Der Oscar-prämierte Regisseur und Schauspieler starb friedlich auf seiner Ranch in Kalifornien. Seine Karriere spannte sich über acht Jahrzehnte.</description>
-  <category>Kultur &amp; Medien</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/kultur/clint-eastwood-gestorben-100.html" />
-  <r724:quelle url="https://abcnews.com/GMA/Culture/clint-eastwood-dead-96/story?id=17454733" />
-  <r724:quelle url="https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/" />
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Vor 60 Jahren kam „Zwei glorreiche Halunken“ in die Kinos — Sergio Leones Klassiker wird neu gewürdigt</title>
-  <link>https://radar724.de/posts/2026-12-23-mittags.html#artikel-8</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-23-mittags.html#artikel-8</guid>
-  <pubDate>Wed, 23 Dec 2026 12:35:00 +0100</pubDate>
-  <description>Sergio Leones Italowestern mit Clint Eastwood gilt als Genre-Klassiker. Die Musik von Ennio Morricone wurde weltberühmt.</description>
-  <category>Kultur &amp; Medien</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/kultur/60-jahre-glorreiche-halunken-western-100.html" />
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Intel sichert sich Milliardenzusagen für KI-Chips in China — Cloud-Riesen ByteDance, Alibaba und Tencent bestellen Crescent Island</title>
-<link>https://radar724.de/posts/2026-12-23-morgens.html#artikel-1</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-23-morgens.html#artikel-1</guid>
-<pubDate>Wed, 23 Dec 2026 06:50:30 +0100</pubDate>
-<description>ByteDance, Alibaba und Tencent sollen den Kauf von mehr als zwei Millionen Crescent-Island-KI-Chips von Intel zugesagt haben, ein Volumen von bis zu 22 Milliarden US-Dollar. Analysten verweisen auf Speicherkapazität und geringen Stromverbrauch der Chips. Nvidia gerät in China derweil zunehmend unter Druck.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://de.marketscreener.com/boerse-nachrichten/insider-intel-sichert-sich-in-china-milliarden-zusagen-fuer-ki-chips-ce7850d3df8ff426">RADAR 724</r724:quelle>
-<r724:quelle url="https://www.techtarget.com/news/intel-reportedly-lands-up-to-22b-in-china-ai-chip-commitments/886619/">RADAR 724</r724:quelle>
-<r724:quelle url="https://de.qz.com/intel-china-ai-chip-commitments-bytedance-alibaba-tencent-122226">RADAR 724</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>„Dunesday“ schreibt Kinogeschichte: „Avengers: Doomsday“ und „Dune 3“ brechen Startrekorde</title>
-<link>https://radar724.de/posts/2026-12-23-morgens.html#artikel-2</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-23-morgens.html#artikel-2</guid>
-<pubDate>Wed, 23 Dec 2026 06:50:30 +0100</pubDate>
-<description>Avengers: Doomsday spielte am Startwochenende 365 Millionen US-Dollar in Nordamerika ein — ein Rekord. Zusammen mit Dune: Part Three ergab sich das erfolgreichste Box-Office-Wochenende aller Zeiten. In Deutschland sahen 1,5 Millionen Besucher den Film, 21,7 Millionen Euro Einspielergebnis.</description>
-<category>Kultur &amp; Medien</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://kinocheck.de/news/t4y8n1/avengers-doomsday-und-dune-3-brechen-rekorde-so-erfolgreich-ist-dunesday">RADAR 724</r724:quelle>
-<r724:quelle url="https://www.kino.de/filme/kinocharts/">RADAR 724</r724:quelle>
-<r724:quelle url="https://www.moviepilot.de/news/avengers-doomsday-dune-3-kino-rekord-1166046">RADAR 724</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>S&amp;P stuft Nvidias Bonitätsnote herab — Vorwurf: Mängel in der Unternehmensführung</title>
-<link>https://radar724.de/posts/2026-12-23-morgens.html#artikel-3</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-23-morgens.html#artikel-3</guid>
-<pubDate>Wed, 23 Dec 2026 06:50:30 +0100</pubDate>
-<description>Die Ratingagentur S&amp;P senkte Nvidias Bonitätsnote um eine Stufe von AA auf AA- und gab einen negativen Ausblick. Begründet wurde der Schritt mit Mängeln in der Unternehmensführung. Die Aktie gab rund vier Prozent nach.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.n-tv.de/wirtschaft/der_boersen_tag/Der-Boersen-Tag-Mittwoch-23-Dezember-2026-id31673985.html">RADAR 724</r724:quelle>
-<r724:quelle url="https://www.spglobal.com/ratings/en/regulatory/article/-/view/sourceId/101725021">RADAR 724</r724:quelle>
-<r724:quelle url="https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html">RADAR 724</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-<item>
-<title>Digitale Brieftasche d-you startet am 2. Januar — BSI erwartet Cyberangriffe und formuliert Auflagen</title>
-<link>https://radar724.de/posts/2026-12-23-morgens.html#artikel-4</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-23-morgens.html#artikel-4</guid>
-<pubDate>Wed, 23 Dec 2026 06:50:30 +0100</pubDate>
-<description>Die freiwillige App für digitale Dokumente startet zum 2. Januar. Das BSI erhebt keine Einwände, erwartet aber Angriffe und hat Auflagen im niedrigen zweistelligen Bereich formuliert. Zunächst wird nur die mittlere von drei Sicherheitsstufen erreicht.</description>
-<category>Tech &amp; KI</category>
-<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-<r724:quelle url="https://www.ad-hoc-news.de/wirtschaft/d-you-startet-am-2-januar-trotz-erwarteter-cyberangriffe/70695577">RADAR 724</r724:quelle>
-<r724:quelle url="https://www.it-journal.de/224090-bsi-rechnet-mit-cyberangriffen-auf-digitale-brieftasche-des-bundes.html">RADAR 724</r724:quelle>
-<r724:ki>true</r724:ki>
-</item>
-</channel>
+  </channel>
 </rss>

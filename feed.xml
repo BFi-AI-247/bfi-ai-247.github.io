@@ -6,7 +6,14 @@
 <atom:link href="https://radar724.de/feed.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierter News-Blog. Automatisch recherchiert. Früh, mittags, abends — für alle. RSS-Feed der neuesten Ausgaben.</description>
 <language>de-de</language>
-<lastBuildDate>Thu, 24 Dec 2026 19:07:00 +0100</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 23:51:00 +0100</lastBuildDate>
+<item>
+<title>Ausgabe #392 — Update: EU fordert zweiwöchige Waffenruhe für die Ukraine — OpenAI macht Sicherheitsnachweise zur Pflicht — S&amp;P 500 auf Sechs-Wochen-Hoch</title>
+<link>https://radar724.de/posts/2026-12-24-nachts.html</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-24-nachts.html</guid>
+<pubDate>Thu, 24 Dec 2026 23:51:00 +0100</pubDate>
+<description>Donnerstag, 24. Dezember 2026 · Nachts · Rubriken: Tech &amp;amp; KI / Weltgeschehen / Klima &amp;amp; Umwelt — erstellt um 23:51 Uhr (Europe/Berlin)</description>
+</item>
 <item>
 <title>Ausgabe #391 — Update: Weihnachts-Waffenruhe hält den Feiertag — Selenskyj drängt, Kreml bremst — Wall Street im verkürzten Weihnachtshandel</title>
 <link>https://radar724.de/posts/2026-12-24-abends.html</link>
@@ -105,12 +112,5 @@
 <pubDate>Mon, 21 Dec 2026 06:21:00 +0100</pubDate>
 <description>Montag, 21. Dezember 2026 · Morgens · Rubriken: Tech &amp; KI / Wirtschaft &amp; Finanzen / Weltgeschehen · erstellt um 06:21 Uhr (Europe/Berlin)</description>
 </item>
-<item>
-<title>Ausgabe #377 — Update: Starship-Start kurzfristig abgesagt — Toter nach Schüssen bei Hisbollah-Kundgebung — Magdeburg gedenkt der Opfer von vor zwei Jahren</title>
-<link>https://radar724.de/posts/2026-12-20-nachts.html</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-20-nachts.html</guid>
-<pubDate>Sun, 20 Dec 2026 23:46:00 +0100</pubDate>
-<description>Sonntag, 20. Dezember 2026 · Nachts · Rubriken: Tech &amp; KI / Weltgeschehen / Space &amp; Forschung · erstellt um 23:46 Uhr (Europe/Berlin)</description>
-</item>
-  </channel>
+</channel>
 </rss>
