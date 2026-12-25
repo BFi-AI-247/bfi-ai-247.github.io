@@ -3,6 +3,12 @@
   "job": "RadarA",
   "laeufe": [
     {
+      "datum": "2026-12-25",
+      "ist_start": "2026-12-25T18:32:13+01:00",
+      "dauer_min": 7,
+      "status": "ok"
+    },
+    {
       "datum": "2026-12-24",
       "ist_start": "2026-12-24T19:00:18+01:00",
       "dauer_min": 8,
@@ -174,18 +180,6 @@
       "datum": "2026-11-23",
       "ist_start": "2026-11-23T18:52:50+01:00",
       "dauer_min": 9,
-      "status": "ok"
-    },
-    {
-      "datum": "2026-11-22",
-      "ist_start": "2026-11-22T18:33:39+01:00",
-      "dauer_min": 16,
-      "status": "ok"
-    },
-    {
-      "datum": "2026-11-21",
-      "ist_start": "2026-11-21T18:41:57+01:00",
-      "dauer_min": 14,
       "status": "ok"
     }
   ]
