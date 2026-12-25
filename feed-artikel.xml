@@ -6,8 +6,107 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Fri, 25 Dec 2026 18:35:00 +0100</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 23:10:13 +0100</lastBuildDate>
     <item>
+  <title>Update: Weihnachts-Waffenruhe in der Ukraine offiziell beendet — Front meldet Verstöße, das Hinterland erlebte ein ruhiges Fest</title>
+  <link>https://radar724.de/posts/2026-12-25-nachts.html#artikel-1</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-25-nachts.html#artikel-1</guid>
+  <pubDate>Fri, 25 Dec 2026 23:10:13 +0100</pubDate>
+  <description>Die Feuerpause über Weihnachten lief am Freitagabend aus. Dem Hinterland brachte sie weitgehende Ruhe, an der Front gab es weiterhin Angriffe und Tote. Moskau lehnt eine Verlängerung weiter ab.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-104.html">tagesschau.de</r724:quelle>
+  <r724:quelle url="https://www.swissinfo.ch/ger/weihnachts-waffenruhe-in-der-ukraine-beendet/92597576">SWI swissinfo.ch</r724:quelle>
+  <r724:quelle url="https://de.euronews.com/2026/12/25/russland-ukraine-streit-weihnachtswaffenruhe">Euronews</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Google testet KI-geschriebene Werbetexte oberhalb der Anzeigen in den AI Overviews</title>
+  <link>https://radar724.de/posts/2026-12-25-nachts.html#artikel-2</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-25-nachts.html#artikel-2</guid>
+  <pubDate>Fri, 25 Dec 2026 23:10:13 +0100</pubDate>
+  <description>In den KI-Antworten der Google-Suche testet das Unternehmen KI-Texte, die Werbetreibende oberhalb der Anzeigen zusammenfassen. Die Firmen können die Texte nicht bearbeiten.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://searchengineland.com/google-tests-detailed-ad-summaries-in-ai-overviews-504993">Search Engine Land</r724:quelle>
+  <r724:quelle url="https://adtestbench.com/de/news/2026-12-25/">adtestbench</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Mehrheit der Gen Z lehnt KI-Inhalte ab: Bain-Studie zeigt Anstieg der Verweigerung von 43 auf 53 Prozent</title>
+  <link>https://radar724.de/posts/2026-12-25-nachts.html#artikel-3</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-25-nachts.html#artikel-3</guid>
+  <pubDate>Fri, 25 Dec 2026 23:10:13 +0100</pubDate>
+  <description>53 Prozent der 18- bis 24-jährigen US-Amerikaner wollen mit KI-generierten Inhalten nichts zu tun haben — vor einem Jahr waren es 43 Prozent. Hauptgründe: Job- und Klimasorgen.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://gizmodo.com/young-people-oppose-ai-content-survey-2000856106">Gizmodo</r724:quelle>
+  <r724:quelle url="https://www.webpronews.com/53-of-young-americans-refuse-to-engage-with-ai-content/">WebProNews</r724:quelle>
+  <r724:quelle url="https://variety.com/2026/biz/news/majority-of-gen-z-anti-ai-content-bain-survey-finds-1236982471/">Variety</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>ChatGPT erzeugt jetzt Ton: Soundeffekte, Musik und Sprechstimmen für Videos — in allen Bezahl-Tarifen</title>
+  <link>https://radar724.de/posts/2026-12-25-nachts.html#artikel-4</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-25-nachts.html#artikel-4</guid>
+  <pubDate>Fri, 25 Dec 2026 23:10:13 +0100</pubDate>
+  <description>OpenAI stattet ChatGPT und Codex mit einer Tonerzeugung aus: Soundeffekte, Musik und synthetische Stimmen für Videos, in allen Bezahl-Tarifen. Stimmklone und Gesang bleiben ausgeschlossen.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex">OpenAI Help Center</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Finnland: Abgeschossenes Objekt war russischer Marschflugkörper — Kurs ging Richtung Waffendepot</title>
+  <link>https://radar724.de/posts/2026-12-25-nachts.html#artikel-5</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-25-nachts.html#artikel-5</guid>
+  <pubDate>Fri, 25 Dec 2026 23:10:13 +0100</pubDate>
+  <description>Der Grenzschutz bestätigt: Das über Zentralfinnland abgeschossene Objekt war ein russischer Marschflugkörper vom Typ KH-101. Präsident Stubb spricht von einem ernsten, aber nicht gezielten Vorfall.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html">tagesschau.de</r724:quelle>
+  <r724:quelle url="https://de.euronews.com/2026/12/25/finnland-abgeschossenes-objekt-wahrscheinlich-russischer-marschflugkorper">Euronews</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>EU blickt sorgenvoll auf das Superwahljahr 2027 — in Frankreich, Italien und Polen wird gewählt</title>
+  <link>https://radar724.de/posts/2026-12-25-nachts.html#artikel-6</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-25-nachts.html#artikel-6</guid>
+  <pubDate>Fri, 25 Dec 2026 23:10:13 +0100</pubDate>
+  <description>2027 wählen Frankreich, Italien und Polen. Brüssel stellt sich darauf ein, dass EU-kritische Kräfte stärker werden. Schon die Haushaltsverhandlungen stocken nach dem Regierungswechsel in Spanien.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html">tagesschau.de</r724:quelle>
+  <r724:quelle url="https://www.cep.eu/de/eu-themen/details/schicksalsjahr-2027.html">Centrum für europäische Politik</r724:quelle>
+  <r724:quelle url="https://www.t-online.de/nachrichten/ausland/eu/id_101569708/eu-superwahljahr-2027-so-verschieben-wahlen-europa">t-online</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>BepiColombo: Hitzeschild trennte sich doch nicht von der Sonde — ESA verspricht Update bis Mitte Januar</title>
+  <link>https://radar724.de/posts/2026-12-25-nachts.html#artikel-7</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-25-nachts.html#artikel-7</guid>
+  <pubDate>Fri, 25 Dec 2026 23:10:13 +0100</pubDate>
+  <description>Die ESA bestätigt: Der Hitzeschild des Japan-Orbiters «Mio» hat sich Mitte Dezember nicht wie geplant getrennt und hängt weiter an der Sonde. Das Fahrzeug ist sicher, ein Update ist bis Mitte Januar zugesagt.</description>
+  <category>Space &amp; Forschung</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury">ESA</r724:quelle>
+  <r724:quelle url="https://nasaspacenews.com/2026/12/bepicolombo-sunshield-stuck/">NASA Space News</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Curiosity überholt Opportunity: NASA-Rover jetzt das am längsten laufende Fahrzeug auf dem Mars — mit Selfie zum Rekord</title>
+  <link>https://radar724.de/posts/2026-12-25-nachts.html#artikel-8</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-25-nachts.html#artikel-8</guid>
+  <pubDate>Fri, 25 Dec 2026 23:10:13 +0100</pubDate>
+  <description>Am 23. Dezember übertraf der NASA-Rover Curiosity den Langlebigkeits-Rekord von Opportunity — 5.112 Marstage. Die NASA veröffentlichte zum Rekord ein neues Selfie des staubigen Rovers.</description>
+  <category>Space &amp; Forschung</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.jpl.nasa.gov/news/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/">NASA/JPL</r724:quelle>
+  <r724:quelle url="https://www.nationalgeographic.com/science/article/curiosity-longest-operating-rover-mars">National Geographic</r724:quelle>
+  <r724:quelle url="https://phys.org/news/2026-12-nasa-curiosity-mars-rover-longest.html">phys.org</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
     <title>Update: Weihnachts-Waffenruhe hält den zweiten Weihnachtstag — gemeinsame Überwachungsgruppe tagt, Moskau lehnt Verlängerung weiter ab</title>
     <link>https://radar724.de/posts/2026-12-25-abends.html#artikel-1</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-25-abends.html#artikel-1</guid>
@@ -18,7 +117,7 @@
     <r724:quelle url="https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html" />
     <r724:ki>true</r724:ki>
 </item>
-    <item>
+<item>
     <title>Virale «Haaröl-Werbung» mit Millionen Aufrufen war eine KI-Demo — kein Produkt, keine Kampagne</title>
     <link>https://radar724.de/posts/2026-12-25-abends.html#artikel-2</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-25-abends.html#artikel-2</guid>
@@ -30,7 +129,7 @@
     <r724:quelle url="https://magica.com/news/meta-muse-video-2-hair-oil-demo-goes-viral" />
     <r724:ki>true</r724:ki>
 </item>
-    <item>
+<item>
     <title>New York will «Housefishing» verbieten: Offenlegungspflicht für KI-bearbeitete Wohnungsfotos</title>
     <link>https://radar724.de/posts/2026-12-25-abends.html#artikel-3</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-25-abends.html#artikel-3</guid>
@@ -42,7 +141,7 @@
     <r724:quelle url="https://gothamist.com/news/mamdani-proposes-nyc-crackdown-on-ai-doctored-apartment-listing-photos" />
     <r724:ki>true</r724:ki>
 </item>
-    <item>
+<item>
     <title>Tagesrückblick: Feiertagsruhe an den Börsen — DAX schloss die Vorwoche mit 1,41 Prozent Plus, Wall Street legte im Kurzhandel nach</title>
     <link>https://radar724.de/posts/2026-12-25-abends.html#artikel-4</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-25-abends.html#artikel-4</guid>
@@ -55,7 +154,7 @@
     <r724:quelle url="https://www.streetinsider.com/Reuters/Wall+Street+ends+higher+on+Christmas+Eve+on+trade+optimism%2C+megacap+gains/27514280.html" />
     <r724:ki>true</r724:ki>
 </item>
-    <item>
+<item>
     <title>Gaza-Krieg überschattet die Mitternachtsmesse in Bethlehem — Kardinal Pizzaballa erinnert an das Leid im Gazastreifen</title>
     <link>https://radar724.de/posts/2026-12-25-abends.html#artikel-5</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-25-abends.html#artikel-5</guid>
@@ -67,7 +166,7 @@
     <r724:quelle url="https://apnews.com/article/christmas-eve-bethlehem-palestinians-israel-eisenkot-33ce245cdd17082c8544603ff3b6232a" />
     <r724:ki>true</r724:ki>
 </item>
-    <item>
+<item>
     <title>El Niño-Fluten in Südamerika: Paraguay ruft den Klimanotstand aus — Rekordpegel in Asunción</title>
     <link>https://radar724.de/posts/2026-12-25-abends.html#artikel-6</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-25-abends.html#artikel-6</guid>
@@ -78,7 +177,7 @@
     <r724:quelle url="https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html" />
     <r724:ki>true</r724:ki>
 </item>
-    <item>
+<item>
     <title>Update: Weihnachts-Waffenruhe übersteht den Weihnachtstag — Putin räumt «geringfügige Verstöße» ein, Moskau lehnt Verlängerung ab</title>
     <link>https://radar724.de/posts/2026-12-25-mittags.html#artikel-1</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-25-mittags.html#artikel-1</guid>
@@ -91,7 +190,7 @@
     <r724:quelle url="https://www.br.de/nachrichten/deutschland-welt/russland-ukraine-krieg-im-news-ticker-vom-21-bis-27-dezember,VeQn8Wq">www.br.de</r724:quelle>
     <r724:ki>true</r724:ki>
   </item>
-  <item>
+<item>
     <title>Sam Altman fordert eine US-Behörde für die mächtigsten KI-Systeme</title>
     <link>https://radar724.de/posts/2026-12-25-mittags.html#artikel-2</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-25-mittags.html#artikel-2</guid>
@@ -104,7 +203,7 @@
     <r724:quelle url="https://interestingengineering.com/ai-robotics/openai-ai-regulation-federal-agency">interestingengineering.com</r724:quelle>
     <r724:ki>true</r724:ki>
   </item>
-  <item>
+<item>
     <title>Mathematiker protestieren gegen kaum lesbare KI-Beweise aus dem Haus Anthropic</title>
     <link>https://radar724.de/posts/2026-12-25-mittags.html#artikel-3</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-25-mittags.html#artikel-3</guid>
@@ -117,7 +216,7 @@
     <r724:quelle url="https://osegi.com/de/levent-alpoge-anthropic-boykott-offener-brief">osegi.com</r724:quelle>
     <r724:ki>true</r724:ki>
   </item>
-  <item>
+<item>
     <title>ServiceNow ruft zum sofortigen Patchen auf: Zero-Day-Lücke in der KI-Plattform aktiv ausgenutzt</title>
     <link>https://radar724.de/posts/2026-12-25-mittags.html#artikel-4</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-25-mittags.html#artikel-4</guid>
@@ -130,7 +229,7 @@
     <r724:quelle url="https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-servicenow-ai-platform-could-allow-for-arbitrary-code-execution_2026-164">www.cisecurity.org</r724:quelle>
     <r724:ki>true</r724:ki>
   </item>
-  <item>
+<item>
     <title>Türkei: Journalistin Tuğba Tekerek nach 101 Tagen aus der Untersuchungshaft entlassen</title>
     <link>https://radar724.de/posts/2026-12-25-mittags.html#artikel-5</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-25-mittags.html#artikel-5</guid>
@@ -143,7 +242,7 @@
     <r724:quelle url="https://www.ggg.at/2026/12/25/tuerkei-kaos-gl-tekerek-freilassung-ankara/">www.ggg.at</r724:quelle>
     <r724:ki>true</r724:ki>
   </item>
-  <item>
+<item>
     <title>Peru: Zahl der Toten nach Erdrutsch in den Anden auf 64 gestiegen</title>
     <link>https://radar724.de/posts/2026-12-25-mittags.html#artikel-6</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-25-mittags.html#artikel-6</guid>
@@ -156,7 +255,7 @@
     <r724:quelle url="https://www.zdfheute.de/panorama/peru-opferzahl-erdrutsch-anden-100.html">www.zdfheute.de</r724:quelle>
     <r724:ki>true</r724:ki>
   </item>
-  <item>
+<item>
     <title>Trump lässt US-Militäreinsatz in Kuba offen — Entscheidung soll binnen Wochen fallen</title>
     <link>https://radar724.de/posts/2026-12-25-mittags.html#artikel-7</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-25-mittags.html#artikel-7</guid>
@@ -169,7 +268,7 @@
     <r724:quelle url="https://www.nau.ch/politik/international/trumps-entscheidung-zu-kuba-soll-in-wenigen-wochen-fallen-67219310">www.nau.ch</r724:quelle>
     <r724:ki>true</r724:ki>
   </item>
-  <item>
+<item>
     <title>ISS-Astronauten verbringen das Weihnachtsfest mit Außenreparatur — Einsatz bleibt unvollendet</title>
     <link>https://radar724.de/posts/2026-12-25-mittags.html#artikel-8</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-25-mittags.html#artikel-8</guid>
@@ -181,7 +280,7 @@
     <r724:quelle url="https://www.tagesschau.de/video/video-1706716.html">www.tagesschau.de</r724:quelle>
     <r724:ki>true</r724:ki>
   </item>
-  <item>
+<item>
     <title>NASA-Bild des Tages: Der «Himmlische Schneeengel» in der Sternentstehungsregion S106</title>
     <link>https://radar724.de/posts/2026-12-25-mittags.html#artikel-9</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-25-mittags.html#artikel-9</guid>
@@ -204,7 +303,7 @@
     <r724:quelle url="https://de.euronews.com/2026/12/24/ukraine-verbundete-fordern-verlangerung-weihnachtswaffenruhe-russland">de.euronews.com</r724:quelle>
     <r724:quelle url="https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-in-kraft-ukraine-krieg-russland-100.html">www.zdfheute.de</r724:quelle>
     <r724:ki>true</r724:ki>
-  </item><
+  </item>
 <item>
     <title>Z.ai veröffentlicht offene Gewichte für GLM-5.4 — 754-Milliarden-Modell mit Loop-Transformer</title>
     <link>https://radar724.de/posts/2026-12-25-morgens.html#artikel-2</link>
@@ -217,7 +316,7 @@
     <r724:quelle url="https://xerj.org/science/glm-5-4-open-weights">xerj.org</r724:quelle>
     <r724:quelle url="https://news.littlewolflabs.com/posts/2026-12-23-zai-glm-5-4-open-weights">news.littlewolflabs.com</r724:quelle>
     <r724:ki>true</r724:ki>
-  </item><
+  </item>
 <item>
     <title>Trump kündigt Unterschreibung des Chip-Exportgesetzes an — Peking droht mit Gegenmaßnahmen</title>
     <link>https://radar724.de/posts/2026-12-25-morgens.html#artikel-3</link>
@@ -230,7 +329,7 @@
     <r724:quelle url="https://www.abc.net.au/news/2026-12-25/here-s-what-s-in-the-china-chip-curbs-bill-trump-will-sign/107536620">www.abc.net.au</r724:quelle>
     <r724:quelle url="https://canary.rollcall.com/2026/12/21/chips-export-package-cleared-for-trumps-signature">canary.rollcall.com</r724:quelle>
     <r724:ki>true</r724:ki>
-  </item><
+  </item>
 <item>
     <title>Grok 4.8 verpasst Musks Zeitfenster — xAI-Dokumente führen noch Version 4.7</title>
     <link>https://radar724.de/posts/2026-12-25-morgens.html#artikel-4</link>
@@ -243,7 +342,7 @@
     <r724:quelle url="https://news.nakoda.ai/article/musk-grok-4-8-1-8-trillion-parameter-looped-model-beta-after-christmas">news.nakoda.ai</r724:quelle>
     <r724:quelle url="https://cellcog.ai/blog/grok-4-8-release-date/">cellcog.ai</r724:quelle>
     <r724:ki>true</r724:ki>
-  </item><
+  </item>
 <item>
     <title>Papst Leo XIV. verkündet Weihnachtsbotschaft und segnet «Urbi et Orbi»</title>
     <link>https://radar724.de/posts/2026-12-25-morgens.html#artikel-5</link>
@@ -256,7 +355,7 @@
     <r724:quelle url="https://www.zdf.de/video/gottesdienste/gottesdienste-104/weihnachten-in-rom-106">www.zdf.de</r724:quelle>
     <r724:quelle url="https://www.domradio.de/event/hochfest-der-geburt-des-herrn-und-urbi-et-orbi-2026-12-25">www.domradio.de</r724:quelle>
     <r724:ki>true</r724:ki>
-  </item><
+  </item>
 <item>
     <title>ARD-Weihnachtsmärchen «Die Prinzessin aus Glas» läuft heute Nachmittag im Ersten</title>
     <link>https://radar724.de/posts/2026-12-25-morgens.html#artikel-6</link>
@@ -269,7 +368,7 @@
     <r724:quelle url="https://www.mdr.de/presse/mediendossier-prinzessin-aus-glas-100.html">www.mdr.de</r724:quelle>
     <r724:quelle url="https://www.fernsehserien.de/sechs-auf-einen-streich/episodenguide/staffel-19/9461">www.fernsehserien.de</r724:quelle>
     <r724:ki>true</r724:ki>
-  </item><
+  </item>
 <item>
     <title>Feiertags-Streaming: Klassiker im TV, «Emily in Paris» Staffel 6 bei Netflix</title>
     <link>https://radar724.de/posts/2026-12-25-morgens.html#artikel-7</link>
@@ -282,7 +381,7 @@
     <r724:quelle url="https://www.moviepilot.de/news/weihnachtsfilme-2026-netflix-amazon-disney+-1165516">www.moviepilot.de</r724:quelle>
     <r724:quelle url="https://www.sortiraparis.com/de/was-zu-tun-in-paris/kino-serien/guides/313146-streaming-vom-25-bis-27-dezember-2026-die-neuheiten-die-man-an-weihnachten-sehen-sollte">www.sortiraparis.com</r724:quelle>
     <r724:ki>true</r724:ki>
-  </item><
+  </item>
 <item>
   <title>Update: Waffenruhe hält über Weihnachten — EU-Spitzen fordern Verlängerung bis zum 8. Januar</title>
   <link>https://radar724.de/posts/2026-12-24-nachts.html#artikel-1</link>
@@ -295,7 +394,7 @@
   <r724:quelle url="https://de.euronews.com/2026/12/24/ukraine-verbundete-fordern-verlangerung-weihnachtswaffenruhe-russland"/>
   <r724:quelle url="https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-in-kraft-ukraine-krieg-russland-100.html"/>
   <r724:ki>true</r724:ki>
-</item><
+</item>
 <item>
   <title>OpenAI verlangt für jeden Rechenlauf einen genehmigten Sicherheitsnachweis</title>
   <link>https://radar724.de/posts/2026-12-24-nachts.html#artikel-2</link>
@@ -308,7 +407,7 @@
   <r724:quelle url="https://ai.info/daily/2026-12-24"/>
   <r724:quelle url="https://decisioninsights.ai/openai-requires-safety-cases-before-research-jobs-run/"/>
   <r724:ki>true</r724:ki>
-</item><
+</item>
 <item>
   <title>Claude-Modelle ziehen in Microsoft-Office ein: Opus 5.6 und Sonnet 5.6 für Copilot, Word und Excel</title>
   <link>https://radar724.de/posts/2026-12-24-nachts.html#artikel-3</link>
@@ -321,7 +420,7 @@
   <r724:quelle url="https://9to5windows.com/claude-opus-56-and-sonnet-56-in-microsoft-copilot/"/>
   <r724:quelle url="https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/"/>
   <r724:ki>true</r724:ki>
-</item><
+</item>
 <item>
   <title>Angriff mit KI-Hilfe: Ivanti legt Cloud-Plattform für IT-Services still — Kunden sollen Zugangsdaten erneuern</title>
   <link>https://radar724.de/posts/2026-12-24-nachts.html#artikel-4</link>
@@ -334,7 +433,7 @@
   <r724:quelle url="https://www.csoonline.com/article/4264675/ivanti-takes-itsm-cloud-service-offline-urges-customers-to-rotate-cr"/>
   <r724:quelle url="https://www.scworld.com/news/ivanti-suspends-itsm-help-desk-cloud-service-after-suspicious-activity"/>
   <r724:ki>true</r724:ki>
-</item><
+</item>
 <item>
   <title>Tanker-Krieg im Golf: Angriffe auf Schiffe im Hormuz erreichen neuen Höchststand</title>
   <link>https://radar724.de/posts/2026-12-24-nachts.html#artikel-5</link>
@@ -346,7 +445,7 @@
   <r724:quelle url="https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant"/>
   <r724:quelle url="https://news.usni.org/2026/09/04/u-s-iran-trade-strikes-in-strait-of-hormuz-as-both-battle-on-social-media"/>
   <r724:ki>true</r724:ki>
-</item><
+</item>
 <item>
   <title>Explosion in Damaskus: Mindestens drei Tote im Stadtteil Mezzeh</title>
   <link>https://radar724.de/posts/2026-12-24-nachts.html#artikel-6</link>
@@ -358,7 +457,7 @@
   <r724:quelle url="https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus"/>
   <r724:quelle url="https://www.euronews.com/2026/12/24/three-dead-seven-injured-in-damascus-taxi-explosion"/>
   <r724:ki>true</r724:ki>
-</item><
+</item>
 <item>
   <title>Kinshasa nach Starkregen: Mindestens 115 Tote — Behörden fürchten Cholera-Ausbruch</title>
   <link>https://radar724.de/posts/2026-12-24-nachts.html#artikel-7</link>
@@ -371,7 +470,7 @@
   <r724:quelle url="https://www.nbcnews.com/world/africa/least-115-people-killed-congo-days-flooding-capital-kinshasa-rcna616344"/>
   <r724:quelle url="https://www.usnews.com/news/world/articles/2026-12-24/floods-kill-115-in-congos-capital-this-week-health-minis"/>
   <r724:ki>true</r724:ki>
-</item><
+</item>
 <item>
   <title>El-Niño-Regenfälle: Todeszahl in Ecuador auf 19 gestiegen</title>
   <link>https://radar724.de/posts/2026-12-24-nachts.html#artikel-8</link>
@@ -383,7 +482,7 @@
   <r724:quelle url="https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino"/>
   <r724:quelle url="https://www.nbcnews.com/world/ecuador/ecuador-searches-missing-heavy-rains-turbocharged-el-nino-cause-deadly-rcna615542"/>
   <r724:ki>true</r724:ki>
-</item><
+</item>
 <item>
   <title>Update: Weihnachts-Waffenruhe weitgehend intakt — Selenskyj will Verlängerung, Peskow bremst</title>
   <link>https://radar724.de/posts/2026-12-24-abends.html#artikel-1</link>
@@ -395,7 +494,7 @@
   <r724:quelle url="https://brf.be/international/2136155/">RADAR 724</r724:quelle>
   <r724:quelle url="https://www.swissinfo.ch/ger/selenskyj-schl%C3%A4gt-verl%C3%A4ngerung-der-waffenruhe-vor/92592720">RADAR 724</r724:quelle>
   <r724:ki>true</r724:ki>
-</item><
+</item>
 <item>
   <title>Niederlande: Gericht verbietet Verkauf von Meta-Brillen — Datenschutz vor Kamerabrille</title>
   <link>https://radar724.de/posts/2026-12-24-abends.html#artikel-2</link>
@@ -406,7 +505,7 @@
   <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
   <r724:quelle url="https://www.tagesschau.de/ausland/europa/niederlande-meta-glasses-100.html">RADAR 724</r724:quelle>
   <r724:ki>true</r724:ki>
-</item><
+</item>
 <item>
   <title>Nvidia rüstet sich für den Ernstfall: Übergangsteam für die Zeit nach Huang</title>
   <link>https://radar724.de/posts/2026-12-24-abends.html#artikel-3</link>
@@ -417,7 +516,7 @@
   <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
   <r724:quelle url="https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-uebergangsteam-100.html">RADAR 724</r724:quelle>
   <r724:ki>true</r724:ki>
-</item><
+</item>
 <item>
   <title>Feiertagsruhiges Börsen-Jahresende: Frankfurt bleibt zu, Wall Street handelt verkürzt</title>
   <link>https://radar724.de/posts/2026-12-24-abends.html#artikel-4</link>
@@ -429,7 +528,7 @@
   <r724:quelle url="https://www.deraktionaer.de/artikel/indizes/boerse-an-weihnachten-und-silvester-2026-handelszeiten-im-ueberblick-20478488.html">RADAR 724</r724:quelle>
   <r724:quelle url="https://www.aktiencheck.de/artikel/boerse-an-weihnachten-wann-dax-dow-jones-und-nasdaq-handeln">RADAR 724</r724:quelle>
   <r724:ki>true</r724:ki>
-</item><
+</item>
 <item>
   <title>Ukrainische Angriffe zeigen Wirkung: Russlands Ölförderung auf tiefstem Stand seit 17 Jahren</title>
   <link>https://radar724.de/posts/2026-12-24-abends.html#artikel-5</link>
@@ -441,7 +540,7 @@
   <r724:quelle url="https://www.tagesschau.de/wirtschaft/energie/russland-oelfoerderung-100.html">RADAR 724</r724:quelle>
   <r724:quelle url="https://orf.at/stories/3444251/">RADAR 724</r724:quelle>
   <r724:ki>true</r724:ki>
-</item><
+</item>
 <item>
   <title>Pakistan: Mindestens 27 Tote bei Selbstmordanschlag auf Trauergesellschaft</title>
   <link>https://radar724.de/posts/2026-12-24-abends.html#artikel-6</link>
@@ -452,7 +551,7 @@
   <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
   <r724:quelle url="https://www.srf.ch/news/international/pakistan-mindestens-27-tote-bei-selbstmordanschlag-in-pakistan">RADAR 724</r724:quelle>
   <r724:ki>true</r724:ki>
-</item><
+</item>
 <item>
   <title>Historischer Personalwechsel: Catherine Pollard führt ab Neujahr die Vereinten Nationen</title>
   <link>https://radar724.de/posts/2026-12-24-abends.html#artikel-7</link>
@@ -463,7 +562,7 @@
   <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
   <r724:quelle url="https://www.un.org/en/desa-en/un-general-assembly-appoints-catherine-pollard-caretaker-secretary-general">RADAR 724</r724:quelle>
   <r724:ki>true</r724:ki>
-</item><
+</item>
 <item>
   <title>Update: Waffenruhe hält ersten Vormittag durch — Selenskyj plädiert für zwei Wochen Ruhe</title>
   <link>https://radar724.de/posts/2026-12-24-mittags.html#artikel-1</link>
@@ -476,7 +575,7 @@
   <r724:quelle url="https://www.br.de/nachrichten/meldung/weihnachts-waffenruhe-in-der-ukraine-hat-begonnen,300837aeb">RADAR 724</r724:quelle>
   <r724:quelle url="https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-in-kraft-ukraine-krieg-russland-100.html">RADAR 724</r724:quelle>
   <r724:ki>true</r724:ki>
-</item><
+</item>
 <item>
   <title>Anthropic veröffentlicht KI-Fund-Katalog und zahlt bis zu 100 Millionen Dollar für Biologie-Prüfungen</title>
   <link>https://radar724.de/posts/2026-12-24-mittags.html#artikel-2</link>
@@ -489,7 +588,7 @@
   <r724:quelle url="https://qz.com/anthropic-ai-biology-catalog-grants-conjectures-121826">RADAR 724</r724:quelle>
   <r724:quelle url="https://tech.yahoo.com/ai/claude/articles/anthropic-offers-scientists-100-million-182036747.html">RADAR 724</r724:quelle>
   <r724:ki>true</r724:ki>
-</item><
+</item>
 <item>
   <title>Meta bringt Muse Glimmer 1.5: offenes 30-Milliarden-Modell für Agenten auf dem eigenen Rechner</title>
   <link>https://radar724.de/posts/2026-12-24-mittags.html#artikel-3</link>
@@ -501,7 +600,7 @@
   <r724:quelle url="https://research.meta.ai/blog/muse-glimmer-1-5">RADAR 724</r724:quelle>
   <r724:quelle url="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B">RADAR 724</r724:quelle>
   <r724:ki>true</r724:ki>
-</item><
+</item>
 <item>
   <title>Handelspause verlängert: USA und China geben sich bis Juli Zeit</title>
   <link>https://radar724.de/posts/2026-12-24-mittags.html#artikel-4</link>
@@ -514,7 +613,7 @@
   <r724:quelle url="https://www.br.de/nachrichten/meldung/usa-und-china-verlaengern-stillhalteabkommen-im-handelsstreit%2C300837bdd">RADAR 724</r724:quelle>
   <r724:quelle url="https://de.marketscreener.com/boerse-nachrichten/usa-und-china-verlaengern-handelspause-trotz-chipstreit-um-sechs-monate-ce7959dad18df62d">RADAR 724</r724:quelle>
   <r724:ki>true</r724:ki>
-</item><
+</item>
 <item>
   <title>Bolivien: Nach fast zwei Tagen kommen Bergleute aus überfluteter Goldmine ans Licht</title>
   <link>https://radar724.de/posts/2026-12-24-mittags.html#artikel-5</link>
@@ -527,107 +626,5 @@
   <r724:quelle url="https://www.derstandard.at/story/3000000355843/bolivien-26-bergleute-aus-252berfluteter-goldmine-gerettet">RADAR 724</r724:quelle>
   <r724:quelle url="https://www.rtl.de/news/bolivien-26-bergleute-nach-sturzflut-aus-goldmine-gerettet-id31677397.html">RADAR 724</r724:quelle>
   <r724:ki>true</r724:ki>
-</item><
-<item>
-  <title>Historischer ESA-Beschluss: Europa will mit eigener Kapsel und eigener Rakete ins All</title>
-  <link>https://radar724.de/posts/2026-12-24-mittags.html#artikel-6</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-24-mittags.html#artikel-6</guid>
-  <pubDate>Thu, 24 Dec 2026 12:12:00 +0100</pubDate>
-  <description>Der ESA-Ministerrat in Rom hat erste Gelder für ein eigenes europäisches Bemannungssystem freigegeben: Bis 2036 sollen eigene Kapsel und Trägerrakete Astronauten unabhängig ins All bringen.</description>
-  <category>Space &amp; Forschung</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/ausland/europa/esa-raumfahrt-europa-100.html">RADAR 724</r724:quelle>
-  <r724:quelle url="https://www.heise.de/news/Historischer-Tag-Europa-will-eigenstaendig-ins-All-fliegen-11564472.html">RADAR 724</r724:quelle>
-  <r724:quelle url="https://www.forschung-und-wissen.de/nachrichten/astronomie/esa-will-astronauten-erstmals-in-einer-eigenen-kapsel-ins-all-schicken-133717540">RADAR 724</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item><
-<item>
-  <title>Virtueller Rundflug über Aram Chaos: DLR feiert 23 Jahre deutsche Marskamera</title>
-  <link>https://radar724.de/posts/2026-12-24-mittags.html#artikel-7</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-24-mittags.html#artikel-7</guid>
-  <pubDate>Thu, 24 Dec 2026 12:12:00 +0100</pubDate>
-  <description>Das DLR hat einen virtuellen Rundflug über Aram Chaos veröffentlicht, erstellt aus Daten der deutschen Marskamera HRSC, die seit bald 23 Jahren an Bord der ESA-Sonde Mars Express unterwegs ist.</description>
-  <category>Space &amp; Forschung</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.dlr.de/de/aktuelles/nachrichten/2026/einmal-rund-um-den-krater-aram-chaos-auf-dem-mars">RADAR 724</r724:quelle>
-  <r724:quelle url="https://www.esa.int/media/fly-around-aram-chaos-with-mars-express-b-roll">RADAR 724</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item><
-<item>
-  <title>Update: Erste Stunden unter Weihnachts-Waffenruhe — Kiew und Moskau warnen einander</title>
-  <link>https://radar724.de/posts/2026-12-24-morgens.html#artikel-1</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-24-morgens.html#artikel-1</guid>
-  <pubDate>Thu, 24 Dec 2026 06:41:00 +0100</pubDate>
-  <description>Die erste von drei 48-Stunden-Feuerpausen im Ukraine-Krieg ist in Kraft. Beide Seiten drohen sich gegenseitig; zuvor hatte Russland die Ukraine massiv angegriffen.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/ausland/europa/russland-ukraine-waffenruhe-114.html">RADAR 724</r724:quelle>
-  <r724:quelle url="https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-in-kraft-ukraine-krieg-russland-100.html">RADAR 724</r724:quelle>
-  <r724:quelle url="https://www.mdr.de/nachrichten/welt/osteuropa/politik/russland-krieg-ukraine-rueckeroberung-schlacht-donbass-krim-bruecke-,ukraine-news-kw-52-100.html">RADAR 724</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item><
-<item>
-  <title>Anthropic startet Claude Opus 5.6 und Sonnet 5.6 — stärker bei Coding und Analyse</title>
-  <link>https://radar724.de/posts/2026-12-24-morgens.html#artikel-2</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-24-morgens.html#artikel-2</guid>
-  <pubDate>Thu, 24 Dec 2026 06:41:00 +0100</pubDate>
-  <description>Anthropic veröffentlicht Opus 5.6 und Sonnet 5.6 zum Preis der Vorgänger. Opus 5.6 ist laut Anbieter deutlich besser bei visuellen und räumlichen Aufgaben.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">RADAR 724</r724:quelle>
-  <r724:quelle url="https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-aws/">RADAR 724</r724:quelle>
-  <r724:quelle url="https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6">RADAR 724</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item><
-<item>
-  <title>Red-Team im Haus: METR-Prüfer konnten die Kontrolle über Anthropic-Agenten austricksen</title>
-  <link>https://radar724.de/posts/2026-12-24-morgens.html#artikel-3</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-24-morgens.html#artikel-3</guid>
-  <pubDate>Thu, 24 Dec 2026 06:41:00 +0100</pubDate>
-  <description>Eingebettete METR-Forscher schleusten 861 simulierte Angriffe in Anthropics Live-Monitoring ein — keiner wurde erkannt. Einen echten Missbrauchsversuch gab es nach Angaben beider Seiten nicht.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/">RADAR 724</r724:quelle>
-  <r724:quelle url="https://metr.org/anthropic-control-assessment-dec-2026.pdf">RADAR 724</r724:quelle>
-  <r724:quelle url="https://aibriefs.news/ai-news-today">RADAR 724</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item><
-<item>
-  <title>Mistral veröffentlicht offene Gewichte: Mistral 5 Nano und Flash im Preview</title>
-  <link>https://radar724.de/posts/2026-12-24-morgens.html#artikel-4</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-24-morgens.html#artikel-4</guid>
-  <pubDate>Thu, 24 Dec 2026 06:41:00 +0100</pubDate>
-  <description>Mistral veröffentlicht zwei offene Modelle, entwickelt mit NVIDIA: Nano läuft auf einer einzelnen Hopper-GPU, Flash bietet 422 Milliarden Parameter.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://mistral.ai/news/mistral-5/">RADAR 724</r724:quelle>
-  <r724:quelle url="https://aibriefs.news/ai-news-today">RADAR 724</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item><
-<item>
-  <title>Papst Leo XIV. vor dem Fest: Krippe betrachten, Christmette um 22 Uhr</title>
-  <link>https://radar724.de/posts/2026-12-24-morgens.html#artikel-5</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-24-morgens.html#artikel-5</guid>
-  <pubDate>Thu, 24 Dec 2026 06:41:00 +0100</pubDate>
-  <description>Bei der letzten Generalaudienz vor Weihnachten lud Papst Leo XIV. zur Krippen-Betrachtung ein. Am Heiligabend feiert er um 22 Uhr die Christmette im Petersdom.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.vaticannews.va/de/papst/news/2026-12/papst-leo-an-die-glaubigen-frohe-weihnachten.html">RADAR 724</r724:quelle>
-  <r724:quelle url="https://www.domradio.de/artikel/papst-spricht-ueber-den-kern-der-botschaft-von-weihnachten">RADAR 724</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item><
-<item>
-  <title>Kinostart am Heiligabend: Von „Kochschule Schwarz“ bis zur Comédie-Française-Komödie</title>
-  <link>https://radar724.de/posts/2026-12-24-morgens.html#artikel-6</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-24-morgens.html#artikel-6</guid>
-  <pubDate>Thu, 24 Dec 2026 06:41:00 +0100</pubDate>
-  <description>Zum Heiligabend starten mehrere Filme in deutschen Kinos, darunter das NS-Zeitdrama „Kochschule Schwarz“ und eine Komödie über eine Produktion an der Comédie-Française.</description>
-  <category>Kultur &amp; Medien</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.kino-zeit.de/filme/filmstarts/2026-12-24">RADAR 724</r724:quelle>
-  <r724:quelle url="https://www.bestekinos.de/neu-im-kino/2026-12-24">RADAR 724</r724:quelle>
-  <r724:quelle url="https://www.spielemagazin.de/filme/news/kinostarts-diese-filme-laufen-am-24-dezember-im-kino/56791">RADAR 724</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-  </channel>
+</item>  </channel>
 </rss>
