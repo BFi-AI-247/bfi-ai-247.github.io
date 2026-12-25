@@ -590,3 +590,4 @@ borkum_kurier/posts/2026-12-24-morgens.html
 idstein/posts/2026-12-24-morgens.html
 posts/2026-12-24-abends.html
 posts/2026-12-24-nachts.html
+posts/2026-12-25-mittags.html
