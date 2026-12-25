@@ -6,7 +6,14 @@
 <atom:link href="https://radar724.de/feed.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierter News-Blog. Automatisch recherchiert. Früh, mittags, abends — für alle. RSS-Feed der neuesten Ausgaben.</description>
 <language>de-de</language>
-<lastBuildDate>Fri, 25 Dec 2026 12:51:43 +0100</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 18:35:00 +0100</lastBuildDate>
+      <item>
+    <title>Ausgabe #395 — Update: Weihnachts-Waffenruhe übersteht den zweiten Feiertag — virale KI-«Werbung» war nur eine Demo — Börsenruhe über das Fest</title>
+    <link>https://radar724.de/posts/2026-12-25-abends.html</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-25-abends.html</guid>
+    <description>Freitag, 25.12.2026 · Abends · erstellt um 18:32 Uhr (Europe/Berlin)</description>
+    <pubDate>Fri, 25 Dec 2026 18:32:00 +0100</pubDate>
+  </item>
       <item>
     <title>Ausgabe #394 — Update: Waffenruhe hält den Weihnachtstag — Altman will staatliche KI-Aufsicht — Astronauten reparieren die ISS</title>
     <link>https://radar724.de/posts/2026-12-25-mittags.html</link>
@@ -93,11 +100,5 @@
 <guid isPermaLink="true">https://radar724.de/posts/2026-12-22-morgens.html</guid>
 <pubDate>Tue, 22 Dec 2026 07:01:00 +0100</pubDate>
 <description>Dienstag, 22. Dezember 2026 · Morgens · Rubriken: Tech &amp; KI / Wirtschaft &amp; Finanzen / Kultur &amp; Medien · erstellt um 07:01 Uhr (Europe/Berlin)</description>
-</item><item>
-<title>Ausgabe #380 — Weihnachtsrally: DAX schließt fester — Trump stellt 17 Parteikritiker an den Pranger — Züge rollen wieder über die Krim-Brücke</title>
-<link>https://radar724.de/posts/2026-12-21-abends.html</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-21-abends.html</guid>
-<pubDate>Mon, 21 Dec 2026 19:04:00 +0100</pubDate>
-<description>Montag, 21. Dezember 2026 · Abends · Rubriken: Tech &amp; KI / Wirtschaft &amp; Finanzen / Weltgeschehen · erstellt um 19:04 Uhr (Europe/Berlin)</description>
-</item>  </channel>
+  </channel>
 </rss>
