@@ -6,8 +6,120 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Sat, 26 Dec 2026 18:17:02 +0100</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 23:56:27 +0100</lastBuildDate>
+                <item>
+  <title>Update: Israel erwartet erneut Proteste gegen Eisenkots Regierung — 136 frühere Abgeordnete warnen vor Bürgerkrieg</title>
+  <link>https://radar724.de/posts/2026-12-26-nachts.html#artikel-1</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-nachts.html#artikel-1</guid>
+  <pubDate>Sat, 26 Dec 2026 23:56:27 +0100</pubDate>
+  <description>In Tel Aviv rüstet die Polizei für neue Proteste gegen Premier Eisenkot auf. 136 frühere Abgeordnete warnen vor einem Bürgerkrieg, Netanjahu hält an seinem Konfrontationskurs fest — Eisenkot beruft den Sicherheitsrat zu einer Sondersitzung ein.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/ausland/asien/israel-proteste-regierung-108.html">tagesschau</r724:quelle>
+    <r724:quelle url="https://www.derstandard.de/story/3000000355952/auseinandersetzungen-bei-protesten-gegen-regierung-in-israel">derStandard</r724:quelle>
+    <r724:quelle url="https://www.usnews.com/news/world/articles/2026-12-26/israeli-leader-warns-against-immediate-threat-as-latest-anti-government-protest-begins">US News</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
         <item>
+  <title>Digitalminister Wildberger warnt vor KI-Abhängigkeit von den USA und China — und rät jungen Menschen zu Handwerk und Pflege</title>
+  <link>https://radar724.de/posts/2026-12-26-nachts.html#artikel-2</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-nachts.html#artikel-2</guid>
+  <pubDate>Sat, 26 Dec 2026 23:56:27 +0100</pubDate>
+  <description>Bundesdigitalminister Wildberger warnt im Kölner Stadt-Anzeiger-Interview vor KI-Abhängigkeit von den USA und China, kritisiert Überregulierung und rät jungen Menschen zu Berufen in Handwerk und Pflege.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/inland/innenpolitik/wildberger-ki-regulierung-100.html">tagesschau</r724:quelle>
+    <r724:quelle url="https://www.br.de/nachrichten/deutschland-welt/ki-boom-wildberger-raet-jungen-menschen-zu-handwerksberufen,Vet5le6">BR24</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+        <item>
+  <title>OpenAI startet Skydive: ChatGPT steuert den Mac per Stimme — für Pro-Kunden in Europa bleibt das Feature vorerst außen vor</title>
+  <link>https://radar724.de/posts/2026-12-26-nachts.html#artikel-3</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-nachts.html#artikel-3</guid>
+  <pubDate>Sat, 26 Dec 2026 23:56:27 +0100</pubDate>
+  <description>OpenAIs neues Feature Skydive lässt ChatGPT den Mac per Stimme steuern — auch bevor der Befehl endet. Für Pro-Kunden im EWR, UK und der Schweiz bleibt es vorerst gesperrt, Business-Premium-Nutzer erhalten es weltweit.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows">OpenAI</r724:quelle>
+    <r724:quelle url="https://www.techrepublic.com/article/news-openai-skydive-chatgpt-mac-voice-control/">TechRepublic</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+        <item>
+  <title>Prognose 2027: KI automatisiert Cyberangriffe — und fehlerhafte Sicherheitsupdates werden zum Ausfallrisiko</title>
+  <link>https://radar724.de/posts/2026-12-26-nachts.html#artikel-4</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-nachts.html#artikel-4</guid>
+  <pubDate>Sat, 26 Dec 2026 23:56:27 +0100</pubDate>
+  <description>TrendAI prognostiziert für 2027 stärker automatisierte Cyberangriffe durch offensive KI-Harnesses — ein FBI-Fall zeigte Angriffe in unter drei Stunden bis zu privilegierten Rechten. Auch KI-Gateways werden zum Ziel.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.trendmicro.com/de_de/about/newsroom/press-releases/2026/20261130-trendai-cybersicherheitsprognosen-fuer-2027-wenn-das-sicherheitsupdate-zum-risiko-wird.html">TrendAI</r724:quelle>
+    <r724:quelle url="https://www.kaspersky.de/about/press-releases/cybersicherheitstrends-2027-ki-erleichtert-cyberangriffe-und-erschwert-das-schwachstellenmanagement">Kaspersky</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+        <item>
+  <title>Nigeria: Rund 40 Tote bei Anstürmen auf Lebensmittelspenden an den Weihnachtstagen</title>
+  <link>https://radar724.de/posts/2026-12-26-nachts.html#artikel-5</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-nachts.html#artikel-5</guid>
+  <pubDate>Sat, 26 Dec 2026 23:56:27 +0100</pubDate>
+  <description>Bei Gedrängen um Lebensmittelspenden starben an den Weihnachtstagen rund 40 Menschen, darunter rund 20 Frauen in Bauchi und 19 Menschen in Calabar. Die Polizei ermittelt.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/ausland/afrika/nigeria-spendenausgabe-102.html">tagesschau</r724:quelle>
+    <r724:quelle url="https://www.srf.ch/news/international/ausgabe-von-weihnachtsspenden-nigeria-dutzende-tote-bei-gedraenge-um-essensspenden">SRF</r724:quelle>
+    <r724:quelle url="https://www.derstandard.de/story/3000000355942/etwa-40-tote-bei-gedraenge-um-essensspenden">derStandard</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+        <item>
+  <title>DR Kongo: Ebola-Ausbruch fordert mehr als 7.000 Tote — Sterblichkeit übersteigt 50 Prozent</title>
+  <link>https://radar724.de/posts/2026-12-26-nachts.html#artikel-6</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-nachts.html#artikel-6</guid>
+  <pubDate>Sat, 26 Dec 2026 23:56:27 +0100</pubDate>
+  <description>Die Ebola-Bilanz in der Demokratischen Republik Kongo übersteigt 7.000 Tote bei fast 14.000 bestätigten Fällen. Die Sterblichkeit liegt über 50 Prozent — für den Erregertyp gibt es keinen Impfstoff.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/ausland/afrika/ebola-tote-dr-kongo-100.html">tagesschau</r724:quelle>
+    <r724:quelle url="https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows">France 24</r724:quelle>
+    <r724:quelle url="https://www.usnews.com/news/world/articles/2026-12-26/congo-ebola-outbreak-death-toll-surpasses-7-000-government-data-shows">US News</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+        <item>
+  <title>Update: Finnland meldet erneute Luftraumverletzung durch Russland — zwei Tage nach dem Abschuss eines Marschflugkörpers</title>
+  <link>https://radar724.de/posts/2026-12-26-nachts.html#artikel-7</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-nachts.html#artikel-7</guid>
+  <pubDate>Sat, 26 Dec 2026 23:56:27 +0100</pubDate>
+  <description>Nach dem Abschuss eines Marschflugkörpers meldet Finnland eine weitere Luftraumverletzung durch ein russisches Militärflugzeug vor Porvoo. Verteidigungsminister Hakkanen leitete eine Untersuchung ein.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html">tagesschau</r724:quelle>
+    <r724:quelle url="https://www.zdfheute.de/politik/ausland/russland-finnland-rakete-sprengstoff-100.html">ZDFheute</r724:quelle>
+    <r724:quelle url="https://www.euronews.com/2026/12/26/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile">Euronews</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+        <item>
+  <title>Jahr des Elektroautos: Hohe Nachfrage macht E-Autos gegenüber Verbrennern spürbar teurer</title>
+  <link>https://radar724.de/posts/2026-12-26-nachts.html#artikel-8</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-nachts.html#artikel-8</guid>
+  <pubDate>Sat, 26 Dec 2026 23:56:27 +0100</pubDate>
+  <description>Die CAR-Studie zeigt: E-Autos sind im Dezember 3.327 Euro teurer als Verbrenner — mehr als doppelt so viel wie vor einem Jahr. Hohe Nachfrage, gekürzte Rabatte und 6,4 Monate Lieferzeit prägen das Jahr des Elektroautos.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.n-tv.de/wirtschaft/E-Auto-Nachfrage-laesst-Preise-deutlich-steigen-id31679964.html">n-tv</r724:quelle>
+    <r724:quelle url="https://www.ad-hoc-news.de/wirtschaft/e-auto-rabatte-sinken-im-dezember-auf-15-6-prozent/70701427">ad-hoc-news</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+        <item>
+  <title>Argentiniens Fracking-Boom bedroht das Paraná-Delta — auch Deutschland soll künftig LNG aus Vaca Muerta beziehen</title>
+  <link>https://radar724.de/posts/2026-12-26-nachts.html#artikel-9</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-nachts.html#artikel-9</guid>
+  <pubDate>Sat, 26 Dec 2026 23:56:27 +0100</pubDate>
+  <description>Argentinien fördert Fracking-Sand im Paraná-Delta für den LNG-Export — auch Deutschland will künftig liefern lassen. Anwohner klagen über zerstörte Naturlandschaft und unterlaufene Genehmigungen.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/ausland/amerika/argentinien-umwelt-fracking-lng-100.html">tagesschau</r724:quelle>
+    <r724:quelle url="https://dialogue.earth/en/energy/mountains-of-fracking-waste-are-polluting-the-environment-in-argentina/">Dialogue Earth</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
   <title>Update: Kaum eine Stunde nach dem Ende der Weihnachtswaffenruhe fliegt Russland wieder Angriffe — Selenskyj warnt vor weiteren Massenschlägen bis Jahresende</title>
   <link>https://radar724.de/posts/2026-12-26-abends.html#artikel-1</link>
   <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-abends.html#artikel-1</guid>
@@ -20,7 +132,7 @@
     <r724:quelle url="https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-beendet-ukraine-krieg-russland-100.html"></r724:quelle>
   <r724:ki>true</r724:ki>
 </item>
-        <item>
+<item>
   <title>Nordkoreanische Hacker nutzten US-KI-Chatbots bei Krypto-Diebstahl in Höhe von über 400 Millionen Dollar</title>
   <link>https://radar724.de/posts/2026-12-26-abends.html#artikel-2</link>
   <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-abends.html#artikel-2</guid>
@@ -33,7 +145,7 @@
     <r724:quelle url="https://en.sedaily.com/business/2026/12/26/north-korean-hackers-used-chatgpt-gemini-to-steal-crypto"></r724:quelle>
   <r724:ki>true</r724:ki>
 </item>
-        <item>
+<item>
   <title>«Pace-Quitting»: Mindestens 16 KI-Sicherheitsforscher haben 2026 OpenAI, Anthropic und DeepMind verlassen</title>
   <link>https://radar724.de/posts/2026-12-26-abends.html#artikel-3</link>
   <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-abends.html#artikel-3</guid>
@@ -46,7 +158,7 @@
     <r724:quelle url="https://aiweekly.co/alerts/ai-pace-quitting-hits-openai-anthropic-deepmind-in-2026"></r724:quelle>
   <r724:ki>true</r724:ki>
 </item>
-        <item>
+<item>
   <title>Spaniens BBVA untersagt Kunden die Weitergabe von Bank-Passwörtern an KI-Agenten</title>
   <link>https://radar724.de/posts/2026-12-26-abends.html#artikel-4</link>
   <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-abends.html#artikel-4</guid>
@@ -59,7 +171,7 @@
     <r724:quelle url="https://portalfinanciero.com/bbva-clausula-agentes-ia-responsabilidad-cliente-banco/"></r724:quelle>
   <r724:ki>true</r724:ki>
 </item>
-        <item>
+<item>
   <title>Irak: Miliz Kataib Hisbollah droht mit Angriff auf die US-Botschaft — Regierung erhöht die Sicherheitsvorkehrungen</title>
   <link>https://radar724.de/posts/2026-12-26-abends.html#artikel-5</link>
   <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-abends.html#artikel-5</guid>
@@ -72,7 +184,7 @@
     <r724:quelle url="https://www.zeit.de/politik/ausland/2026-12/kataib-hisbollah-irak-milizen-bagdad-sicherheitskraefte"></r724:quelle>
   <r724:ki>true</r724:ki>
 </item>
-        <item>
+<item>
   <title>Ecuador: Mindestens 17 Tote nach Erdrutschen durch El-Niño-Starkregen</title>
   <link>https://radar724.de/posts/2026-12-26-abends.html#artikel-6</link>
   <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-abends.html#artikel-6</guid>
@@ -85,7 +197,7 @@
     <r724:quelle url="https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides"></r724:quelle>
   <r724:ki>true</r724:ki>
 </item>
-        <item>
+<item>
   <title>ISS-Astronauten verbringen Heiligabend mit sechs Stunden im All — Reparatur des Kühlsystems bleibt unvollendet</title>
   <link>https://radar724.de/posts/2026-12-26-abends.html#artikel-7</link>
   <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-abends.html#artikel-7</guid>
@@ -98,7 +210,7 @@
     <r724:quelle url="https://diebewertung.at/2026/12/26/technische-probleme-auf-der-iss-astronauten-arbeiten-selbst-an-weihnachten-an-der-zukunft-der-raumfahrt/"></r724:quelle>
   <r724:ki>true</r724:ki>
 </item>
-        <item>
+<item>
   <title>SpaceX will nach Verschub 27 Starlink-Satelliten von der kalifornischen Westküste starten</title>
   <link>https://radar724.de/posts/2026-12-26-abends.html#artikel-8</link>
   <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-abends.html#artikel-8</guid>
@@ -511,120 +623,6 @@
     <r724:quelle url="https://support.servicenow.com/kb?id=kb_article_view&amp;sysparm_article=KB3241765">support.servicenow.com</r724:quelle>
     <r724:quelle url="https://nvd.nist.gov/vuln/detail/CVE-2026-138442">nvd.nist.gov</r724:quelle>
     <r724:quelle url="https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-servicenow-ai-platform-could-allow-for-arbitrary-code-execution_2026-164">www.cisecurity.org</r724:quelle>
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Türkei: Journalistin Tuğba Tekerek nach 101 Tagen aus der Untersuchungshaft entlassen</title>
-    <link>https://radar724.de/posts/2026-12-25-mittags.html#artikel-5</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-25-mittags.html#artikel-5</guid>
-    <pubDate>Fri, 25 Dec 2026 12:51:43 +0100</pubDate>
-    <description>Ein Gericht in Ankara entließ die Journalistin und mehrere Kaos-GL-Aktivisten; der Prozess wegen Vereinsgesetz-Verstoß und Beihilfe zur Veröffentlichung obszöner Inhalte geht weiter.</description>
-    <category>Weltgeschehen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.derstandard.at/story/3000000355875/tuerkei-muss-lgbt-aktivisten-und-journalistin-freilassen">www.derstandard.at</r724:quelle>
-    <r724:quelle url="https://www.swissinfo.ch/ger/gericht%3a-haftentlassung-f%c3%bcr-t%c3%bcrkische-journalistin-und-aktivisten/92594321">www.swissinfo.ch</r724:quelle>
-    <r724:quelle url="https://www.ggg.at/2026/12/25/tuerkei-kaos-gl-tekerek-freilassung-ankara/">www.ggg.at</r724:quelle>
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Peru: Zahl der Toten nach Erdrutsch in den Anden auf 64 gestiegen</title>
-    <link>https://radar724.de/posts/2026-12-25-mittags.html#artikel-6</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-25-mittags.html#artikel-6</guid>
-    <pubDate>Fri, 25 Dec 2026 12:51:43 +0100</pubDate>
-    <description>Nach der Schlammlawine auf einer Fernstraße steigen die Opferzahlen weiter; rund 60 Menschen gelten als vermisst, die Suche läuft weiter.</description>
-    <category>Weltgeschehen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue">www.aljazeera.com</r724:quelle>
-    <r724:quelle url="https://www.swissinfo.ch/ger/schlammlawine-in-peru%3a-zahl-der-toten-steigt-auf-64/92595487">www.swissinfo.ch</r724:quelle>
-    <r724:quelle url="https://www.zdfheute.de/panorama/peru-opferzahl-erdrutsch-anden-100.html">www.zdfheute.de</r724:quelle>
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Trump lässt US-Militäreinsatz in Kuba offen — Entscheidung soll binnen Wochen fallen</title>
-    <link>https://radar724.de/posts/2026-12-25-mittags.html#artikel-7</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-25-mittags.html#artikel-7</guid>
-    <pubDate>Fri, 25 Dec 2026 12:51:43 +0100</pubDate>
-    <description>Der US-Präsident schließt ein militärisches Eingreifen in Kuba nicht aus und will binnen Wochen entscheiden; Havanna hatte seine Verteidigungspläne aktualisiert.</description>
-    <category>Weltgeschehen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://orf.at/stories/3451977/">orf.at</r724:quelle>
-    <r724:quelle url="https://www.zeit.de/politik/ausland/2026-12/militaereinsatz-kuba-usa-donald-trump-marco-rubio">www.zeit.de</r724:quelle>
-    <r724:quelle url="https://www.nau.ch/politik/international/trumps-entscheidung-zu-kuba-soll-in-wenigen-wochen-fallen-67219310">www.nau.ch</r724:quelle>
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>ISS-Astronauten verbringen das Weihnachtsfest mit Außenreparatur — Einsatz bleibt unvollendet</title>
-    <link>https://radar724.de/posts/2026-12-25-mittags.html#artikel-8</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-25-mittags.html#artikel-8</guid>
-    <pubDate>Fri, 25 Dec 2026 12:51:43 +0100</pubDate>
-    <description>Wegen eines ausgefallenen Kühlkreislaufs arbeiteten zwei Astronauten am Heiligabend außerhalb der Station; eine festsitzende Klemme verhinderte den Pumpen-Ausbau, weitere Einsätze folgen. Für die Crew besteht keine Gefahr.</description>
-    <category>Space &amp; Forschung</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.br.de/nachrichten/meldung/iss-astronauten-absolvieren-ausseneinsatz-an-weihnachten,300837f95">www.br.de</r724:quelle>
-    <r724:quelle url="https://www.tagesschau.de/video/video-1706716.html">www.tagesschau.de</r724:quelle>
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>NASA-Bild des Tages: Der «Himmlische Schneeengel» in der Sternentstehungsregion S106</title>
-    <link>https://radar724.de/posts/2026-12-25-mittags.html#artikel-9</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-25-mittags.html#artikel-9</guid>
-    <pubDate>Fri, 25 Dec 2026 12:51:43 +0100</pubDate>
-    <description>Das Astronomy Picture of the Day zeigt Sharpless 2-106: Der junge Stern IRS4 ionisiert das umgebende Gas und formt die Flügel der Engel-Silhouette, aufgenommen mit Hubble, Subaru und Chandra.</description>
-    <category>Space &amp; Forschung</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://astrotools.ru/de/apod/2026-12-25">astrotools.ru</r724:quelle>
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Update: Weihnachtswaffenruhe übersteht zweiten Feiertag — Kreml blockt Verlängerungsgespräche</title>
-    <link>https://radar724.de/posts/2026-12-25-morgens.html#artikel-1</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-25-morgens.html#artikel-1</guid>
-    <pubDate>Fri, 25 Dec 2026 06:09:00 +0100</pubDate>
-    <description>Die erste der drei ukrainisch-russischen Feuerpausen hält den zweiten Weihnachtstag weitgehend. Moskau meldet Verstöße und verweigert Verlängerungsgespräche, während Europas Staatschefs eine durchgehende Waffenruhe bis zum 8. Januar fordern.</description>
-    <category>Weltgeschehen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-100.html">www.tagesschau.de</r724:quelle>
-    <r724:quelle url="https://de.euronews.com/2026/12/24/ukraine-verbundete-fordern-verlangerung-weihnachtswaffenruhe-russland">de.euronews.com</r724:quelle>
-    <r724:quelle url="https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-in-kraft-ukraine-krieg-russland-100.html">www.zdfheute.de</r724:quelle>
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Z.ai veröffentlicht offene Gewichte für GLM-5.4 — 754-Milliarden-Modell mit Loop-Transformer</title>
-    <link>https://radar724.de/posts/2026-12-25-morgens.html#artikel-2</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-25-morgens.html#artikel-2</guid>
-    <pubDate>Fri, 25 Dec 2026 06:09:00 +0100</pubDate>
-    <description>Z.ai hat die Gewichte seines Flaggschiffs GLM-5.4 offen gelegt: rund 754 Milliarden Parameter als MoE, eine Million Token Kontext und eine Loop-Transformer-Architektur mit doppelt durchlaufenen Mittelschichten.</description>
-    <category>Tech &amp; KI</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://af.net/realtime/z-ai-releases-754b-open-weight-glm-5-4-with-looped-transformer-layers/">af.net</r724:quelle>
-    <r724:quelle url="https://xerj.org/science/glm-5-4-open-weights">xerj.org</r724:quelle>
-    <r724:quelle url="https://news.littlewolflabs.com/posts/2026-12-23-zai-glm-5-4-open-weights">news.littlewolflabs.com</r724:quelle>
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Trump kündigt Unterschreibung des Chip-Exportgesetzes an — Peking droht mit Gegenmaßnahmen</title>
-    <link>https://radar724.de/posts/2026-12-25-morgens.html#artikel-3</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-25-morgens.html#artikel-3</guid>
-    <pubDate>Fri, 25 Dec 2026 06:09:00 +0100</pubDate>
-    <description>Der US-Kongress hat einstimmig verschärfte Exportkontrollen für KI-Chips beschlossen, Trump will das Gesetz unterzeichnen. Peking kündigt Vergeltung an; die USA-China-Handelspause läuft unterdessen bis Juli 2027 weiter.</description>
-    <category>Tech &amp; KI</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.usnews.com/news/business/articles/2026-12-24/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced-us-computing-chips">www.usnews.com</r724:quelle>
-    <r724:quelle url="https://www.abc.net.au/news/2026-12-25/here-s-what-s-in-the-china-chip-curbs-bill-trump-will-sign/107536620">www.abc.net.au</r724:quelle>
-    <r724:quelle url="https://canary.rollcall.com/2026/12/21/chips-export-package-cleared-for-trumps-signature">canary.rollcall.com</r724:quelle>
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Grok 4.8 verpasst Musks Zeitfenster — xAI-Dokumente führen noch Version 4.7</title>
-    <link>https://radar724.de/posts/2026-12-25-morgens.html#artikel-4</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-25-morgens.html#artikel-4</guid>
-    <pubDate>Fri, 25 Dec 2026 06:09:00 +0100</pubDate>
-    <description>xAI hat die selbst avisierte Release-Woche für Grok 4.8 verstreichen lassen; die Doku listet weiter 4.7. Eine Beta wird nun kurz nach Weihnachten erwartet, Grok 4.9 in drei bis vier Wochen.</description>
-    <category>Tech &amp; KI</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://aitoolsrecap.com/Blog/grok-4-8-missed-release-window-xai-docs">aitoolsrecap.com</r724:quelle>
-    <r724:quelle url="https://news.nakoda.ai/article/musk-grok-4-8-1-8-trillion-parameter-looped-model-beta-after-christmas">news.nakoda.ai</r724:quelle>
-    <r724:quelle url="https://cellcog.ai/blog/grok-4-8-release-date/">cellcog.ai</r724:quelle>
     <r724:ki>true</r724:ki>
   </item>
   </channel>
