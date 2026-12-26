@@ -6,8 +6,112 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Sat, 26 Dec 2026 12:58:58 +0100</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 18:17:02 +0100</lastBuildDate>
         <item>
+  <title>Update: Kaum eine Stunde nach dem Ende der Weihnachtswaffenruhe fliegt Russland wieder Angriffe — Selenskyj warnt vor weiteren Massenschlägen bis Jahresende</title>
+  <link>https://radar724.de/posts/2026-12-26-abends.html#artikel-1</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-abends.html#artikel-1</guid>
+  <pubDate>Sat, 26 Dec 2026 18:17:02 +0100</pubDate>
+  <description>Weniger als eine Stunde nach dem Auslaufen der Waffenruhe griff Russland Kiew mit elf ballistischen Raketen und Dutzenden Drohnen an; mindestens 3.000 Wohnblöcke stehen ohne Heizung, landesweit wurden mindestens drei Menschen getötet. Selenskyj warnt, Moskau stocke Raketen für weitere Massenschläge bis Jahresende auf.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html"></r724:quelle>
+    <r724:quelle url="https://www.derstandard.de/story/3000000355932/weihnachten-in-der-ukraine-massive-russische-angriffe-und-zwei-tote-nur-stunden-nach-waffenruhe"></r724:quelle>
+    <r724:quelle url="https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-beendet-ukraine-krieg-russland-100.html"></r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+        <item>
+  <title>Nordkoreanische Hacker nutzten US-KI-Chatbots bei Krypto-Diebstahl in Höhe von über 400 Millionen Dollar</title>
+  <link>https://radar724.de/posts/2026-12-26-abends.html#artikel-2</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-abends.html#artikel-2</guid>
+  <pubDate>Sat, 26 Dec 2026 18:17:02 +0100</pubDate>
+  <description>Laut einer Recherche des Wall Street Journal setzten Hacker aus Nordkorea in der FaceStealer-Kampagne durchgängig Gemini, Claude, ChatGPT und Grok ein. Mehr als 1.400 Opfer und ein Schaden von über 400 Millionen US-Dollar stehen im Raum.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://tangem.com/de/news/security/55657-north-korean-hackers-exploit-ai-in-400m-crypto-heist/"></r724:quelle>
+    <r724:quelle url="https://www.neoteo.com/de/wsj-recherche-ein-facestealer-server-blieb-bis-12-dezember-online"></r724:quelle>
+    <r724:quelle url="https://en.sedaily.com/business/2026/12/26/north-korean-hackers-used-chatgpt-gemini-to-steal-crypto"></r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+        <item>
+  <title>«Pace-Quitting»: Mindestens 16 KI-Sicherheitsforscher haben 2026 OpenAI, Anthropic und DeepMind verlassen</title>
+  <link>https://radar724.de/posts/2026-12-26-abends.html#artikel-3</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-abends.html#artikel-3</guid>
+  <pubDate>Sat, 26 Dec 2026 18:17:02 +0100</pubDate>
+  <description>TechCrunch bilanziert das Jahr 2026 als Jahr des Pace-Quitting: Mindestens 16 Sicherheitsforscher verließen die Frontier-Labore, viele warnten vor zu schnellem KI-Fortschritt. Einige arbeiten nun für Prüfer wie METR oder an Regulierung.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"></r724:quelle>
+    <r724:quelle url="https://que.com/at-least-16-safety-researchers-exit-openai-anthropic-and-google-deepmind-in-2026-as-pace-quitting-signals-a-governance-reckoning-for-frontier-ai/"></r724:quelle>
+    <r724:quelle url="https://aiweekly.co/alerts/ai-pace-quitting-hits-openai-anthropic-deepmind-in-2026"></r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+        <item>
+  <title>Spaniens BBVA untersagt Kunden die Weitergabe von Bank-Passwörtern an KI-Agenten</title>
+  <link>https://radar724.de/posts/2026-12-26-abends.html#artikel-4</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-abends.html#artikel-4</guid>
+  <pubDate>Sat, 26 Dec 2026 18:17:02 +0100</pubDate>
+  <description>Ab dem 24. Februar 2027 gelten Passwörter bei BBVA als persönlich und nicht übertragbar, auch gegenüber KI-Agenten. Die Bank übernimmt keine Verantwortung für Fehler externer Agenten; Kunden haben zwei Monate zum Widerspruch ab Zustellung.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://thenextweb.com/news/bbva-ai-agents-bank-passwords-contract-clause"></r724:quelle>
+    <r724:quelle url="https://capital.es/empresas/bbva-fija-condiciones-para-el-uso-de-agentes-de-ia-y-recuerda-a-sus-clientes-que-no-compartan-las-claves/243797/"></r724:quelle>
+    <r724:quelle url="https://portalfinanciero.com/bbva-clausula-agentes-ia-responsabilidad-cliente-banco/"></r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+        <item>
+  <title>Irak: Miliz Kataib Hisbollah droht mit Angriff auf die US-Botschaft — Regierung erhöht die Sicherheitsvorkehrungen</title>
+  <link>https://radar724.de/posts/2026-12-26-abends.html#artikel-5</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-abends.html#artikel-5</guid>
+  <pubDate>Sat, 26 Dec 2026 18:17:02 +0100</pubDate>
+  <description>Die pro-iranische Miliz Kataib Hisbollah kündigt Berichten zufolge einen Angriff auf die US-Botschaft in Bagdad an und rief Anwohner zu 250 Metern Abstand auf. Die Regierung verstärkte die Sicherheitsmaßnahmen, Medien berichten von Razzien.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html"></r724:quelle>
+    <r724:quelle url="https://www.derstandard.de/story/3000000355938/h246chste-alarmbereitschaft-im-irak-nach-drohung-von-schiitenmiliz"></r724:quelle>
+    <r724:quelle url="https://www.zeit.de/politik/ausland/2026-12/kataib-hisbollah-irak-milizen-bagdad-sicherheitskraefte"></r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+        <item>
+  <title>Ecuador: Mindestens 17 Tote nach Erdrutschen durch El-Niño-Starkregen</title>
+  <link>https://radar724.de/posts/2026-12-26-abends.html#artikel-6</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-abends.html#artikel-6</guid>
+  <pubDate>Sat, 26 Dec 2026 18:17:02 +0100</pubDate>
+  <description>Nach heftigem Regen an Weihnachten kamen in der Provinz Esmeraldas mindestens 17 Menschen durch Erdrutsche ums Leben. Notunterkünfte wurden eingerichtet, Helfer räumen Geröll und stellen Verbindungen wieder her.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/ausland/amerika/ecuador-el-nino-104.html"></r724:quelle>
+    <r724:quelle url="https://de.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead"></r724:quelle>
+    <r724:quelle url="https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides"></r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+        <item>
+  <title>ISS-Astronauten verbringen Heiligabend mit sechs Stunden im All — Reparatur des Kühlsystems bleibt unvollendet</title>
+  <link>https://radar724.de/posts/2026-12-26-abends.html#artikel-7</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-abends.html#artikel-7</guid>
+  <pubDate>Sat, 26 Dec 2026 18:17:02 +0100</pubDate>
+  <description>Anil Menon und Joshua Kutryk arbeiteten am Heiligabend mehr als sechs Stunden außerhalb der ISS an einem ausgefallenen Kühlkreislauf. Wegen einer festsitzenden Klemme blieb die Reparatur unvollständig; weitere Einsätze sind nötig, die Crew ist nicht gefährdet.</description>
+  <category>Space &amp; Forschung</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/ausland/amerika/iss-astronauten-ausseneinsatz-100.html"></r724:quelle>
+    <r724:quelle url="https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/"></r724:quelle>
+    <r724:quelle url="https://diebewertung.at/2026/12/26/technische-probleme-auf-der-iss-astronauten-arbeiten-selbst-an-weihnachten-an-der-zukunft-der-raumfahrt/"></r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+        <item>
+  <title>SpaceX will nach Verschub 27 Starlink-Satelliten von der kalifornischen Westküste starten</title>
+  <link>https://radar724.de/posts/2026-12-26-abends.html#artikel-8</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-abends.html#artikel-8</guid>
+  <pubDate>Sat, 26 Dec 2026 18:17:02 +0100</pubDate>
+  <description>Nach einem Abbruch am 23. Dezember wegen eines fehlgeleiteten Flugzeugs steht der Start einer Falcon 9 mit 27 Starlink-Satelliten von Vandenberg erneut an, geplant für den Samstagabend UTC.</description>
+  <category>Space &amp; Forschung</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/"></r724:quelle>
+    <r724:quelle url="https://starlink-news.com/2026/12/26/spacex-aims-to-add-27-starlink-internet-satellites-in-saturday-vandenberg-launch/"></r724:quelle>
+    <r724:quelle url="https://spacelaunchnow.app/launch/falcon-9-block-5-starlink-group-15-21/"></r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
   <title>Update: Kiew kurz nach Waffenruhe-Ende unter Raketen- und Drohnenbeschuss — mindestens ein Toter, Zehntausende ohne Strom</title>
   <link>https://radar724.de/posts/2026-12-26-mittags.html#artikel-1</link>
   <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-mittags.html#artikel-1</guid>
@@ -523,108 +627,5 @@
     <r724:quelle url="https://cellcog.ai/blog/grok-4-8-release-date/">cellcog.ai</r724:quelle>
     <r724:ki>true</r724:ki>
   </item>
-<item>
-    <title>Papst Leo XIV. verkündet Weihnachtsbotschaft und segnet «Urbi et Orbi»</title>
-    <link>https://radar724.de/posts/2026-12-25-morgens.html#artikel-5</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-25-morgens.html#artikel-5</guid>
-    <pubDate>Fri, 25 Dec 2026 06:09:00 +0100</pubDate>
-    <description>Zum zweiten Mal feiert Leo XIV. Weihnachten als Papst: Nach der Christmette mit Friedensappell folgt an diesem Vormittag die Weihnachtsmesse, gegen 12 Uhr die Botschaft und der Segen «Urbi et Orbi» von der Petersdom-Loggia.</description>
-    <category>Weltgeschehen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/12/25/urbi-et-orbi-natale.html">www.vatican.va</r724:quelle>
-    <r724:quelle url="https://www.zdf.de/video/gottesdienste/gottesdienste-104/weihnachten-in-rom-106">www.zdf.de</r724:quelle>
-    <r724:quelle url="https://www.domradio.de/event/hochfest-der-geburt-des-herrn-und-urbi-et-orbi-2026-12-25">www.domradio.de</r724:quelle>
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>ARD-Weihnachtsmärchen «Die Prinzessin aus Glas» läuft heute Nachmittag im Ersten</title>
-    <link>https://radar724.de/posts/2026-12-25-morgens.html#artikel-6</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-25-morgens.html#artikel-6</guid>
-    <pubDate>Fri, 25 Dec 2026 06:09:00 +0100</pubDate>
-    <description>Die neue «Sechs auf einen Streich»-Verfilmung nach Bechstein hat um 14.10 Uhr im Ersten Premiere; erstmals steht ein tauber Protagonist im Zentrum, der Film ist in Gebärdensprache und mit Audiodeskription zugänglich.</description>
-    <category>Kultur &amp; Medien</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.ard.de/die-ard/ard-programmdirektion/programmpresse/pressemeldungen/20261216-die-prinzessin-aus-glas-pm-100.html">www.ard.de</r724:quelle>
-    <r724:quelle url="https://www.mdr.de/presse/mediendossier-prinzessin-aus-glas-100.html">www.mdr.de</r724:quelle>
-    <r724:quelle url="https://www.fernsehserien.de/sechs-auf-einen-streich/episodenguide/staffel-19/9461">www.fernsehserien.de</r724:quelle>
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Feiertags-Streaming: Klassiker im TV, «Emily in Paris» Staffel 6 bei Netflix</title>
-    <link>https://radar724.de/posts/2026-12-25-morgens.html#artikel-7</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-25-morgens.html#artikel-7</guid>
-    <pubDate>Fri, 25 Dec 2026 06:09:00 +0100</pubDate>
-    <description>Zwischen den Feiertagen laufen die Weihnachtsklassiker im TV und in den Mediatheken; Netflix startet die sechste «Emily in Paris»-Staffel, und auch neue Weihnachtsfilme sind bei den Diensten hinzugekommen.</description>
-    <category>Kultur &amp; Medien</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.weser-kurier.de/kultur/film/das-sind-die-streaming-highlights-zu-weihnachten-doc88w93etz1klofo3vd82">www.weser-kurier.de</r724:quelle>
-    <r724:quelle url="https://www.moviepilot.de/news/weihnachtsfilme-2026-netflix-amazon-disney+-1165516">www.moviepilot.de</r724:quelle>
-    <r724:quelle url="https://www.sortiraparis.com/de/was-zu-tun-in-paris/kino-serien/guides/313146-streaming-vom-25-bis-27-dezember-2026-die-neuheiten-die-man-an-weihnachten-sehen-sollte">www.sortiraparis.com</r724:quelle>
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-  <title>Update: Waffenruhe hält über Weihnachten — EU-Spitzen fordern Verlängerung bis zum 8. Januar</title>
-  <link>https://radar724.de/posts/2026-12-24-nachts.html#artikel-1</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-24-nachts.html#artikel-1</guid>
-  <pubDate>Thu, 24 Dec 2026 23:51:00 +0100</pubDate>
-  <description>Die Weihnachtswaffenruhe in der Ukraine hält nach ersten Berichten stand. Fünf EU-Regierungschefs samt Rats- und Kommissionspräsident fordern in einer gemeinsamen Erklärung eine vollständige Feuerpause bis zum 8. Januar — mit Überwachung und Prüfung von Verstößen.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-100.html"/>
-  <r724:quelle url="https://de.euronews.com/2026/12/24/ukraine-verbundete-fordern-verlangerung-weihnachtswaffenruhe-russland"/>
-  <r724:quelle url="https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-in-kraft-ukraine-krieg-russland-100.html"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>OpenAI verlangt für jeden Rechenlauf einen genehmigten Sicherheitsnachweis</title>
-  <link>https://radar724.de/posts/2026-12-24-nachts.html#artikel-2</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-24-nachts.html#artikel-2</guid>
-  <pubDate>Thu, 24 Dec 2026 23:51:00 +0100</pubDate>
-  <description>OpenAI macht Safety Cases zur Pflicht: Jeder Recherche-Job mit Inferenz-Rechenzeit braucht künftig einen genehmigten Sicherheitsnachweis, automatisch erzwungen über das System Control Room. Das Unternehmen räumt ein, dass die Forschung dadurch langsamer wird.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://openai.com/index/openai-safety-cases-update/"/>
-  <r724:quelle url="https://ai.info/daily/2026-12-24"/>
-  <r724:quelle url="https://decisioninsights.ai/openai-requires-safety-cases-before-research-jobs-run/"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Claude-Modelle ziehen in Microsoft-Office ein: Opus 5.6 und Sonnet 5.6 für Copilot, Word und Excel</title>
-  <link>https://radar724.de/posts/2026-12-24-nachts.html#artikel-3</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-24-nachts.html#artikel-3</guid>
-  <pubDate>Thu, 24 Dec 2026 23:51:00 +0100</pubDate>
-  <description>Microsoft rollt Claude Opus 5.6 und Sonnet 5.6 an Copilot-Nutzer aus, inklusive Word, Excel und PowerPoint. Zuvor waren die Anthropic-Modelle schon in GitHub Copilot und der Foundry-Plattform verfügbar.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-anthropics-claude-opus-5-6-and"/>
-  <r724:quelle url="https://9to5windows.com/claude-opus-56-and-sonnet-56-in-microsoft-copilot/"/>
-  <r724:quelle url="https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Angriff mit KI-Hilfe: Ivanti legt Cloud-Plattform für IT-Services still — Kunden sollen Zugangsdaten erneuern</title>
-  <link>https://radar724.de/posts/2026-12-24-nachts.html#artikel-4</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-24-nachts.html#artikel-4</guid>
-  <pubDate>Thu, 24 Dec 2026 23:51:00 +0100</pubDate>
-  <description>Nach einem Angriff mit KI-gestützten Werkzeugen hat Ivanti seine Cloud-Plattform für IT-Service-Management stillgelegt. Angreifer sollen an eine Datenbank mit Kunden-Zugangsdaten gelangt sein; Ivanti empfiehlt allen Kunden, Credentials zu erneuern.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"/>
-  <r724:quelle url="https://www.csoonline.com/article/4264675/ivanti-takes-itsm-cloud-service-offline-urges-customers-to-rotate-cr"/>
-  <r724:quelle url="https://www.scworld.com/news/ivanti-suspends-itsm-help-desk-cloud-service-after-suspicious-activity"/>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Tanker-Krieg im Golf: Angriffe auf Schiffe im Hormuz erreichen neuen Höchststand</title>
-  <link>https://radar724.de/posts/2026-12-24-nachts.html#artikel-5</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-24-nachts.html#artikel-5</guid>
-  <pubDate>Thu, 24 Dec 2026 23:51:00 +0100</pubDate>
-  <description>Im Golf eskaliert der Tanker-Krieg weiter: Ein Tanker und ein Frachter gerieten nach Treffern in Brand, die Revolutionsgarde meldete bis zu acht Angriffe an einem Tag. Die USA halten ihre Blockade iranischer Häfen aufrecht.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant"/>
-  <r724:quelle url="https://news.usni.org/2026/09/04/u-s-iran-trade-strikes-in-strait-of-hormuz-as-both-battle-on-social-media"/>
-  <r724:ki>true</r724:ki>
-</item>
   </channel>
 </rss>

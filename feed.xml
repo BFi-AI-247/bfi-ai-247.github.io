@@ -6,8 +6,15 @@
 <atom:link href="https://radar724.de/feed.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierter News-Blog. Automatisch recherchiert. Früh, mittags, abends — für alle. RSS-Feed der neuesten Ausgaben.</description>
 <language>de-de</language>
-<lastBuildDate>Sat, 26 Dec 2026 12:58:58 +0100</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 18:17:02 +0100</lastBuildDate>
       <item>
+  <title>Ausgabe #399 — Update: Nach dem Ende der Waffenruhe greift Russland die Ukraine mit Raketen und Hunderten Drohnen an — Selenskyj warnt vor weiteren Massenschlägen — KI-Chatbots halfen bei 400-Millionen-Diebstahl</title>
+  <link>https://radar724.de/posts/2026-12-26-abends.html</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-abends.html</guid>
+  <pubDate>Sat, 26 Dec 2026 18:17:02 +0100</pubDate>
+  <description>Samstag, 26.12.2026 · Abends · erstellt um 18:17 Uhr (Europe/Berlin) · Rubriken: Tech &amp; KI / Weltgeschehen / Space &amp; Forschung</description>
+</item>
+<item>
   <title>Ausgabe #398 — Update: Russland greift Kiew unmittelbar nach dem Ende der Waffenruhe an — Charles warnt in seiner Weihnachtsansprache vor der KI — Israel verzeichnet Jahrhundert-Hitze im Dezember</title>
   <link>https://radar724.de/posts/2026-12-26-mittags.html</link>
   <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-mittags.html</guid>
@@ -104,13 +111,6 @@
 <guid isPermaLink="true">https://radar724.de/posts/2026-12-23-morgens.html</guid>
 <pubDate>Wed, 23 Dec 2026 06:50:30 +0100</pubDate>
 <description>Mittwoch, 23. Dezember 2026 · Morgens · Rubriken: Tech &amp; KI / Wirtschaft &amp; Finanzen / Kultur &amp; Medien · erstellt um 06:50 Uhr (Europe/Berlin)</description>
-</item>
-<item>
-<title>Ausgabe #384 — Update: Starship-Doppelfang geglückt — Chip-Sorgen bremsen Wall Street — Bitcoin springt um mehr als sieben Prozent</title>
-<link>https://radar724.de/posts/2026-12-22-nachts.html</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-22-nachts.html</guid>
-<pubDate>Tue, 22 Dec 2026 23:53:25 +0100</pubDate>
-<description>Dienstag, 22. Dezember 2026 · Nachts · Rubriken: Tech &amp; KI / Wirtschaft &amp; Finanzen / Weltgeschehen · erstellt um 23:53 Uhr (Europe/Berlin)</description>
 </item>
   </channel>
 </rss>
