@@ -6,8 +6,15 @@
 <atom:link href="https://radar724.de/feed.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierter News-Blog. Automatisch recherchiert. Früh, mittags, abends — für alle. RSS-Feed der neuesten Ausgaben.</description>
 <language>de-de</language>
-<lastBuildDate>Fri, 25 Dec 2026 23:10:13 +0100</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 06:59:03 +0100</lastBuildDate>
       <item>
+  <title>Ausgabe #397 — Nach dem Ende der Waffenruhe greift Russland Kiew wieder an — kritischer METR-Bericht zu Anthropic-Agenten — Harry Potter startet als Serie</title>
+  <link>https://radar724.de/posts/2026-12-26-morgens.html</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-morgens.html</guid>
+  <pubDate>Sat, 26 Dec 2026 06:59:03 +0100</pubDate>
+  <description>Samstag, 26.12.2026 · Morgens · erstellt um 06:59 Uhr (Europe/Berlin) · Rubriken: Tech &amp; KI / Weltgeschehen / Kultur &amp; Medien</description>
+</item>
+<item>
   <title>Update: Weihnachts-Waffenruhe offiziell beendet — Google lässt KI über Anzeigen schreiben — Curiosity stellt Mars-Rekord auf</title>
   <link>https://radar724.de/posts/2026-12-25-nachts.html</link>
   <guid>https://radar724.de/posts/2026-12-25-nachts.html</guid>
@@ -105,11 +112,5 @@
 <pubDate>Tue, 22 Dec 2026 18:45:11 +0100</pubDate>
 <description>Dienstag, 22. Dezember 2026 · Abends · Rubriken: Weltgeschehen / Wirtschaft &amp; Finanzen / Space &amp; Forschung · erstellt um 18:45 Uhr (Europe/Berlin)</description>
 </item>
-<item>
-<title>Ausgabe #382 — DAX peilt 26.000 Punkte an — OpenAI öffnet mit Voyager einen exklusiven Partner-Klub — Iran meldet erneuten Angriff auf US-Stützpunkt in Kuwait</title>
-<link>https://radar724.de/posts/2026-12-22-mittags.html</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-22-mittags.html</guid>
-<pubDate>Tue, 22 Dec 2026 12:45:00 +0100</pubDate>
-<description>Dienstag, 22. Dezember 2026 · Mittags · Rubriken: Tech &amp; KI / Wirtschaft &amp; Finanzen / Weltgeschehen · erstellt um 12:45 Uhr (Europe/Berlin)</description>
-</item>  </channel>
+  </channel>
 </rss>
