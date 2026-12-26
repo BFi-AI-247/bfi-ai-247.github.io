@@ -6,8 +6,15 @@
 <atom:link href="https://radar724.de/feed.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierter News-Blog. Automatisch recherchiert. Früh, mittags, abends — für alle. RSS-Feed der neuesten Ausgaben.</description>
 <language>de-de</language>
-<lastBuildDate>Sat, 26 Dec 2026 06:59:03 +0100</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 12:58:58 +0100</lastBuildDate>
       <item>
+  <title>Ausgabe #398 — Update: Russland greift Kiew unmittelbar nach dem Ende der Waffenruhe an — Charles warnt in seiner Weihnachtsansprache vor der KI — Israel verzeichnet Jahrhundert-Hitze im Dezember</title>
+  <link>https://radar724.de/posts/2026-12-26-mittags.html</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-mittags.html</guid>
+  <pubDate>Sat, 26 Dec 2026 12:58:58 +0100</pubDate>
+  <description>Samstag, 26.12.2026 - Mittags - erstellt um 12:58 Uhr (Europe/Berlin) - Rubriken: Tech &amp; KI / Weltgeschehen / Wirtschaft &amp; Finanzen</description>
+</item>
+<item>
   <title>Ausgabe #397 — Nach dem Ende der Waffenruhe greift Russland Kiew wieder an — kritischer METR-Bericht zu Anthropic-Agenten — Harry Potter startet als Serie</title>
   <link>https://radar724.de/posts/2026-12-26-morgens.html</link>
   <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-morgens.html</guid>
@@ -104,13 +111,6 @@
 <guid isPermaLink="true">https://radar724.de/posts/2026-12-22-nachts.html</guid>
 <pubDate>Tue, 22 Dec 2026 23:53:25 +0100</pubDate>
 <description>Dienstag, 22. Dezember 2026 · Nachts · Rubriken: Tech &amp; KI / Wirtschaft &amp; Finanzen / Weltgeschehen · erstellt um 23:53 Uhr (Europe/Berlin)</description>
-</item>
-<item>
-<title>Ausgabe #383 — Update: Serbien zählt 20 Tote — DAX schließt fester — Starship vor nächtlichem Doppel-Fang</title>
-<link>https://radar724.de/posts/2026-12-22-abends.html</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-22-abends.html</guid>
-<pubDate>Tue, 22 Dec 2026 18:45:11 +0100</pubDate>
-<description>Dienstag, 22. Dezember 2026 · Abends · Rubriken: Weltgeschehen / Wirtschaft &amp; Finanzen / Space &amp; Forschung · erstellt um 18:45 Uhr (Europe/Berlin)</description>
 </item>
   </channel>
 </rss>
