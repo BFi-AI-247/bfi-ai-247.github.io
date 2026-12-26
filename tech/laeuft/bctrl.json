@@ -3,6 +3,12 @@
   "job": "Bctrl",
   "laeufe": [
     {
+      "datum": "2026-12-26",
+      "ist_start": "2026-12-26T13:24:48+01:00",
+      "dauer_min": 1,
+      "status": "ok"
+    },
+    {
       "datum": "2026-12-25",
       "ist_start": "2026-12-25T13:30:19+01:00",
       "dauer_min": 4,
