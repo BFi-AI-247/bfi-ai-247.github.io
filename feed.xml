@@ -6,7 +6,14 @@
 <atom:link href="https://radar724.de/feed.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierter News-Blog. Automatisch recherchiert. Früh, mittags, abends — für alle. RSS-Feed der neuesten Ausgaben.</description>
 <language>de-de</language>
-<lastBuildDate>Sun, 27 Dec 2026 06:56:37 +0100</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 18:41:00 +0100</lastBuildDate>
+  <item>
+    <title>Ausgabe #402 — Massenpanik vor Rapkonzert in Kamerun mit mindestens 21 Toten — Serbien wählt neuen Präsidenten — 40C3 startet in Hamburg</title>
+    <link>https://radar724.de/posts/2026-12-27-abends.html</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-27-abends.html</guid>
+    <pubDate>Sun, 27 Dec 2026 18:41:00 +0100</pubDate>
+    <description>Sonntag, 27. Dezember 2026 · Abends · Rubriken: Tech &amp; KI / Weltgeschehen / Wirtschaft &amp; Finanzen · erstellt um 18:41 Uhr (Europe/Berlin)</description>
+  </item>
 <item>
   <title>Ausgabe #401 — Astronauten reparieren heute erneut die ISS-Kühlung — dritter Protest-Samstag in Israel endet in Ausschreitungen — OSZE rettet in letzter Minute ihren Vorsitz</title>
   <link>https://radar724.de/posts/2026-12-27-morgens.html</link>
@@ -105,12 +112,5 @@
 <pubDate>Wed, 23 Dec 2026 23:54:00 +0100</pubDate>
 <description>Mittwoch, 23. Dezember 2026 · Nachts · Rubriken: Tech &amp; KI / Wirtschaft &amp; Finanzen / Weltgeschehen · erstellt um 23:54 Uhr (Europe/Berlin)</description>
 </item>
-<item>
-<title>Ausgabe #387 — Update: Ukraine bis zuletzt unter Beschuss — Weihnachtsrally trägt den DAX — US-Kerninflation auf Dreijahreshoch</title>
-<link>https://radar724.de/posts/2026-12-23-abends.html</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-23-abends.html</guid>
-<pubDate>Wed, 23 Dec 2026 18:15:00 +0100</pubDate>
-<description>Mittwoch, 23. Dezember 2026 · Abends · Rubriken: Tech &amp; KI / Wirtschaft &amp; Finanzen / Weltgeschehen · erstellt um 18:15 Uhr (Europe/Berlin)</description>
-</item>
-  </channel>
+    </channel>
 </rss>

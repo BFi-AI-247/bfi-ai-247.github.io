@@ -6,7 +6,108 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-<lastBuildDate>Sun, 27 Dec 2026 06:56:37 +0100</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 18:41:00 +0100</lastBuildDate>
+  <item>
+    <title>Massenpanik vor Rapkonzert in Kamerun: Mindestens 21 Tote in Jaunde</title>
+    <link>https://radar724.de/posts/2026-12-27-abends.html#artikel-1</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-27-abends.html#artikel-1</guid>
+    <pubDate>Sun, 27 Dec 2026 18:41:00 +0100</pubDate>
+    <description>Bei einer Massenpanik vor einem Rapkonzert im Militärstadion von Jaunde sind mindestens 21 Menschen gestorben. Die Veranstalter hatten mit rund 15.000 Besuchern gerechnet, offenbar kamen deutlich mehr; die Opferzahl könnte steigen.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/ausland/afrika/kamerun-konzert-jaunde-tote-100.html" />
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>Update: Nach Waffenruhe-Ende greift Russland weiter an — Tausende Wohnblöcke in Kiew ohne Heizung</title>
+    <link>https://radar724.de/posts/2026-12-27-abends.html#artikel-2</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-27-abends.html#artikel-2</guid>
+    <pubDate>Sun, 27 Dec 2026 18:41:00 +0100</pubDate>
+    <description>Weniger als eine Stunde nach dem Ende der Weihnachtswaffenruhe griff Russland Kiew erneut an; tausende Wohnblöcke sind ohne Heizung. Ukrainische Stellen melden seit Ende der Feuerpause mindestens zehn Tote.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html" />
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>Serbien wählt Vucic-Nachfolger — Chemieprofessor Saicic als klarer Favorit</title>
+    <link>https://radar724.de/posts/2026-12-27-abends.html#artikel-3</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-27-abends.html#artikel-3</guid>
+    <pubDate>Sun, 27 Dec 2026 18:41:00 +0100</pubDate>
+    <description>In Serbien wählt das Land nach dem Rücktritt von Aleksandar Vucic einen neuen Staatspräsidenten. Chemieprofessor Radomir Saicic, Kandidat der Studentischen Liste, gilt in den Umfragen als klarer Favorit.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-100.html" />
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>Hisbollah bestätigt Tod ihres Generalstabschefs — und warnt vor Eskalation</title>
+    <link>https://radar724.de/posts/2026-12-27-abends.html#artikel-4</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-27-abends.html#artikel-4</guid>
+    <pubDate>Sun, 27 Dec 2026 18:41:00 +0100</pubDate>
+    <description>Die Hisbollah hat bestätigt, dass ihr Generalstabschef Bilal Abu Issa bei einem israelischen Luftangriff getötet wurde — der erste Angriff Israels seit Monaten. Die Miliz warnt vor Konsequenzen für die Region.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.deutschlandfunk.de/nachrichten-100.rss" />
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>Kubas Präsident schließt Kapitulation aus — US-Luftwaffe verlegt Tankflugzeuge nach Florida</title>
+    <link>https://radar724.de/posts/2026-12-27-abends.html#artikel-5</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-27-abends.html#artikel-5</guid>
+    <pubDate>Sun, 27 Dec 2026 18:41:00 +0100</pubDate>
+    <description>Kubas Präsident Díaz-Canel schließt eine Kapitulation gegenüber den USA aus. Die US-Luftwaffe hat nach AFP-Flugdaten mindestens 22 Tankflugzeuge nach Florida verlegt; Trump will in Wochen über Einsätze entscheiden.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://de.euronews.com/2026/12/27/kuba-prasident-usa-spannungen" />
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>40C3: Chaos Computer Club eröffnet Jubiläums-Kongress in den Hamburger Messehallen</title>
+    <link>https://radar724.de/posts/2026-12-27-abends.html#artikel-6</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-27-abends.html#artikel-6</guid>
+    <pubDate>Sun, 27 Dec 2026 18:41:00 +0100</pubDate>
+    <description>Der 40. Chaos Communication Congress läuft bis zum 30. Dezember erstmals in den Hamburger Messehallen. Unter dem Motto Model Citizens geht es um IT-Sicherheit, KI und digitale Bürgerrechte; Vorträge sind im Livestream verfügbar.</description>
+    <category>Tech &amp; KI</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.ghacks.net/de/2026/12/27/40c3-chaos-communication-congress-livestream/" />
+    <r724:quelle url="https://www.ccc.de/updates/2026/40c3-model-citizens" />
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>Digitalminister Wildberger rät jungen Menschen zu Handwerk und Pflegeberufen</title>
+    <link>https://radar724.de/posts/2026-12-27-abends.html#artikel-7</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-27-abends.html#artikel-7</guid>
+    <pubDate>Sun, 27 Dec 2026 18:41:00 +0100</pubDate>
+    <description>Digitalminister Wildberger rät jungen Menschen zu Handwerk, Pflege und kreativen Berufen — KI werde diese Berufe nicht ersetzen. Er warnt vor Überregulierung und fordert eine internationale KI-Sicherheitsarchitektur.</description>
+    <category>Tech &amp; KI</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.n-tv.de/wirtschaft/Wildberger-raet-wegen-KI-zu-Handwerksberufen-id31679388.html" />
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>DIHK-Umfrage: Mehr als jeder vierte Industriebetrieb plant Stellenabbau</title>
+    <link>https://radar724.de/posts/2026-12-27-abends.html#artikel-8</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-27-abends.html#artikel-8</guid>
+    <pubDate>Sun, 27 Dec 2026 18:41:00 +0100</pubDate>
+    <description>Nach einer DIHK-Konjunkturumfrage will mehr als jedes vierte Industrieunternehmen binnen zwölf Monaten Stellen abbauen. Seit 2019 sind im verarbeitenden Gewerbe über 600.000 Jobs verloren gegangen.</description>
+    <category>Wirtschaft &amp; Finanzen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.br.de/nachrichten/meldung/jeder-vierte-industriebetrieb-will-laut-dihk-jobs-abbauen,3008386be" />
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>Würth-Gruppe steuert auf Umsatzrekord von fast 22 Milliarden Euro zu</title>
+    <link>https://radar724.de/posts/2026-12-27-abends.html#artikel-9</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-27-abends.html#artikel-9</guid>
+    <pubDate>Sun, 27 Dec 2026 18:41:00 +0100</pubDate>
+    <description>Der Handelskonzern Würth rechnet für 2026 mit einem Umsatzrekord von fast 22 Milliarden Euro — rund fünf Prozent Wachstum. Für 2027 hält Reinhold Würth bis zu zehn Prozent für möglich.</description>
+    <category>Wirtschaft &amp; Finanzen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.zdfheute.de/newsticker/schlagzeilen-100.html" />
+    <r724:quelle url="https://www.swr.de/swraktuell/baden-wuerttemberg/heilbronn/wuerth-rechnet-mit-umsatzrekord-100.html" />
+    <r724:ki>true</r724:ki>
+  </item>
                 <item>
   <title>Zweiter Ausstieg in Folge: NASA gibt Go für heutige ISS-Reparatur um 13:30 Uhr</title>
   <link>https://radar724.de/posts/2026-12-27-morgens.html#artikel-1</link>
@@ -511,114 +612,5 @@
   <r724:quelle url="https://adtestbench.com/de/news/2026-12-25/">adtestbench</r724:quelle>
   <r724:ki>true</r724:ki>
 </item>
-<item>
-  <title>Mehrheit der Gen Z lehnt KI-Inhalte ab: Bain-Studie zeigt Anstieg der Verweigerung von 43 auf 53 Prozent</title>
-  <link>https://radar724.de/posts/2026-12-25-nachts.html#artikel-3</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-25-nachts.html#artikel-3</guid>
-  <pubDate>Fri, 25 Dec 2026 23:10:13 +0100</pubDate>
-  <description>53 Prozent der 18- bis 24-jährigen US-Amerikaner wollen mit KI-generierten Inhalten nichts zu tun haben — vor einem Jahr waren es 43 Prozent. Hauptgründe: Job- und Klimasorgen.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://gizmodo.com/young-people-oppose-ai-content-survey-2000856106">Gizmodo</r724:quelle>
-  <r724:quelle url="https://www.webpronews.com/53-of-young-americans-refuse-to-engage-with-ai-content/">WebProNews</r724:quelle>
-  <r724:quelle url="https://variety.com/2026/biz/news/majority-of-gen-z-anti-ai-content-bain-survey-finds-1236982471/">Variety</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>ChatGPT erzeugt jetzt Ton: Soundeffekte, Musik und Sprechstimmen für Videos — in allen Bezahl-Tarifen</title>
-  <link>https://radar724.de/posts/2026-12-25-nachts.html#artikel-4</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-25-nachts.html#artikel-4</guid>
-  <pubDate>Fri, 25 Dec 2026 23:10:13 +0100</pubDate>
-  <description>OpenAI stattet ChatGPT und Codex mit einer Tonerzeugung aus: Soundeffekte, Musik und synthetische Stimmen für Videos, in allen Bezahl-Tarifen. Stimmklone und Gesang bleiben ausgeschlossen.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex">OpenAI Help Center</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Finnland: Abgeschossenes Objekt war russischer Marschflugkörper — Kurs ging Richtung Waffendepot</title>
-  <link>https://radar724.de/posts/2026-12-25-nachts.html#artikel-5</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-25-nachts.html#artikel-5</guid>
-  <pubDate>Fri, 25 Dec 2026 23:10:13 +0100</pubDate>
-  <description>Der Grenzschutz bestätigt: Das über Zentralfinnland abgeschossene Objekt war ein russischer Marschflugkörper vom Typ KH-101. Präsident Stubb spricht von einem ernsten, aber nicht gezielten Vorfall.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html">tagesschau.de</r724:quelle>
-  <r724:quelle url="https://de.euronews.com/2026/12/25/finnland-abgeschossenes-objekt-wahrscheinlich-russischer-marschflugkorper">Euronews</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>EU blickt sorgenvoll auf das Superwahljahr 2027 — in Frankreich, Italien und Polen wird gewählt</title>
-  <link>https://radar724.de/posts/2026-12-25-nachts.html#artikel-6</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-25-nachts.html#artikel-6</guid>
-  <pubDate>Fri, 25 Dec 2026 23:10:13 +0100</pubDate>
-  <description>2027 wählen Frankreich, Italien und Polen. Brüssel stellt sich darauf ein, dass EU-kritische Kräfte stärker werden. Schon die Haushaltsverhandlungen stocken nach dem Regierungswechsel in Spanien.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html">tagesschau.de</r724:quelle>
-  <r724:quelle url="https://www.cep.eu/de/eu-themen/details/schicksalsjahr-2027.html">Centrum für europäische Politik</r724:quelle>
-  <r724:quelle url="https://www.t-online.de/nachrichten/ausland/eu/id_101569708/eu-superwahljahr-2027-so-verschieben-wahlen-europa">t-online</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>BepiColombo: Hitzeschild trennte sich doch nicht von der Sonde — ESA verspricht Update bis Mitte Januar</title>
-  <link>https://radar724.de/posts/2026-12-25-nachts.html#artikel-7</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-25-nachts.html#artikel-7</guid>
-  <pubDate>Fri, 25 Dec 2026 23:10:13 +0100</pubDate>
-  <description>Die ESA bestätigt: Der Hitzeschild des Japan-Orbiters «Mio» hat sich Mitte Dezember nicht wie geplant getrennt und hängt weiter an der Sonde. Das Fahrzeug ist sicher, ein Update ist bis Mitte Januar zugesagt.</description>
-  <category>Space &amp; Forschung</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury">ESA</r724:quelle>
-  <r724:quelle url="https://nasaspacenews.com/2026/12/bepicolombo-sunshield-stuck/">NASA Space News</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Curiosity überholt Opportunity: NASA-Rover jetzt das am längsten laufende Fahrzeug auf dem Mars — mit Selfie zum Rekord</title>
-  <link>https://radar724.de/posts/2026-12-25-nachts.html#artikel-8</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-25-nachts.html#artikel-8</guid>
-  <pubDate>Fri, 25 Dec 2026 23:10:13 +0100</pubDate>
-  <description>Am 23. Dezember übertraf der NASA-Rover Curiosity den Langlebigkeits-Rekord von Opportunity — 5.112 Marstage. Die NASA veröffentlichte zum Rekord ein neues Selfie des staubigen Rovers.</description>
-  <category>Space &amp; Forschung</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.jpl.nasa.gov/news/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/">NASA/JPL</r724:quelle>
-  <r724:quelle url="https://www.nationalgeographic.com/science/article/curiosity-longest-operating-rover-mars">National Geographic</r724:quelle>
-  <r724:quelle url="https://phys.org/news/2026-12-nasa-curiosity-mars-rover-longest.html">phys.org</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-    <title>Update: Weihnachts-Waffenruhe hält den zweiten Weihnachtstag — gemeinsame Überwachungsgruppe tagt, Moskau lehnt Verlängerung weiter ab</title>
-    <link>https://radar724.de/posts/2026-12-25-abends.html#artikel-1</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-25-abends.html#artikel-1</guid>
-    <pubDate>Fri, 25 Dec 2026 18:32:00 +0100</pubDate>
-    <description>Die Feuerpause über Weihnachten steht auch am zweiten Feiertag weitgehend. Eine Gruppe mit Geheimdienstvertretern aus Kiew und Moskau berichtet Arachamija zufolge mehrmals täglich, während der Kreml eine von Europa unterstützte Verlängerung ablehnt.</description>
-    <category>Weltgeschehen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html" />
-    <r724:ki>true</r724:ki>
-</item>
-<item>
-    <title>Virale «Haaröl-Werbung» mit Millionen Aufrufen war eine KI-Demo — kein Produkt, keine Kampagne</title>
-    <link>https://radar724.de/posts/2026-12-25-abends.html#artikel-2</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-25-abends.html#artikel-2</guid>
-    <pubDate>Fri, 25 Dec 2026 18:32:00 +0100</pubDate>
-    <description>Videos von Frauen, die immer dasselbe Haarpflege-Drehbuch aufsagen, gingen als geheime Werbekampagne durch die Netzwerke. Die Recherche von 404 Media zeigt: Die Clips sind vollständig mit Metas Videomodell «Muse Video 2» generiert und stammen von einem Vermarkter als Anleitung für KI-Werbung.</description>
-    <category>Tech &amp; KI</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/" />
-    <r724:quelle url="https://magica.com/news/meta-muse-video-2-hair-oil-demo-goes-viral" />
-    <r724:ki>true</r724:ki>
-</item>
-<item>
-    <title>New York will «Housefishing» verbieten: Offenlegungspflicht für KI-bearbeitete Wohnungsfotos</title>
-    <link>https://radar724.de/posts/2026-12-25-abends.html#artikel-3</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-25-abends.html#artikel-3</guid>
-    <pubDate>Fri, 25 Dec 2026 18:32:00 +0100</pubDate>
-    <description>Bürgermeister Mamdani und die Verbraucherschutzbehörde schlagen erstmals in den USA eine Pflicht vor, digital veränderte Wohnungsfotos in Inseraten offenzulegen und Originale zugänglich zu machen. Eine BBC-Analyse hatte in rund 29 Prozent von 5.000 StreetEasy-Inseraten KI-veränderte Bilder gefunden.</description>
-    <category>Tech &amp; KI</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.nyc.gov/site/dca/news/081-26/no-more-housefishing-mamdani-administration-cracks-down-fake-apartment-photos" />
-    <r724:quelle url="https://gothamist.com/news/mamdani-proposes-nyc-crackdown-on-ai-doctored-apartment-listing-photos" />
-    <r724:ki>true</r724:ki>
-</item>
-  </channel>
+                    </channel>
 </rss>
