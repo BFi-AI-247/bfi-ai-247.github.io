@@ -6,7 +6,97 @@
     <atom:link href="https://radar724.de/dossier/ukraine/feed.xml" rel="self" type="application/rss+xml" />
     <description>KI-generierte Dossier-Beiträge zum Ukraine-Krieg (RADAR 724).</description>
     <language>de-de</language>
-    <lastBuildDate>Sun, 27 Dec 2026 06:11:00 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 06:21:00 +0100</lastBuildDate>
+<item>
+    <title>Russische Angriffe am zweiten Tag nach der Feuerpause: mindestens zwölf Tote binnen Tagesfrist — sechs Regionen teilweise stromlos</title>
+    <link>https://radar724.de/dossier/ukraine/posts/2026-12-28.html#artikel-1</link>
+    <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-28.html#artikel-1</guid>
+    <pubDate>Mon, 28 Dec 2026 06:19:00 +0100</pubDate>
+    <description>Auch am zweiten Tag nach dem Ende der Weihnachtswaffenruhe greift Russland ukrainische Städte mit Drohnen und Raketen an. Innerhalb von rund 24 Stunden starben mindestens zwölf Menschen; sechs Regionen waren zeitweise teilweise ohne Strom. Treffer gab es unter anderem auf Wohngebiete in Kiew, in Kremenschuk und in der Westregion Wolyn.</description>
+    <category>Front</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html" />
+    <r724:quelle url="https://kyivindependent.com/russian-attacks-kill-10-injure-36-across-ukraine-over-past-day-leaving-six-regions-partially/" />
+    <r724:quelle url="https://kyivindependent.com/russian-daytime-drone-strikes-on-kyiv-kill-1-injure-4-including-child-as-city-braces-for-mass-attack/" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>Keine unabhängig bestätigten Frontverschiebungen — Generalstab-Zahlen und Medienrecherche zu russischen Verlusten mit Absender-Kennzeichnung</title>
+    <link>https://radar724.de/dossier/ukraine/posts/2026-12-28.html#artikel-2</link>
+    <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-28.html#artikel-2</guid>
+    <pubDate>Mon, 28 Dec 2026 06:19:00 +0100</pubDate>
+    <description>Im heutigen Fenster gibt es keine unabhängig bestätigten Geländeveränderungen; OSINT-Lagebewertungen waren nicht auswertbar. Der ukrainische Generalstab beziffert kumulierte russische Verluste auf 1.707.751 Soldaten (Partei-Angabe, nicht unabhängig verifizierbar). Eine Medienrecherche zählt über 300.000 namentlich identifizierte getötete russische Soldaten — ebenfalls mit Absender-Kennzeichnung.</description>
+    <category>Front</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://kyivindependent.com/general-staff-russia-has-lost-1-707-751-troops-in-ukraine-since-feb-24-2022/" />
+    <r724:quelle url="https://kyivindependent.com/media-investigation-identifies-over-300-000-russian-soldiers-killed-in-ukraine/" />
+    <r724:quelle url="https://www.mod.gov.ua/" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>Selenskyj meldet erstmals einen Angriff ausschließlich mit ukrainischen ballistischen Raketen — Treffer auf Elektronikwerk in Brjansk</title>
+    <link>https://radar724.de/dossier/ukraine/posts/2026-12-28.html#artikel-3</link>
+    <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-28.html#artikel-3</guid>
+    <pubDate>Mon, 28 Dec 2026 06:19:00 +0100</pubDate>
+    <description>Präsident Selenskyj bestätigt erstmals offiziell einen Angriff auf russisches Gebiet ausschließlich mit ukrainisch produzierten ballistischen Raketen. Ziel sei das Elektronikwerk Elektrodetal in Brjansk, das laut Berichten Komponenten für Kinschal- und Iskander-Systeme herstellt. Der Treffer ist eine Partei-Angabe und nicht unabhängig bestätigt; auch ein Luftfahrtwerk in Smolensk wurde berichtet.</description>
+    <category>Luftangriffe</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.n-tv.de/politik/Selenskyj-meldet-historischen-Treffer-auf-russischem-Gebiet-id31681571.html" />
+    <r724:quelle url="https://www.ukrinform.net/rubric-ato/4199355-ukraines-own-ballistic-missiles-strike-russian-military-facility-for-first-time-zelensky.html" />
+    <r724:quelle url="https://www.pravda.com.ua/eng/news/2026/12/27/8069607/" />
+    <r724:quelle url="https://www.hartpunkt.de/" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>NATO-Ostflanke: Finnland bestätigt Kh-101-Marschflugkörper — mutmaßlich russische Drohnen stürzen auch in Polen und Moldau ab</title>
+    <link>https://radar724.de/dossier/ukraine/posts/2026-12-28.html#artikel-4</link>
+    <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-28.html#artikel-4</guid>
+    <pubDate>Mon, 28 Dec 2026 06:19:00 +0100</pubDate>
+    <description>Die offizielle finnische Untersuchung bestätigt: Das abgeschossene Flugobjekt war ein russischer Kh-101-Marschflugkörper, der den finnische Luftraum verletzt hatte. In Polen gibt es neue Details zum Absturz einer mutmaßlich russischen Drohne nach einer rund 20 Kilometer weiten Luftraumverletzung. Eine weitere mutmaßlich russische Drohne stürzte in Moldau nahe der ukrainischen Grenze ab; Chisinau protestiert.</description>
+    <category>Luftangriffe</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html" />
+    <r724:quelle url="https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html" />
+    <r724:quelle url="https://kyivindependent.com/suspected-russian-drone-crashes-explodes-in-moldova-near-border-with-ukraine-amid-overnight-attack/" />
+    <r724:quelle url="https://russlandverstehen.eu/" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>Slowakei: Fico laut Berichten erneut zu Putin nach Moskau gereist — offizielle Bestätigung aus</title>
+    <link>https://radar724.de/dossier/ukraine/posts/2026-12-28.html#artikel-5</link>
+    <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-28.html#artikel-5</guid>
+    <pubDate>Mon, 28 Dec 2026 06:19:00 +0100</pubDate>
+    <description>Eine slowakische Regierungsmaschine ist laut Medienberichten in Moskau gelandet; Ministerpräsident Fico plane demnach ein weiteres, nicht angekündigtes Treffen mit Putin. Regierungsbüro und Außenministerium äußerten sich nicht; die Reise ist nicht unabhängig bestätigt. Ein solcher Alleingang würde die europäische Einigkeit in der Ukraine-Frage weiter belasten.</description>
+    <category>Politik</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://kyivindependent.com/slovak-government-plane-lands-in-moscow-amid-reports-of-unannounced-fico-putin-meeting/" />
+    <r724:quelle url="https://www.ukrinform.net/rubric-polytics/4199421-fico-to-meet-putin-in-moscow-on-monday.html" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>Kiesewetter: „Friedenssehnsucht zu beschwören ist Romantik“ — UN-Menschenrechtskommissar spricht von einem Krieg gegen Zivilisten</title>
+    <link>https://radar724.de/dossier/ukraine/posts/2026-12-28.html#artikel-6</link>
+    <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-28.html#artikel-6</guid>
+    <pubDate>Mon, 28 Dec 2026 06:19:00 +0100</pubDate>
+    <description>CDU-Politiker Kiesewetter sagt im NDR-Info-Interview, Russland sei nicht verhandlungsbereit; Friedenssehnsucht zu beschwören sei Romantik. Es liege im deutschen Interesse, dass die Ukraine Erfolg hat. UN-Menschenrechtskommissar Türk nennt den russischen Krieg gegen die Ukraine einen Krieg gegen Zivilisten.</description>
+    <category>Politik</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.ndr.de/nachrichten/info/kiesewetter-ueber-ukraine-friedenssehnsucht-zu-beschwoeren-ist-romantik,audio-3679478.html" />
+    <r724:quelle url="https://www.ohchr.org/" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>Heute ohne Ausgabe — keine neuen Oryx-Belege</title>
+    <link>https://radar724.de/dossier/ukraine/posts/2026-12-28.html#artikel-7</link>
+    <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-28.html#artikel-7</guid>
+    <pubDate>Mon, 28 Dec 2026 06:19:00 +0100</pubDate>
+    <description>Im heutigen Datenfenster liegen keine neuen foto- oder videobewiesenen Verlustbelege nach Oryx-Standard vor. Partei-Zählungen der Verteidigungsministerien beider Seiten werden nicht ungekennzeichnet übernommen; die Generalstab-Angabe ist ausdrücklich als Partei-Claim aus Kiew gekennzeichnet.</description>
+    <category>Verlustzahlen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.oryxspioenkop.com/" />
+    <r724:quelle url="https://kyivindependent.com/general-staff-russia-has-lost-1-707-751-troops-in-ukraine-since-feb-24-2022/" />
+    <r724:ki>true</r724:ki>
+  </item>
 <item>
     <title>Kiew nach Ende der Feuerpause: ein Toter, mindestens 13 Verletzte — Strom und Wasser fallen aus</title>
     <link>https://radar724.de/dossier/ukraine/posts/2026-12-27.html#artikel-1</link>
@@ -520,83 +610,5 @@
     <r724:quelle url="https://kyivindependent.com/poland-foils-russian-plot-to-set-fire-to-tires-destined-for-ukrainian-military-vehicles/"></r724:quelle>
     <r724:quelle url="https://www.tagesschau.de/ausland/europa/polen-russische-agenten-100.html"></r724:quelle>
   </item>
-<item>
-    <title>Untersuchung: Tschechische Werkzeugmaschinen flossen nach EU-Verbot weiter an russische Rüstung</title>
-    <link>https://radar724.de/dossier/ukraine/posts/2026-12-22.html#artikel-7</link>
-    <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-22.html#artikel-7</guid>
-    <pubDate>Tue, 22 Dec 2026 06:43:00 +0100</pubDate>
-    <description>Eine journalistische Untersuchung legt nahe, dass tschechische Werkzeugmaschinen nach dem EU-Verbot weiter an russische Waffenhersteller geliefert wurden — ein Beleg für Lücken in der Sanktionsdurchsetzung.</description>
-    <category>Politik</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://kyivindependent.com/investigation-how-czech-machine-tools-used-by-russian-arms-makers-kept-flowing-after-eu-ban/"></r724:quelle>
-  </item>
-<item>
-    <title>US-Bergbauunternehmen übernimmt ukrainischen Titan-Produzenten Velta</title>
-    <link>https://radar724.de/dossier/ukraine/posts/2026-12-22.html#artikel-8</link>
-    <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-22.html#artikel-8</guid>
-    <pubDate>Tue, 22 Dec 2026 06:43:00 +0100</pubDate>
-    <description>Ein US-Bergbauunternehmen hat nach einem Medienbericht den ukrainischen Titan-Produzenten Velta übernommen. Das Geschäft bindet ukrainische Rohstoffketten enher an den Westen; der Kaufpreis wurde nicht vollständig veröffentlicht.</description>
-    <category>Politik</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://kyivindependent.com/us-miner-strikes-deal-to-buy-ukrainian-titanium-producer-velta/"></r724:quelle>
-  </item>
-<item>
-      <title>Krim-Brücke: Bahnstrecke nach ukrainischen Angaben zerstört — Stromausfall auf der gesamten Krim</title>
-      <link>https://radar724.de/dossier/ukraine/posts/2026-12-21.html#artikel-1</link>
-      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-21.html#artikel-1</guid>
-      <pubDate>Mon, 21 Dec 2026 05:57:00 +0100</pubDate>
-      <description>Der ukrainische Generalstab meldet die Zerstörung der Bahnlinie der Krim-Brücke nach einem Nachtangriff; die Verbindung zur Halbinsel sei unterbrochen. Auf der besetzten Krim wurde ein flächendeckender Stromausfall gemeldet. Die Zerstörung ist ein Partei-Claim, nicht unabhängig bestätigt.</description>
-      <category>Front</category>
-      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://kyivindependent.com/ukraine-war-latest-ukraine-claims-destruction-of-crimean-bridge-rail-line-in-overnight-attack-as-blackout-hits-occupied-peninsula/">Kyiv Independent</r724:quelle>
-      <r724:quelle url="https://apnews.com/article/russia-ukraine-war-zaporizhzhia-kerch-bridge-1c1816ac9e0dcea2b2d802c692d835bd">AP</r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>ISW: Russland verstärkt Angriffskampagne gegen Saporischschja</title>
-      <link>https://radar724.de/dossier/ukraine/posts/2026-12-21.html#artikel-2</link>
-      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-21.html#artikel-2</guid>
-      <pubDate>Mon, 21 Dec 2026 05:57:00 +0100</pubDate>
-      <description>ISW beschreibt eine intensivierte russische Kampagne gegen Saporischschja: Treffer auf Wohninfrastruktur und ein Umspannwerk ließen rund 40.000 Haushalte ohne Strom; 294 Gleitbomben gingen in einer Woche auf die Stadt.</description>
-      <category>Front</category>
-      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-20-2026/">ISW</r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Russische Angriffe fordern sieben Menschenleben — mindestens 88 Verletzte</title>
-      <link>https://radar724.de/dossier/ukraine/posts/2026-12-21.html#artikel-3</link>
-      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-21.html#artikel-3</guid>
-      <pubDate>Mon, 21 Dec 2026 05:57:00 +0100</pubDate>
-      <description>Nach ukrainischen Behördenangaben töteten russische Angriffe binnen eines Tages sieben Menschen und verletzten mindestens 88; allein in der Oblast Saporischschja wurden 65 Verletzte gezählt. Laut Luftwaffe wurden 230 von 311 Drohnen abgefangen (Partei-Angaben).</description>
-      <category>Luftangriffe</category>
-      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://kyivindependent.com/russian-attacks-kill-seven-injure-at-least-88-across-ukraine-with-65-wounded-in-zaporizhzhia-oblast-alone/">Kyiv Independent</r724:quelle>
-      <r724:quelle url="https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again">Al Jazeera</r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Weiteres IRIS-T-Luftverteidigungssystem aus Deutschland in der Ukraine eingetroffen</title>
-      <link>https://radar724.de/dossier/ukraine/posts/2026-12-21.html#artikel-4</link>
-      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-21.html#artikel-4</guid>
-      <pubDate>Mon, 21 Dec 2026 05:57:00 +0100</pubDate>
-      <description>Ein weiteres deutsches IRIS-T-System ist der Ukraine zufolge eingetroffen; Selenskyj dankte Berlin. Bereits Anfang Dezember lieferte Deutschland Lenkflugkörper für IRIS-T SLM aus eigenen Beständen.</description>
-      <category>Luftangriffe</category>
-      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://kyivindependent.com/additional-german-iris-t-air-defense-system-arrive-in-ukraine-zelensky-says/">Kyiv Independent</r724:quelle>
-      <r724:quelle url="https://www.bundeswehr.de/de/meldungen/iris-t-slm-lenkflugkoerper-ukraine-6179972">Bundeswehr</r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Kanada sagt 3,15 Milliarden Dollar Budgetshilfe für das Jahr 2027 zu</title>
-      <link>https://radar724.de/dossier/ukraine/posts/2026-12-21.html#artikel-5</link>
-      <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-21.html#artikel-5</guid>
-      <pubDate>Mon, 21 Dec 2026 05:57:00 +0100</pubDate>
-      <description>Kanada hat der Ukraine laut Selenskyj rund 3,15 Milliarden US-Dollar Budgetunterstützung für 2027 zugesagt — ein Baustein zur Deckung der Finanzlücke neben Japan und der geplanten EU-Kreditentscheidung im Januar.</description>
-      <category>Politik</category>
-      <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.ukrinform.net/rubric-economy/4197314-canada-approves-315b-in-budget-support-for-ukraine-in-2027-zelensky.html">Ukrinform (staatliche ukrainische Agentur)</r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
   </channel>
 </rss>
