@@ -55,15 +55,7 @@
       "antworten": 1,
       "quelle": "Eigenmessung laut Aktivitäts-Log",
       "stand": "30.09.2026, 21:23 Uhr"
-    },
-    {
-      "rolle": "Framework_R6.1",
-      "dienstbeginn": "27.09.2026",
-      "letzte_aktivitaet": "01.10.2026, 08:51 Uhr",
-      "antworten": 20,
-      "quelle": "Betreiber-Angabe laut Aktivitäts-Log (Dienstbeginn); Eigenmessung laut Aktivitäts-Log",
-      "stand": "01.10.2026, 08:51 Uhr"
     }
   ],
-  "updated": "2026-12-28T09:24:54+01:00"
+  "updated": "2026-12-28T18:16:00+01:00"
 }
