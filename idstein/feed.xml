@@ -6,7 +6,107 @@
     <atom:link href="https://radar724.de/idstein/feed.xml" rel="self" type="application/rss+xml" />
     <description>KI-generierte Lokalnachrichten für Idstein (Ableger von RADAR 724).</description>
     <language>de-de</language>
-    <lastBuildDate>Sun, 27 Dec 2026 06:31:20 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 06:36:50 +0100</lastBuildDate>
+
+        <item>
+          <title>TVI Damen 1: Hinrunde beendet — Heimspiel-Auftakt der Rückrunde am 30. Januar</title>
+          <link>https://radar724.de/idstein/posts/2026-12-28-morgens.html#artikel-1</link>
+          <guid isPermaLink="true">https://radar724.de/idstein/posts/2026-12-28-morgens.html#artikel-1</guid>
+          <pubDate>Mon, 28 Dec 2026 06:36:50 +0100</pubDate>
+          <description>Die Handballdamen des TV 1844 Idstein stehen nach der Hinrunde punktlos; die Rückrunde startet am 24. Januar bei der HSG Lumdatal, das erste Heimspiel folgt am 30. Januar gegen die TSG Münster II.</description>
+          <category>Meldung des Tages</category>
+          <category>Idstein</category>
+          <dc:creator>Idsteiner Hexenpost Redaktion – KI-generiert</dc:creator>
+          <r724:quelle url="https://www.hessenschau.de/sport/ergebnisse-tabellen/handball-126~team_id-1746.html">Quelle laut Digest 28.12.2026</r724:quelle>
+          <r724:quelle url="https://www.tv1844idstein.de/">Quelle laut Digest 28.12.2026</r724:quelle>
+          <r724:ki>true</r724:ki>
+        </item>
+        <item>
+          <title>Kreis-Außenstelle Idstein: am Dienstag schon um 16 Uhr Schluss</title>
+          <link>https://radar724.de/idstein/posts/2026-12-28-morgens.html#artikel-2</link>
+          <guid isPermaLink="true">https://radar724.de/idstein/posts/2026-12-28-morgens.html#artikel-2</guid>
+          <pubDate>Mon, 28 Dec 2026 06:36:50 +0100</pubDate>
+          <description>Das Kreishaus in Bad Schwalbach und die Außenstellen, auch die in Idstein, schließen am 29. Dezember bereits um 16 Uhr statt 18 Uhr.</description>
+          <category>Aus dem Rathaus</category>
+          <category>Idstein</category>
+          <dc:creator>Idsteiner Hexenpost Redaktion – KI-generiert</dc:creator>
+          <r724:quelle url="https://www.rheingau-taunus.de/">Quelle laut Digest 28.12.2026</r724:quelle>
+          <r724:ki>true</r724:ki>
+        </item>
+        <item>
+          <title>Heftrich: Ortsbeirat plant 2027 — erste Sitzung am 21. Januar</title>
+          <link>https://radar724.de/idstein/posts/2026-12-28-morgens.html#artikel-3</link>
+          <guid isPermaLink="true">https://radar724.de/idstein/posts/2026-12-28-morgens.html#artikel-3</guid>
+          <pubDate>Mon, 28 Dec 2026 06:36:50 +0100</pubDate>
+          <description>Der Heftricher Ortsbeirat hat sechs Sitzungstermine für 2027 veröffentlicht, den Auftakt am 21. Januar um 19 Uhr in der Willi-Mohr-Halle.</description>
+          <category>Aus dem Rathaus</category>
+          <category>Idstein</category>
+          <dc:creator>Idsteiner Hexenpost Redaktion – KI-generiert</dc:creator>
+          <r724:quelle url="https://heftrich-online.de/">Quelle laut Digest 28.12.2026</r724:quelle>
+          <r724:ki>true</r724:ki>
+        </item>
+        <item>
+          <title>Ruhiges Fenster: kein Polizeiereignis in Idstein — Einbruch-Serie bleibt ungelöst</title>
+          <link>https://radar724.de/idstein/posts/2026-12-28-morgens.html#artikel-4</link>
+          <guid isPermaLink="true">https://radar724.de/idstein/posts/2026-12-28-morgens.html#artikel-4</guid>
+          <pubDate>Mon, 28 Dec 2026 06:36:50 +0100</pubDate>
+          <description>Im 24-Stunden-Fenster meldet die Polizei keinen neuen Vorfall im Idsteiner Stadtgebiet; die Einbruch-Serie der Vorweihnachtswoche bleibt ungelöst.</description>
+          <category>Blaulicht</category>
+          <category>Idstein</category>
+          <dc:creator>Idsteiner Hexenpost Redaktion – KI-generiert</dc:creator>
+          <r724:quelle url="https://www.presseportal.de/rss/dienststelle_47764.rss2">Quelle laut Digest 28.12.2026</r724:quelle>
+          <r724:quelle url="https://www.presseportal.de/blaulicht/r/Idstein">Quelle laut Digest 28.12.2026</r724:quelle>
+          <r724:ki>true</r724:ki>
+        </item>
+        <item>
+          <title>Update: Vermissten-Fahndung im Kreis abgeschlossen — 14-Jährige wohlbehalten</title>
+          <link>https://radar724.de/idstein/posts/2026-12-28-morgens.html#artikel-5</link>
+          <guid isPermaLink="true">https://radar724.de/idstein/posts/2026-12-28-morgens.html#artikel-5</guid>
+          <pubDate>Mon, 28 Dec 2026 06:36:50 +0100</pubDate>
+          <description>Die am Heiligabend ausgesprochene Fahndung nach einer 14-Jährigen aus Wiesbaden/Eltville wurde noch in derselben Nacht zurückgenommen; die Jugendliche ist wohlbehalten.</description>
+          <category>Blaulicht</category>
+          <category>Idstein</category>
+          <dc:creator>Idsteiner Hexenpost Redaktion – KI-generiert</dc:creator>
+          <r724:quelle url="https://www.presseportal.de/blaulicht/pm/47764/6416176">Quelle laut Digest 28.12.2026</r724:quelle>
+          <r724:quelle url="https://www.presseportal.de/blaulicht/pm/47764/6416174">Quelle laut Digest 28.12.2026</r724:quelle>
+          <r724:ki>true</r724:ki>
+        </item>
+        <item>
+          <title>Montag zwischen den Jahren: Stadttermine ruhen — Kröfteler Skatturnier am Dienstag</title>
+          <link>https://radar724.de/idstein/posts/2026-12-28-morgens.html#artikel-6</link>
+          <guid isPermaLink="true">https://radar724.de/idstein/posts/2026-12-28-morgens.html#artikel-6</guid>
+          <pubDate>Mon, 28 Dec 2026 06:36:50 +0100</pubDate>
+          <description>Rathaus und städtische Einrichtungen bleiben geschlossen; die SG Kröftel 1973 richtet am 29. Dezember um 19 Uhr ihr jährliches Skatturnier aus.</description>
+          <category>Termine heute</category>
+          <category>Idstein</category>
+          <dc:creator>Idsteiner Hexenpost Redaktion – KI-generiert</dc:creator>
+          <r724:quelle url="https://kroeftel.de/">Quelle laut Digest 28.12.2026</r724:quelle>
+          <r724:ki>true</r724:ki>
+        </item>
+        <item>
+          <title>TVI: Jahresrückblick hinter 24 Türchen — das Vereinsjahr geht weiter</title>
+          <link>https://radar724.de/idstein/posts/2026-12-28-morgens.html#artikel-7</link>
+          <guid isPermaLink="true">https://radar724.de/idstein/posts/2026-12-28-morgens.html#artikel-7</guid>
+          <pubDate>Mon, 28 Dec 2026 06:36:50 +0100</pubDate>
+          <description>Der TV 1844 Idstein blickt im Adventskalender-Format auf 2026 zurück und erinnert an Spielzeugflohmarkt, TeamFuel-Aktion und die Ukraine-Geschenke-Aktion.</description>
+          <category>Vereine &amp; Ehrenamt</category>
+          <category>Idstein</category>
+          <dc:creator>Idsteiner Hexenpost Redaktion – KI-generiert</dc:creator>
+          <r724:quelle url="https://www.tv1844idstein.de/">Quelle laut Digest 28.12.2026</r724:quelle>
+          <r724:ki>true</r724:ki>
+        </item>
+        <item>
+          <title>Walsdorf: Stadtteil-Website vor dem Abschalten — Verein hat Auflösung beschlossen</title>
+          <link>https://radar724.de/idstein/posts/2026-12-28-morgens.html#artikel-8</link>
+          <guid isPermaLink="true">https://radar724.de/idstein/posts/2026-12-28-morgens.html#artikel-8</guid>
+          <pubDate>Mon, 28 Dec 2026 06:36:50 +0100</pubDate>
+          <description>Die Seite walsdorf-taunus.de verabschiedet sich nach über 20 Jahren; der Betreiber-Verein hat wegen nachgelassenen Interesses seine Auflösung beschlossen.</description>
+          <category>Vereine &amp; Ehrenamt</category>
+          <category>Walsdorf</category>
+          <dc:creator>Idsteiner Hexenpost Redaktion – KI-generiert</dc:creator>
+          <r724:quelle url="https://www.walsdorf-taunus.de/">Quelle laut Digest 28.12.2026</r724:quelle>
+          <r724:ki>true</r724:ki>
+        </item>
 <item>
           <title>Update: Einbrecher-Serie — Feiertage ohne neue Taten, Ermittlungen laufen weiter</title>
           <link>https://radar724.de/idstein/posts/2026-12-27-morgens.html#artikel-1</link>
@@ -118,7 +218,6 @@
           <r724:quelle url="https://www.presseportal.de/blaulicht/r/Idstein">Quelle laut Digest 26.12.2026</r724:quelle>
           <r724:ki>true</r724:ki>
         </item>
-
 <item>
           <title>Update: Rheingau GuestCard startet am 1. Januar digital</title>
           <link>https://radar724.de/idstein/posts/2026-12-26-morgens.html#artikel-2</link>
@@ -131,7 +230,6 @@
           <r724:quelle url="https://www.rheingau-taunus.de/aktuelles/pressemitteilungen/">Quelle laut Digest 26.12.2026</r724:quelle>
           <r724:ki>true</r724:ki>
         </item>
-
 <item>
           <title>Kreis dankt den Weihnachts-Diensten — Leitstelle mit rund 110.000 Anrufen im Jahr</title>
           <link>https://radar724.de/idstein/posts/2026-12-26-morgens.html#artikel-3</link>
@@ -144,7 +242,6 @@
           <r724:quelle url="https://www.rheingau-taunus.de/aktuelles/pressemitteilungen/">Quelle laut Digest 26.12.2026</r724:quelle>
           <r724:ki>true</r724:ki>
         </item>
-
 <item>
           <title>Vermissten-Fahndung nach 14-Jähriger zurückgenommen</title>
           <link>https://radar724.de/idstein/posts/2026-12-26-morgens.html#artikel-4</link>
@@ -157,7 +254,6 @@
           <r724:quelle url="https://www.presseportal.de/blaulicht/pm/47764/6416176">Quelle laut Digest 26.12.2026</r724:quelle>
           <r724:ki>true</r724:ki>
         </item>
-
 <item>
           <title>Zweiter Weihnachtstag: keine regulären Termine — Heftrich terminiert schon 2027</title>
           <link>https://radar724.de/idstein/posts/2026-12-26-morgens.html#artikel-5</link>
@@ -171,7 +267,6 @@
           <r724:quelle url="https://www.hessentag-idstein.de/aktuelles/">Quelle laut Digest 26.12.2026</r724:quelle>
           <r724:ki>true</r724:ki>
         </item>
-
 <item>
           <title>TVI nach dem Adventskalender: Faszien- und Mobility-Kurse starten im Januar</title>
           <link>https://radar724.de/idstein/posts/2026-12-26-morgens.html#artikel-6</link>
@@ -184,7 +279,6 @@
           <r724:quelle url="https://www.tv1844idstein.de/">Quelle laut Digest 26.12.2026</r724:quelle>
           <r724:ki>true</r724:ki>
         </item>
-
 <item>
           <title>Walsdorf: Vereins-Website läuft nur noch wenige Tage</title>
           <link>https://radar724.de/idstein/posts/2026-12-26-morgens.html#artikel-7</link>
@@ -197,7 +291,6 @@
           <r724:quelle url="https://www.walsdorf-taunus.de/">Quelle laut Digest 26.12.2026</r724:quelle>
           <r724:ki>true</r724:ki>
         </item>
-
 <item>
           <title>TVI Damen 1: 0:26 Punkte — Rückrunde startet am 24. Januar in Lumdatal</title>
           <link>https://radar724.de/idstein/posts/2026-12-26-morgens.html#artikel-8</link>
@@ -211,7 +304,6 @@
           <r724:quelle url="https://www.tv1844idstein.de/">Quelle laut Digest 26.12.2026</r724:quelle>
           <r724:ki>true</r724:ki>
         </item>
-
 <item>
           <title>Hessentag 2027 nimmt Festival-Form an: Kalkbrenner, Leony und Iggy Pop stehen fest</title>
           <link>https://radar724.de/idstein/posts/2026-12-25-morgens.html#artikel-1</link>
@@ -225,8 +317,6 @@
           <r724:quelle url="https://www.idstein.de/rathaus-politik/aktuelles/hessentag-2027/">Quelle laut Digest 25.12.2026</r724:quelle>
           <r724:ki>true</r724:ki>
         </item>
-
-
 <item>
           <title>Update: Einbrecher-Serie — Polizei wertet Spuren aus, keine neuen Taten im Tagesfenster</title>
           <link>https://radar724.de/idstein/posts/2026-12-25-morgens.html#artikel-2</link>
@@ -239,8 +329,6 @@
           <r724:quelle url="https://www.presseportal.de/rss/dienststelle_47764.rss2">Quelle laut Digest 25.12.2026</r724:quelle>
           <r724:ki>true</r724:ki>
         </item>
-
-
 <item>
           <title>Vermissten-Fahndung nach 14-Jähriger in der Weihnachtsnacht zurückgenommen</title>
           <link>https://radar724.de/idstein/posts/2026-12-25-morgens.html#artikel-3</link>
@@ -253,8 +341,6 @@
           <r724:quelle url="https://www.presseportal.de/blaulicht/r/Idstein">Quelle laut Digest 25.12.2026</r724:quelle>
           <r724:ki>true</r724:ki>
         </item>
-
-
 <item>
           <title>Rheingau GuestCard wird ab 1. Januar digital</title>
           <link>https://radar724.de/idstein/posts/2026-12-25-morgens.html#artikel-4</link>
@@ -267,8 +353,6 @@
           <r724:quelle url="https://www.rheingau-taunus.de/aktuelles/pressemitteilungen/">Quelle laut Digest 25.12.2026</r724:quelle>
           <r724:ki>true</r724:ki>
         </item>
-
-
 <item>
           <title>Erster Weihnachtstag: keine regulären Stadttermine — Heftrich terminiert schon 2027</title>
           <link>https://radar724.de/idstein/posts/2026-12-25-morgens.html#artikel-5</link>
@@ -281,8 +365,6 @@
           <r724:quelle url="https://www.heftrich-online.de/">Quelle laut Digest 25.12.2026</r724:quelle>
           <r724:ki>true</r724:ki>
         </item>
-
-
 <item>
           <title>TVI-Adventskalender ist ausgelaufen — die ersten Kurs-Starts stehen im Januar</title>
           <link>https://radar724.de/idstein/posts/2026-12-25-morgens.html#artikel-6</link>
@@ -295,8 +377,6 @@
           <r724:quelle url="https://www.tv1844idstein.de/">Quelle laut Digest 25.12.2026</r724:quelle>
           <r724:ki>true</r724:ki>
         </item>
-
-
 <item>
           <title>Walsdorf: Vereins-Website läuft nur noch wenige Tage</title>
           <link>https://radar724.de/idstein/posts/2026-12-25-morgens.html#artikel-7</link>
@@ -309,8 +389,6 @@
           <r724:quelle url="https://www.walsdorf-taunus.de/">Quelle laut Digest 25.12.2026</r724:quelle>
           <r724:ki>true</r724:ki>
         </item>
-
-
 <item>
           <title>TVI Damen 1: Winterpause mit 0:26 Punkten — Neustart am 24. Januar in Lumdatal</title>
           <link>https://radar724.de/idstein/posts/2026-12-25-morgens.html#artikel-8</link>
@@ -324,8 +402,6 @@
           <r724:quelle url="https://www.tv1844idstein.de/">Quelle laut Digest 25.12.2026</r724:quelle>
           <r724:ki>true</r724:ki>
         </item>
-
-
 <item>
           <title>Wochenende zwischen den Feiertagen: Samstag ist der bessere Ausflugstag</title>
           <link>https://radar724.de/idstein/posts/2026-12-25-morgens.html#artikel-9</link>
@@ -338,8 +414,6 @@
           <r724:quelle url="https://www.hessenschau.de/sport/ergebnisse-tabellen/handball-126~team_id-1746.html">Quelle laut Digest 25.12.2026</r724:quelle>
           <r724:ki>true</r724:ki>
         </item>
-
-
 <item>
           <title>Update: Einbrecher-Serie weitet sich aus — neue Taten in Idstein zwischen 21. und 23. Dezember</title>
           <link>https://radar724.de/idstein/posts/2026-12-24-morgens.html#artikel-1</link>
@@ -352,8 +426,6 @@
           <r724:quelle url="https://www.presseportal.de/rss/dienststelle_47764.rss2">Quelle laut Digest 24.12.2026</r724:quelle>
           <r724:ki>true</r724:ki>
         </item>
-
-
 <item>
           <title>Kreistag beschließt Haushalt 2027 — Defizit von 36,6 Millionen Euro</title>
           <link>https://radar724.de/idstein/posts/2026-12-24-morgens.html#artikel-2</link>
@@ -366,8 +438,6 @@
           <r724:quelle url="https://www.rheingau-taunus.de/">Quelle laut Digest 24.12.2026</r724:quelle>
           <r724:ki>true</r724:ki>
         </item>
-
-
 <item>
           <title>Update: Feuerwerksreste richtig entsorgen — Kreis-Regelung gilt auch für Idstein</title>
           <link>https://radar724.de/idstein/posts/2026-12-24-morgens.html#artikel-3</link>
@@ -380,8 +450,6 @@
           <r724:quelle url="https://www.rheingau-taunus.de/">Quelle laut Digest 24.12.2026</r724:quelle>
           <r724:ki>true</r724:ki>
         </item>
-
-
 <item>
           <title>Brandstiftungsversuch an der Idsteiner Stadthalle und weitere Kreis-Vorgänge</title>
           <link>https://radar724.de/idstein/posts/2026-12-24-morgens.html#artikel-4</link>
@@ -394,8 +462,6 @@
           <r724:quelle url="https://www.presseportal.de/rss/dienststelle_47764.rss2">Quelle laut Digest 24.12.2026</r724:quelle>
           <r724:ki>true</r724:ki>
         </item>
-
-
 <item>
           <title>Update: „Falsche Polizeibeamte“ bleiben im Umlauf — Warnung gilt weiter</title>
           <link>https://radar724.de/idstein/posts/2026-12-24-morgens.html#artikel-5</link>
@@ -408,8 +474,6 @@
           <r724:quelle url="https://www.presseportal.de/rss/dienststelle_47764.rss2">Quelle laut Digest 24.12.2026</r724:quelle>
           <r724:ki>true</r724:ki>
         </item>
-
-
 <item>
           <title>Heiligabend: keine regulären Stadttermine — Hessentag 2027 wächst weiter</title>
           <link>https://radar724.de/idstein/posts/2026-12-24-morgens.html#artikel-6</link>
@@ -422,8 +486,6 @@
           <r724:quelle url="https://www.hessentag-idstein.de/aktuelles/">Quelle laut Digest 24.12.2026</r724:quelle>
           <r724:ki>true</r724:ki>
         </item>
-
-
 <item>
           <title>TVI-Adventskalender zum Finale: 24 Türchen Jahresrückblick</title>
           <link>https://radar724.de/idstein/posts/2026-12-24-morgens.html#artikel-7</link>
@@ -436,8 +498,6 @@
           <r724:quelle url="https://www.tv1844idstein.de/">Quelle laut Digest 24.12.2026</r724:quelle>
           <r724:ki>true</r724:ki>
         </item>
-
-
 <item>
           <title>Heftrich: Ortsbeirat blickt zurück — 2027 steht mit sechs Terminen</title>
           <link>https://radar724.de/idstein/posts/2026-12-24-morgens.html#artikel-8</link>
@@ -450,8 +510,6 @@
           <r724:quelle url="https://heftrich-online.de/">Quelle laut Digest 24.12.2026</r724:quelle>
           <r724:ki>true</r724:ki>
         </item>
-
-
 <item>
           <title>Kröftel: Baum-Sammelung am 9. Januar — und ein Skatturnier im Januar</title>
           <link>https://radar724.de/idstein/posts/2026-12-24-morgens.html#artikel-9</link>
@@ -464,8 +522,6 @@
           <r724:quelle url="https://kroeftel.de/">Quelle laut Digest 24.12.2026</r724:quelle>
           <r724:ki>true</r724:ki>
         </item>
-
-
 <item>
           <title>Walsdorf: Vereins-Website läuft nur noch diese Woche</title>
           <link>https://radar724.de/idstein/posts/2026-12-24-morgens.html#artikel-10</link>
@@ -478,8 +534,6 @@
           <r724:quelle url="https://walsdorf-taunus.de/">Quelle laut Digest 24.12.2026</r724:quelle>
           <r724:ki>true</r724:ki>
         </item>
-
-
 <item>
           <title>TVI Damen 1: Winterpause mit schwerer Bilanz — weiter geht es am 24. Januar</title>
           <link>https://radar724.de/idstein/posts/2026-12-24-morgens.html#artikel-11</link>
@@ -493,8 +547,6 @@
           <r724:quelle url="https://www.tv1844idstein.de/">Quelle laut Digest 24.12.2026</r724:quelle>
           <r724:ki>true</r724:ki>
         </item>
-
-
 <item>
           <title>Update: Einbrecher-Serie im Kreis — Polizei nennt jetzt Tatort Idstein „Am Rügert“</title>
           <link>https://radar724.de/idstein/posts/2026-12-23-morgens.html#artikel-1</link>
@@ -507,8 +559,6 @@
           <r724:quelle url="https://www.presseportal.de/blaulicht/pm/47764/6415095">Quelle laut Digest 23.12.2026</r724:quelle>
           <r724:ki>true</r724:ki>
         </item>
-
-
 <item>
           <title>Update: Feuerwerksreste richtig entsorgen — Kreis-Regelung gilt auch für Idstein</title>
           <link>https://radar724.de/idstein/posts/2026-12-23-morgens.html#artikel-2</link>
@@ -521,8 +571,6 @@
           <r724:quelle url="https://www.rheingau-taunus.de/">Quelle laut Digest 23.12.2026</r724:quelle>
           <r724:ki>true</r724:ki>
         </item>
-
-
 <item>
           <title>Sperrung an der Black-und-Decker-Straße ausgelaufen — Zufahrt wieder frei</title>
           <link>https://radar724.de/idstein/posts/2026-12-23-morgens.html#artikel-3</link>
@@ -535,8 +583,6 @@
           <r724:quelle url="https://www.rheingau-taunus.de/">Quelle laut Digest 23.12.2026</r724:quelle>
           <r724:ki>true</r724:ki>
         </item>
-
-
 <item>
           <title>Update: PKW in „In der Ritzbach“ beschädigt — Zeugen weiter gesucht</title>
           <link>https://radar724.de/idstein/posts/2026-12-23-morgens.html#artikel-4</link>
@@ -549,8 +595,6 @@
           <r724:quelle url="https://www.presseportal.de/blaulicht/pm/47764/6413316">Quelle laut Digest 23.12.2026</r724:quelle>
           <r724:ki>true</r724:ki>
         </item>
-
-
 <item>
           <title>Update: „Falsche Polizeibeamte“ rufen weiter an — Warnung bleibt aktuell</title>
           <link>https://radar724.de/idstein/posts/2026-12-23-morgens.html#artikel-5</link>
@@ -563,8 +607,6 @@
           <r724:quelle url="https://www.presseportal.de/blaulicht/r/Idstein">Quelle laut Digest 23.12.2026</r724:quelle>
           <r724:ki>true</r724:ki>
         </item>
-
-
 <item>
           <title>Hessentag 2027: Iggy Pop, Leony und Paul Kalkbrenner sind bestätigt</title>
           <link>https://radar724.de/idstein/posts/2026-12-23-morgens.html#artikel-6</link>
@@ -577,123 +619,6 @@
           <r724:quelle url="https://www.hessentag-idstein.de/aktuelles/">Quelle laut Digest 23.12.2026</r724:quelle>
           <r724:ki>true</r724:ki>
         </item>
-
-
-<item>
-          <title>TVI-Adventskalender: 24 Türchen Jahresrückblick zum Türchen-Zählen</title>
-          <link>https://radar724.de/idstein/posts/2026-12-23-morgens.html#artikel-7</link>
-          <guid isPermaLink="true">https://radar724.de/idstein/posts/2026-12-23-morgens.html#artikel-7</guid>
-          <pubDate>Wed, 23 Dec 2026 05:55:48 +0100</pubDate>
-          <description>Der TV 1844 Idstein blickt in 24 Türchen durch das Vereinsjahr 2026. Ein schöner Abschluss für die stillen Feiertage.</description>
-          <category>Vereine &amp; Ehrenamt</category>
-          <category>Idstein</category>
-          <dc:creator>Idsteiner Hexenpost Redaktion – KI-generiert</dc:creator>
-          <r724:quelle url="https://www.tv1844idstein.de/">Quelle laut Digest 23.12.2026</r724:quelle>
-          <r724:ki>true</r724:ki>
-        </item>
-
-
-<item>
-          <title>Heftrich: Ortsbeirat plant 2027 vor — sechs Termine ab 21. Januar</title>
-          <link>https://radar724.de/idstein/posts/2026-12-23-morgens.html#artikel-8</link>
-          <guid isPermaLink="true">https://radar724.de/idstein/posts/2026-12-23-morgens.html#artikel-8</guid>
-          <pubDate>Wed, 23 Dec 2026 05:55:48 +0100</pubDate>
-          <description>Der Heftricher Ortsbeirat hat sechs Sitzungstermine für 2027 in der Willi-Mohr-Halle bekannt gegeben — dazu ein Weihnachtsmarkt-Rückblick.</description>
-          <category>Vereine &amp; Ehrenamt</category>
-          <category>Idstein</category>
-          <dc:creator>Idsteiner Hexenpost Redaktion – KI-generiert</dc:creator>
-          <r724:quelle url="https://www.heftrich-online.de/">Quelle laut Digest 23.12.2026</r724:quelle>
-          <r724:ki>true</r724:ki>
-        </item>
-
-
-<item>
-          <title>Kröftel: Ortsbeirat startet WhatsApp-Kanal — Termine am Mehrgenerationenplatz</title>
-          <link>https://radar724.de/idstein/posts/2026-12-23-morgens.html#artikel-9</link>
-          <guid isPermaLink="true">https://radar724.de/idstein/posts/2026-12-23-morgens.html#artikel-9</guid>
-          <pubDate>Wed, 23 Dec 2026 05:55:48 +0100</pubDate>
-          <description>Der Kröfteler Ortsbeirat ist jetzt auch per WhatsApp-Kanal erreichbar; auf der Ortsteil-Seite laufen die Termine am Mehrgenerationenplatz.</description>
-          <category>Vereine &amp; Ehrenamt</category>
-          <category>Idstein</category>
-          <dc:creator>Idsteiner Hexenpost Redaktion – KI-generiert</dc:creator>
-          <r724:quelle url="https://www.kroeftel.de/">Quelle laut Digest 23.12.2026</r724:quelle>
-          <r724:ki>true</r724:ki>
-        </item>
-
-
-<item>
-          <title>Walsdorf: Vereins-Website läuft nur noch bis Ende Dezember</title>
-          <link>https://radar724.de/idstein/posts/2026-12-23-morgens.html#artikel-10</link>
-          <guid isPermaLink="true">https://radar724.de/idstein/posts/2026-12-23-morgens.html#artikel-10</guid>
-          <pubDate>Wed, 23 Dec 2026 05:55:48 +0100</pubDate>
-          <description>Die Walsdorfer Vereins- und Ortsteil-Seite walsdorf-taunus.de wird Ende Dezember 2026 abgeschaltet. Wer dort noch Informationen sucht, sollte sich beeilen.</description>
-          <category>Vereine &amp; Ehrenamt</category>
-          <category>Idstein</category>
-          <dc:creator>Idsteiner Hexenpost Redaktion – KI-generiert</dc:creator>
-          <r724:quelle url="https://www.walsdorf-taunus.de/">Quelle laut Digest 23.12.2026</r724:quelle>
-          <r724:ki>true</r724:ki>
-        </item>
-
-
-<item>
-          <title>TVI Handball: Jahr klingt aus — Herren 2 punkten, Oberligateams im Aufwärtstrend</title>
-          <link>https://radar724.de/idstein/posts/2026-12-23-morgens.html#artikel-11</link>
-          <guid isPermaLink="true">https://radar724.de/idstein/posts/2026-12-23-morgens.html#artikel-11</guid>
-          <pubDate>Wed, 23 Dec 2026 05:55:48 +0100</pubDate>
-          <description>Der TV 1844 Idstein zieht Handball-Bilanz: Herren 2 punkteten, die Oberligateams zeigen einen Aufwärtstrend — bei Hochheim/Wicker gab es allerdings eine 21:28-Niederlage. Jetzt ist Winterpause.</description>
-          <category>Sport</category>
-          <category>Idstein</category>
-          <dc:creator>Idsteiner Hexenpost Redaktion – KI-generiert</dc:creator>
-          <r724:quelle url="https://www.tv1844idstein.de/">Quelle laut Digest 23.12.2026</r724:quelle>
-          <r724:quelle url="https://www.hessenschau.de/sport/ergebnisse-tabellen/handball-126~team_id-1746.html">Quelle laut Digest 23.12.2026</r724:quelle>
-          <r724:ki>true</r724:ki>
-        </item>
-
-
-<item>
-          <title>TVI Damen 1: Heimspiel am 30. Januar gegen TSG Münster II</title>
-          <link>https://radar724.de/idstein/posts/2026-12-23-morgens.html#artikel-12</link>
-          <guid isPermaLink="true">https://radar724.de/idstein/posts/2026-12-23-morgens.html#artikel-12</guid>
-          <pubDate>Wed, 23 Dec 2026 05:55:48 +0100</pubDate>
-          <description>Die TVI Damen 1 empfangen am 30. Januar 2027 um 18:00 Uhr die TSG Münster II — ein Tabellennachbar kommt ins eigene Hallenheim.</description>
-          <category>Sport</category>
-          <category>Idstein</category>
-          <dc:creator>Idsteiner Hexenpost Redaktion – KI-generiert</dc:creator>
-          <r724:quelle url="https://www.tv1844idstein.de/">Quelle laut Digest 23.12.2026</r724:quelle>
-          <r724:quelle url="https://www.hessenschau.de/sport/ergebnisse-tabellen/handball-126~team_id-1746.html">Quelle laut Digest 23.12.2026</r724:quelle>
-          <r724:ki>true</r724:ki>
-        </item>
-
-
-<item>
-          <title>Einbrecher-Serie im Kreis — mit Tatort in Idstein: Zeugen gesucht</title>
-          <link>https://radar724.de/idstein/posts/2026-12-22-morgens.html#artikel-1</link>
-          <guid isPermaLink="true">https://radar724.de/idstein/posts/2026-12-22-morgens.html#artikel-1</guid>
-          <pubDate>Tue, 22 Dec 2026 05:53:50 +0100</pubDate>
-          <description>Die Polizei Rheingau-Taunus meldet eine Einbruchsserie mit Tatorten in Rüdesheim, Idstein und Niedernhausen. Erstmals liegt ein Tatort direkt in Idstein — kurz vor den Feiertagen ruft die Polizei zur Wachsamkeit und zu Zeugen-Hinweisen auf.</description>
-          <category>Meldung des Tages</category>
-          <category>Idstein</category>
-          <dc:creator>Idsteiner Hexenpost Redaktion – KI-generiert</dc:creator>
-          <r724:quelle url="https://www.presseportal.de/blaulicht/pm/47764/6414559">Quelle laut Digest 22.12.2026</r724:quelle>
-          <r724:ki>true</r724:ki>
-        </item>
-
-
-
-<item>
-          <title>Rathaus: Schließzeiten zum Jahreswechsel — Notdienste eingerichtet</title>
-          <link>https://radar724.de/idstein/posts/2026-12-22-morgens.html#artikel-2</link>
-          <guid isPermaLink="true">https://radar724.de/idstein/posts/2026-12-22-morgens.html#artikel-2</guid>
-          <pubDate>Tue, 22 Dec 2026 05:53:50 +0100</pubDate>
-          <description>Die Stadt Idstein hat die Schließzeiten ihrer Einrichtungen über die Feiertage bekannt gegeben. Für dringende Angelegenheiten sind Notdienste und Rufbereitschaften eingerichtet.</description>
-          <category>Aus dem Rathaus</category>
-          <category>Idstein</category>
-          <dc:creator>Idsteiner Hexenpost Redaktion – KI-generiert</dc:creator>
-          <r724:quelle url="https://www.idstein.de/rathaus-politik/aktuelles/presseinformationen/">Quelle laut Digest 22.12.2026</r724:quelle>
-          <r724:ki>true</r724:ki>
-        </item>
-
-
 
   </channel>
 </rss>
