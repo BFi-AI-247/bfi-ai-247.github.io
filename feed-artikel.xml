@@ -6,8 +6,108 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-  <lastBuildDate>Sun, 27 Dec 2026 23:07:00 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 06:36:09 +0100</lastBuildDate>
+    <item>
+    <title>Bangladesch in Alarmbereitschaft: Ex-Premierministerin Hasina will trotz Todesurteil zurückkehren</title>
+    <link>https://radar724.de/posts/2026-12-28-morgens.html#artikel-1</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-28-morgens.html#artikel-1</guid>
+    <pubDate>Mon, 28 Dec 2026 06:36:09 +0100</pubDate>
+    <description>Die gestürzte Regierungschefin hat ihre Rückkehr aus dem indischen Exil angekündigt; Grenzen und Flughäfen sind in Alarmbereitschaft, vor der Ankunft gab es Ausschreitungen.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.channelnewsasia.com/asia/ousted-pm-sheikh-hasina-bangladesh-return-6737071"></r724:quelle>
+    <r724:quelle url="https://www.tagesschau.de/archiv?datum=2026-12-28"></r724:quelle>
+    <r724:ki>true</r724:ki>
+  </item>
   <item>
+    <title>Historischer Tournee-Auftakt: Skispringerinnen feiern Premiere in Oberstdorf</title>
+    <link>https://radar724.de/posts/2026-12-28-morgens.html#artikel-2</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-28-morgens.html#artikel-2</guid>
+    <pubDate>Mon, 28 Dec 2026 06:36:09 +0100</pubDate>
+    <description>Bei der 75. Vierschanzentournee springen erstmals Frauen um den Gesamtsieg; das Auftaktspringen auf der Schattenbergschanze beginnt am Nachmittag.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.oberstdorf.de/event/2096065.html"></r724:quelle>
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>Update: Saičić steht als Sieger der Präsidentenwahl in Serbien fest</title>
+    <link>https://radar724.de/posts/2026-12-28-morgens.html#artikel-3</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-28-morgens.html#artikel-3</guid>
+    <pubDate>Mon, 28 Dec 2026 06:36:09 +0100</pubDate>
+    <description>Der Kandidat der Studentenliste kommt nach offiziellen Teilergebnissen auf rund 84 Prozent der Stimmen und setzt den Siegeszug der Protestbewegung fort.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html"></r724:quelle>
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>Drei Tote nach Untergang eines Flüchtlingsboots vor Kreta</title>
+    <link>https://radar724.de/posts/2026-12-28-morgens.html#artikel-4</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-28-morgens.html#artikel-4</guid>
+    <pubDate>Mon, 28 Dec 2026 06:36:09 +0100</pubDate>
+    <description>Rund 45 Menschen wurden von Frontex gerettet; die Route von Libyen nach Kreta gilt als besonders gefährlich.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.deutschlandfunk.de/nachrichten-100.rss?paged=1"></r724:quelle>
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>Trump unterschreibt nicht — schärfere Chip-Exportkontrollen werden trotzdem Gesetz</title>
+    <link>https://radar724.de/posts/2026-12-28-morgens.html#artikel-5</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-28-morgens.html#artikel-5</guid>
+    <pubDate>Mon, 28 Dec 2026 06:36:09 +0100</pubDate>
+    <description>Das einstimmig verabschiedete Gesetz tritt zu Jahresbeginn automatisch in Kraft; Frankfurt kann die Nachricht heute erstmals einpreisen.</description>
+    <category>Tech &amp; KI</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/ausland/amerika/trump-ki-chips-china-100.html"></r724:quelle>
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>Google riegelt Gemini gegen Hilfe beim Knacken von Verschlüsselungen ab</title>
+    <link>https://radar724.de/posts/2026-12-28-morgens.html#artikel-6</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-28-morgens.html#artikel-6</guid>
+    <pubDate>Mon, 28 Dec 2026 06:36:09 +0100</pubDate>
+    <description>Die aktuellen Gemini-Modelle blockieren künftig Anfragen, die auf das Brechen verbreiteter Verschlüsselungsverfahren abzielen.</description>
+    <category>Tech &amp; KI</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"></r724:quelle>
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>SK hynix startet als Erster die Massenproduktion von HBM4E-Speicher</title>
+    <link>https://radar724.de/posts/2026-12-28-morgens.html#artikel-7</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-28-morgens.html#artikel-7</guid>
+    <pubDate>Mon, 28 Dec 2026 06:36:09 +0100</pubDate>
+    <description>Der südkoreanische Hersteller begründet den vorgezogenen Serienstart mit der stark gestiegenen Nachfrage nach KI-Speicher.</description>
+    <category>Tech &amp; KI</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://news.skhynix.com/en/mass-production-hbm4e/"></r724:quelle>
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>Pumuckl-Film feiert heute seine Free-TV-Premiere bei RTL</title>
+    <link>https://radar724.de/posts/2026-12-28-morgens.html#artikel-8</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-28-morgens.html#artikel-8</guid>
+    <pubDate>Mon, 28 Dec 2026 06:36:09 +0100</pubDate>
+    <description>«Pumuckl und das große Missverständnis» läuft erstmals im Free-TV und ist bereits auf den Streaming-Plattformen abrufbar.</description>
+    <category>Kultur &amp; Medien</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.4kfilme.de/sky-wow-und-rtl-im-dezember-2026-starten-diese-neuen-filme-und-serien/"></r724:quelle>
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>Netflix beendet das Jahr mit Brad Pitt als Cliff Booth</title>
+    <link>https://radar724.de/posts/2026-12-28-morgens.html#artikel-9</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2026-12-28-morgens.html#artikel-9</guid>
+    <pubDate>Mon, 28 Dec 2026 06:36:09 +0100</pubDate>
+    <description>David Finchers neuer Film mit Brad Pitt ist im Dezember gestartet; Tarantino schrieb das Drehbuch zur Fortsetzung.</description>
+    <category>Kultur &amp; Medien</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tvmovie.de/news/neu-netflix-dezember-2026-film-serien-highlights-162981"></r724:quelle>
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
     <title>Serbien: Studenten-Kandidat Saicic gewinnt Präsidentenwahl laut Prognose</title>
     <link>https://radar724.de/posts/2026-12-27-nachts.html#artikel-1</link>
     <guid isPermaLink="true">https://radar724.de/posts/2026-12-27-nachts.html#artikel-1</guid>
@@ -504,119 +604,6 @@
     <r724:quelle url="https://www.tagesschau.de/ausland/amerika/iss-astronauten-ausseneinsatz-100.html"></r724:quelle>
     <r724:quelle url="https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/"></r724:quelle>
     <r724:quelle url="https://diebewertung.at/2026/12/26/technische-probleme-auf-der-iss-astronauten-arbeiten-selbst-an-weihnachten-an-der-zukunft-der-raumfahrt/"></r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>SpaceX will nach Verschub 27 Starlink-Satelliten von der kalifornischen Westküste starten</title>
-  <link>https://radar724.de/posts/2026-12-26-abends.html#artikel-8</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-abends.html#artikel-8</guid>
-  <pubDate>Sat, 26 Dec 2026 18:17:02 +0100</pubDate>
-  <description>Nach einem Abbruch am 23. Dezember wegen eines fehlgeleiteten Flugzeugs steht der Start einer Falcon 9 mit 27 Starlink-Satelliten von Vandenberg erneut an, geplant für den Samstagabend UTC.</description>
-  <category>Space &amp; Forschung</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/"></r724:quelle>
-    <r724:quelle url="https://starlink-news.com/2026/12/26/spacex-aims-to-add-27-starlink-internet-satellites-in-saturday-vandenberg-launch/"></r724:quelle>
-    <r724:quelle url="https://spacelaunchnow.app/launch/falcon-9-block-5-starlink-group-15-21/"></r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Update: Kiew kurz nach Waffenruhe-Ende unter Raketen- und Drohnenbeschuss — mindestens ein Toter, Zehntausende ohne Strom</title>
-  <link>https://radar724.de/posts/2026-12-26-mittags.html#artikel-1</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-mittags.html#artikel-1</guid>
-  <pubDate>Sat, 26 Dec 2026 12:58:58 +0100</pubDate>
-  <description>Nach dem Auslaufen der 48-stündigen Feuerpause hat Russland Kiew mit ballistischen Raketen und Drohnen angegriffen; Kiew fordert eine zweiwöchige Verlängerung, Moskau lehnt ab.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"></r724:quelle>
-    <r724:quelle url="https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html"></r724:quelle>
-    <r724:quelle url="https://www.euronews.com/2026/12/26/russian-missiles-target-kyiv-after-christmas-truce-ends"></r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>König Charles III. warnt in seiner Weihnachtsansprache: KI darf das «Licht der Menschheit» nicht verdrängen</title>
-  <link>https://radar724.de/posts/2026-12-26-mittags.html#artikel-2</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-mittags.html#artikel-2</guid>
-  <pubDate>Sat, 26 Dec 2026 12:58:58 +0100</pubDate>
-  <description>In seiner fünften Weihnachtsansprache warnte der britische König davor, dass künstliche Intelligenz großen Schaden anrichten kann — Mitgefühl und Großzügigkeit ließen sich nicht in Computercode schreiben.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.independent.co.uk/news/uk/home-news/kings-speech-2026-christmas-ai-b3108411.html"></r724:quelle>
-    <r724:quelle url="https://www.tagesschau.de/ausland/europa/charles-ansprache-106.html"></r724:quelle>
-    <r724:quelle url="https://www.france24.com/en/europe/20261225-king-charles-iii-technology-must-not-eclipse-humanity-annual-christmas-message"></r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Digitalminister Wildberger warnt vor KI-Abhängigkeit von den USA und China — und rät jungen Menschen zu Handwerk und Pflege</title>
-  <link>https://radar724.de/posts/2026-12-26-mittags.html#artikel-3</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-mittags.html#artikel-3</guid>
-  <pubDate>Sat, 26 Dec 2026 12:58:58 +0100</pubDate>
-  <description>Der CDU-Minister warnte im Interview vor einseitiger technologischer Abhängigkeit Europas und vor übertriebener Regulierung; Handwerk, Pflege und Kreativberufe hält er langfristig für stabil.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.ksta.de/politik/ki-digitalminister-karsten-wildberger-warnt-vor-abhaengigkeit-1448071"></r724:quelle>
-    <r724:quelle url="https://www.tagesschau.de/inland/innenpolitik/wildberger-ki-regulierung-100.html"></r724:quelle>
-    <r724:quelle url="https://www.br.de/nachrichten/meldung/digitalminister-wildberger-warnt-vor-abhaengigkeit-bei-ki,300838348"></r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Israel verzeichnet Dezember-Rekordhitze — Tel Aviv mit 30 Grad so warm wie seit einem Jahrhundert nicht mehr Ende Dezember</title>
-  <link>https://radar724.de/posts/2026-12-26-mittags.html#artikel-4</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-mittags.html#artikel-4</guid>
-  <pubDate>Sat, 26 Dec 2026 12:58:58 +0100</pubDate>
-  <description>Der israelische Wetterdienst meldete für Tel Aviv den höchsten spät-Dezemberwert seit 100 Jahren; Jerusalem übertraf einen 20 Jahre alten Rekord.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.timesofisrael.com/tel-aviv-temperature-breaks-100-year-record-for-late-december-monitor-says/"></r724:quelle>
-    <r724:quelle url="https://www.straitstimes.com/world/middle-east/tel-aviv-temperature-hits-30-deg-c-100-year-record-for-late-december"></r724:quelle>
-    <r724:quelle url="https://www.cnn.gr/kosmos/story/569002/xristoygenna-me-30-vathmoys-sto-israil-kai-rekor-zestis-100-eton-sto-tel-aviv"></r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>22 Jahre nach der Flutkatastrophe: Aceh gedenkt der rund 230.000 Toten des Tsunamis von 2004</title>
-  <link>https://radar724.de/posts/2026-12-26-mittags.html#artikel-5</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-mittags.html#artikel-5</guid>
-  <pubDate>Sat, 26 Dec 2026 12:58:58 +0100</pubDate>
-  <description>In Banda Aceh und auf See gedachten Menschen der Opfer des Tsunamis vom 26. Dezember 2004, der rund 230.000 Menschen tötete oder vermissen ließ.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://journalarta.com/en/2026/12/26/aceh-22-years-indian-ocean-tsunami-remembrance/"></r724:quelle>
-    <r724:quelle url="https://www.tagesschau.de/multimedia/bilder/blickpunkte-10650.html"></r724:quelle>
-    <r724:quelle url="https://regional.kompas.com/read/2026/12/26/144352778/tangis-haru-pecah-di-kuburan-massal-ulee-lheue-saat-peringatan-22-tahun"></r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Brandenburg: Mann bei Schüssen in einer Therme in Bad Saarow schwer verletzt — Täter flüchtig</title>
-  <link>https://radar724.de/posts/2026-12-26-mittags.html#artikel-6</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-mittags.html#artikel-6</guid>
-  <pubDate>Sat, 26 Dec 2026 12:58:58 +0100</pubDate>
-  <description>Am zweiten Weihnachtstag wurde in einer Therme in Bad Saarow ein Mann schwer verletzt; der Täter ist laut Polizei auf der Flucht.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://de.euronews.com/2026/12/26/schusse-bad-saarow-luxus-therme-mann-schwer-verletzt"></r724:quelle>
-    <r724:quelle url="https://www.tagesschau.de/archiv/allemeldungen"></r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Bitcoin nach dem Sprung über 50.000 Dollar: Am zweiten Weihnachtstag tritt der Kurs auf der Stelle</title>
-  <link>https://radar724.de/posts/2026-12-26-mittags.html#artikel-7</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-mittags.html#artikel-7</guid>
-  <pubDate>Sat, 26 Dec 2026 12:58:58 +0100</pubDate>
-  <description>Nach dem Überschreiten der 50.000-Dollar-Marke am ersten Weihnachtstag konsolidiert der Bitcoin-Kurs um 49.300 Dollar; die Feiertagsliquidität ist dünn.</description>
-  <category>Wirtschaft &amp; Finanzen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://cryptoticker.io/de/kryptomarkt-26-dezember-2026/"></r724:quelle>
-    <r724:quelle url="https://financefeeds.com/de/bitcoin-kurs-ueber-50000-weihnachten/"></r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Update: Kämpfe nehmen wieder zu — rund eine Stunde nach dem Ende der Weihnachts-Waffenruhe meldet Kiew Raketenangriffe</title>
-  <link>https://radar724.de/posts/2026-12-26-morgens.html#artikel-1</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-morgens.html#artikel-1</guid>
-  <pubDate>Sat, 26 Dec 2026 06:59:03 +0100</pubDate>
-  <description>Die Feuerpause zwischen Moskau und Kiew ist ausgelaufen; Kiew meldet kurz danach ballistische Angriffe. Weitere Waffenruhen sind für die Jahreswende zugesagt.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-beendet-ukraine-krieg-russland-100.html"></r724:quelle>
   <r724:ki>true</r724:ki>
 </item>
                     </channel>

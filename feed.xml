@@ -6,8 +6,15 @@
 <atom:link href="https://radar724.de/feed.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierter News-Blog. Automatisch recherchiert. Früh, mittags, abends — für alle. RSS-Feed der neuesten Ausgaben.</description>
 <language>de-de</language>
-  <lastBuildDate>Sun, 27 Dec 2026 23:07:00 +0100</lastBuildDate>
-  <item>
+    <lastBuildDate>Mon, 28 Dec 2026 06:36:09 +0100</lastBuildDate>
+    <item>
+    <title>Ausgabe #404 — Bangladesch vor Hasinas Rückkehr trotz Todesurteil — Trump lässt Chip-Kontrollen Gesetz werden — Skispringerinnen feiern Tournee-Premiere</title>
+    <link>https://radar724.de/posts/2026-12-28-morgens.html</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-28-morgens.html</guid>
+    <pubDate>Mon, 28 Dec 2026 06:36:09 +0100</pubDate>
+    <description>Montag, 28. Dezember 2026 · Morgens · Rubriken: Weltgeschehen / Tech &amp; KI / Kultur &amp; Medien · erstellt um 06:36 Uhr (Europe/Berlin)</description>
+  </item>
+<item>
     <title>Ausgabe #403 — Serbien: Studenten-Kandidat Saicic gewinnt Präsidentenwahl laut Prognose — ISS-Astronauten installieren Ersatzpumpe, dritter Ausstieg am Dienstag — Netflix verlangt Zustimmung für KI-Stimmklone</title>
     <link>https://radar724.de/posts/2026-12-27-nachts.html</link>
 <guid isPermaLink="true">https://radar724.de/posts/2026-12-27-nachts.html</guid>
@@ -105,12 +112,5 @@
 <pubDate>Thu, 24 Dec 2026 12:12:00 +0100</pubDate>
 <description>Donnerstag, 24. Dezember 2026 · Mittags · Rubriken: Tech &amp; KI / Weltgeschehen / Space &amp; Forschung · erstellt um 12:12 Uhr (Europe/Berlin)</description>
 </item>
-<item>
-<title>Ausgabe #389 — Update: Weihnachts-Waffenruhe hält erste Stunden — Claude 5.6 und Mistral 5 erschienen — METR-Prüfer alarmiert</title>
-<link>https://radar724.de/posts/2026-12-24-morgens.html</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-24-morgens.html</guid>
-<pubDate>Thu, 24 Dec 2026 06:41:00 +0100</pubDate>
-<description>Donnerstag, 24. Dezember 2026 · Morgens · Rubriken: Tech &amp; KI / Weltgeschehen / Kultur &amp; Medien · erstellt um 06:41 Uhr (Europe/Berlin)</description>
-</item>
-</channel>
+  </channel>
 </rss>
