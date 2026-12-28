@@ -6,8 +6,121 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-    <lastBuildDate>Mon, 28 Dec 2026 12:27:00 +0100</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 18:07:00 +0100</lastBuildDate>
+        <item>
+  <title>Update: Bundesregierung bezweifelt Völkerrechts-Treue des Kuba-Angriffs</title>
+  <link>https://radar724.de/posts/2026-12-28-abends.html#artikel-1</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-28-abends.html#artikel-1</guid>
+  <pubDate>Mon, 28 Dec 2026 18:07:00 +0100</pubDate>
+  <description>Die Bundesregierung hält einen Völkerrechtsverstoß durch die US-Luftschläge auf Havanna für möglich und ruft zur Deeskalation auf. Kuba kündigt den Abbruch diplomatischer Beziehungen an, will aber eine militärische Eskalation vermeiden.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/ausland/amerika/us-angriff-kuba-reaktionen-100.html">tagesschau</r724:quelle>
+  <r724:quelle url="https://www.zdfheute.de/politik/kuba-usa-angriff-trump-reaktionen-spd-linke-parteien-100.html">ZDFheute</r724:quelle>
+  <r724:quelle url="https://www.bundesregierung.de/breg-de/aktuelles/zu-dem-luftschlag-der-usa-gegen-kuba-2467748">Bundesregierung</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
     <item>
+  <title>Update: Hasina nach gescheiterter Rückkehr erstmals vor Medien — neuer Anlauf im Januar</title>
+  <link>https://radar724.de/posts/2026-12-28-abends.html#artikel-2</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-28-abends.html#artikel-2</guid>
+  <pubDate>Mon, 28 Dec 2026 18:07:00 +0100</pubDate>
+  <description>Bangladeschs Ex-Premierministerin Sheikh Hasina wurde an der Grenze zur Einreise verweigert und trat erstmals seit 2024 vor Journalisten. Sie kündigt einen neuen Rückkehrversuch für Januar an.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/ausland/asien/bangladesch-hasina-rueckkehr-102.html">tagesschau</r724:quelle>
+  <r724:quelle url="https://www.aljazeera.com/news/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh-in-first-attempt-since-2024-exile">Al Jazeera</r724:quelle>
+  <r724:quelle url="https://efe.com/english/latest-news/2026-12-28/sheikh-hasina-bangladesh-border-vows-return/">EFE</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+    <item>
+  <title>Putin räumt russische Luftraumverletzung über Finnland ein</title>
+  <link>https://radar724.de/posts/2026-12-28-abends.html#artikel-3</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-28-abends.html#artikel-3</guid>
+  <pubDate>Mon, 28 Dec 2026 18:07:00 +0100</pubDate>
+  <description>Im Telefonat mit Finnlands Präsident Stubb räumte Putin ein, dass ein abgeschossener russischer Marschflugkörper den finnischen Luftraum verletzt hat. Moskau nennt eine technische Fehlfunktion als Ursache.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.n-tv.de/politik/17-37-Putin-ruft-Finnlands-Praesident-Stubb-an-und-raeumt-Luftraumverletzung-ein-id30859357.html">n-tv</r724:quelle>
+  <r724:quelle url="https://www.deutschlandfunk.de/nachrichten-100.rss">Deutschlandfunk</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+    <item>
+  <title>Mindestens 34 Tote nach Attacke auf Kirche in Mosambik</title>
+  <link>https://radar724.de/posts/2026-12-28-abends.html#artikel-4</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-28-abends.html#artikel-4</guid>
+  <pubDate>Mon, 28 Dec 2026 18:07:00 +0100</pubDate>
+  <description>Bewaffnete haben in der Provinz Niassa Kirchenbesucher entführt; mindestens 34 Menschen wurden getötet, 16 gelten als vermisst. Islamistische Militante stehen unter Verdacht.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/ausland/afrika/massaker-mosambik-kirche-100.html">tagesschau</r724:quelle>
+  <r724:quelle url="https://www.rtl.de/news/34-tote-nach-angriffen-in-mosambik-opfer-enthauptet-16-vermisst-id31681842.html">RTL</r724:quelle>
+  <r724:quelle url="https://www.kathpress.at/goto/meldung/2643046/mosambik-christen-entfuehrt-und-enthauptet">Kathpress</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+    <item>
+  <title>Sechster Gewinntag in Folge: DAX schließt bei 26.454 Punkten</title>
+  <link>https://radar724.de/posts/2026-12-28-abends.html#artikel-5</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-28-abends.html#artikel-5</guid>
+  <pubDate>Mon, 28 Dec 2026 18:07:00 +0100</pubDate>
+  <description>Der DAX beendet den Xetra-Handel 0,57 Prozent höher bei 26.454,58 Punkten und markiert den höchsten Stand seit Mitte November. Kuba-Krise und Chip-Sorgen trüben die Stimmung nicht.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.n-tv.de/wirtschaft/der_boersen_tag/Der-Boersen-Tag-Montag-28-Dezember-2026-id31682548.html">n-tv</r724:quelle>
+  <r724:quelle url="https://www.finanzen.net/nachricht/aktien/xetra-handel-dax-schlussendlich-im-plus-16135556">finanzen.net</r724:quelle>
+  <r724:quelle url="https://www.ariva.de/news/aktien-frankfurt-schluss-weitere-gewinne-trotz-us-angriff-12252989">ariva</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+    <item>
+  <title>IW-Verbandsumfrage: Mehr Produktion erwartet, aber kaum neue Jobs</title>
+  <link>https://radar724.de/posts/2026-12-28-abends.html#artikel-6</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-28-abends.html#artikel-6</guid>
+  <pubDate>Mon, 28 Dec 2026 18:07:00 +0100</pubDate>
+  <description>24 von 50 befragten Wirtschaftsverbänden erwarten 2027 mehr Produktion, doch Neueinstellungen und Investitionen bleiben rar. Die IW sieht die Stimmung aufgehellt.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.iwkoeln.de/fileadmin/user_upload/Studien/Report/PDF/2026/IW-Report_2026-Verbandsumfrage.pdf">IW Köln</r724:quelle>
+  <r724:quelle url="https://www.tagesschau.de/archiv?datum=2026-12-28">tagesschau</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+    <item>
+  <title>Lufthansa-Flugbegleiter lehnen Tarifeinigung ab</title>
+  <link>https://radar724.de/posts/2026-12-28-abends.html#artikel-7</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-28-abends.html#artikel-7</guid>
+  <pubDate>Mon, 28 Dec 2026 18:07:00 +0100</pubDate>
+  <description>Nur 33,78 Prozent der UFO-Mitglieder stimmten für das Tarifpaket mit Gehalts-Nullrunde; die Einigung kann nicht in Kraft treten. Neue Verhandlungen drohen.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/wirtschaft/unternehmen/lufthansa-ufo-tarifstreit-flugbegleiter-100.html">tagesschau</r724:quelle>
+  <r724:quelle url="https://www.n-tv.de/ticker/Flugbegleiter-stimmen-gegen-Tarifeinigung-mit-Lufthansa-id31683798.html">n-tv</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+    <item>
+  <title>El Niño wütet weiter: Mindestens 17 Tote nach Fluten und Erdrutschen in Ecuador</title>
+  <link>https://radar724.de/posts/2026-12-28-abends.html#artikel-8</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-28-abends.html#artikel-8</guid>
+  <pubDate>Mon, 28 Dec 2026 18:07:00 +0100</pubDate>
+  <description>Seit Heiligabend fordern Überschwemmungen und Erdrutsche in Ecuador mindestens 17 Todesopfer; auch die größte Raffinerie des Landes wurde stillgelegt. Mehrere Länder Südamerikas kämpfen mit El Niño-Folgen.</description>
+  <category>Klima &amp; Umwelt</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/ausland/amerika/ecuador-el-nino-104.html">tagesschau</r724:quelle>
+  <r724:quelle url="https://de.euronews.com/2026/12/26/ecuador-uberschwemmungen-erdrutsche-todesopfer-peru-paraguay">Euronews</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+    <item>
+  <title>Kalifornien vor Serie von Winterstürmen — meterhoher Schnee für die Sierra Nevada</title>
+  <link>https://radar724.de/posts/2026-12-28-abends.html#artikel-9</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-28-abends.html#artikel-9</guid>
+  <pubDate>Mon, 28 Dec 2026 18:07:00 +0100</pubDate>
+  <description>Bis Anfang Januar treffen mehrere Pazifik-Stürme Kalifornien mit Starkregen, Sturzfluten und meterhohem Schnee in der Sierra Nevada. Reisen um Neujahr könnten behindert werden.</description>
+  <category>Klima &amp; Umwelt</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.wetterdienst.de/Deutschlandwetter/Thema_des_Tages/6798/regen-und-schneemassen-in-kalifornien">wetterdienst.de</r724:quelle>
+  <r724:quelle url="https://www.accuweather.com/en/weather-news/barrage-of-storms-to-sweep-california-bury-sierra-nevada-under-feet-of-snow-into-early-january/1980618">AccuWeather</r724:quelle>
+  <r724:quelle url="https://weather.com/2026/12/28/forecast/regional/wet-new-year-california-pacific-storms-sierra-snow">weather.com</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
   <title>USA greifen Militärziele im Hafen von Havanna an — Kuba wirft Washington Völkerrechtsbruch vor</title>
   <link>https://radar724.de/posts/2026-12-28-mittags.html#artikel-1</link>
   <guid isPermaLink="true">https://radar724.de/posts/2026-12-28-mittags.html#artikel-1</guid>
@@ -492,117 +605,6 @@
   <category>Tech &amp; KI</category>
   <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
     <r724:quelle url="https://support.cleverreach.com/hc/de/articles/42002378710930-Wichtige-Informationen-zu-einem-Sicherheitsvorfall">CleverReach</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Britische Polizei lässt Vernehmungen von KI mitschreiben — jedes Protokoll muss von Hand nachgeprüft werden</title>
-  <link>https://radar724.de/posts/2026-12-27-morgens.html#artikel-7</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-27-morgens.html#artikel-7</guid>
-  <pubDate>Sun, 27 Dec 2026 06:56:37 +0100</pubDate>
-  <description>In Großbritannien transkribiert Software Zeugenvernehmungen automatisch. Weil KI-Modelle Passagen ergänzen können, die so nicht gesagt wurden, muss jedes Protokoll von Beamten gegen das Original geprüft werden.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.nerdiction.de/news/ki-transkription-in-britischen-vernehmungen-halluzinationen-pr-fen">nerdiction</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Update: Israel erwartet erneut Proteste gegen Eisenkots Regierung — 136 frühere Abgeordnete warnen vor Bürgerkrieg</title>
-  <link>https://radar724.de/posts/2026-12-26-nachts.html#artikel-1</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-nachts.html#artikel-1</guid>
-  <pubDate>Sat, 26 Dec 2026 23:56:27 +0100</pubDate>
-  <description>In Tel Aviv rüstet die Polizei für neue Proteste gegen Premier Eisenkot auf. 136 frühere Abgeordnete warnen vor einem Bürgerkrieg, Netanjahu hält an seinem Konfrontationskurs fest — Eisenkot beruft den Sicherheitsrat zu einer Sondersitzung ein.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.tagesschau.de/ausland/asien/israel-proteste-regierung-108.html">tagesschau</r724:quelle>
-    <r724:quelle url="https://www.derstandard.de/story/3000000355952/auseinandersetzungen-bei-protesten-gegen-regierung-in-israel">derStandard</r724:quelle>
-    <r724:quelle url="https://www.usnews.com/news/world/articles/2026-12-26/israeli-leader-warns-against-immediate-threat-as-latest-anti-government-protest-begins">US News</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Digitalminister Wildberger warnt vor KI-Abhängigkeit von den USA und China — und rät jungen Menschen zu Handwerk und Pflege</title>
-  <link>https://radar724.de/posts/2026-12-26-nachts.html#artikel-2</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-nachts.html#artikel-2</guid>
-  <pubDate>Sat, 26 Dec 2026 23:56:27 +0100</pubDate>
-  <description>Bundesdigitalminister Wildberger warnt im Kölner Stadt-Anzeiger-Interview vor KI-Abhängigkeit von den USA und China, kritisiert Überregulierung und rät jungen Menschen zu Berufen in Handwerk und Pflege.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.tagesschau.de/inland/innenpolitik/wildberger-ki-regulierung-100.html">tagesschau</r724:quelle>
-    <r724:quelle url="https://www.br.de/nachrichten/deutschland-welt/ki-boom-wildberger-raet-jungen-menschen-zu-handwerksberufen,Vet5le6">BR24</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>OpenAI startet Skydive: ChatGPT steuert den Mac per Stimme — für Pro-Kunden in Europa bleibt das Feature vorerst außen vor</title>
-  <link>https://radar724.de/posts/2026-12-26-nachts.html#artikel-3</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-nachts.html#artikel-3</guid>
-  <pubDate>Sat, 26 Dec 2026 23:56:27 +0100</pubDate>
-  <description>OpenAIs neues Feature Skydive lässt ChatGPT den Mac per Stimme steuern — auch bevor der Befehl endet. Für Pro-Kunden im EWR, UK und der Schweiz bleibt es vorerst gesperrt, Business-Premium-Nutzer erhalten es weltweit.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows">OpenAI</r724:quelle>
-    <r724:quelle url="https://www.techrepublic.com/article/news-openai-skydive-chatgpt-mac-voice-control/">TechRepublic</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Prognose 2027: KI automatisiert Cyberangriffe — und fehlerhafte Sicherheitsupdates werden zum Ausfallrisiko</title>
-  <link>https://radar724.de/posts/2026-12-26-nachts.html#artikel-4</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-nachts.html#artikel-4</guid>
-  <pubDate>Sat, 26 Dec 2026 23:56:27 +0100</pubDate>
-  <description>TrendAI prognostiziert für 2027 stärker automatisierte Cyberangriffe durch offensive KI-Harnesses — ein FBI-Fall zeigte Angriffe in unter drei Stunden bis zu privilegierten Rechten. Auch KI-Gateways werden zum Ziel.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.trendmicro.com/de_de/about/newsroom/press-releases/2026/20261130-trendai-cybersicherheitsprognosen-fuer-2027-wenn-das-sicherheitsupdate-zum-risiko-wird.html">TrendAI</r724:quelle>
-    <r724:quelle url="https://www.kaspersky.de/about/press-releases/cybersicherheitstrends-2027-ki-erleichtert-cyberangriffe-und-erschwert-das-schwachstellenmanagement">Kaspersky</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Nigeria: Rund 40 Tote bei Anstürmen auf Lebensmittelspenden an den Weihnachtstagen</title>
-  <link>https://radar724.de/posts/2026-12-26-nachts.html#artikel-5</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-nachts.html#artikel-5</guid>
-  <pubDate>Sat, 26 Dec 2026 23:56:27 +0100</pubDate>
-  <description>Bei Gedrängen um Lebensmittelspenden starben an den Weihnachtstagen rund 40 Menschen, darunter rund 20 Frauen in Bauchi und 19 Menschen in Calabar. Die Polizei ermittelt.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.tagesschau.de/ausland/afrika/nigeria-spendenausgabe-102.html">tagesschau</r724:quelle>
-    <r724:quelle url="https://www.srf.ch/news/international/ausgabe-von-weihnachtsspenden-nigeria-dutzende-tote-bei-gedraenge-um-essensspenden">SRF</r724:quelle>
-    <r724:quelle url="https://www.derstandard.de/story/3000000355942/etwa-40-tote-bei-gedraenge-um-essensspenden">derStandard</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>DR Kongo: Ebola-Ausbruch fordert mehr als 7.000 Tote — Sterblichkeit übersteigt 50 Prozent</title>
-  <link>https://radar724.de/posts/2026-12-26-nachts.html#artikel-6</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-nachts.html#artikel-6</guid>
-  <pubDate>Sat, 26 Dec 2026 23:56:27 +0100</pubDate>
-  <description>Die Ebola-Bilanz in der Demokratischen Republik Kongo übersteigt 7.000 Tote bei fast 14.000 bestätigten Fällen. Die Sterblichkeit liegt über 50 Prozent — für den Erregertyp gibt es keinen Impfstoff.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.tagesschau.de/ausland/afrika/ebola-tote-dr-kongo-100.html">tagesschau</r724:quelle>
-    <r724:quelle url="https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows">France 24</r724:quelle>
-    <r724:quelle url="https://www.usnews.com/news/world/articles/2026-12-26/congo-ebola-outbreak-death-toll-surpasses-7-000-government-data-shows">US News</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Update: Finnland meldet erneute Luftraumverletzung durch Russland — zwei Tage nach dem Abschuss eines Marschflugkörpers</title>
-  <link>https://radar724.de/posts/2026-12-26-nachts.html#artikel-7</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-nachts.html#artikel-7</guid>
-  <pubDate>Sat, 26 Dec 2026 23:56:27 +0100</pubDate>
-  <description>Nach dem Abschuss eines Marschflugkörpers meldet Finnland eine weitere Luftraumverletzung durch ein russisches Militärflugzeug vor Porvoo. Verteidigungsminister Hakkanen leitete eine Untersuchung ein.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html">tagesschau</r724:quelle>
-    <r724:quelle url="https://www.zdfheute.de/politik/ausland/russland-finnland-rakete-sprengstoff-100.html">ZDFheute</r724:quelle>
-    <r724:quelle url="https://www.euronews.com/2026/12/26/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile">Euronews</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Jahr des Elektroautos: Hohe Nachfrage macht E-Autos gegenüber Verbrennern spürbar teurer</title>
-  <link>https://radar724.de/posts/2026-12-26-nachts.html#artikel-8</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-nachts.html#artikel-8</guid>
-  <pubDate>Sat, 26 Dec 2026 23:56:27 +0100</pubDate>
-  <description>Die CAR-Studie zeigt: E-Autos sind im Dezember 3.327 Euro teurer als Verbrenner — mehr als doppelt so viel wie vor einem Jahr. Hohe Nachfrage, gekürzte Rabatte und 6,4 Monate Lieferzeit prägen das Jahr des Elektroautos.</description>
-  <category>Wirtschaft &amp; Finanzen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.n-tv.de/wirtschaft/E-Auto-Nachfrage-laesst-Preise-deutlich-steigen-id31679964.html">n-tv</r724:quelle>
-    <r724:quelle url="https://www.ad-hoc-news.de/wirtschaft/e-auto-rabatte-sinken-im-dezember-auf-15-6-prozent/70701427">ad-hoc-news</r724:quelle>
   <r724:ki>true</r724:ki>
 </item>
                     </channel>
