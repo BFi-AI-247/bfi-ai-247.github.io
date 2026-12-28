@@ -6,8 +6,15 @@
 <atom:link href="https://radar724.de/feed.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierter News-Blog. Automatisch recherchiert. Früh, mittags, abends — für alle. RSS-Feed der neuesten Ausgaben.</description>
 <language>de-de</language>
-        <lastBuildDate>Mon, 28 Dec 2026 18:07:00 +0100</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 00:03:00 +0100</lastBuildDate>
         <item>
+    <title>Ausgabe #407 — Update: UN-Sicherheitsrat berät über Kuba-Angriff — Sieben Tote bei Gewalt um Hasina-Rückkehr — Wall Street schließt leicht im Minus</title>
+    <link>https://radar724.de/posts/2026-12-28-nachts.html</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-28-nachts.html</guid>
+    <pubDate>Mon, 28 Dec 2026 00:03:00 +0100</pubDate>
+<description>Montag, 28. Dezember 2026 · Nachts · Rubriken: Weltgeschehen / Tech &amp; KI / Wirtschaft &amp; Finanzen · erstellt um 00:03 Uhr (Europe/Berlin)</description>
+</item>
+<item>
     <title>Ausgabe #406 — Bundesregierung bezweifelt Völkerrecht beim Kuba-Angriff — Hasina-Rückkehr scheitert an der Grenze — DAX schließt sechsten Gewinntag in Folge</title>
     <link>https://radar724.de/posts/2026-12-28-abends.html</link>
 <guid isPermaLink="true">https://radar724.de/posts/2026-12-28-abends.html</guid>
@@ -105,12 +112,5 @@
       <description>Freitag, 25.12.2026 · Morgens · erstellt um 06:09 Uhr (Europe/Berlin) · Rubriken: Tech &amp; KI / Weltgeschehen / Kultur &amp; Medien</description>
       <pubDate>Fri, 25 Dec 2026 06:09:00 +0100</pubDate>
     </item>
-<item>
-<title>Ausgabe #392 — Update: EU fordert zweiwöchige Waffenruhe für die Ukraine — OpenAI macht Sicherheitsnachweise zur Pflicht — S&amp;P 500 auf Sechs-Wochen-Hoch</title>
-<link>https://radar724.de/posts/2026-12-24-nachts.html</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-24-nachts.html</guid>
-<pubDate>Thu, 24 Dec 2026 23:51:00 +0100</pubDate>
-<description>Donnerstag, 24. Dezember 2026 · Nachts · Rubriken: Tech &amp;amp; KI / Weltgeschehen / Klima &amp;amp; Umwelt — erstellt um 23:51 Uhr (Europe/Berlin)</description>
-</item>
   </channel>
 </rss>

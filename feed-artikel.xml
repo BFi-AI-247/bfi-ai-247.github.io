@@ -6,8 +6,114 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-        <lastBuildDate>Mon, 28 Dec 2026 18:07:00 +0100</lastBuildDate>
-        <item>
+        <lastBuildDate>Mon, 28 Dec 2026 00:03:00 +0100</lastBuildDate>
+          <item>
+  <title>Update: UN-Sicherheitsrat berät am Dienstag über den Kuba-Angriff — Díaz-Canel schwört Kubaner auf Widerstand ein</title>
+  <link>https://radar724.de/posts/2026-12-28-nachts.html#artikel-1</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-28-nachts.html#artikel-1</guid>
+  <pubDate>Mon, 28 Dec 2026 00:03:00 +0100</pubDate>
+  <description>Der Sicherheitsrat kommt auf Antrag Russlands und Chinas zu einer Sondersitzung zusammen. Kubas Präsident Díaz-Canel rief in Havanna zum Widerstand auf, schloss aber Angriffe auf die USA aus.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html">RADAR 724</r724:quelle>
+  <r724:quelle url="https://www.zdfheute.de/politik/ausland/liveblog-trump-usa-greifen-kuba-an-100.html">RADAR 724</r724:quelle>
+  <r724:quelle url="https://www.bundesregierung.de/breg-de/aktuelles/zu-dem-luftschlag-der-usa-gegen-kuba-2467748">RADAR 724</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+  <item>
+  <title>Update: Mindestens sieben Tote bei Zusammenstößen rund um die gescheiterte Hasina-Rückkehr</title>
+  <link>https://radar724.de/posts/2026-12-28-nachts.html#artikel-2</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-28-nachts.html#artikel-2</guid>
+  <pubDate>Mon, 28 Dec 2026 00:03:00 +0100</pubDate>
+  <description>Bei Schüssen bei einem Marsch der Awami League in Gopalganj und in Narail sind mindestens sieben Menschen getötet und über 80 verletzt worden. Indische Polizei nahm drei Männer wegen eines Anschlagsplans fest.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.thedailystar.net/news/crime-justice/news/two-killed-shooting-near-kalna-bridge-amid-awami-league-march-4371646">RADAR 724</r724:quelle>
+  <r724:quelle url="https://apnews.com/article/bangladesh-sheikh-hasina-return-india-0792fda17e9416a24e32b97669751553">RADAR 724</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+  <item>
+  <title>Update: Nach Hauseinsturz in Leverkusen zwei Tote geborgen — Ermittler gehen von Vorsatz oder Fahrlässigkeit aus</title>
+  <link>https://radar724.de/posts/2026-12-28-nachts.html#artikel-3</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-28-nachts.html#artikel-3</guid>
+  <pubDate>Mon, 28 Dec 2026 00:03:00 +0100</pubDate>
+  <description>Rettungskräfte bargen zwei Tote aus den Trümmern eines Mehrfamilienhauses in Leverkusen; mehrere Menschen wurden gerettet. Die Ermittler gehen von Vorsatz oder Fahrlässigkeit aus.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html">RADAR 724</r724:quelle>
+  <r724:quelle url="https://www.n-tv.de/panorama/Wohnhaus-in-Leverkusen-eingestuerzt-zwei-Tote-aus-Truemmern-geborgen-id31682237.html">RADAR 724</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+  <item>
+  <title>Gaza: Todesbilanz laut Gesundheitsbehörden auf mehr als 75.000 gestiegen</title>
+  <link>https://radar724.de/posts/2026-12-28-nachts.html#artikel-4</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-28-nachts.html#artikel-4</guid>
+  <pubDate>Mon, 28 Dec 2026 00:03:00 +0100</pubDate>
+  <description>Die von der Hamas kontrollierten Gesundheitsbehörden beziffern die Zahl der seit 2023 Getöteten auf über 75.000 — ohne Opfer von Kälte, Hunger oder Krankheiten. Eine unabhängige Überprüfung ist nicht möglich.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail">RADAR 724</r724:quelle>
+  <r724:quelle url="https://thehill.com/homenews/ap/ap-international/ap-palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-gazas-health-ministry-says/">RADAR 724</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+  <item>
+  <title>Anthropic stoppt versteckte Geräteprüfung in Claude Desktop</title>
+  <link>https://radar724.de/posts/2026-12-28-nachts.html#artikel-5</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-28-nachts.html#artikel-5</guid>
+  <pubDate>Mon, 28 Dec 2026 00:03:00 +0100</pubDate>
+  <description>Eine unabhängige Analyse hatte eine verschlüsselte Datensammlung und einen Hardware-Nachweis in Claude Desktop aufgedeckt. Anthropic schaltete die Funktion ab; ein Mitlesen von Chats wurde nicht festgestellt.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.notebookcheck.com/Claude-Desktop-Anthropic-stoppt-einen-versteckten-PC-Check.1489703.0.html">RADAR 724</r724:quelle>
+  <r724:quelle url="https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic">RADAR 724</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+  <item>
+  <title>McKinsey bremst KI-Ausgaben: Berater sollen zu günstigeren Modellen wechseln</title>
+  <link>https://radar724.de/posts/2026-12-28-nachts.html#artikel-6</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-28-nachts.html#artikel-6</guid>
+  <pubDate>Mon, 28 Dec 2026 00:03:00 +0100</pubDate>
+  <description>Laut Financial Times weist McKinsey seine Berater an, Routineaufgaben mit günstigeren Modellen zu erledigen. Der Token-Verbrauch war stark gestiegen.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://updater.news/de/mckinsey-bremst-gedankenlose-ki-ausgaben-bei-explodierendem-token-verbrauch/">RADAR 724</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+  <item>
+  <title>Tencent stellt Hy World 3 vor: KI erzeugt begehbare 3D-Welten aus Text</title>
+  <link>https://radar724.de/posts/2026-12-28-nachts.html#artikel-7</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-28-nachts.html#artikel-7</guid>
+  <pubDate>Mon, 28 Dec 2026 00:03:00 +0100</pubDate>
+  <description>Das Modell erzeugt hochauflösende, editierbare 3D-Szenen aus Text oder Panoramabildern; ein Forschungspapier ist öffentlich verfügbar.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://ai.info/news/tencent-hy-world-3-editable-3d-scenes">RADAR 724</r724:quelle>
+  <r724:quelle url="https://arxiv.org/pdf/2612.34622">RADAR 724</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+  <item>
+  <title>Wall Street schließt leicht im Minus — S&amp;P 500 bei 7.418,97 Punkten</title>
+  <link>https://radar724.de/posts/2026-12-28-nachts.html#artikel-8</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-28-nachts.html#artikel-8</guid>
+  <pubDate>Mon, 28 Dec 2026 00:03:00 +0100</pubDate>
+  <description>S&amp;P 500 −0,16 Prozent, Dow −0,11 Prozent, Nasdaq −0,38 Prozent. Anlegern zufolge spielten Kuba, das Chipgesetz und Zinssorgen eine Rolle; das Volumen zwischen den Feiertagen war gering.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://aktiencheck.de/artikel/wall-street-nach-politik-montag-kuba-chipgesetz-und-fed-protokoll-was-bewegte">RADAR 724</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+  <item>
+  <title>Halbleiterwerte im Plus vor Inkrafttreten des US-Chipgesetzes</title>
+  <link>https://radar724.de/posts/2026-12-28-nachts.html#artikel-9</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-28-nachts.html#artikel-9</guid>
+  <pubDate>Mon, 28 Dec 2026 00:03:00 +0100</pubDate>
+  <description>SOX legte 0,8 Prozent zu, ASML 4,3 Prozent. Am 1. Januar tritt das Chipgesetz in Kraft; am Mittwoch folgt das Fed-Protokoll.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://aktiencheck.de/artikel/wall-street-nach-politik-montag-kuba-chipgesetz-und-fed-protokoll-was-bewegte">RADAR 724</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
   <title>Update: Bundesregierung bezweifelt Völkerrechts-Treue des Kuba-Angriffs</title>
   <link>https://radar724.de/posts/2026-12-28-abends.html#artikel-1</link>
   <guid isPermaLink="true">https://radar724.de/posts/2026-12-28-abends.html#artikel-1</guid>
@@ -501,111 +607,5 @@
     <r724:quelle url="https://www.ccc.de/updates/2026/40c3-model-citizens" />
     <r724:ki>true</r724:ki>
   </item>
-<item>
-    <title>Digitalminister Wildberger rät jungen Menschen zu Handwerk und Pflegeberufen</title>
-    <link>https://radar724.de/posts/2026-12-27-abends.html#artikel-7</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-27-abends.html#artikel-7</guid>
-    <pubDate>Sun, 27 Dec 2026 18:41:00 +0100</pubDate>
-    <description>Digitalminister Wildberger rät jungen Menschen zu Handwerk, Pflege und kreativen Berufen — KI werde diese Berufe nicht ersetzen. Er warnt vor Überregulierung und fordert eine internationale KI-Sicherheitsarchitektur.</description>
-    <category>Tech &amp; KI</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.n-tv.de/wirtschaft/Wildberger-raet-wegen-KI-zu-Handwerksberufen-id31679388.html" />
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>DIHK-Umfrage: Mehr als jeder vierte Industriebetrieb plant Stellenabbau</title>
-    <link>https://radar724.de/posts/2026-12-27-abends.html#artikel-8</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-27-abends.html#artikel-8</guid>
-    <pubDate>Sun, 27 Dec 2026 18:41:00 +0100</pubDate>
-    <description>Nach einer DIHK-Konjunkturumfrage will mehr als jedes vierte Industrieunternehmen binnen zwölf Monaten Stellen abbauen. Seit 2019 sind im verarbeitenden Gewerbe über 600.000 Jobs verloren gegangen.</description>
-    <category>Wirtschaft &amp; Finanzen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.br.de/nachrichten/meldung/jeder-vierte-industriebetrieb-will-laut-dihk-jobs-abbauen,3008386be" />
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Würth-Gruppe steuert auf Umsatzrekord von fast 22 Milliarden Euro zu</title>
-    <link>https://radar724.de/posts/2026-12-27-abends.html#artikel-9</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-27-abends.html#artikel-9</guid>
-    <pubDate>Sun, 27 Dec 2026 18:41:00 +0100</pubDate>
-    <description>Der Handelskonzern Würth rechnet für 2026 mit einem Umsatzrekord von fast 22 Milliarden Euro — rund fünf Prozent Wachstum. Für 2027 hält Reinhold Würth bis zu zehn Prozent für möglich.</description>
-    <category>Wirtschaft &amp; Finanzen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.zdfheute.de/newsticker/schlagzeilen-100.html" />
-    <r724:quelle url="https://www.swr.de/swraktuell/baden-wuerttemberg/heilbronn/wuerth-rechnet-mit-umsatzrekord-100.html" />
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-  <title>Zweiter Ausstieg in Folge: NASA gibt Go für heutige ISS-Reparatur um 13:30 Uhr</title>
-  <link>https://radar724.de/posts/2026-12-27-morgens.html#artikel-1</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-27-morgens.html#artikel-1</guid>
-  <pubDate>Sun, 27 Dec 2026 06:56:37 +0100</pubDate>
-  <description>Nach dem Heiligabend-Einsatz steigt die Crew der ISS erneut aus: Anil Menon und Joshua Kutryk sollen das ausgefallene Kühlpumpen-Modul ersetzen. Der Kühlkreislauf B war am 21. Dezember unerwartet abgeschaltet, die Besatzung ist nicht gefährdet.</description>
-  <category>Space &amp; Forschung</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.nasa.gov/blogs/spacestation/2026/12/26/nasa-go-for-us-spacewalk-103-to-replace-pump-module/">NASA</r724:quelle>
-    <r724:quelle url="https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment">Al Jazeera</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Update: Dritter Protest-Samstag in Israel endet in Ausschreitungen — 31 verletzte Polizisten</title>
-  <link>https://radar724.de/posts/2026-12-27-morgens.html#artikel-2</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-27-morgens.html#artikel-2</guid>
-  <pubDate>Sun, 27 Dec 2026 06:56:37 +0100</pubDate>
-  <description>In Tel Aviv eskalierte die dritte Protestwoche gegen Premier Eisenkot: 31 Polizisten wurden verletzt, 29 Menschen festgenommen. Netanjahu hatte erneut zum Protest aufgerufen, Eisenkot beruft den Sicherheitsrat zu einer Sondersitzung ein.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.tagesschau.de/ausland/asien/israel-proteste-210.html">tagesschau</r724:quelle>
-    <r724:quelle url="https://apnews.com/article/israel-protest-eisenkot-netanyahu-arabs-800ad886efb36794abfc27de93e7c364">AP</r724:quelle>
-    <r724:quelle url="https://www.timesofisrael.com/hours-of-rioting-for-3rd-week-as-netanyahu-tells-rally-eisenkot-plans-iran-style-dictatorship/">Times of Israel</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>OSZE einigt sich in letzter Minute auf rotierenden Vorsitz — Norwegen übernimmt 2027</title>
-  <link>https://radar724.de/posts/2026-12-27-morgens.html#artikel-3</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-27-morgens.html#artikel-3</guid>
-  <pubDate>Sun, 27 Dec 2026 06:56:37 +0100</pubDate>
-  <description>Die OSZE hat eine Einigung auf vier rotierende Vorsitzstaaten erzielt: Norwegen, Aserbaidschan, Österreich und Armenien. Nach dem Scheitern des Ministerrats in Lugano rettet der Kompromiss die Handlungsfähigkeit der Organisation.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.tagesschau.de/ausland/europa/osze-vorsitz-102.html">tagesschau</r724:quelle>
-    <r724:quelle url="https://www.zeit.de/politik/ausland/2026-12/osze-vorsitz-norwegen-aserbaidschan-oesterreich-armenien">ZEIT</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Polnische Armee meldet Einflug einer russischen Drohne — Trümmer nahe Hrubieszów geborgen</title>
-  <link>https://radar724.de/posts/2026-12-27-morgens.html#artikel-4</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-27-morgens.html#artikel-4</guid>
-  <pubDate>Sun, 27 Dec 2026 06:56:37 +0100</pubDate>
-  <description>Eine russische Drohne ist nach Armeeangaben in den polnischen Luftraum eingedrungen, vermutlich unbeabsichtigt. Trümmer wurden 13 Kilometer südlich von Hrubieszów gefunden; Verletzte gab es nicht.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.zdfheute.de/politik/ausland/polen-drohne-luftraum-ukraine-krieg-russland-100.html">ZDFheute</r724:quelle>
-    <r724:quelle url="https://kyivindependent.com/russian-drone-violates-polish-airspace-officials-say/">Kyiv Independent</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Hubble beobachtet, wie ein Stern die Atmosphäre seines Planeten absaugt</title>
-  <link>https://radar724.de/posts/2026-12-27-morgens.html#artikel-5</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-27-morgens.html#artikel-5</guid>
-  <pubDate>Sun, 27 Dec 2026 06:56:37 +0100</pubDate>
-  <description>Forschende haben erstmals dokumentiert, wie ein Stern die Atmosphäre seines Planeten abzieht und das Gas entlang der Magnetfeldlinien verschluckt. Der Planet DS Tucanae A b kreist in acht Tagen um seinen 140 Lichtjahre entfernten Stern.</description>
-  <category>Space &amp; Forschung</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/">NASA Science</r724:quelle>
-    <r724:quelle url="https://esahubble.org/news/heic2615/">ESA/Hubble</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Newsletter-Anbieter CleverReach bestätigt Datenpanne — OAuth-Tokens vorsorglich gelöscht</title>
-  <link>https://radar724.de/posts/2026-12-27-morgens.html#artikel-6</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-27-morgens.html#artikel-6</guid>
-  <pubDate>Sun, 27 Dec 2026 06:56:37 +0100</pubDate>
-  <description>Unbekannte hatten in der Nacht zum 22. Dezember kurzzeitig Zugriff auf CleverReach-Systeme erhalten. Betroffen sind unter anderem Kundendaten und technische Schlüssel; das Unternehmen warnt vor Phishing und rät zur Schadensbegrenzung.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://support.cleverreach.com/hc/de/articles/42002378710930-Wichtige-Informationen-zu-einem-Sicherheitsvorfall">CleverReach</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
                     </channel>
 </rss>
