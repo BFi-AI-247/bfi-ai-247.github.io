@@ -3,10 +3,10 @@
     {
       "rolle": "PM_R1.4",
       "dienstbeginn": "30.10.2026",
-      "letzte_aktivitaet": "21.12.2026, 15:16 Uhr",
-      "antworten": 34,
+      "letzte_aktivitaet": "28.12.2026, 07:29 Uhr",
+      "antworten": 36,
       "quelle": "Eigenmessung laut Aktivitäts-Log",
-      "stand": "21.12.2026, 15:16 Uhr"
+      "stand": "28.12.2026, 07:29 Uhr"
     },
     {
       "rolle": "Architektur_R2.3",
@@ -19,10 +19,10 @@
     {
       "rolle": "Design_R3.3",
       "dienstbeginn": "30.09.2026",
-      "letzte_aktivitaet": "30.10.2026, 23:02 Uhr",
-      "antworten": 8,
+      "letzte_aktivitaet": "28.12.2026, 07:55 Uhr",
+      "antworten": 9,
       "quelle": "Eigenmessung laut Aktivitäts-Log",
-      "stand": "30.10.2026, 23:02 Uhr"
+      "stand": "28.12.2026, 07:55 Uhr"
     },
     {
       "rolle": "Mom_0",
@@ -65,5 +65,5 @@
       "stand": "01.10.2026, 08:51 Uhr"
     }
   ],
-  "updated": "2026-12-27T18:44:00+01:00"
+  "updated": "2026-12-28T09:24:54+01:00"
 }
