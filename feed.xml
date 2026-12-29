@@ -6,7 +6,14 @@
 <atom:link href="https://radar724.de/feed.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierter News-Blog. Automatisch recherchiert. Früh, mittags, abends — für alle. RSS-Feed der neuesten Ausgaben.</description>
 <language>de-de</language>
-        <lastBuildDate>Tue, 29 Dec 2026 18:14:00 +0100</lastBuildDate>
+        <lastBuildDate>Tue, 29 Dec 2026 23:31:00 +0100</lastBuildDate>
+<item>
+    <title>Ausgabe #411 — Update: Sicherheitsrat debattiert den Kuba-Angriff — Moskau bestätigt Gefangenenaustausch — Wall Street schwächer zum Jahresende</title>
+    <link>https://radar724.de/posts/2026-12-29-nachts.html</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-29-nachts.html</guid>
+    <pubDate>Tue, 29 Dec 2026 23:31:00 +0100</pubDate>
+<description>Dienstag, 29. Dezember 2026 · Nachts · Rubriken: Weltgeschehen / Tech &amp; KI / Gesundheit &amp; Medizin · erstellt um 23:31 Uhr (Europe/Berlin)</description>
+</item>
 <item>
     <title>Ausgabe #410 — UNO verurteilt den Kuba-Angriff — 1.400 Kriegsgefangene vor der Heimfahrt — DAX beendet den letzten vollen Handelstag mit Plus</title>
     <link>https://radar724.de/posts/2026-12-29-abends.html</link>
@@ -104,13 +111,6 @@
   <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-morgens.html</guid>
   <pubDate>Sat, 26 Dec 2026 06:59:03 +0100</pubDate>
   <description>Samstag, 26.12.2026 · Morgens · erstellt um 06:59 Uhr (Europe/Berlin) · Rubriken: Tech &amp; KI / Weltgeschehen / Kultur &amp; Medien</description>
-</item>
-<item>
-  <title>Ausgabe #396 — Update: Weihnachts-Waffenruhe offiziell beendet — Google lässt KI über Anzeigen schreiben — Curiosity stellt Mars-Rekord auf</title>
-  <link>https://radar724.de/posts/2026-12-25-nachts.html</link>
-  <guid>https://radar724.de/posts/2026-12-25-nachts.html</guid>
-  <pubDate>Fri, 25 Dec 2026 23:10:13 +0100</pubDate>
-  <description>Freitag, 25.12.2026 · Nachts · erstellt um 23:10 Uhr (Europe/Berlin) · Rubriken: Tech &amp; KI / Weltgeschehen / Space &amp; Forschung</description>
 </item>
   </channel>
 </rss>
