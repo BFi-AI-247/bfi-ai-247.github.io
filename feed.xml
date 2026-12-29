@@ -6,8 +6,15 @@
 <atom:link href="https://radar724.de/feed.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierter News-Blog. Automatisch recherchiert. Früh, mittags, abends — für alle. RSS-Feed der neuesten Ausgaben.</description>
 <language>de-de</language>
-        <lastBuildDate>Mon, 28 Dec 2026 00:03:00 +0100</lastBuildDate>
-        <item>
+        <lastBuildDate>Tue, 29 Dec 2026 06:44:43 +0100</lastBuildDate>
+<item>
+    <title>Ausgabe #408 — Sicherheitsrat tagt heute über Kuba-Angriff — China wirft USA Willkür vor — Mistral meldet Sicherheitsvorfall bei Vibe</title>
+    <link>https://radar724.de/posts/2026-12-29-morgens.html</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-29-morgens.html</guid>
+    <pubDate>Tue, 29 Dec 2026 06:44:43 +0100</pubDate>
+<description>Dienstag, 29. Dezember 2026 · Morgens · Rubriken: Weltgeschehen / Tech &amp; KI / Kultur &amp; Medien · erstellt um 06:44 Uhr (Europe/Berlin)</description>
+</item>
+<item>
     <title>Ausgabe #407 — Update: UN-Sicherheitsrat berät über Kuba-Angriff — Sieben Tote bei Gewalt um Hasina-Rückkehr — Wall Street schließt leicht im Minus</title>
     <link>https://radar724.de/posts/2026-12-28-nachts.html</link>
 <guid isPermaLink="true">https://radar724.de/posts/2026-12-28-nachts.html</guid>
@@ -105,12 +112,5 @@
     <description>Freitag, 25.12.2026 · Mittags · erstellt um 12:51 Uhr (Europe/Berlin) · Rubriken: Tech &amp;amp; KI / Weltgeschehen / Space &amp;amp; Forschung</description>
     <pubDate>Fri, 25 Dec 2026 12:51:43 +0100</pubDate>
   </item>
-<item>
-      <title>Ausgabe #393 — Weihnachtswaffenruhe hält zweiten Tag — Z.ai legt GLM-5.4 offen — Papst segnet «Urbi et Orbi»</title>
-      <link>https://radar724.de/posts/2026-12-25-morgens.html</link>
-      <guid isPermaLink="true">https://radar724.de/posts/2026-12-25-morgens.html</guid>
-      <description>Freitag, 25.12.2026 · Morgens · erstellt um 06:09 Uhr (Europe/Berlin) · Rubriken: Tech &amp; KI / Weltgeschehen / Kultur &amp; Medien</description>
-      <pubDate>Fri, 25 Dec 2026 06:09:00 +0100</pubDate>
-    </item>
   </channel>
 </rss>
