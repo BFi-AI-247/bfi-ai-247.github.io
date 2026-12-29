@@ -6,7 +6,14 @@
 <atom:link href="https://radar724.de/feed.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierter News-Blog. Automatisch recherchiert. Früh, mittags, abends — für alle. RSS-Feed der neuesten Ausgaben.</description>
 <language>de-de</language>
-        <lastBuildDate>Tue, 29 Dec 2026 12:16:00 +0100</lastBuildDate>
+        <lastBuildDate>Tue, 29 Dec 2026 18:14:00 +0100</lastBuildDate>
+<item>
+    <title>Ausgabe #410 — UNO verurteilt den Kuba-Angriff — 1.400 Kriegsgefangene vor der Heimfahrt — DAX beendet den letzten vollen Handelstag mit Plus</title>
+    <link>https://radar724.de/posts/2026-12-29-abends.html</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-29-abends.html</guid>
+    <pubDate>Tue, 29 Dec 2026 18:14:00 +0100</pubDate>
+<description>Dienstag, 29. Dezember 2026 · Abends · Rubriken: Weltgeschehen / Wirtschaft &amp; Finanzen / Space &amp; Forschung · erstellt um 18:14 Uhr (Europe/Berlin)</description>
+</item>
 <item>
     <title>Ausgabe #409 — UN-Sicherheitsrat berät über den Kuba-Angriff — Australien warnt vor „katastrophalen“ Buschbränden — KI-Boom festigt US-Dominanz an den Börsen</title>
     <link>https://radar724.de/posts/2026-12-29-mittags.html</link>
@@ -105,11 +112,5 @@
   <pubDate>Fri, 25 Dec 2026 23:10:13 +0100</pubDate>
   <description>Freitag, 25.12.2026 · Nachts · erstellt um 23:10 Uhr (Europe/Berlin) · Rubriken: Tech &amp; KI / Weltgeschehen / Space &amp; Forschung</description>
 </item>
-<item>
-    <title>Ausgabe #395 — Update: Weihnachts-Waffenruhe übersteht den zweiten Feiertag — virale KI-«Werbung» war nur eine Demo — Börsenruhe über das Fest</title>
-    <link>https://radar724.de/posts/2026-12-25-abends.html</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2026-12-25-abends.html</guid>
-    <description>Freitag, 25.12.2026 · Abends · erstellt um 18:32 Uhr (Europe/Berlin)</description>
-    <pubDate>Fri, 25 Dec 2026 18:32:00 +0100</pubDate>
-  </item>  </channel>
+  </channel>
 </rss>
