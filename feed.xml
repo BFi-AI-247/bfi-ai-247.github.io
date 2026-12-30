@@ -6,7 +6,14 @@
 <atom:link href="https://radar724.de/feed.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierter News-Blog. Automatisch recherchiert. Früh, mittags, abends — für alle. RSS-Feed der neuesten Ausgaben.</description>
 <language>de-de</language>
-        <lastBuildDate>Tue, 29 Dec 2026 23:31:00 +0100</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 06:20:00 +0100</lastBuildDate>
+<item>
+    <title>Ausgabe #412 — Erste Gruppe der 1.400 Gefangenen kommt heute frei — Verbündete kritisieren die USA im Kuba-Streit — BepiColombo erreicht den Merkur</title>
+    <link>https://radar724.de/posts/2026-12-30-morgens.html</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-30-morgens.html</guid>
+    <pubDate>Wed, 30 Dec 2026 06:20:00 +0100</pubDate>
+<description>Mittwoch, 30. Dezember 2026 · Morgens · Rubriken: Weltgeschehen / Tech &amp; KI / Space &amp; Forschung · erstellt um 06:20 Uhr (Europe/Berlin)</description>
+</item>
 <item>
     <title>Ausgabe #411 — Update: Sicherheitsrat debattiert den Kuba-Angriff — Moskau bestätigt Gefangenenaustausch — Wall Street schwächer zum Jahresende</title>
     <link>https://radar724.de/posts/2026-12-29-nachts.html</link>
@@ -104,13 +111,6 @@
   <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-mittags.html</guid>
   <pubDate>Sat, 26 Dec 2026 12:58:58 +0100</pubDate>
   <description>Samstag, 26.12.2026 - Mittags - erstellt um 12:58 Uhr (Europe/Berlin) - Rubriken: Tech &amp; KI / Weltgeschehen / Wirtschaft &amp; Finanzen</description>
-</item>
-<item>
-  <title>Ausgabe #397 — Nach dem Ende der Waffenruhe greift Russland Kiew wieder an — kritischer METR-Bericht zu Anthropic-Agenten — Harry Potter startet als Serie</title>
-  <link>https://radar724.de/posts/2026-12-26-morgens.html</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-26-morgens.html</guid>
-  <pubDate>Sat, 26 Dec 2026 06:59:03 +0100</pubDate>
-  <description>Samstag, 26.12.2026 · Morgens · erstellt um 06:59 Uhr (Europe/Berlin) · Rubriken: Tech &amp; KI / Weltgeschehen / Kultur &amp; Medien</description>
 </item>
   </channel>
 </rss>
