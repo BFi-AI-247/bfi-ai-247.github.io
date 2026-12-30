@@ -6,7 +6,113 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-        <lastBuildDate>Wed, 30 Dec 2026 13:13:00 +0100</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 18:39:00 +0100</lastBuildDate>
+<item>
+  <title>DAX schließt das Börsenjahr mit achtem Gewinntag in Folge — Rekordhoch in Reichweite</title>
+  <link>https://radar724.de/posts/2026-12-30-abends.html#artikel-1</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-30-abends.html#artikel-1</guid>
+  <pubDate>Wed, 30 Dec 2026 18:35:00 +0100</pubDate>
+  <description>Auf dem letzten, verkürzten Handelstag schloss der DAX bei 26.585 Punkten, 0,35 Prozent im Plus — der achte Gewinntag in Folge. Das Börsenjahr 2026 endet mit einem Plus von rund 8,5 Prozent; für 2027 erwarten Experten moderate weitere Gewinne.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-endspurt-100.html">tagesschau.de</r724:quelle>
+  <r724:quelle url="https://de.marketscreener.com/boerse-nachrichten/aktien-frankfurt-schluss-jahresendrally-bringt-dax-dem-rekordhoch-nah-ce7959d8d188ff27">MarketScreener</r724:quelle>
+  <r724:quelle url="https://www.boersennews.de/nachrichten/artikel/dpa-afx/aktien-frankfurt-schluss-jahresendrally-bringt-dax-dem-rekordhoch-nah/5407434/">dpa-AFX</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+
+<item>
+  <title>Nach Kritik: Anthropic entschuldigt sich für versteckte Geräteprüfung in der Claude-Desktop-App</title>
+  <link>https://radar724.de/posts/2026-12-30-abends.html#artikel-2</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-30-abends.html#artikel-2</guid>
+  <pubDate>Wed, 30 Dec 2026 18:35:00 +0100</pubDate>
+  <description>Nach der Entdeckung des nicht offengelegten Prüfmoduls „Umber Finch“ schaltet Anthropic die Funktion ab, entschuldigt sich und will die Daten löschen. Auch in den mobilen Apps war eine ähnliche Prüfung gelaufen.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.heise.de/en/news/Claude-Anthropic-pulls-surveillance-feature-after-spyware-allegations-11573196.html">heise online</r724:quelle>
+  <r724:quelle url="https://www.digitaltrends.com/computing/anthropic-pulls-the-plug-on-claudes-system-checks/">Digital Trends</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+
+<item>
+  <title>Mistral AI meldet unbefugten Zugriff auf Vibe-Sandboxen — Kunden sollen Zugangsdaten erneuern</title>
+  <link>https://radar724.de/posts/2026-12-30-abends.html#artikel-3</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-30-abends.html#artikel-3</guid>
+  <pubDate>Wed, 30 Dec 2026 18:35:00 +0100</pubDate>
+  <description>Unbekannte hatten Anfang November auf Vibe-Sandboxen zugegriffen; betroffene Kunden wurden ab dem 24. Dezember informiert und zur Erneuerung gespeicherter Zugangsdaten aufgefordert. Zweiter bekanntgewordener Sicherheitsvorfall eines großen KI-Anbieters binnen einer Woche.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/">BleepingComputer</r724:quelle>
+  <r724:quelle url="https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html">The Hacker News</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+
+<item>
+  <title>Moore Threads stellt 256-GPU-Rechenverbund als Nvidia-Konkurrenten vor</title>
+  <link>https://radar724.de/posts/2026-12-30-abends.html#artikel-4</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-30-abends.html#artikel-4</guid>
+  <pubDate>Wed, 30 Dec 2026 18:35:00 +0100</pubDate>
+  <description>Moore Threads legt mit dem MTT S6000 und dem 256-GPU-Verbund C256 nach: Das Training von Kimi K3.1 Pro sei gut 6 Prozent schneller als auf Nvidias GB300 NVL72 — eine unabhängig nicht überprüfbare Eigenangabe.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://growthengineer.ai/news/moore-threads-says-256-gpu-c256-supernode-trains-6-percent-faster-than-nvidia">GrowthEngineer.ai</r724:quelle>
+  <r724:quelle url="https://cloudnews.tech/moore-threads-mtt-c256-nvidia-gb300-nvl72-106-percent-claim/">CloudNews</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+
+<item>
+  <title>Oracle leiht sich Berichten zufolge bis zu rund 16 Milliarden Dollar für OpenAI-Chips</title>
+  <link>https://radar724.de/posts/2026-12-30-abends.html#artikel-5</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-30-abends.html#artikel-5</guid>
+  <pubDate>Wed, 30 Dec 2026 18:35:00 +0100</pubDate>
+  <description>Oracle nimmt Medienberichten zufolge bis zu 15,7 Milliarden Dollar Kredit bei Broadcom auf, um OpenAis eigens entwickelte „Jalapeño“-Chips zu kaufen und an OpenAI zu vermieten. Es wäre die erste Finanzierung direkt an OpenAIs Chip-Strategie.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html">CNBC</r724:quelle>
+  <r724:quelle url="https://finance.yahoo.com/news/oracle-secures-16bn-broadcom-loan-105844653.html">Yahoo Finance</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+
+<item>
+  <title>Gold erholt sich zum Jahresende — Anleger warten auf Fed-Signale</title>
+  <link>https://radar724.de/posts/2026-12-30-abends.html#artikel-6</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-30-abends.html#artikel-6</guid>
+  <pubDate>Wed, 30 Dec 2026 18:35:00 +0100</pubDate>
+  <description>Nach deutlichen Vortagesverlusten kostet eine Feinunze Gold am Spotmarkt zeitweise rund 3.561 Dollar. Anleger warten vor dem Jahreswechsel auf geldpolitische Signale der US-Notenbank; Brent gibt leicht nach.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.goldreporter.de/goldpreis-heute-fed-protokoll-jahreswechsel-2026/marktbericht-gold/264139/">GoldReporter</r724:quelle>
+  <r724:quelle url="https://www.wallstreet-online.de/nachricht/21903132-rohstoffpreise-ueberblick-goldpreis-silberpreis-oelpreis-aktuell-rohstoffe-30-12-2026">wallstreet-online.de</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+
+<item>
+  <title>Silvester im TV: ARD setzt auf Silbereisen-Schlagerboom, ZDF baut sein Programm um</title>
+  <link>https://radar724.de/posts/2026-12-30-abends.html#artikel-7</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-30-abends.html#artikel-7</guid>
+  <pubDate>Wed, 30 Dec 2026 18:35:00 +0100</pubDate>
+  <description>Das Erste zeigt am Silvesterabend ab 20:15 Uhr den „Silvester-Schlagerboom 2027“ mit Florian Silbereisen. Das ZDF beendet seine Open-Air-Show „Willkommen“, setzt auf das „Quiz-Champion“-Special und ab 23:50 Uhr auf die „Countdown 2027“ aus Berlin.</description>
+  <category>Kultur &amp; Medien</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.quotenmeter.de/n/177604/silvester-nur-noch-zehn-minuten-live-aus-berlin">Quotenmeter</r724:quelle>
+  <r724:quelle url="https://www.ard.de/die-ard/ard-programmdirektion/programmpresse/pressemeldungen/20261015-silvester-schlagerbooom-2027-pm-100.html">ARD</r724:quelle>
+  <r724:quelle url="https://www.merkur.de/boulevard/zdf-verraet-details-zu-silvester-programm-mit-johannes-kerner-94590699.html">Merkur.de</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+
+<item>
+  <title>Spotify-Jahresrückblick: Bad Bunny ist zum fünften Mal globaler Top-Artist</title>
+  <link>https://radar724.de/posts/2026-12-30-abends.html#artikel-8</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-30-abends.html#artikel-8</guid>
+  <pubDate>Wed, 30 Dec 2026 18:35:00 +0100</pubDate>
+  <description>Mit mehr als 19,5 Milliarden Streams ist Bad Bunny 2026 zum fünften Mal Spotifys globaler Top-Artist; sein Album „DeBÍ TiRAR MáS FOToS“ blieb auch 2026 das meistgestreamte Album. Den erstmals vergebenen Titel „Global Breakthrough Artist“ erhält KATSEYE.</description>
+  <category>Kultur &amp; Medien</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://newsroom.spotify.com/2026-12-02/2026-wrapped-top-artists-songs-albums-podcasts-audiobooks/">Spotify Newsroom</r724:quelle>
+  <r724:quelle url="https://abcnews.com/GMA/Culture/spotify-wrapped-2026-top-artists-songs/story?id=138579516">ABC News</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+
   <item>
   <title>Google: Unbekannter hat Code von zwei Gemini-Modellen kopiert</title>
   <link>https://radar724.de/posts/2026-12-30-mittags.html#artikel-1</link>
