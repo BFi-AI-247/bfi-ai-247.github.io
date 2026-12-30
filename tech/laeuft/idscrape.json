@@ -4,8 +4,8 @@
   "laeufe": [
     {
       "datum": "2026-12-30",
-      "ist_start": "2026-12-30T05:35:00+01:00",
-      "dauer_min": -44,
+      "ist_start": "2026-12-30T04:46:00+01:00",
+      "dauer_min": 5,
       "status": "ok"
     },
     {
