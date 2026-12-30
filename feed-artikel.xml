@@ -6,7 +6,123 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-        <lastBuildDate>Tue, 29 Dec 2026 23:31:00 +0100</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 13:13:00 +0100</lastBuildDate>
+  <item>
+  <title>Google: Unbekannter hat Code von zwei Gemini-Modellen kopiert</title>
+  <link>https://radar724.de/posts/2026-12-30-mittags.html#artikel-1</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-30-mittags.html#artikel-1</guid>
+  <pubDate>Wed, 30 Dec 2026 13:13:00 +0100</pubDate>
+  <description>Google bestätigt: Ein Angreifer hat über eine Mitarbeiter-Schwachstelle Code der Modelle Gemini 4 Hydrogen und Carbon aus einer Cloud-Testumgebung kopiert. Kundendaten seien nicht betroffen; Alphabet meldete den Vorfall der SEC.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/">Google-Sicherheitsblog</r724:quelle>
+  <r724:quelle url="https://apnews.com/article/google-ai-hack-cyber-a51f30e04f8287febea1b03cefcbf938">AP</r724:quelle>
+  <r724:quelle url="https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/">CyberScoop</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+  <item>
+  <title>Lindvik startet mit Tagessieg in die 75. Vierschanzentournee</title>
+  <link>https://radar724.de/posts/2026-12-30-mittags.html#artikel-2</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-30-mittags.html#artikel-2</guid>
+  <pubDate>Wed, 30 Dec 2026 13:13:00 +0100</pubDate>
+  <description>Marius Lindvik gewinnt das Auftaktspringen der 75. Vierschanzentournee in Oberstdorf; Embacher wird Dritter. Die DSV-Springer enttäuschen beim Tournee-Start.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.sportschau.de/wintersport/skispringen/vierschanzentournee-oberstdorf-maenner-bericht-karl-geiger-philipp-raimund-marius-lindvik,vierschanzentournee-weltcup-oberstdorf-auftakt-philipp-raimund-karl-geiger-100.html">sportschau</r724:quelle>
+  <r724:quelle url="https://www.kicker.de/norweger-lindvik-setzt-ausrufezeichen-im-kampf-um-den-goldenen-adler-embacher-dritter-1284776/artikel">kicker</r724:quelle>
+  <r724:quelle url="https://www.zdfheute.de/sport/wintersport/skispringen-vierschanzentournee-maenner-oberstdorf-100.html">ZDFheute</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+  <item>
+  <title>Update: Leverkusen — letzte vermisste Person tot geborgen, Bilanz auf acht Tote gestiegen</title>
+  <link>https://radar724.de/posts/2026-12-30-mittags.html#artikel-3</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-30-mittags.html#artikel-3</guid>
+  <pubDate>Wed, 30 Dec 2026 13:13:00 +0100</pubDate>
+  <description>Nach dem Hauseinsturz in Leverkusen-Alkenrath ist die letzte vermisste Person tot geborgen worden, die Opferbilanz steigt auf acht. Die Staatsanwaltschaft ermittelt gegen einen 56-Jährigen.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/inland/regional/nordrheinwestfalen/hauseinsturz-leverkusen-ursache-100.html">tagesschau</r724:quelle>
+  <r724:quelle url="https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-ursache-100.html">ZDFheute</r724:quelle>
+  <r724:quelle url="https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/hauseinsturz-leverkusen-tote-feuerwehr-bergung">ZEIT ONLINE</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+  <item>
+  <title>Generalbundesanwalt übernimmt Ermittlungen nach vereiteltem Anschlag in Südbaden</title>
+  <link>https://radar724.de/posts/2026-12-30-mittags.html#artikel-4</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-30-mittags.html#artikel-4</guid>
+  <pubDate>Wed, 30 Dec 2026 13:13:00 +0100</pubDate>
+  <description>Die Bundesanwaltschaft übernimmt die Ermittlungen gegen zwei Letten, die einen Brandanschlag auf ein rüstungsnahes Unternehmen in Südbaden geplant haben sollen — mutmaßlich im Auftrag russischer Kreise.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/inland/innenpolitik/letten-sabotageverdacht-bundesanwaltschaft-100.html">tagesschau</r724:quelle>
+  <r724:quelle url="https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-generalbundesanwalt-uebernimmt-ermittlungen-nach-vereiteltem-anschlag-in-suedbaden-100.html">SWR (tagesschau BW)</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+  <item>
+  <title>Update: Kuba verhaftet nach dem US-Angriff offenbar Oppositionelle</title>
+  <link>https://radar724.de/posts/2026-12-30-mittags.html#artikel-5</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-30-mittags.html#artikel-5</guid>
+  <pubDate>Wed, 30 Dec 2026 13:13:00 +0100</pubDate>
+  <description>Menschenrechtsorganisationen zählen seit dem US-Angriff mindestens sieben festgenommene Oppositionelle auf Kuba, darunter Manuel Cuesta. Putin bekundete Díaz-Canel Solidarität.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html">tagesschau (Liveblog)</r724:quelle>
+  <r724:quelle url="https://de.nachrichten.yahoo.com/us-angriff-kuba-aktivisten-melden-132537920.html">Yahoo Nachrichten (AFP)</r724:quelle>
+  <r724:quelle url="https://de.qz.com/cuba-activists-detained-us-strike-rights-groups-122926">QZ</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+  <item>
+  <title>Fünf KI-Chefs sollen im Februar vor dem US-Kongress aussagen</title>
+  <link>https://radar724.de/posts/2026-12-30-mittags.html#artikel-6</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-30-mittags.html#artikel-6</guid>
+  <pubDate>Wed, 30 Dec 2026 13:13:00 +0100</pubDate>
+  <description>Altman, Amodei, Pichai, Zuckerberg und Musk sind für den 9. Februar vor den Energie- und Handelsausschuss des Repräsentantenhauses vorgeladen. Die Demokraten dringen auf strenge KI-Regeln.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.nbcnews.com/business/corporations/musk-altman-zuckerberg-amodei-testify-house-ai-hearing-rcna616915">NBC News</r724:quelle>
+  <r724:quelle url="https://de.euronews.com/2026/12/30/ki-konzernchefs-sagen-vor-us-kongress-aus-sorge-um-sicherheit-wachst">Euronews</r724:quelle>
+  <r724:quelle url="https://de.finance.yahoo.com/nachrichten/anh%C3%B6rung-ki-musk-zuckerberg-altman-184503551.html">Yahoo Finanzen (AFP)</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+  <item>
+  <title>DAX zum Jahresabschluss: achter Gewinntag in Folge, Rekordhoch in Reichweite</title>
+  <link>https://radar724.de/posts/2026-12-30-mittags.html#artikel-7</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-30-mittags.html#artikel-7</guid>
+  <pubDate>Wed, 30 Dec 2026 13:13:00 +0100</pubDate>
+  <description>Am letzten, bis 14 Uhr verkürzten Handelstag steigt der DAX zum achten Gewinntag in Folge auf rund 26.630 Punkte — nur noch gut ein Prozent bis zum Rekordhoch.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-endspurt-100.html">tagesschau</r724:quelle>
+  <r724:quelle url="https://www.ariva.de/news/aktien-frankfurt-dax-steigt-am-achten-handelstag-in-folge-12254314">ariva.de (dpa-AFX)</r724:quelle>
+  <r724:quelle url="https://www.onvista.de/news/2026/12-30-dax-steigt-erneut-achter-gewinntag-in-folge-41121301-19-26598278">onvista</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+  <item>
+  <title>Wirtschaftsweiser Truger: Steuererhöhungen für 2028 kaum vermeidbar</title>
+  <link>https://radar724.de/posts/2026-12-30-mittags.html#artikel-8</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-30-mittags.html#artikel-8</guid>
+  <pubDate>Wed, 30 Dec 2026 13:13:00 +0100</pubDate>
+  <description>Ökonomischer Weise Achim Truger hält Erhöhungen bei Einkommen- oder Mehrwertsteuer für das Jahr 2028 für kaum vermeidbar, weil dann erneut Milliardenlücken gestopft werden müssten.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/wirtschaft/konjunktur/truger-steuererhoehungen-100.html">tagesschau</r724:quelle>
+  <r724:quelle url="https://www.zdfheute.de/politik/deutschland/steuer-steuererhoehung-deutschland-wirtschaftsweiser-truger-100.html">ZDFheute</r724:quelle>
+  <r724:quelle url="https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101596932/steuern-wirtschaftsweiser-truger-warnt-vor-milliardenloch-ab-2028.html">t-online</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+  <item>
+  <title>Tankrabatt läuft aus: Tankstellen rechnen ab Neujahr mit deutlich höheren Preisen</title>
+  <link>https://radar724.de/posts/2026-12-30-mittags.html#artikel-9</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-30-mittags.html#artikel-9</guid>
+  <pubDate>Wed, 30 Dec 2026 13:13:00 +0100</pubDate>
+  <description>Weil der Tankrabatt wegfällt und die THG-Quote steigt, rechnet die Branche ab Neujahr mit 26 bis 29 Cent mehr je Liter. Rat: noch vor Silvester volltanken.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/wirtschaft/energie/spritpreise-jahreswechsel-100.html">tagesschau</r724:quelle>
+  <r724:quelle url="https://de.euronews.com/2026/12/27/spritpreise-steigen-silvester">Euronews</r724:quelle>
+  <r724:quelle url="https://de.nachrichten.yahoo.com/tankstellen-warnen-engp%C3%A4ssen-jahreswechsel-droht-084310989.html">Yahoo Nachrichten (dpa)</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
   <item>
   <title>Update: Erste Gruppe der 1.400 ausgetauschten Soldaten kommt heute frei</title>
   <link>https://radar724.de/posts/2026-12-30-morgens.html#artikel-1</link>
@@ -118,495 +234,6 @@
   <category>Space &amp; Forschung</category>
   <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
   <r724:quelle url="https://www.nasa.gov/news-release/">NASA</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Update: US-Botschafter warnt im Sicherheitsrat vor Kuba als ‚Huthis der Karibik'</title>
-  <link>https://radar724.de/posts/2026-12-29-nachts.html#artikel-1</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-29-nachts.html#artikel-1</guid>
-  <pubDate>Tue, 29 Dec 2026 23:31:00 +0100</pubDate>
-  <description>Auf Antrag Russlands und Chinas beriet der UN-Sicherheitsrat erneut über die US-Angriffe auf Kuba. Botschafter Waltz verteidigte die Angriffe, während UN-Generalsekretär Guterres von einem Völkerrechtsverstoß sprach.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-104.html">tagesschau</r724:quelle>
-  <r724:quelle url="https://www.zeit.de/politik/ausland/2026-12/us-luftangriffe-kuba-mike-waltz-drohnen-florida-iran">ZEIT ONLINE</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Update: Moskau bestätigt Austausch von je 700 Kriegsgefangenen — erste Gruppe kommt am Mittwoch frei</title>
-  <link>https://radar724.de/posts/2026-12-29-nachts.html#artikel-2</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-29-nachts.html#artikel-2</guid>
-  <pubDate>Tue, 29 Dec 2026 23:31:00 +0100</pubDate>
-  <description>Russland und die Ukraine tauschen an Mittwoch und Donnerstag erneut je 700 Soldaten aus. Im Dezember kamen so bereits mehr als 3.400 Menschen frei, vermittelt hatten die USA.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/ausland/asien/russland-ukraine-gefangenenaustausch-108.html">tagesschau</r724:quelle>
-  <r724:quelle url="https://www.pbs.org/newshour/world/russia-and-ukraine-set-to-swap-700-more-pows-this-week">PBS NewsHour</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Update: EASA rät zur vollständigen Meidung des kubanischen Luftraums</title>
-  <link>https://radar724.de/posts/2026-12-29-nachts.html#artikel-3</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-29-nachts.html#artikel-3</guid>
-  <pubDate>Tue, 29 Dec 2026 23:31:00 +0100</pubDate>
-  <description>Die europäische Flugsicherheitsagentur EASA weitet ihre Kuba-Warnung aus: Airlines sollen den kubanischen Luftraum vollständig meiden, zunächst bis zum 4. Januar.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.zeit.de/politik/ausland/2026-12/easa-kuba-fluege-airlines-usa-gxe">ZEIT ONLINE</r724:quelle>
-  <r724:quelle url="https://www.diepresse.com/41581290/eu-verbietet-europa-airlines-fluege-nach-und-ueber-kuba-bis-4-jaenner">Die Presse (APA)</r724:quelle>
-  <r724:quelle url="https://www.flightglobal.com/ops-safety/2026/12/easa-advises-carriers-to-avoid-cuban-airspace-completely/">FlightGlobal</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Update: Victoria entgeht dem Schlimmsten — kühle Wende nach Katastrophen-Warnungen</title>
-  <link>https://radar724.de/posts/2026-12-29-nachts.html#artikel-4</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-29-nachts.html#artikel-4</guid>
-  <pubDate>Tue, 29 Dec 2026 23:31:00 +0100</pubDate>
-  <description>Nach Hitze über 40 Grad und Sturmböen sind die katastrophalen Buschfeuer-Warnungen im australischen Victoria herabgestuft worden. Eine kühle Wende senkt die Gefahr in den kommenden Tagen.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.abc.net.au/news/2026-12-29/close-call-for-victorian-bushfires/107521584">ABC News</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>KI-Detektor Pangram: altmodischer Stil kann KI-Texte tarnen</title>
-  <link>https://radar724.de/posts/2026-12-29-nachts.html#artikel-5</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-29-nachts.html#artikel-5</guid>
-  <pubDate>Tue, 29 Dec 2026 23:31:00 +0100</pubDate>
-  <description>Eine drei Monate laufende Untersuchung des KI-Detektors Pangram zeigte in 73 Prozent der Fälle Fehlalarme. Altmodisch formulierte Texte entziehen sich der Erkennung, weil das Trainingsmaterial überwiegend vor 2022 entstand.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.heise.de/news/KI-Detektor-Pangram-Altmodischer-Stil-kann-KI-Texte-tarnen-11572750.html">heise online</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>40C3: Humanoide Roboter sind overhyped und nicht alltagstauglich</title>
-  <link>https://radar724.de/posts/2026-12-29-nachts.html#artikel-6</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-29-nachts.html#artikel-6</guid>
-  <pubDate>Tue, 29 Dec 2026 23:31:00 +0100</pubDate>
-  <description>Roboterforscher attestierten auf dem Chaos Communication Congress humanoiden Robotern viel Hype und wenig Alltagstauglichkeit. Ein selbst gebauter Humanoid des Teams um Frank Vahl läuft rund 30 Minuten.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.heise.de/en/news/40C3-Humanoid-robots-are-overhyped-and-not-ready-for-everyday-use-11572517.html">heise online (englisch)</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Medizin-Jahresrückblick: Nobelpreis für Optogenetik, Hirn-Chips und mRNA-Krebsimpfungen</title>
-  <link>https://radar724.de/posts/2026-12-29-nachts.html#artikel-7</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-29-nachts.html#artikel-7</guid>
-  <pubDate>Tue, 29 Dec 2026 23:31:00 +0100</pubDate>
-  <description>Der Medizin-Nobelpreis ging an drei Optogenetik-Forscher, in München wurde ein Hirn-Chip am Menschen getestet, und seit Dezember ist ein kombinierter Grippe-Corona-Impfstoff in Deutschland verfügbar.</description>
-  <category>Gesundheit &amp; Medizin</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.br.de/nachrichten/wissen/medizinische-durchbrueche-2026-krebs-impfung-und-hirn-chip,VdUAZbr">BR24</r724:quelle>
-  <r724:quelle url="https://www.augsburger-allgemeine.de/panorama/covid-19-und-influenza-gegen-grippe-und-covid-kombi-impfstoff-erstmals-verabreicht-115811154">Augsburger Allgemeine</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>RKI: Grippewelle läuft an, Corona-Abwasserlast steigt deutlich</title>
-  <link>https://radar724.de/posts/2026-12-29-nachts.html#artikel-8</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-29-nachts.html#artikel-8</guid>
-  <pubDate>Tue, 29 Dec 2026 23:31:00 +0100</pubDate>
-  <description>Laut RKI-Wochenbericht erkrankten in der Woche bis 20. Dezember rund 8,4 Millionen Menschen an akuten Atemwegsinfekten. Die Grippewelle hat begonnen, die Corona-Abwasserlast steigt deutlich.</description>
-  <category>Gesundheit &amp; Medizin</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.rki.de/DE/Themen/Forschung-und-Forschungsdaten/Sentinels-Surveillance-Panel/GrippeWeb/Aktueller-Wochenbericht/Wochenbericht_aktuell.html">Robert Koch-Institut</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Update: UN-Sicherheitsrat verurteilt den Kuba-Angriff — Guterres spricht von einer Verletzung des Völkerrechts</title>
-  <link>https://radar724.de/posts/2026-12-29-abends.html#artikel-1</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-29-abends.html#artikel-1</guid>
-  <pubDate>Tue, 29 Dec 2026 18:14:00 +0100</pubDate>
-  <description>Generalsekretär Guterres nannte den US-Angriff auf Havanna eine Völkerrechtsverletzung und rief zur Deeskalation auf. China und Russland kritisierten die USA scharf, Trump wies die Vorwürfe zurück.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.br.de/nachrichten/deutschland-welt/sondersitzung-un-sicherheitsrat-beraet-ueber-angriff-auf-kuba,VfCvbMk">BR24</r724:quelle>
-    <r724:quelle url="https://de.marketscreener.com/boerse-nachrichten/un-chef-ruft-bei-sitzung-des-sicherheitsrats-zu-zurueckhaltung-wegen-angriffen-auf-kuba-auf-ce7959d8da8ef72d">MarketScreener (Reuters)</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Russland und Ukraine kündigen Gefangenenaustausch an — 1.400 Soldaten bis Neujahr zu Hause</title>
-  <link>https://radar724.de/posts/2026-12-29-abends.html#artikel-2</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-29-abends.html#artikel-2</guid>
-  <pubDate>Tue, 29 Dec 2026 18:14:00 +0100</pubDate>
-  <description>Für Mittwoch und Donnerstag planen beide Seiten die Übergabe von jeweils 700 Kriegsgefangenen. Der Austausch wurde von den USA vermittelt, die Soldaten sollen Neujahr zu Hause feiern.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.tagesschau.de/ausland/asien/russland-ukraine-gefangenenaustausch-108.html">tagesschau</r724:quelle>
-    <r724:quelle url="https://www.swissinfo.ch/ger/moskau-best%C3%A4tigt-gefangenenaustausch-noch-vor-jahresende/92609950">SWI swissinfo.ch</r724:quelle>
-    <r724:quelle url="https://www.mdr.de/nachrichten/welt/osteuropa/politik/russland-krieg-raketen-angriff-kiew-selenskyj-kujat-bsw-gefangenenaustausch,ukraine-news-kw-53-100.html">MDR</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Update: Australien erlebt den gefährlichsten Feuer-Tag des Sommers — Behörden warnen vor Verlust von Leben und Häusern</title>
-  <link>https://radar724.de/posts/2026-12-29-abends.html#artikel-3</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-29-abends.html#artikel-3</guid>
-  <pubDate>Tue, 29 Dec 2026 18:14:00 +0100</pubDate>
-  <description>In Victoria gilt für drei Bezirke die höchste Gefahrenstufe „katastrophal“, sieben Bezirke haben totales Feuerverbot. Bei einem Feuerausbruch sind Verluste an Leben und Häusern wahrscheinlich.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://news.cfa.vic.gov.au/total-fire-ban-for-seven-weather-districts-with-catastrophic-fire-danger-in-three-districts">CFA</r724:quelle>
-    <r724:quelle url="https://www.emergency.vic.gov.au/news-and-media/victoria-prepares-for-catastrophic-fire-danger-ratings">Emergency Victoria</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>EU verbietet Flüge nach und über Kuba — Airlines weichen dem Karibik-Luftraum aus</title>
-  <link>https://radar724.de/posts/2026-12-29-abends.html#artikel-4</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-29-abends.html#artikel-4</guid>
-  <pubDate>Tue, 29 Dec 2026 18:14:00 +0100</pubDate>
-  <description>Die EASA untersagt europäischen Airlines bis zum 4. Januar Flüge nach und über Kuba. Die Lufthansa Group meidet den Luftraum, Karibik-Flüge wurden bislang nicht gestrichen.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.diepresse.com/41581290/eu-verbietet-europa-airlines-fluege-nach-und-ueber-kuba-bis-4-jaenner">Die Presse (APA)</r724:quelle>
-    <r724:quelle url="https://reisetopia.de/news/lufthansa-group-ueberfluege-havanna/">reisetopia</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Wie der Tag war: DAX schließt zum Jahresausklang mit Plus — Rüstungswerte bleiben gefragt</title>
-  <link>https://radar724.de/posts/2026-12-29-abends.html#artikel-5</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-29-abends.html#artikel-5</guid>
-  <pubDate>Tue, 29 Dec 2026 18:14:00 +0100</pubDate>
-  <description>Der DAX beendete den letzten vollen Handelstag bei 26.513,73 Punkten, 0,22 Prozent im Plus. Siemens Energy, Volkswagen und Rheinmetall lagen vorn, der Blick richtet sich aufs Fed-Protokoll.</description>
-  <category>Wirtschaft &amp; Finanzen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.ariva.de/news/aktien-frankfurt-schluss-jahresendrally-auf-sparflamme-12253797">ariva.de (dpa-AFX)</r724:quelle>
-    <r724:quelle url="https://de.marketscreener.com/boerse-nachrichten/xetra-schluss-gut-behauptet-weihnachtsrally-verliert-an-schwung-ce7959d8dd89f12c">MarketScreener (Dow Jones)</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Wall Street zwischen Kuba-Krise und Fed-Protokoll — S&amp;P 500 gibt im frühen Handel nach</title>
-  <link>https://radar724.de/posts/2026-12-29-abends.html#artikel-6</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-29-abends.html#artikel-6</guid>
-  <pubDate>Tue, 29 Dec 2026 18:14:00 +0100</pubDate>
-  <description>Der S&amp;P 500 notierte im frühen Dienstaghandel rund 0,3 Prozent im Minus, der Dow knapp im Plus. Anleger warten auf das Fed-Protokoll vom Mittwoch.</description>
-  <category>Wirtschaft &amp; Finanzen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.n-tv.de/wirtschaft/der_boersen_tag/Wall-Street-zwischen-Kuba-Krise-und-Fed-Protokoll-id31686635.html">n-tv</r724:quelle>
-    <r724:quelle url="https://www.nasdaq.com/articles/stock-market-news-dec-29-2026">Nasdaq (Zacks)</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Update: ISS-Astronauten starten zum dritten Außeneinsatz für die Kühlungs-Reparatur</title>
-  <link>https://radar724.de/posts/2026-12-29-abends.html#artikel-7</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-29-abends.html#artikel-7</guid>
-  <pubDate>Tue, 29 Dec 2026 18:14:00 +0100</pubDate>
-  <description>Zwei Astronauten stiegen erneut aus, um das seit dem 21. Dezember beschädigte externe Kühlsystem der ISS zu reparieren. Menon und Kutryk hatten am Sonntag schon sechs Stunden gearbeitet.</description>
-  <category>Space &amp; Forschung</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.derstandard.at/story/3000000356287/astronauten-starteten-dritten-au223eneinsatz-an-raumstation-iss">DER STANDARD</r724:quelle>
-    <r724:quelle url="https://de.euronews.com/2026/12/27/nasa-astronauten-menon-und-kutryk-zweiter-iss-ausseneinsatz-zur-reparatur-des-kuhlsystems">Euronews</r724:quelle>
-    <r724:quelle url="https://www.spektrum.de/news/weihnachtseinsatz-auf-der-iss/2360542">Spektrum der Wissenschaft</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Prüfsoftware findet Zufallszahlen statt Messdaten — Hunderte Fachstudien geraten ins Wanken</title>
-  <link>https://radar724.de/posts/2026-12-29-abends.html#artikel-8</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-29-abends.html#artikel-8</guid>
-  <pubDate>Tue, 29 Dec 2026 18:14:00 +0100</pubDate>
-  <description>Blacklight Science fand in 500 begutachteten Artikeln Zahlen aus Zufallsgeneratoren, darunter Arbeiten in Nature. Die Fachwelt ist zwischen Skandal-Alarm und Methodik-Kritik gespalten.</description>
-  <category>Space &amp; Forschung</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.forschung-und-wissen.de/nachrichten/gesellschaft/pruefsoftware-findet-computer-zufallszahlen-in-500-fachstudien-133718460">forschung-und-wissen.de</r724:quelle>
-    <r724:quelle url="https://www.the-scientist.com/a-startup-s-claim-that-500-papers-contain-random-data-divides-scientists-75411">The Scientist</r724:quelle>
-    <r724:quelle url="https://www.smithsonianmag.com/smart-news/a-startup-founder-used-ai-to-identify-500-scienific-papers-that-may-have-relied-on-made-up-data-including-one-by-a-nobel-laureate-180990063/">Smithsonian Magazine</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Update: UN-Sicherheitsrat berät am Nachmittag über den Kuba-Angriff — Lateinamerika fordert von den USA Zurückhaltung</title>
-  <link>https://radar724.de/posts/2026-12-29-mittags.html#artikel-1</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-29-mittags.html#artikel-1</guid>
-  <pubDate>Tue, 29 Dec 2026 12:16:00 +0100</pubDate>
-  <description>Auf Antrag Russlands und Chinas tagt der Sicherheitsrat am Nachmittag. Brasiliens Präsident Lula da Silva nennt den Angriff inakzeptabel, drei amerikanische Staaten fordern Zurückhaltung. Havannas Präsident Díaz-Canel bleibt unbeirrt.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html">tagesschau</r724:quelle>
-    <r724:quelle url="https://www.zdfheute.de/politik/ausland/kuba-usa-angriffe-havanna-trump-rubio-100.html">zdfheute</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Update: Suche nach Vermissten in Leverkusen geht weiter — Ursache des Hauseinsturzes bleibt unklar</title>
-  <link>https://radar724.de/posts/2026-12-29-mittags.html#artikel-2</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-29-mittags.html#artikel-2</guid>
-  <pubDate>Tue, 29 Dec 2026 12:16:00 +0100</pubDate>
-  <description>Weiterhin werden sechs Menschen vermisst, zwei Tote wurden geborgen. Die Polizei rief vor Spekulationen über die Explosionsursache ab.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html">tagesschau/WDR</r724:quelle>
-    <r724:quelle url="https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-vermisste-bergung-100.html">zdfheute</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Australien warnt vor „katastrophalen“ Buschbränden — rund die Hälfte Victorias gilt als Hochrisikogebiet</title>
-  <link>https://radar724.de/posts/2026-12-29-mittags.html#artikel-3</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-29-mittags.html#artikel-3</guid>
-  <pubDate>Tue, 29 Dec 2026 12:16:00 +0100</pubDate>
-  <description>Hitze und Wind treiben die Gefahr in Victoria und South Australia auf die höchste Stufe. Vollständige Feuerverbote gelten, Bewohner sollen Notfallpläne umsetzen.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.abc.net.au/news/2026-12-29/what-are-catastrophic-fire-danger-conditions/107541258">ABC News</r724:quelle>
-    <r724:quelle url="https://www.bom.gov.au/video/severe-weather-update-catastrophic-fire-danger-for-south-east-aus">Bureau of Meteorology</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>KI-Boom festigt US-Dominanz: Apple zurück an der Spitze — Nvidia rutscht auf Platz vier</title>
-  <link>https://radar724.de/posts/2026-12-29-mittags.html#artikel-4</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-29-mittags.html#artikel-4</guid>
-  <pubDate>Tue, 29 Dec 2026 12:16:00 +0100</pubDate>
-  <description>Apples Marktwert führt die EY-Liste wieder an. Nvidia verliert nach Kursrückschlägen den Spitzenplatz, Anthropic und SpaceX sind neu in den Top Ten.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.ey.com/de_de/newsroom/2026/12/ey-analyse-marktkapitalisierung-wertvollste-unternehmen-der-welt-2026">EY</r724:quelle>
-    <r724:quelle url="https://www.zeit.de/news/2026-12/29/ki-boom-festigt-us-dominanz-bei-den-wertvollsten-konzernen">DIE ZEIT</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Singapur erhebt Anklage gegen Megaspeed — Cloud-Firma aus dem Zentrum des Nvidia-Skandals vor Gericht</title>
-  <link>https://radar724.de/posts/2026-12-29-mittags.html#artikel-5</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-29-mittags.html#artikel-5</guid>
-  <pubDate>Tue, 29 Dec 2026 12:16:00 +0100</pubDate>
-  <description>Der Cloud-Anbieter muss sich wegen Finanzdelikten verantworten. Vorgeworfen werden illegale Transfers von Servern mit Nvidia-Chips.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.tagesschau.de/wirtschaft/weltwirtschaft/singapur-nvidia-megaspeed-100.html">tagesschau</r724:quelle>
-    <r724:quelle url="https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html">CNBC</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Update: EU und China protestieren gegen verschärfte US-Chip-Exportkontrollen — Gesetz wirkt ab 1. Januar</title>
-  <link>https://radar724.de/posts/2026-12-29-mittags.html#artikel-6</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-29-mittags.html#artikel-6</guid>
-  <pubDate>Tue, 29 Dec 2026 12:16:00 +0100</pubDate>
-  <description>Das Exportkontrollgesetz tritt ohne Trumps Unterschrift in Kraft. Peking kündigt Gegenmaßnahmen an, Trump beklagt den Schaden für die China-Beziehung.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html">tagesschau</r724:quelle>
-    <r724:quelle url="https://www.heise.de/news/Trump-akzeptiert-KI-Chip-Exportverbote-China-droht-mit-Vergeltung-11571771.html">heise online</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Update: DAX verharrt nahe seines Jahreshochs — die Jahresendrally macht eine Pause</title>
-  <link>https://radar724.de/posts/2026-12-29-mittags.html#artikel-7</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-29-mittags.html#artikel-7</guid>
-  <pubDate>Tue, 29 Dec 2026 12:16:00 +0100</pubDate>
-  <description>Rund 26.465 Punkte im Xetra-Zwischenstand, kaum verändert. Trotz Kuba-Krise trotzen deutsche Aktien den Unsicherheiten.</description>
-  <category>Wirtschaft &amp; Finanzen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-jahresendrally-100.html">tagesschau</r724:quelle>
-    <r724:quelle url="https://www.onvista.de/news/2026/12-29-dax-haelt-sich-stabil-kuba-weiter-im-blick-0-20-26597907">onvista</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>IW-Verbandsumfrage: Zuversicht für 2027 — aber nicht für den Arbeitsmarkt</title>
-  <link>https://radar724.de/posts/2026-12-29-mittags.html#artikel-8</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-29-mittags.html#artikel-8</guid>
-  <pubDate>Tue, 29 Dec 2026 12:16:00 +0100</pubDate>
-  <description>24 von 50 Verbänden erwarten mehr Produktion, doch 28 planen weniger Beschäftigung. Auch der Maschinenbau rechnet mit weniger Personal.</description>
-  <category>Wirtschaft &amp; Finanzen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.iwkoeln.de/presse/pressemitteilungen/michael-groemling-konjunktur-verbaende-rechnen-mit-besseren-geschaeften-aber-weniger-jobs.html">IW Köln</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Kliniken blicken schwarz ins neue Jahr — 87 Prozent erwarten eine schlechtere Lage</title>
-  <link>https://radar724.de/posts/2026-12-29-mittags.html#artikel-9</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-29-mittags.html#artikel-9</guid>
-  <pubDate>Tue, 29 Dec 2026 12:16:00 +0100</pubDate>
-  <description>Das Krankenhaus-Barometer 2026 zeigt Rekordpessimismus. Auch die ambulante Notfallversorgung gilt als gefährdet.</description>
-  <category>Wirtschaft &amp; Finanzen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.dkgev.de/dkg/presse/details/wirtschaftliche-lage-der-kliniken-bleibt-angespannt-auch-die-ambulante-notfallversorgung-ist-gefaehrdet/">DKG</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Update: UN-Sicherheitsrat berät heute Nachmittag über den Kuba-Angriff — China spricht von „willkürlicher Gewaltanwendung“</title>
-  <link>https://radar724.de/posts/2026-12-29-morgens.html#artikel-1</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-29-morgens.html#artikel-1</guid>
-  <pubDate>Tue, 29 Dec 2026 06:44:43 +0100</pubDate>
-  <description>Auf Antrag Chinas und Russlands tagt der Sicherheitsrat am Nachmittag. Chinas Außenminister Wang Yi wirft den USA willkürliche Gewaltanwendung vor; Havanna demonstriert, Díaz-Canel lehnt Gespräche ab.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html">RADAR 724</r724:quelle>
-  <r724:quelle url="https://de.euronews.com/2026/12/28/eu-mahnt-trump-us-angriffe-kuba-zuruckhaltung">RADAR 724</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Update: Nach Explosion in Leverkusen noch sechs Vermisste — Rettungskräfte gehen gezielter vor</title>
-  <link>https://radar724.de/posts/2026-12-29-morgens.html#artikel-2</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-29-morgens.html#artikel-2</guid>
-  <pubDate>Tue, 29 Dec 2026 06:44:43 +0100</pubDate>
-  <description>Die Einsatzkräfte haben ein Gebäudemodell erstellt und suchen nun mit Schwerpunkten. Statt zehn werden noch sechs Menschen vermisst; die Ursache der Explosion bleibt unklar.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.rnz.de/politik/panorama_artikel,-Hoffnung-auf-Ueberlebende-Leverkusen-Nun-noch-sechs-Vermisste-Ursache-weiter-unklar-_arid,2522029.html">RADAR 724</r724:quelle>
-  <r724:quelle url="https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html">RADAR 724</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Putin bedauert Raketen-Zwischenfall in Finnland und spricht von „technischer Störung“</title>
-  <link>https://radar724.de/posts/2026-12-29-morgens.html#artikel-3</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-29-morgens.html#artikel-3</guid>
-  <pubDate>Tue, 29 Dec 2026 06:44:43 +0100</pubDate>
-  <description>Nach dem Abschuss einer russischen Kh-101 über Finnland bedauerte Putin den Vorfall im Telefonat mit Stubb. Eine technische Fehlfunktion habe die Rakete von ihrer Bahn abweichen lassen.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://de.euronews.com/2026/12/29/finnland-putin-rakete-technischer-defekt">RADAR 724</r724:quelle>
-  <r724:quelle url="https://www.tagesschau.de/ausland/europa/telefonat-stubb-putin-100.html">RADAR 724</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Digitalminister Wildberger: Zu viel KI-Regulierung gefährdet Jobs und macht Europa abhängig</title>
-  <link>https://radar724.de/posts/2026-12-29-morgens.html#artikel-4</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-29-morgens.html#artikel-4</guid>
-  <pubDate>Tue, 29 Dec 2026 06:44:43 +0100</pubDate>
-  <description>Wildberger warnt vor KI-Abhängigkeit von den USA und China. Überregulierung habe viel Innovation abgewürgt; Europa müsse selbst an der Entwicklung teilhaben.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.ksta.de/politik/ki-digitalminister-karsten-wildberger-warnt-vor-abhaengigkeit-1448071">RADAR 724</r724:quelle>
-  <r724:quelle url="https://www.tagesschau.de/inland/innenpolitik/wildberger-ki-regulierung-100.html">RADAR 724</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Update: US-Chip-Exportgesetz tritt ohne Trump-Unterschrift in Kraft — Frist läuft am 1. Januar</title>
-  <link>https://radar724.de/posts/2026-12-29-morgens.html#artikel-5</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-29-morgens.html#artikel-5</guid>
-  <pubDate>Tue, 29 Dec 2026 06:44:43 +0100</pubDate>
-  <description>Das Repräsentantenhaus stimmte mit 331 zu 0, der Senat einstimmig. Exportlizenzen für die stärksten Chips nach China werden blockiert, Cloud-Zugang wird erschwert.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://ki-bulletin.eu/">RADAR 724</r724:quelle>
-  <r724:quelle url="https://www.dataforge.co.nz/insights/daily-ai-news/2026-12-29/">RADAR 724</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Mistral AI warnt Vibe-Nutzer: Eindringling hatte Zugriff auf Sandbox-Umgebungen</title>
-  <link>https://radar724.de/posts/2026-12-29-morgens.html#artikel-6</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-29-morgens.html#artikel-6</guid>
-  <pubDate>Tue, 29 Dec 2026 06:44:43 +0100</pubDate>
-  <description>Ein Dritter hatte Anfang November auf aktive Vibe-Sandboxes zugegriffen. Betroffene Kunden sollen Zugangsdaten erneuern; was kopiert wurde, ist unklar.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/">RADAR 724</r724:quelle>
-  <r724:quelle url="https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html">RADAR 724</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Harry-Potter-Serie: Erste Folgen seit Weihnachten abrufbar — Fan-Reaktion fällt überwiegend positiv aus</title>
-  <link>https://radar724.de/posts/2026-12-29-morgens.html#artikel-7</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-29-morgens.html#artikel-7</guid>
-  <pubDate>Tue, 29 Dec 2026 06:44:43 +0100</pubDate>
-  <description>Die ersten beiden Folgen der HBO-Adaption sind seit dem ersten Weihnachtstag auf HBO Max verfügbar. Nach anfänglicher Skepsis überwiegt die positive Resonanz.</description>
-  <category>Kultur &amp; Medien</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.br.de/nachrichten/kultur,QXAPqxI">RADAR 724</r724:quelle>
-  <r724:quelle url="https://press.wbd.com/us/media-release/hbo-original-series-harry-potter-and-philosophers-stone-debut-around-world-christmas?language_content_entity=en">RADAR 724</r724:quelle>
-  <r724:quelle url="https://variety.com/2026/tv/news/harry-potter-hbo-release-dates-episodes-1236961724/">RADAR 724</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Lucky Luke wird 80: Neuer Comic-Band schickt den Cowboy gegen Rassismus und Tierquälerei</title>
-  <link>https://radar724.de/posts/2026-12-29-morgens.html#artikel-8</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-29-morgens.html#artikel-8</guid>
-  <pubDate>Tue, 29 Dec 2026 06:44:43 +0100</pubDate>
-  <description>Zum 80. Geburtstag der Serie lässt Autor Jul den Cowboy gegen Rassismus und Tierquälerei kämpfen — ein bewusster Bruch mit dem nostalgischen Westernhelden.</description>
-  <category>Kultur &amp; Medien</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/thema/kultur">RADAR 724</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Update: UN-Sicherheitsrat berät am Dienstag über den Kuba-Angriff — Díaz-Canel schwört Kubaner auf Widerstand ein</title>
-  <link>https://radar724.de/posts/2026-12-28-nachts.html#artikel-1</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-28-nachts.html#artikel-1</guid>
-  <pubDate>Mon, 28 Dec 2026 00:03:00 +0100</pubDate>
-  <description>Der Sicherheitsrat kommt auf Antrag Russlands und Chinas zu einer Sondersitzung zusammen. Kubas Präsident Díaz-Canel rief in Havanna zum Widerstand auf, schloss aber Angriffe auf die USA aus.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html">RADAR 724</r724:quelle>
-  <r724:quelle url="https://www.zdfheute.de/politik/ausland/liveblog-trump-usa-greifen-kuba-an-100.html">RADAR 724</r724:quelle>
-  <r724:quelle url="https://www.bundesregierung.de/breg-de/aktuelles/zu-dem-luftschlag-der-usa-gegen-kuba-2467748">RADAR 724</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Update: Mindestens sieben Tote bei Zusammenstößen rund um die gescheiterte Hasina-Rückkehr</title>
-  <link>https://radar724.de/posts/2026-12-28-nachts.html#artikel-2</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-28-nachts.html#artikel-2</guid>
-  <pubDate>Mon, 28 Dec 2026 00:03:00 +0100</pubDate>
-  <description>Bei Schüssen bei einem Marsch der Awami League in Gopalganj und in Narail sind mindestens sieben Menschen getötet und über 80 verletzt worden. Indische Polizei nahm drei Männer wegen eines Anschlagsplans fest.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.thedailystar.net/news/crime-justice/news/two-killed-shooting-near-kalna-bridge-amid-awami-league-march-4371646">RADAR 724</r724:quelle>
-  <r724:quelle url="https://apnews.com/article/bangladesh-sheikh-hasina-return-india-0792fda17e9416a24e32b97669751553">RADAR 724</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Update: Nach Hauseinsturz in Leverkusen zwei Tote geborgen — Ermittler gehen von Vorsatz oder Fahrlässigkeit aus</title>
-  <link>https://radar724.de/posts/2026-12-28-nachts.html#artikel-3</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-28-nachts.html#artikel-3</guid>
-  <pubDate>Mon, 28 Dec 2026 00:03:00 +0100</pubDate>
-  <description>Rettungskräfte bargen zwei Tote aus den Trümmern eines Mehrfamilienhauses in Leverkusen; mehrere Menschen wurden gerettet. Die Ermittler gehen von Vorsatz oder Fahrlässigkeit aus.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html">RADAR 724</r724:quelle>
-  <r724:quelle url="https://www.n-tv.de/panorama/Wohnhaus-in-Leverkusen-eingestuerzt-zwei-Tote-aus-Truemmern-geborgen-id31682237.html">RADAR 724</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Gaza: Todesbilanz laut Gesundheitsbehörden auf mehr als 75.000 gestiegen</title>
-  <link>https://radar724.de/posts/2026-12-28-nachts.html#artikel-4</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-28-nachts.html#artikel-4</guid>
-  <pubDate>Mon, 28 Dec 2026 00:03:00 +0100</pubDate>
-  <description>Die von der Hamas kontrollierten Gesundheitsbehörden beziffern die Zahl der seit 2023 Getöteten auf über 75.000 — ohne Opfer von Kälte, Hunger oder Krankheiten. Eine unabhängige Überprüfung ist nicht möglich.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail">RADAR 724</r724:quelle>
-  <r724:quelle url="https://thehill.com/homenews/ap/ap-international/ap-palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-gazas-health-ministry-says/">RADAR 724</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Anthropic stoppt versteckte Geräteprüfung in Claude Desktop</title>
-  <link>https://radar724.de/posts/2026-12-28-nachts.html#artikel-5</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-28-nachts.html#artikel-5</guid>
-  <pubDate>Mon, 28 Dec 2026 00:03:00 +0100</pubDate>
-  <description>Eine unabhängige Analyse hatte eine verschlüsselte Datensammlung und einen Hardware-Nachweis in Claude Desktop aufgedeckt. Anthropic schaltete die Funktion ab; ein Mitlesen von Chats wurde nicht festgestellt.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.notebookcheck.com/Claude-Desktop-Anthropic-stoppt-einen-versteckten-PC-Check.1489703.0.html">RADAR 724</r724:quelle>
-  <r724:quelle url="https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic">RADAR 724</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>McKinsey bremst KI-Ausgaben: Berater sollen zu günstigeren Modellen wechseln</title>
-  <link>https://radar724.de/posts/2026-12-28-nachts.html#artikel-6</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-28-nachts.html#artikel-6</guid>
-  <pubDate>Mon, 28 Dec 2026 00:03:00 +0100</pubDate>
-  <description>Laut Financial Times weist McKinsey seine Berater an, Routineaufgaben mit günstigeren Modellen zu erledigen. Der Token-Verbrauch war stark gestiegen.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://updater.news/de/mckinsey-bremst-gedankenlose-ki-ausgaben-bei-explodierendem-token-verbrauch/">RADAR 724</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Tencent stellt Hy World 3 vor: KI erzeugt begehbare 3D-Welten aus Text</title>
-  <link>https://radar724.de/posts/2026-12-28-nachts.html#artikel-7</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-28-nachts.html#artikel-7</guid>
-  <pubDate>Mon, 28 Dec 2026 00:03:00 +0100</pubDate>
-  <description>Das Modell erzeugt hochauflösende, editierbare 3D-Szenen aus Text oder Panoramabildern; ein Forschungspapier ist öffentlich verfügbar.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://ai.info/news/tencent-hy-world-3-editable-3d-scenes">RADAR 724</r724:quelle>
-  <r724:quelle url="https://arxiv.org/pdf/2612.34622">RADAR 724</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Wall Street schließt leicht im Minus — S&amp;P 500 bei 7.418,97 Punkten</title>
-  <link>https://radar724.de/posts/2026-12-28-nachts.html#artikel-8</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-28-nachts.html#artikel-8</guid>
-  <pubDate>Mon, 28 Dec 2026 00:03:00 +0100</pubDate>
-  <description>S&amp;P 500 −0,16 Prozent, Dow −0,11 Prozent, Nasdaq −0,38 Prozent. Anlegern zufolge spielten Kuba, das Chipgesetz und Zinssorgen eine Rolle; das Volumen zwischen den Feiertagen war gering.</description>
-  <category>Wirtschaft &amp; Finanzen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://aktiencheck.de/artikel/wall-street-nach-politik-montag-kuba-chipgesetz-und-fed-protokoll-was-bewegte">RADAR 724</r724:quelle>
   <r724:ki>true</r724:ki>
 </item>
   </channel>
