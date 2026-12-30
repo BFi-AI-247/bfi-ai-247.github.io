@@ -3,6 +3,12 @@
   "job": "WZG",
   "laeufe": [
     {
+      "datum": "2026-12-30",
+      "ist_start": "2026-12-30T06:04:17+01:00",
+      "dauer_min": 9,
+      "status": "ok"
+    },
+    {
       "datum": "2026-12-29",
       "ist_start": "2026-12-29T05:27:51+01:00",
       "dauer_min": 5,
@@ -174,12 +180,6 @@
       "datum": "2026-12-01",
       "ist_start": "2026-12-01T05:25:52+01:00",
       "dauer_min": 4,
-      "status": "ok"
-    },
-    {
-      "datum": "2026-11-30",
-      "ist_start": "2026-11-30T05:55:30+01:00",
-      "dauer_min": 1,
       "status": "ok"
     }
   ]
