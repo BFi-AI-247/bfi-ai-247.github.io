@@ -6,7 +6,128 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-        <lastBuildDate>Thu, 31 Dec 2026 06:26:45 +0100</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 12:09:08 +0100</lastBuildDate>
+<item>
+  <title>USA: Importverbot für Autos mit China-Bezug in Kraft getreten</title>
+  <link>https://radar724.de/posts/2026-12-31-mittags.html#artikel-1</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-31-mittags.html#artikel-1</guid>
+  <pubDate>Thu, 31 Dec 2026 12:09:08 +0100</pubDate>
+  <description>Mit Trumps Unterschrift gilt der Connected Vehicle Security Act 2026: 15 Jahre lang sind Einfuhr, Produktion und Verkauf von Autos mit China-Bezug in den USA verboten. China protestiert scharf und wirft Washington Protektionismus vor.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/ausland/asien/china-usa-automobile-100.html">tagesschau</r724:quelle>
+  <r724:quelle url="https://www.zeit.de/politik/ausland/2026-12/chinesische-autos-usa-import-verbot-repraesentantenhaus-donald-trump">DIE ZEIT</r724:quelle>
+  <r724:quelle url="https://www.berliner-zeitung.de/article/donald-trump-usa-china-autos-verbot-15-jahre-handelskrieg-10748185">Berliner Zeitung</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Update: DAX am letzten Handelstag leicht fester — siebter Gewinntag in Folge</title>
+  <link>https://radar724.de/posts/2026-12-31-mittags.html#artikel-2</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-31-mittags.html#artikel-2</guid>
+  <pubDate>Thu, 31 Dec 2026 12:09:08 +0100</pubDate>
+  <description>Der DAX setzt am verkürzten letzten Handelstag seine Jahresendrally fort und notiert im frühen Handel rund 26.535 Punkte im Plus. Beobachter stufen Kuba-Krise und Chip-Exportstreit bislang nicht als Konjunkturbelastung ein.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.wallstreet-online.de/nachricht/21904782-dax-trotzt-kuba-krise-chipstreit-jahresendrally">wallstreet-online</r724:quelle>
+  <r724:quelle url="https://www.onvista.de/news/2026/12-30-sk-hynix-bestellt-fuer-6-5-milliarden-euro-chipanlagen-bei-asml-0-20-26598374">onvista</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Gold erholt sich zum Jahresausklang — größter Jahresverlust seit 2013</title>
+  <link>https://radar724.de/posts/2026-12-31-mittags.html#artikel-3</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-31-mittags.html#artikel-3</guid>
+  <pubDate>Thu, 31 Dec 2026 12:09:08 +0100</pubDate>
+  <description>Eine Unze Gold kostet am Spotmarkt am Morgen 3.560,20 US-Dollar, rund ein Prozent über Vortag. In Dollar verzeichnet Gold 2026 mit minus 17,5 Prozent den größten Jahresverlust seit 2013; Silber zieht um 4,3 Prozent an.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.goldreporter.de/goldpreis-silberpreis-jahresausklang-2026/marktbericht-gold/264180/">Goldreporter</r724:quelle>
+  <r724:quelle url="https://www.finanzen.net/nachricht/rohstoffe/gold-heizoel-silber-co-am-donnerstagvormittag-16139121">finanzen.net</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>SK Hynix bestellt Chip-Anlagen bei ASML für 6,5 Milliarden Euro</title>
+  <link>https://radar724.de/posts/2026-12-31-mittags.html#artikel-4</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-31-mittags.html#artikel-4</guid>
+  <pubDate>Thu, 31 Dec 2026 12:09:08 +0100</pubDate>
+  <description>Der Speicherchip-Hersteller kauft ASML-Anlagen im Wert von 6,53 Milliarden Euro, Lieferung bis 2028. Grund ist die KI-Nachfrage: Anfang 2027 öffnet SK Hynix in Yongin eine Fabrik für KI-Rechenzentrum-Chips.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.onvista.de/news/2026/12-30-sk-hynix-bestellt-fuer-6-5-milliarden-euro-chipanlagen-bei-asml-0-20-26598374">onvista</r724:quelle>
+  <r724:quelle url="https://finance.yahoo.com/markets/stocks/article/sk-hynix-to-buy-7-billion-of-asml-lithography-machines-to-boost-ai-chip-output-152120310.html">Yahoo Finance</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Anthropic-Chef: Einbruchversuche um die Zeit des Google-Hacks abgewehrt</title>
+  <link>https://radar724.de/posts/2026-12-31-mittags.html#artikel-5</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-31-mittags.html#artikel-5</guid>
+  <pubDate>Thu, 31 Dec 2026 12:09:08 +0100</pubDate>
+  <description>Dario Amodei zufolge scheiterten Hackerangriffe auf Anthropic um die Zeit des Gemini-Codediebstahls; Quellcode, Kundendaten und Modellgewichte seien nicht kompromittiert. Die Branche steht nach mehreren Vorfällen unter Sicherheitsdruck.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.france24.com/en/live-news/20261231-anthropic-ceo-says-hack-prevented-days-after-google-code-stolen">France 24</r724:quelle>
+  <r724:quelle url="https://www.channelnewsasia.com/business/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-person-says-6743631">Channel News Asia</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Mistral bestätigt Cyberangriff auf Vibe-Sandboxes — Nutzer sollen Zugangsdaten austauschen</title>
+  <link>https://radar724.de/posts/2026-12-31-mittags.html#artikel-6</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-31-mittags.html#artikel-6</guid>
+  <pubDate>Thu, 31 Dec 2026 12:09:08 +0100</pubDate>
+  <description>Ein Angreifer hatte Zugriff auf aktive Sandboxes vom 3. und 4. November; was kopiert wurde, ist unklar. Mistral rät betroffenen Nutzern, eingegebene Passwörter, API-Schlüssel und Tokens sofort zu widerrufen.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.heise.de/news/Mistral-bestaetigt-Cyberangriff-auf-isolierte-Cloud-Umgebungen-von-Vibe-11572604.html">heise online</r724:quelle>
+  <r724:quelle url="https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html">The Hacker News</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Grok 5: Musk benennt neues KI-Modell — Beta nur für ausgewählte Nutzer</title>
+  <link>https://radar724.de/posts/2026-12-31-mittags.html#artikel-7</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-31-mittags.html#artikel-7</guid>
+  <pubDate>Thu, 31 Dec 2026 12:09:08 +0100</pubDate>
+  <description>Das nächste xAI-Modell heißt Grok 5 und soll einigen Tesla- und SpaceX-Benchmarks zufolge alle veröffentlichten Top-Modelle übertreffen — Belege fehlen. API, Anmeldung und Termin fehlen weiterhin.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://aibriefing.dev/2026-12-31/">AI Briefing</r724:quelle>
+  <r724:quelle url="https://news.sulat.com/2026/12/31/grok-5-beta/">Sulat</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Nach fast fünf Jahrzehnten: UNIFIL-Mission im Libanon endet</title>
+  <link>https://radar724.de/posts/2026-12-31-mittags.html#artikel-8</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-31-mittags.html#artikel-8</guid>
+  <pubDate>Thu, 31 Dec 2026 12:09:08 +0100</pubDate>
+  <description>Die UN-Friedensmission hat ihr Mandat beendet; Resolution 2844 regelt den geordneten Abzug. Guterres würdigt die seit 1978 stationierte Truppe, der Libanon warnt vor einem Sicherheits-Vakuum.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://press.un.org/en/2026/sgsm23428.doc.htm">Vereinte Nationen</r724:quelle>
+  <r724:quelle url="https://news.un.org/en/story/2026/12/1169034">UN News</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Silvester-Reise endet in der Tragödie: Mindestens 23 Tote bei Busunglück in der Türkei</title>
+  <link>https://radar724.de/posts/2026-12-31-mittags.html#artikel-9</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-31-mittags.html#artikel-9</guid>
+  <pubDate>Thu, 31 Dec 2026 12:09:08 +0100</pubDate>
+  <description>Ein Reisebus auf dem Weg von Diyarbakir nach Tiflis stürzte bei Erzurum auf Eisglätte 50 Meter ab: 23 Tote, 25 Verletzte. Der Gouverneur sieht die Straßenverhältnisse nicht ausreichend berücksichtigt.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/ausland/europa/bus-unglueck-tuerkei-100.html">tagesschau</r724:quelle>
+  <r724:quelle url="https://www.zeit.de/news/2026-12/31/23-tote-bei-busunglueck-im-osten-der-tuerkei">DIE ZEIT</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Silvester in Deutschland: Ruhige Vornacht — Polizei bereitet Großeinsatz vor</title>
+  <link>https://radar724.de/posts/2026-12-31-mittags.html#artikel-10</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-31-mittags.html#artikel-10</guid>
+  <pubDate>Thu, 31 Dec 2026 12:09:08 +0100</pubDate>
+  <description>Die Nacht vor Silvester verlief laut Berliner Polizei ruhig. Zum Jahreswechsel gehen rund 4.000 Beamte auf die Straße, mehrere Städte richten Böllerverbotszonen ein; am Brandenburger Tor sind zwei große Partys geplant.</description>
+  <category>Weltgeschehen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.rbb24.de/panorama/beitrag/2026/12/silvester-jahreswechsel-2026-2027-neujahr-ticker-newsblog.html">rbb24</r724:quelle>
+  <r724:quelle url="https://www.zeit.de/news/2026-12/29/polizei-berlin-schickt-4-000-kraefte-in-den-silvester-einsatz">DIE ZEIT</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
 <item>
   <title>Update: DAX-Jahresplus von 8,5 Prozent steht — für 2027 erwarten Experten weitere Gewinne mit Volatilität</title>
   <link>https://radar724.de/posts/2026-12-31-morgens.html#artikel-1</link>
@@ -515,41 +636,6 @@
   <r724:quelle url="https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct">Singapore Police Force</r724:quelle>
   <r724:quelle url="https://www.channelnewsasia.com/singapore/nvidia-megaspeed-charged-alleged-criminal-proceeds-6738441">CNA</r724:quelle>
   <r724:quelle url="https://www.tagesschau.de/wirtschaft/weltwirtschaft/singapur-nvidia-megaspeed-100.html">tagesschau</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>KI-Boom zementiert US-Dominanz bei den wertvollsten Konzernen — Europa fällt zurück</title>
-  <link>https://radar724.de/posts/2026-12-30-morgens.html#artikel-7</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-30-morgens.html#artikel-7</guid>
-  <pubDate>Wed, 30 Dec 2026 06:20:00 +0100</pubDate>
-  <description>Neun der zehn wertvollsten Unternehmen der Welt sitzen in den USA. Europas Konzerne verlieren an Wert, Deutschland fällt im Ranking zurück.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/wirtschaft/finanzen/boersen-ranking-studie-100.html">tagesschau</r724:quelle>
-  <r724:quelle url="https://www.ey.com/de_de/newsroom/2026/12/ey-analyse-marktkapitalisierung-wertvollste-unternehmen-der-welt-2026">EY</r724:quelle>
-  <r724:quelle url="https://de.euronews.com/2026/12/29/us-techriesen-dominieren-wertvollste-konzerne-europa-fallt-deutlich-zuruck">Euronews</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>BepiColombo erreicht nach acht Jahren den Merkur</title>
-  <link>https://radar724.de/posts/2026-12-30-morgens.html#artikel-8</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-30-morgens.html#artikel-8</guid>
-  <pubDate>Wed, 30 Dec 2026 06:20:00 +0100</pubDate>
-  <description>Die ESA-Sonde ist in eine Merkur-Umlaufbahn eingetreten. Die beiden Orbiter trennen sich vom Transfermodul und beginnen die Erforschung des innersten Planeten.</description>
-  <category>Space &amp; Forschung</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.esa.int/media/about-us/directorates/science/bepicolombo/bepicolombo-entering-orbit-around-mercury">ESA</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>NASA-Jahresbilanz: Curiosity als längste Mars-Oberflächenmission — Artemis III in Vorbereitung</title>
-  <link>https://radar724.de/posts/2026-12-30-morgens.html#artikel-9</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-30-morgens.html#artikel-9</guid>
-  <pubDate>Wed, 30 Dec 2026 06:20:00 +0100</pubDate>
-  <description>Der Rover Curiosity ist die am längsten laufende Mars-Mission der Oberfläche. Parallel laufen Rollout und Tanktest der Artemis-III-Stufe.</description>
-  <category>Space &amp; Forschung</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.nasa.gov/news-release/">NASA</r724:quelle>
   <r724:ki>true</r724:ki>
 </item>
   </channel>

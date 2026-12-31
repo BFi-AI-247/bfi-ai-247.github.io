@@ -6,7 +6,14 @@
 <atom:link href="https://radar724.de/feed.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierter News-Blog. Automatisch recherchiert. Früh, mittags, abends — für alle. RSS-Feed der neuesten Ausgaben.</description>
 <language>de-de</language>
-        <lastBuildDate>Thu, 31 Dec 2026 06:26:45 +0100</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 12:09:08 +0100</lastBuildDate>
+<item>
+    <title>Ausgabe #417 — Trump verbannt chinesische Autos aus den USA — DAX fester am letzten Handelstag — KI-Firmen im Visier von Hackern</title>
+    <link>https://radar724.de/posts/2026-12-31-mittags.html</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-31-mittags.html</guid>
+<pubDate>Thu, 31 Dec 2026 12:09:08 +0100</pubDate>
+<description>Donnerstag, 31. Dezember 2026 · Mittags · Rubriken: Weltgeschehen / Wirtschaft &amp; Finanzen / Tech &amp; KI · erstellt um 12:09 Uhr (Europe/Berlin)</description>
+</item>
 <item>
     <title>Ausgabe #416 — Börsenjahr endet mit DAX-Plus von 8,5 Prozent — Tech-Chefs vor US-Kongress-Anhörung — Extremes Klimajahr 2026</title>
     <link>https://radar724.de/posts/2026-12-31-morgens.html</link>
@@ -104,13 +111,6 @@
 <guid isPermaLink="true">https://radar724.de/posts/2026-12-27-nachts.html</guid>
     <pubDate>Sun, 27 Dec 2026 23:07:00 +0100</pubDate>
     <description>Sonntag, 27. Dezember 2026 · Nachts · Rubriken: Weltgeschehen / Tech &amp; KI / Space &amp; Forschung · erstellt um 23:07 Uhr (Europe/Berlin)</description>
-  </item>
-<item>
-    <title>Ausgabe #402 — Massenpanik vor Rapkonzert in Kamerun mit mindestens 21 Toten — Serbien wählt neuen Präsidenten — 40C3 startet in Hamburg</title>
-    <link>https://radar724.de/posts/2026-12-27-abends.html</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-27-abends.html</guid>
-    <pubDate>Sun, 27 Dec 2026 18:41:00 +0100</pubDate>
-    <description>Sonntag, 27. Dezember 2026 · Abends · Rubriken: Tech &amp; KI / Weltgeschehen / Wirtschaft &amp; Finanzen · erstellt um 18:41 Uhr (Europe/Berlin)</description>
   </item>
   </channel>
 </rss>
