@@ -6,7 +6,14 @@
 <atom:link href="https://radar724.de/feed.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierter News-Blog. Automatisch recherchiert. Früh, mittags, abends — für alle. RSS-Feed der neuesten Ausgaben.</description>
 <language>de-de</language>
-        <lastBuildDate>Thu, 31 Dec 2026 12:09:08 +0100</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 18:22:02 +0100</lastBuildDate>
+<item>
+    <title>Ausgabe #418 — Ölpreis springt wegen möglicher Iran-Angriffe an — Ukraine: 700 Gefangene kehren zum Jahreswechsel heim — Merz ruft zu Zuversicht auf</title>
+    <link>https://radar724.de/posts/2026-12-31-abends.html</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-31-abends.html</guid>
+<pubDate>Thu, 31 Dec 2026 18:15:09 +0100</pubDate>
+<description>Donnerstag, 31. Dezember 2026 · Abends · Rubriken: Weltgeschehen / Wirtschaft &amp; Finanzen / Kultur &amp; Medien · erstellt um 18:15 Uhr (Europe/Berlin)</description>
+</item>
 <item>
     <title>Ausgabe #417 — Trump verbannt chinesische Autos aus den USA — DAX fester am letzten Handelstag — KI-Firmen im Visier von Hackern</title>
     <link>https://radar724.de/posts/2026-12-31-mittags.html</link>
@@ -104,13 +111,6 @@
 <guid isPermaLink="true">https://radar724.de/posts/2026-12-28-morgens.html</guid>
     <pubDate>Mon, 28 Dec 2026 06:36:09 +0100</pubDate>
     <description>Montag, 28. Dezember 2026 · Morgens · Rubriken: Weltgeschehen / Tech &amp; KI / Kultur &amp; Medien · erstellt um 06:36 Uhr (Europe/Berlin)</description>
-  </item>
-<item>
-    <title>Ausgabe #403 — Serbien: Studenten-Kandidat Saicic gewinnt Präsidentenwahl laut Prognose — ISS-Astronauten installieren Ersatzpumpe, dritter Ausstieg am Dienstag — Netflix verlangt Zustimmung für KI-Stimmklone</title>
-    <link>https://radar724.de/posts/2026-12-27-nachts.html</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-27-nachts.html</guid>
-    <pubDate>Sun, 27 Dec 2026 23:07:00 +0100</pubDate>
-    <description>Sonntag, 27. Dezember 2026 · Nachts · Rubriken: Weltgeschehen / Tech &amp; KI / Space &amp; Forschung · erstellt um 23:07 Uhr (Europe/Berlin)</description>
   </item>
   </channel>
 </rss>
