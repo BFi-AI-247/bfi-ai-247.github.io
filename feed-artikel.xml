@@ -6,7 +6,108 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-        <lastBuildDate>Wed, 30 Dec 2026 23:40:00 +0100</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 06:26:45 +0100</lastBuildDate>
+<item>
+  <title>Update: DAX-Jahresplus von 8,5 Prozent steht — für 2027 erwarten Experten weitere Gewinne mit Volatilität</title>
+  <link>https://radar724.de/posts/2026-12-31-morgens.html#artikel-1</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-31-morgens.html#artikel-1</guid>
+  <pubDate>Thu, 31 Dec 2026 06:26:45 +0100</pubDate>
+  <description>Der DAX hat das Börsenjahr mit 26.585 Punkten und einem Jahresgewinn von 8,5 Prozent beendet, immerhin dem achten Tagesplus in Folge. Analysten sehen für 2027 weitere, aber moderate Gewinne — bei erheblicher Volatilität durch den KI-Boom, Energiepreise und die EZB-Politik.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-endspurt-100.html">tagesschau.de</r724:quelle>
+  <r724:quelle url="https://www.onvista.de/news/2026/12-30-dax-beendet-2026-mit-jahresplus-von-8-5-prozent-0-20-26598431">onvista</r724:quelle>
+  <r724:quelle url="https://www.n-tv.de/wirtschaft/der_boersen_tag/Der-Boersen-Tag-Mittwoch-30-Dezember-2026-id31688593.html">n-tv</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Update: Wall Street vor dem letzten Handelstag des Jahres — Fed-Protokoll drückt die Stimmung</title>
+  <link>https://radar724.de/posts/2026-12-31-morgens.html#artikel-2</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-31-morgens.html#artikel-2</guid>
+  <pubDate>Thu, 31 Dec 2026 06:26:45 +0100</pubDate>
+  <description>S&amp;P 500, Dow und Nasdaq verbuchten am Mittwoch den dritten Verlusttag in Folge; der Dow rutschte knapp unter 50.000 Punkte. Als Auslöser gelten die Protokolle der Fed-Dezembersitzung. Heute läuft der letzte Handelstag des Jahres, am Neujahrstag bleiben die Börsen geschlossen.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html">CNBC</r724:quelle>
+  <r724:quelle url="https://stockmarketwatch.com/digest/2026-12-30">StockMarketWatch</r724:quelle>
+  <r724:quelle url="https://wiseview.ai/news/stock-market-close-2026-12-30">WiseView</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Tesla beantragt zweite Teilgenehmigung für Milliardenhalle in Grünheide</title>
+  <link>https://radar724.de/posts/2026-12-31-morgens.html#artikel-3</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-31-morgens.html#artikel-3</guid>
+  <pubDate>Thu, 31 Dec 2026 06:26:45 +0100</pubDate>
+  <description>Tesla hat beim Brandenburger Landesamt für Umwelt die zweite Teilgenehmigung für den Ausbau der Fabrik Grünheide eingereicht, zunächst für bauvorbereitende Maßnahmen wie ein Betonmischwerk, plus vorzeitigen Baubeginn. Rund drei Milliarden Euro sollen in eine Halle fließen, in der perspektivisch bis zu eine Million Cybercabs als Robotaxis entstehen.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.n-tv.de/wirtschaft/Tesla-beantragt-Bau-grosser-neuer-Werkshalle-fuer-Cybercabs-id31690707.html">n-tv</r724:quelle>
+  <r724:quelle url="https://www.fuw.ch/boerse/newsticker/202612301208/tesla-stellt-antrag-fuer-bau-grosser-neuer-werkshalle">Finanz und Wirtschaft</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Tankrabatt läuft in dieser Nacht aus — ab Januar wird Sprit deutlich teurer</title>
+  <link>https://radar724.de/posts/2026-12-31-morgens.html#artikel-4</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-31-morgens.html#artikel-4</guid>
+  <pubDate>Thu, 31 Dec 2026 06:26:45 +0100</pubDate>
+  <description>Zum 1. Januar 2027 endet der Tankrabatt: Die Energiesteuer steigt um 14,04 Cent je Liter, rund 16,7 bis 17 Cent inklusive Mehrwertsteuer bei voller Weitergabe. Geplant ist zudem ein befristeter Spritpreisdeckel ab dem 6. Januar, während der CO₂-Preis im Korridor von 55 bis 65 Euro bleibt.</description>
+  <category>Wirtschaft &amp; Finanzen</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.fuel-prices.eu/news/de/2027-01-01-deutschland/">fuel-prices.eu</r724:quelle>
+  <r724:quelle url="https://spritfinder.com/ratgeber/spritpreise-2027">SpritFinder</r724:quelle>
+  <r724:quelle url="https://globaloilshock.com/de/co2-preis-2027/">GlobalOilShock</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Fünf Tech-Chefs sagen für KI-Anhörung im US-Kongress vor</title>
+  <link>https://radar724.de/posts/2026-12-31-morgens.html#artikel-5</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-31-morgens.html#artikel-5</guid>
+  <pubDate>Thu, 31 Dec 2026 06:26:45 +0100</pubDate>
+  <description>Die führenden KI-Konzernchefs, darunter Anthropic-CEO Dario Amodei, haben zugesagt, am 9. Februar vor dem Energie- und Handelsausschuss des US-Repräsentantenhauses auszusagen. Themen sind KI-Sicherheit, Marktdominanz und die Frage neuer Regulierungen.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://intelligencejet.com/articles/ai-news/ai-news-december-30-2026-gemini-code-theft-ai-ceos-congress-oracle-openai-chips/">IntelligenceJet</r724:quelle>
+  <r724:quelle url="https://www.aiaffairs.com/audio/2026-12-30/">AI Affairs</r724:quelle>
+  <r724:quelle url="https://aibriefing.dev/2026-12-30/">AI Briefing</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Oracle leiht sich Berichten zufolge bis zu 16 Milliarden Dollar für OpenAI-Chips</title>
+  <link>https://radar724.de/posts/2026-12-31-morgens.html#artikel-6</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-31-morgens.html#artikel-6</guid>
+  <pubDate>Thu, 31 Dec 2026 06:26:45 +0100</pubDate>
+  <description>Oracle nimmt Medienberichten zufolge Kredite von bis zu 16 Milliarden Dollar auf, um Rechenzentren mit dem gemeinsam mit OpenAI entwickelten Chip „Jalapeño“ zu bestücken; Broadcom sichert den Großteil der Finanzierung. Kreditgeber drängen Berichten zufolge auf kürzere Laufzeiten.</description>
+  <category>Tech &amp; KI</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.aiaffairs.com/audio/2026-12-30/">AI Affairs</r724:quelle>
+  <r724:quelle url="https://aibriefing.dev/2026-12-30/">AI Briefing</r724:quelle>
+  <r724:quelle url="https://intelligencejet.com/articles/ai-news/ai-news-december-30-2026-gemini-code-theft-ai-ceos-congress-oracle-openai-chips/">IntelligenceJet</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>DWD-Bilanz: 2026 war in Deutschland von Hitze, Trockenheit und Extremwetter geprägt</title>
+  <link>https://radar724.de/posts/2026-12-31-morgens.html#artikel-7</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-31-morgens.html#artikel-7</guid>
+  <pubDate>Thu, 31 Dec 2026 06:26:45 +0100</pubDate>
+  <description>Der Deutsche Wetterdienst bilanziert 2026 als extremes Wetterjahr: zweitwärmster Sommer seit Aufzeichnungsbeginn, Rekordhitze über 35 Grad, deutlich zu wenig Niederschlag und ein historisches Niedrigwasser, das Brände begünstigte. Ende August wurden an einem Tag mindestens 20 Tornados gezählt — so viele wie nie.</description>
+  <category>Klima &amp; Umwelt</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tagesschau.de/archiv?datum=2026-12-30&amp;filter=inland">tagesschau.de</r724:quelle>
+  <r724:quelle url="news-afp-20261230-507dc541">AFP</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
+<item>
+  <title>Silvester-Wetter: Schauer und böiger Wind — im Bergland Glätte</title>
+  <link>https://radar724.de/posts/2026-12-31-morgens.html#artikel-8</link>
+  <guid isPermaLink="true">https://radar724.de/posts/2026-12-31-morgens.html#artikel-8</guid>
+  <pubDate>Thu, 31 Dec 2026 06:26:45 +0100</pubDate>
+  <description>Der Jahreswechsel wird nass-kalt: Der DWD erwartet in der Silvesternacht starke Bewölkung und gebietsweise Regen, oberhalb von 400 bis 500 Metern Schnee oder Schneeregen mit Glättegefahr. Am Tag gibt es bei 5 bis 8 Grad Schauern und böigen Südwestwind.</description>
+  <category>Klima &amp; Umwelt</category>
+  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+  <r724:quelle url="https://www.tag24.de/frankfurt/frankfurt-wetter/feuerwerk-und-party-viele-freuen-sich-auf-die-silvesternacht-doch-spielt-in-hessen-das-wetter-auch-mit-3560817">Tag24</r724:quelle>
+  <r724:quelle url="https://orbisviews.com/de/wetter/31-dezember-2026/">OrbisViews</r724:quelle>
+  <r724:ki>true</r724:ki>
+</item>
 <item>
   <title>Update: Neue Waffenruhe in der Ukraine ist in Kraft getreten</title>
   <link>https://radar724.de/posts/2026-12-30-nachts.html#artikel-1</link>

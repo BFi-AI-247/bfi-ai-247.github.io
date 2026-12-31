@@ -6,7 +6,14 @@
 <atom:link href="https://radar724.de/feed.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierter News-Blog. Automatisch recherchiert. Früh, mittags, abends — für alle. RSS-Feed der neuesten Ausgaben.</description>
 <language>de-de</language>
-        <lastBuildDate>Wed, 30 Dec 2026 23:40:00 +0100</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 06:26:45 +0100</lastBuildDate>
+<item>
+    <title>Ausgabe #416 — Börsenjahr endet mit DAX-Plus von 8,5 Prozent — Tech-Chefs vor US-Kongress-Anhörung — Extremes Klimajahr 2026</title>
+    <link>https://radar724.de/posts/2026-12-31-morgens.html</link>
+<guid isPermaLink="true">https://radar724.de/posts/2026-12-31-morgens.html</guid>
+    <pubDate>Thu, 31 Dec 2026 06:26:45 +0100</pubDate>
+<description>Donnerstag, 31. Dezember 2026 · Morgens · Rubriken: Tech &amp; KI / Wirtschaft &amp; Finanzen / Klima &amp; Umwelt · erstellt um 06:26 Uhr (Europe/Berlin)</description>
+</item>
 <item>
     <title>Ausgabe #415 — Waffenruhe in der Ukraine in Kraft — Wall Street mit drittem Verlusttag — Frankreich warnt vor KI-Hackerwelle</title>
     <link>https://radar724.de/posts/2026-12-30-nachts.html</link>
@@ -105,12 +112,5 @@
     <pubDate>Sun, 27 Dec 2026 18:41:00 +0100</pubDate>
     <description>Sonntag, 27. Dezember 2026 · Abends · Rubriken: Tech &amp; KI / Weltgeschehen / Wirtschaft &amp; Finanzen · erstellt um 18:41 Uhr (Europe/Berlin)</description>
   </item>
-<item>
-  <title>Ausgabe #401 — Astronauten reparieren heute erneut die ISS-Kühlung — dritter Protest-Samstag in Israel endet in Ausschreitungen — OSZE rettet in letzter Minute ihren Vorsitz</title>
-  <link>https://radar724.de/posts/2026-12-27-morgens.html</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-27-morgens.html</guid>
-  <pubDate>Sun, 27 Dec 2026 06:56:37 +0100</pubDate>
-  <description>Sonntag, 27.12.2026 · Morgens · erstellt um 06:56 Uhr (Europe/Berlin) · Rubriken: Weltgeschehen / Space &amp; Forschung / Tech &amp; KI</description>
-</item>
   </channel>
 </rss>
