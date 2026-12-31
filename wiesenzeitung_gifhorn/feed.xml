@@ -6,8 +6,72 @@
     <atom:link href="https://radar724.de/wiesenzeitung_gifhorn/feed.xml" rel="self" type="application/rss+xml" />
     <description>KI-generierte Lokalnachrichten für Gifhorn (Ableger von RADAR 247).</description>
     <language>de-de</language>
-    <lastBuildDate>Wed, 30 Dec 2026 06:08:39 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:16:04 +0100</lastBuildDate>
+        <item>
+      <title>Silvester in Gifhorn: Mild und meist trocken ins neue Jahr — zum Neujahrstag steigt die Glättegefahr</title>
+      <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-31-morgens.html#artikel-1</link>
+      <guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-31-morgens.html#artikel-1</guid>
+      <pubDate>Thu, 31 Dec 2026 06:16:04 +0100</pubDate>
+      <description>Der letzte Tag des Jahres bringt in Gifhorn bis zu 7 Grad bei 55 Prozent Regenrisiko. In der Neujahrsnacht kühlt es auf 3 Grad ab, zum 1. Januar ist gefrierender Regen möglich.</description>
+      <category>Meldung des Tages</category>
+      <category>Gifhorn</category>
+      <dc:creator>Wiesenzeitung Gifhorn Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.ndr.de/wetter?location=38518">Quelle</r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
     <item>
+      <title>Update Silvester: Sonder-Öffnungszeiten der Abfall-Annahmestellen enden heute — ab Januar wieder regulär</title>
+      <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-31-morgens.html#artikel-2</link>
+      <guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-31-morgens.html#artikel-2</guid>
+      <pubDate>Thu, 31 Dec 2026 06:16:04 +0100</pubDate>
+      <description>Die Sonderöffnungszeiten der Abfall-Annahmestellen im Landkreis Gifhorn gelten nur noch am Silvestertag. Ab Januar läuft der Betrieb wieder regulär, das Papenteicher Rathaus bleibt über die Feiertage geschlossen.</description>
+      <category>Aus dem Rathaus</category>
+      <category>Gifhorn</category>
+      <dc:creator>Wiesenzeitung Gifhorn Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.landkreis-gifhorn.de/Aktuelles/Pressemitteilungen/">Quelle</r724:quelle>
+      <r724:quelle url="https://www.papenteich.de/">Quelle</r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+    <item>
+      <title>Gifhorn: Polizei kontrolliert berauschten E-Scooter-Fahrer auf dem Calberlaher Damm</title>
+      <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-31-morgens.html#artikel-3</link>
+      <guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-31-morgens.html#artikel-3</guid>
+      <pubDate>Thu, 31 Dec 2026 06:16:04 +0100</pubDate>
+      <description>Ein 39-Jähriger räumte neben Alkohol auch Marihuana- und Medikamentenkonsum ein; es folgten Blutentnahme und Anzeige. Die PI Gifhorn meldete weitere Verkehrsdelikte im Raum Gifhorn, Isenbüttel und Meine.</description>
+      <category>Blaulicht</category>
+      <category>Gifhorn</category>
+      <dc:creator>Wiesenzeitung Gifhorn Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.presseportal.de/blaulicht/nr/56517">Quelle</r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+    <item>
+      <title>Börsenjahr 2026 beendet: DAX schließt bei 26.585 Punkten mit Jahresplus von 8,5 Prozent</title>
+      <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-31-morgens.html#artikel-4</link>
+      <guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-31-morgens.html#artikel-4</guid>
+      <pubDate>Thu, 31 Dec 2026 06:16:04 +0100</pubDate>
+      <description>Der DAX beendete das Börsenjahr mit acht Gewinntagen in Folge bei 26.585,06 Punkten. Die VW-Vorzugsaktie schloss bei 69,74 Euro, für die Region geht die VW-Tarifrunde am 7. Januar weiter.</description>
+      <category>Wirtschaft</category>
+      <category>Gifhorn</category>
+      <dc:creator>Wiesenzeitung Gifhorn Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://de.marketscreener.com/boerse-nachrichten/aktien-frankfurt-schluss-jahresendrally-bringt-dax-dem-rekordhoch-nah-ce7959d8d188ff27">Quelle</r724:quelle>
+      <r724:quelle url="https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-endspurt-100.html">Quelle</r724:quelle>
+      <r724:quelle url="https://de.finance.yahoo.com/quote/VOW3.DE/history/">Quelle</r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+    <item>
+      <title>Silvestertag: Veranstaltungskalender bleibt still — heute Abend Silvesterparty in Isenbüttel</title>
+      <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-31-morgens.html#artikel-5</link>
+      <guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-31-morgens.html#artikel-5</guid>
+      <pubDate>Thu, 31 Dec 2026 06:16:04 +0100</pubDate>
+      <description>Am Silvestertag sind im städtischen Kalender keine öffentlichen Termine vermerkt. Die Samtgemeinde Isenbüttel lädt zur Silvesterparty im Saal, die Kirchen veröffentlichen ihre Jahreswechsel-Gottesdienste online.</description>
+      <category>Termine heute</category>
+      <category>Gifhorn</category>
+      <dc:creator>Wiesenzeitung Gifhorn Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.stadt-gifhorn.de/sv_gifhorn/Aktuell/Veranstaltungen/">Quelle</r724:quelle>
+      <r724:quelle url="https://www.isenbuettel.de/">Quelle</r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+<item>
       <title>Regen zum Jahresausklang: letzter Tag des Jahres mild und nass — zum Neujahrstag kann Schnee dazukommen</title>
       <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-30-morgens.html#artikel-1</link>
       <guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-30-morgens.html#artikel-1</guid>
@@ -19,7 +83,7 @@
       <r724:quelle url="https://www.ndr.de/wetter?location=38518" />
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+<item>
       <title>Update Jahreswechsel: Abfall-Annahmestellen heute zum letzten Mal mit Sonderzeiten</title>
       <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-30-morgens.html#artikel-2</link>
       <guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-30-morgens.html#artikel-2</guid>
@@ -31,7 +95,7 @@
       <r724:quelle url="https://www.landkreis-gifhorn.de/Aktuelles/Pressemitteilungen/" />
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+<item>
       <title>Morgen ist Silvester: Polizei bleibt präsent und erinnert an die Regeln</title>
       <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-30-morgens.html#artikel-3</link>
       <guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-30-morgens.html#artikel-3</guid>
@@ -43,7 +107,7 @@
       <r724:quelle url="https://www.presseportal.de/blaulicht/nr/56517" />
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+<item>
       <title>Letzter Handelstag: Xetra läuft verkürzt — DAX beendet das Börsenjahr mit rund acht Prozent Plus</title>
       <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-30-morgens.html#artikel-4</link>
       <guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-30-morgens.html#artikel-4</guid>
@@ -55,7 +119,7 @@
       <r724:quelle url="https://de.marketscreener.com/boerse-nachrichten/xetra-schluss-gut-behauptet-weihnachtsrally-verliert-an-schwung-ce7959d8dd89f12c" />
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+<item>
       <title>Kreisseniorenbeirat: Landkreis dankt für fünf Jahre starke Stimme für alle über 65-Jährigen</title>
       <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-30-morgens.html#artikel-5</link>
       <guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-30-morgens.html#artikel-5</guid>
@@ -67,7 +131,7 @@
       <r724:quelle url="https://www.landkreis-gifhorn.de/Aktuelles/Pressemitteilungen/" />
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+<item>
       <title>Mittwoch zwischen den Jahren: Wochenmarkt wieder regulär — morgen Silvesterparty in Isenbüttel</title>
       <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-30-morgens.html#artikel-6</link>
       <guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-30-morgens.html#artikel-6</guid>
@@ -560,69 +624,6 @@
       <dc:creator>Wiesenzeitung Gifhorn Redaktion – KI-generiert</dc:creator>
       <r724:quelle url="https://www.papenteich.de/">Quelle</r724:quelle>
       <r724:quelle url="https://www.landkreis-gifhorn.de/Aktuelles/Pressemitteilungen/">Quelle</r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Update Silvester: Polizei kündigt Präsenz in der Silvesternacht an</title>
-      <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-23-morgens.html#artikel-3</link>
-      <guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-23-morgens.html#artikel-3</guid>
-      <pubDate>Wed, 23 Dec 2026 05:35:23 +0100</pubDate>
-      <description>Polizeiinspektion Gifhorn und Stadt weisen auf die Regelungen rund um Silvester hin. Die Polizei wird in der Silvesternacht präsent sein.</description>
-      <category>Blaulicht</category>
-      <category>Gifhorn</category>
-      <dc:creator>Wiesenzeitung Gifhorn Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.presseportal.de/blaulicht/nr/56517">Quelle</r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Update VW: Tarifrunde ohne Abschluss — Konflikt geht über die Feiertage weiter</title>
-      <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-23-morgens.html#artikel-4</link>
-      <guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-23-morgens.html#artikel-4</guid>
-      <pubDate>Wed, 23 Dec 2026 05:35:23 +0100</pubDate>
-      <description>Die zweite Tarifrunde bei Volkswagen ist in Zwickau ohne Abschluss zu Ende; das Unternehmen mahnt schnelle Lösungen bei Kosten und Arbeitszeit an. Die nächste Runde ist für den 7. Januar 2027 angesetzt.</description>
-      <category>Wirtschaft &amp; Region</category>
-      <category>Gifhorn</category>
-      <dc:creator>Wiesenzeitung Gifhorn Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.volkswagen-group.com/de/pressemitteilungen">Quelle</r724:quelle>
-      <r724:quelle url="https://www.ieconomy.io/de/vow3-technische-analyse-2026-12-22">Quelle</r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>VMZ: Staugefahr auf der A2 — Kreisstraßen ohne Eintrag</title>
-      <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-23-morgens.html#artikel-5</link>
-      <guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-23-morgens.html#artikel-5</guid>
-      <pubDate>Wed, 23 Dec 2026 05:35:23 +0100</pubDate>
-      <description>Die VMZ-Baustellenliste weist eine Staugefahr auf der A2 zwischen Eilsleben und Rennau aus. Die Kreisstraßen K 12 und K 54 bleiben weiterhin ohne Baustellen-Eintrag.</description>
-      <category>Verkehr</category>
-      <category>Gifhorn</category>
-      <dc:creator>Wiesenzeitung Gifhorn Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.vmz-niedersachsen.de/niedersachsen/baustellen-aktuell/">Quelle</r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Weihnachtsmarkt: heute letzter Marktag der Saison</title>
-      <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-23-morgens.html#artikel-6</link>
-      <guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-23-morgens.html#artikel-6</guid>
-      <pubDate>Wed, 23 Dec 2026 05:35:23 +0100</pubDate>
-      <description>Der Gifhorner Weihnachtsmarkt öffnet heute von 11 bis 20 Uhr zum letzten Mal in dieser Saison. Bei rund 6 Grad und 47 Prozent Regenrisiko lohnt der Schirm.</description>
-      <category>Termine heute</category>
-      <category>Gifhorn</category>
-      <dc:creator>Wiesenzeitung Gifhorn Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.stadt-gifhorn.de/sv_gifhorn/Aktuell/Veranstaltungen/">Quelle</r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>VW-Tarifkonflikt spitzt sich zu: Beschäftigte beschließen Streiks</title>
-      <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-22-morgens.html#artikel-1</link>
-      <guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-22-morgens.html#artikel-1</guid>
-      <pubDate>Tue, 22 Dec 2026 05:22:10 +0100</pubDate>
-      <description>Die VW-Beschäftigten haben Streiks beschlossen, die IG Metall kündigt Warnstreiks an. Wolfsburg und damit die Region sind nach beiden Berichten direkt betroffen.</description>
-      <category>Meldung des Tages</category>
-      <category>Gifhorn</category>
-      <dc:creator>Wiesenzeitung Gifhorn Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.sueddeutsche.de/wirtschaft/vw-streiks-ig-metall-tarifstreit-volkswagen-groeger-cavallo-china-trump-audi-li.3599624">Quelle</r724:quelle>
-      <r724:quelle url="https://www.tagesschau.de/wirtschaft/ig-metall-macht-weg-fuer-warnstreiks-frei-100.html">Quelle</r724:quelle>
-      <r724:quelle url="https://www.volkswagen-group.com/de/pressemitteilungen">Quelle</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
   </channel>
