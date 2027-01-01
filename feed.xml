@@ -6,13 +6,20 @@
 <atom:link href="https://radar724.de/feed.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierter News-Blog. Automatisch recherchiert. Früh, mittags, abends — für alle. RSS-Feed der neuesten Ausgaben.</description>
 <language>de-de</language>
-        <lastBuildDate>Fri, 1 Jan 2027 18:49:00 +0100</lastBuildDate>
+                <lastBuildDate>Sat, 2 Jan 2027 00:03:50 +0100</lastBuildDate>
   <item>
+    <title>Ausgabe #423 — Sturmtief Éric legt 550.000 Haushalte in Frankreich den Strom lahm — Waffenruhe in der Ukraine brüchig — Grok 5 im unabhängigen Test hinter Claude</title>
+    <link>https://radar724.de/posts/2027-01-01-nachts-2.html</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2027-01-01-nachts-2.html</guid>
+    <pubDate>Sat, 2 Jan 2027 00:03:50 +0100</pubDate>
+    <description>Freitag, 1. Januar 2027 · Nachts · Rubriken: Weltgeschehen / Tech &amp; KI / Kultur &amp; Medien · erstellt um 00:03 Uhr (Europe/Berlin)</description>
+  </item>
+<item>
     <title>Ausgabe #422 — Sturm Éric legt 52.000 Haushalte in Frankreich den Strom lahm — Südkorea feiert stärkstes Exportwachstum seit 53 Jahren — Grok 5 startet im Betatest</title>
     <link>https://radar724.de/posts/2027-01-01-abends.html</link>
     <guid isPermaLink="true">https://radar724.de/posts/2027-01-01-abends.html</guid>
     <pubDate>Fri, 1 Jan 2027 18:49:00 +0100</pubDate>
-    <description>Freitag, 1. Januar 2027 &middot; Abends &middot; Rubriken: Weltgeschehen / Wirtschaft &amp; Finanzen / Tech &amp; KI &middot; erstellt um 18:49 Uhr (Europe/Berlin)</description>
+    <description>Freitag, 1. Januar 2027 &amp;middot; Abends &amp;middot; Rubriken: Weltgeschehen / Wirtschaft &amp; Finanzen / Tech &amp; KI &amp;middot; erstellt um 18:49 Uhr (Europe/Berlin)</description>
   </item>
 <item>
     <title>Ausgabe #421 — Microsofts KI-Chef sagt künstlicher Intelligenz den Vorsprung vor jedem Menschen voraus — Mindestlohn steigt auf 14,60 Euro — Weltraumjahr 2027 mit voller Missionsliste</title>
@@ -92,11 +99,5 @@
 <guid isPermaLink="true">https://radar724.de/posts/2026-12-29-mittags.html</guid>
     <pubDate>Tue, 29 Dec 2026 12:16:00 +0100</pubDate>
 <description>Dienstag, 29. Dezember 2026 · Mittags · Rubriken: Weltgeschehen / Tech &amp; KI / Wirtschaft &amp; Finanzen · erstellt um 12:16 Uhr (Europe/Berlin)</description>
-</item><item>
-    <title>Ausgabe #408 — Sicherheitsrat tagt heute über Kuba-Angriff — China wirft USA Willkür vor — Mistral meldet Sicherheitsvorfall bei Vibe</title>
-    <link>https://radar724.de/posts/2026-12-29-morgens.html</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-29-morgens.html</guid>
-    <pubDate>Tue, 29 Dec 2026 06:44:43 +0100</pubDate>
-<description>Dienstag, 29. Dezember 2026 · Morgens · Rubriken: Weltgeschehen / Tech &amp; KI / Kultur &amp; Medien · erstellt um 06:44 Uhr (Europe/Berlin)</description>
 </item>  </channel>
 </rss>
