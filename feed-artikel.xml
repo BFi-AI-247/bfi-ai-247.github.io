@@ -6,8 +6,104 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-        <lastBuildDate>Fri, 1 Jan 2027 06:12:29 +0100</lastBuildDate>
+        <lastBuildDate>Fri, 1 Jan 2027 12:40:00 +0100</lastBuildDate>
   <item>
+<title>Suleyman-Warning: Künstliche Intelligenz könnte Ende 2027 jeden Menschen überflügeln</title>
+<link>https://radar724.de/posts/2027-01-01-mittags.html#artikel-1</link>
+<guid isPermaLink="true">https://radar724.de/posts/2027-01-01-mittags.html#artikel-1</guid>
+<pubDate>Fri, 1 Jan 2027 12:40:00 +0100</pubDate>
+<description>Mustafa Suleyman erwartet, dass KI bis Ende 2027 klüger sein könnte als jeder Mensch — und warnt vor Cyberangriffen, Kontrollverlust und selbstverbessernden Systemen.</description>
+<category>Tech &amp; KI</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://economictimes.indiatimes.com/tech/technology/deeply-shaken-microsoft-ai-chief-mustafa-suleyman-says-ai-will-outsmart-any-human-by-end-of-2027/articleshow/137161069.cms"></r724:quelle>
+<r724:quelle url="https://www.businessinsider.de/wirtschaft/microsofts-ki-chef-warnt-2027-droht-ein-gefaehrlicher-kontrollverlust-ueber-ki/9v9wdy6/"></r724:quelle>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Google bestätigt: Angreifer stahlen Code von Gemini-Modellen aus einer Testumgebung</title>
+<link>https://radar724.de/posts/2027-01-01-mittags.html#artikel-2</link>
+<guid isPermaLink="true">https://radar724.de/posts/2027-01-01-mittags.html#artikel-2</guid>
+<pubDate>Fri, 1 Jan 2027 12:40:00 +0100</pubDate>
+<description>Ein Angreifer kopierte am 24. und 25. Dezember Code der Modelle Gemini 4 Hydrogen und Gemini 4 Carbon aus einer Testumgebung; Kunden- und Trainingsdaten sind nach Google nicht betroffen.</description>
+<category>Tech &amp; KI</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"></r724:quelle>
+<r724:quelle url="https://apnews.com/article/google-ai-hack-cyber-a51f30e04f8287febea1b03cefcbf938"></r724:quelle>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Metas KI-Chef Alexandr Wang entschuldigt sich für abwertende Äußerung aus privater Aufnahme</title>
+<link>https://radar724.de/posts/2027-01-01-mittags.html#artikel-3</link>
+<guid isPermaLink="true">https://radar724.de/posts/2027-01-01-mittags.html#artikel-3</guid>
+<pubDate>Fri, 1 Jan 2027 12:40:00 +0100</pubDate>
+<description>In einer Retreat-Aufnahme hatte Wang Menschen abwertend bezeichnet; er spricht von aus dem Zusammenhang gerissenen, provokanten Szenarien und nennt seine Sprache „total dumm und falsch“.</description>
+<category>Tech &amp; KI</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://de.euronews.com/2026/12/30/meta-ki-chef-wang-entschuldigt-sich-fur-beleidigende-ausserungen-bei-privattreffen"></r724:quelle>
+<r724:quelle url="https://www.heise.de/news/Audio-Leak-Metas-KI-Chef-haelt-Menschen-fuer-so-dumm-und-warnt-vor-Jobverlust-11573757.html"></r724:quelle>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>New Yorks KI-Sicherheitsgesetz RAISE Act ist seit heute in Kraft</title>
+<link>https://radar724.de/posts/2027-01-01-mittags.html#artikel-4</link>
+<guid isPermaLink="true">https://radar724.de/posts/2027-01-01-mittags.html#artikel-4</guid>
+<pubDate>Fri, 1 Jan 2027 12:40:00 +0100</pubDate>
+<description>Frontier-Modell-Entwickler müssen Sicherheitsvorfälle binnen 72 Stunden melden; bei Wiederholungsverstößen drohen bis zu drei Millionen Dollar Bußgeld.</description>
+<category>Tech &amp; KI</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027"></r724:quelle>
+<r724:quelle url="https://www.joneswalker.com/en/insights/blogs/ai-law-blog/new-yorks-raise-act-what-frontier-model-developers-need-to-know.html"></r724:quelle>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Zum Neujahrstag in Kraft: Mindestlohn steigt auf 14,60 Euro, Minijob-Grenze auf 633 Euro</title>
+<link>https://radar724.de/posts/2027-01-01-mittags.html#artikel-5</link>
+<guid isPermaLink="true">https://radar724.de/posts/2027-01-01-mittags.html#artikel-5</guid>
+<pubDate>Fri, 1 Jan 2027 12:40:00 +0100</pubDate>
+<description>Der gesetzliche Mindestlohn steigt um 70 Cent auf 14,60 Euro brutto je Stunde; die Minijob-Grenze wächst auf 633 Euro im Monat.</description>
+<category>Wirtschaft &amp; Finanzen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2026/mindestlohn-steigt-zum-ersten-januar-2027.html"></r724:quelle>
+<r724:quelle url="https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-steigt-2391010"></r724:quelle>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Frühstartrente wechselt in die zweite Runde: Jahrgang 2021 bekommt jetzt zehn Euro im Monat</title>
+<link>https://radar724.de/posts/2027-01-01-mittags.html#artikel-6</link>
+<guid isPermaLink="true">https://radar724.de/posts/2027-01-01-mittags.html#artikel-6</guid>
+<pubDate>Fri, 1 Jan 2027 12:40:00 +0100</pubDate>
+<description>Der Geburtsjahrgang 2021 erhält künftig monatlich zehn Euro staatliche Förderung im Standarddepot; die Auszahlung ist erst ab dem 65. Geburtstag möglich.</description>
+<category>Wirtschaft &amp; Finanzen</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.ing.de/wissen/neues-in-2027/"></r724:quelle>
+<r724:quelle url="https://www.sparkasse.de/aktuelles/neues-in-2027.html"></r724:quelle>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Weltraumjahr 2027: Mondvorbereitung, ein „Feuerring“ und ein Gast aus dem All</title>
+<link>https://radar724.de/posts/2027-01-01-mittags.html#artikel-7</link>
+<guid isPermaLink="true">https://radar724.de/posts/2027-01-01-mittags.html#artikel-7</guid>
+<pubDate>Fri, 1 Jan 2027 12:40:00 +0100</pubDate>
+<description>Am 26. Februar folgt eine ringförmige, später im Jahr eine totale Sonnenfinsternis; Artemis III erprobt bemannt Kopplungsmanöver im Erdorbit.</description>
+<category>Space &amp; Forschung</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.raumfahrt-aktuell.de/raumfahrt/3505/raumfahrt-highlights-2027-eklipsen-artemis-iii-und-asteroidenpassage/"></r724:quelle>
+<r724:quelle url="https://en.wikipedia.org/wiki/2027_in_spaceflight"></r724:quelle>
+<r724:ki>true</r724:ki>
+</item>
+<item>
+<title>Plato: ESA-Teleskop soll 2027 erdähnliche Planeten aufspüren</title>
+<link>https://radar724.de/posts/2027-01-01-mittags.html#artikel-8</link>
+<guid isPermaLink="true">https://radar724.de/posts/2027-01-01-mittags.html#artikel-8</guid>
+<pubDate>Fri, 1 Jan 2027 12:40:00 +0100</pubDate>
+<description>Das ESA-Teleskop soll an bis zu einer Million Sternen nach erdähnlichen Planeten in der bewohnbaren Zone suchen und über Sternbeben deren Massen vermessen.</description>
+<category>Space &amp; Forschung</category>
+<dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+<r724:quelle url="https://www.science.esa.int/plato"></r724:quelle>
+<r724:quelle url="https://en.wikipedia.org/wiki/PLATO_(spacecraft)"></r724:quelle>
+<r724:ki>true</r724:ki>
+</item>
+<item>
 <title>Update: Deutschland hat das Jahr 2027 begrüßt — Zehntausende feierten am Brandenburger Tor</title>
 <link>https://radar724.de/posts/2027-01-01-morgens.html#artikel-1</link>
 <guid isPermaLink="true">https://radar724.de/posts/2027-01-01-morgens.html#artikel-1</guid>
@@ -524,110 +620,6 @@
   <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
   <r724:quelle url="https://www.tag24.de/frankfurt/frankfurt-wetter/feuerwerk-und-party-viele-freuen-sich-auf-die-silvesternacht-doch-spielt-in-hessen-das-wetter-auch-mit-3560817">Tag24</r724:quelle>
   <r724:quelle url="https://orbisviews.com/de/wetter/31-dezember-2026/">OrbisViews</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Update: Neue Waffenruhe in der Ukraine ist in Kraft getreten</title>
-  <link>https://radar724.de/posts/2026-12-30-nachts.html#artikel-1</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-30-nachts.html#artikel-1</guid>
-  <pubDate>Wed, 30 Dec 2026 23:40:00 +0100</pubDate>
-  <description>Um 22:01 Uhr ist die 48-stündige Waffenruhe zwischen Russland und der Ukraine in Kraft getreten. Zuvor gab es noch russische Angriffe, parallel tauschten beide Seiten je 350 Kriegsgefangene aus. Eine weitere Feuerpause ist zum orthodoxen Weihnachtsfest geplant.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-156.html">tagesschau.de</r724:quelle>
-  <r724:quelle url="https://de.euronews.com/2026/12/30/waffenruhe-russland-ukraine-gefangene-krieg">Euronews</r724:quelle>
-  <r724:quelle url="https://www.rferl.org/a/russia-attacks-ukraine-ahead-of-ceasefire-and-pow-exchange/33930537.html">RFE/RL</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Update: Trump wirbt nach Kuba-Angriff um Unterstützung — Putin solidarisch mit Havanna</title>
-  <link>https://radar724.de/posts/2026-12-30-nachts.html#artikel-2</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-30-nachts.html#artikel-2</guid>
-  <pubDate>Wed, 30 Dec 2026 23:40:00 +0100</pubDate>
-  <description>Trump sprach von äußerst guten Gesprächen mit Kuba und behauptete erneut, die Insel stelle sehr mächtige Waffen her. Putin erklärte Díaz-Canel telefonisch seine Solidarität, UN-Generalsekretär Guterres rief zu Zurückhaltung auf.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://de.euronews.com/2026/12/30/trump-lobt-gesprache-mit-kuba-nach-us-angriff-verdacht-auf-iranische-waffen">Euronews</r724:quelle>
-  <r724:quelle url="https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html">tagesschau.de</r724:quelle>
-  <r724:quelle url="https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know">Al Jazeera</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Update: Leverkusen — Haftbefehl gegen 56-Jährigen wegen achtfachen Mordverdachts</title>
-  <link>https://radar724.de/posts/2026-12-30-nachts.html#artikel-3</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-30-nachts.html#artikel-3</guid>
-  <pubDate>Wed, 30 Dec 2026 23:40:00 +0100</pubDate>
-  <description>Nach dem Hauseinsturz mit acht Toten ermittelt die Staatsanwaltschaft gegen einen 56-jährigen Hausbewohner wegen achtfachen Mordes, zweifachen versuchten Mordes und einer Sprengstoffexplosion mit Todesfolge. Die Rettungsarbeiten sind beendet.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-hauseinsturz-in-leverkusen-rettungseinsatz-beendet-so-gehts-weiter-100.html">tagesschau.de / WDR</r724:quelle>
-  <r724:quelle url="https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-ursache-100.html">ZDFheute</r724:quelle>
-  <r724:quelle url="https://www.srf.ch/news/international/nordrhein-westfalen-nach-hauseinsturz-in-leverkusen-mordverdacht-gegen-bewohner">SRF</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Karlsruhe stärkt Rechtsschutz im Asyl-Grenzverfahren am Frankfurter Flughafen</title>
-  <link>https://radar724.de/posts/2026-12-30-nachts.html#artikel-4</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-30-nachts.html#artikel-4</guid>
-  <pubDate>Wed, 30 Dec 2026 23:40:00 +0100</pubDate>
-  <description>Das Bundesverfassungsgericht gab zwei genitalverstümmelten Frauen Recht, deren Asylanträge in Grenzverfahren am Frankfurter Flughafen abgelehnt worden waren. Das Grundrecht auf effektiven Rechtsschutz war verletzt.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2026/12/rk20261221_2bvr173526.html">Bundesverfassungsgericht</r724:quelle>
-  <r724:quelle url="https://www.tagesschau.de/inland/bundesverfassungsgericht-asylverfahren-flughafen-100.html">tagesschau.de</r724:quelle>
-  <r724:quelle url="https://www.zeit.de/politik/deutschland/2026-12/verfassungsgericht-sieht-rechte-zweier-asylbewerberinnen-verletzt">DIE ZEIT</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Update: Wall Street beendet den vorletzten Handelstag mit drittem Verlusttag in Folge</title>
-  <link>https://radar724.de/posts/2026-12-30-nachts.html#artikel-5</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-30-nachts.html#artikel-5</guid>
-  <pubDate>Wed, 30 Dec 2026 23:40:00 +0100</pubDate>
-  <description>Der S&amp;P 500 schloss bei 7.331,44 Punkten (−0,84 Prozent), der Dow rutschte unter 50.000 Punkte. Das Fed-Protokoll zeigt: Fast alle Teilnehmer sehen erhöhte Inflationsrisiken, weitere Zinserhöhungen gelten als wahrscheinlich.</description>
-  <category>Wirtschaft &amp; Finanzen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html">CNBC</r724:quelle>
-  <r724:quelle url="https://www.finanzen.net/nachricht/aktien/roundup-aktien-new-york-schluss-schwacher-vorletzter-handelstag-2026-16138671">finanzen.net</r724:quelle>
-  <r724:quelle url="https://www.audacy.com/wbbm780/news/business/wall-street-stocks-dow-nasdaq-452fc0f1432ad4cb4c2f33d1ca5b34a4">AP (Audacy)</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Börsenjahr 2026: Ölpreise und KI gaben die Richtung vor</title>
-  <link>https://radar724.de/posts/2026-12-30-nachts.html#artikel-6</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-30-nachts.html#artikel-6</guid>
-  <pubDate>Wed, 30 Dec 2026 23:40:00 +0100</pubDate>
-  <description>2026 war an der Börse ein Wechselbad: Rekordhochs, geopolitische Schocks und Zinsängste. Die KI-Branche war lange Kurstreiber, zuletzt eher Sorgenkind; Öl zog kräftig an. Der DAX endet mit rund 8,5 Prozent Plus.</description>
-  <category>Wirtschaft &amp; Finanzen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/wirtschaft/finanzen/boerse-jahresrueckblick-2026-100.html">tagesschau.de (ARD-Finanzredaktion)</r724:quelle>
-  <r724:quelle url="https://www.finanzen.at/nachrichten/devisen/ki-boom-und-oelschock-pragten-boersenjahr-2026-1036856768">finanzen.at</r724:quelle>
-  <r724:quelle url="https://www.wallstreet-online.de/nachricht/21883344-aktien-gold-oel-boersenjahr-2026-gewann-verlor">wallstreet-online</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Bitcoin zieht zum Jahresende deutlich an</title>
-  <link>https://radar724.de/posts/2026-12-30-nachts.html#artikel-7</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-30-nachts.html#artikel-7</guid>
-  <pubDate>Wed, 30 Dec 2026 23:40:00 +0100</pubDate>
-  <description>Der Bitcoin notierte am Mittwochabend bei rund 46.900 Euro und legte binnen eines Tages mehr als 3 Prozent zu. Nach dem Dezember-Tief hat sich der Kryptomarkt zum Jahreswechsel spürbar erholt.</description>
-  <category>Wirtschaft &amp; Finanzen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.btc-echo.de/kurs/bitcoin/">BTC-Echo</r724:quelle>
-  <r724:quelle url="https://www.finanzen.net/nachricht/devisen/kryptomarkt-bitcoin-erholt-sich-auf-48-700-us-dollar-fed-protokoll-am-abend-im-fokus-00-16137700">finanzen.net</r724:quelle>
-  <r724:quelle url="https://www.tixio.de/1407045-bitcoin-kurs-bei-45-91800-euro-014-gestiegen.html">tixio</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>
-<item>
-  <title>Snap zahlt bis zu 500 Millionen Dollar im US-Jugendschutz-Streit</title>
-  <link>https://radar724.de/posts/2026-12-30-nachts.html#artikel-8</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-30-nachts.html#artikel-8</guid>
-  <pubDate>Wed, 30 Dec 2026 23:40:00 +0100</pubDate>
-  <description>Snap beendet Klagen von 38 US-Bundesstaaten mit einem Vergleich von bis zu 500 Millionen Dollar. Zudem verspricht das Unternehmen eine App-Überarbeitung für 13- bis 17-Jährige mit Elternkontrollen und strengerer Altersprüfung.</description>
-  <category>Tech &amp; KI</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/wirtschaft/unternehmen/snap-vergleich-100.html">tagesschau.de</r724:quelle>
-  <r724:quelle url="https://www.derstandard.at/story/3000000356445/snap-legt-us-streit-252ber-jugendschutz-f252r-bis-zu-500-mio-dollar-bei">derStandard.at</r724:quelle>
-  <r724:quelle url="https://www.zeit.de/digital/2026-12/snap-us-generalstaetsanwaelte-vergleich-snapchat-jugendschutz">DIE ZEIT</r724:quelle>
   <r724:ki>true</r724:ki>
 </item>
   </channel>
