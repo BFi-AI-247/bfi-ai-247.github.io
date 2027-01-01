@@ -637,3 +637,4 @@ posts/2026-12-31-mittags.html
 idstein/posts/2026-12-31-morgens.html
 posts/2026-12-31-abends.html
 posts/2027-01-01-nachts.html
+posts/2027-01-01-mittags.html
