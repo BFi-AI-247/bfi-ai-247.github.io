@@ -6,7 +6,14 @@
 <atom:link href="https://radar724.de/feed.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierter News-Blog. Automatisch recherchiert. Früh, mittags, abends — für alle. RSS-Feed der neuesten Ausgaben.</description>
 <language>de-de</language>
-        <lastBuildDate>Thu, 31 Dec 2026 23:06:44 +0100</lastBuildDate>
+        <lastBuildDate>Fri, 1 Jan 2027 06:12:29 +0100</lastBuildDate>
+<item>
+    <title>Ausgabe #420 — Deutschland feiert den Start ins Jahr 2027 — Neujahrskonzert mit neuem Dirigenten — Banken trauen dem DAX bis zu 28.800 Punkte zu</title>
+    <link>https://radar724.de/posts/2027-01-01-morgens.html</link>
+<guid isPermaLink="true">https://radar724.de/posts/2027-01-01-morgens.html</guid>
+<pubDate>Fri, 1 Jan 2027 06:12:29 +0100</pubDate>
+<description>Freitag, 1. Januar 2027 · Morgens · Rubriken: Weltgeschehen / Kultur &amp; Medien / Wirtschaft &amp; Finanzen · erstellt um 06:12 Uhr (Europe/Berlin)</description>
+</item>
 <item>
     <title>Ausgabe #419 — 2027 beginnt: Die Welt feiert den Jahreswechsel — Wall Street schließt das Jahr mit Verlustserie — Anthropic wehrt Hacker-Angriff ab</title>
     <link>https://radar724.de/posts/2027-01-01-nachts.html</link>
@@ -105,13 +112,5 @@
     <pubDate>Mon, 28 Dec 2026 18:07:00 +0100</pubDate>
 <description>Montag, 28. Dezember 2026 · Abends · Rubriken: Weltgeschehen / Wirtschaft &amp; Finanzen / Klima &amp; Umwelt · erstellt um 18:07 Uhr (Europe/Berlin)</description>
 </item>
-<item>
-    <title>Ausgabe #405 — USA greifen Militärziele im Hafen von Havanna an — Hasina scheitert an der Grenze — DAX trotzt der Kuba-Krise</title>
-    <link>https://radar724.de/posts/2026-12-28-mittags.html</link>
-<guid isPermaLink="true">https://radar724.de/posts/2026-12-28-mittags.html</guid>
-    <pubDate>Mon, 28 Dec 2026 12:27:00 +0100</pubDate>
-<description>Montag, 28. Dezember 2026 · Mittags · Rubriken: Weltgeschehen / Tech &amp; KI / Wirtschaft &amp; Finanzen · erstellt um 12:27 Uhr (Europe/Berlin)</description>
-</item>
-
   </channel>
 </rss>
