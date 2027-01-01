@@ -6,7 +6,102 @@
     <atom:link href="https://radar724.de/dossier/ukraine/feed.xml" rel="self" type="application/rss+xml" />
     <description>KI-generierte Dossier-Beiträge zum Ukraine-Krieg (RADAR 724).</description>
     <language>de-de</language>
-    <lastBuildDate>Thu, 31 Dec 2026 06:05:00 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 05:52:00 +0100</lastBuildDate>
+<item>
+    <title>Größter Gefangenenaustausch des Krieges abgeschlossen — insgesamt 3.404 Menschen frei</title>
+    <link>https://radar724.de/dossier/ukraine/posts/2027-01-01.html#artikel-1</link>
+    <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2027-01-01.html#artikel-1</guid>
+    <pubDate>Fri, 01 Jan 2027 05:52:00 +0100</pubDate>
+    <description>Die vorläufig letzte Phase des größten Gefangenenaustauschs seit Kriegsbeginn ist abgeschlossen: je 350 Gefangene wurden an der belarussisch-ukrainischen Grenze übergeben, insgesamt kamen mehr als 3.400 Soldaten frei. Eine Erweiterung um je 500 für Januar ist laut Kiew vereinbart, von Russland nicht bestätigt.</description>
+    <category>Front</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html" />
+    <r724:quelle url="https://kyivindependent.com/ukraine-brought-home-3-738-people-from-russian-captivity-in-2026-zelensky-says-in-new-years-address/" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>Waffenruhe mit Verstößen: Kiew meldet 3.940 Vorfälle — Moskau 420, je Partei-Angabe</title>
+    <link>https://radar724.de/dossier/ukraine/posts/2027-01-01.html#artikel-2</link>
+    <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2027-01-01.html#artikel-2</guid>
+    <pubDate>Fri, 01 Jan 2027 05:52:00 +0100</pubDate>
+    <description>Beide Seiten melden Verstöße der Neujahrs-Waffenruhe mit stark auseinanderlaufenden Zählungen: Der ukrainische Generalstab meldet 3.940 Vorfälle inklusive 3.142 Drohnenangriffen und drei getöteten Zivilisten, Moskau der Ukraine umgekehrt 420 Verstöße. In Charkiw wurde nach Behördenangaben ein 16-Jähriger getötet.</description>
+    <category>Front</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.kyivpost.com/post/94306" />
+    <r724:quelle url="https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html" />
+    <r724:quelle url="https://www.understandingwar.org/" />
+    <r724:quelle url="https://militaryland.net/" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>Territorialbilanz 2026: Ukraine meldet mehr als 1.200 zurückgewonnene Quadratkilometer</title>
+    <link>https://radar724.de/dossier/ukraine/posts/2027-01-01.html#artikel-3</link>
+    <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2027-01-01.html#artikel-3</guid>
+    <pubDate>Fri, 01 Jan 2027 05:52:00 +0100</pubDate>
+    <description>Der ukrainische Generalstab meldet für 2026 die Rückgewinnung von mehr als 1.200 Quadratkilometern Territorium — ausdrücklich eine Partei-Angabe Kiews. Eine unabhängige flächendeckende Überprüfung liegt im Datenfenster nicht vor.</description>
+    <category>Front</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://kyivindependent.com/ukraine-brought-home-3-738-people-from-russian-captivity-in-2026-zelensky-says-in-new-years-address/" />
+    <r724:quelle url="https://www.ukrinform.net/rubric-ato/4200726-ukraines-defense-forces-liberate-over-1200-km2-in-2026-general-staff.html" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>Massen-Stromausfälle zum Jahreswechsel: Notabschaltungen auch am Neujahrstag</title>
+    <link>https://radar724.de/dossier/ukraine/posts/2027-01-01.html#artikel-4</link>
+    <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2027-01-01.html#artikel-4</guid>
+    <pubDate>Fri, 01 Jan 2027 05:52:00 +0100</pubDate>
+    <description>Nach den russischen Angriffen auf die Energie-Infrastruktur vor der Waffenruhe gilt in weiten Teilen der Ukraine Notabschaltungen: Laut Ukrenergo gelten je nach Region zwischen anderthalb und vier Abschalt-Stufen, Reparaturen laufen weiter.</description>
+    <category>Luftangriffe</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://kyivindependent.com/ukrainians-endure-mass-power-outages-on-new-years-eve-after-russia-pounds-energy-infrastructure-ahead-of-ceasefire/" />
+    <r724:quelle url="https://tsn.ua/ukrayina/vidkliuchennia-svitla-1-sichnia-iakoiu-bude-sytuatsiia-v-ukrayini-v-pershyy-den-novoho-roku-hrafiky-3257323.html" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>Neujahrsbotschaft: Selenskyj meldet 3.738 Rückkehrer aus Gefangenschaft 2026 — Zaluzhnyi entlassen</title>
+    <link>https://radar724.de/dossier/ukraine/posts/2027-01-01.html#artikel-5</link>
+    <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2027-01-01.html#artikel-5</guid>
+    <pubDate>Fri, 01 Jan 2027 05:52:00 +0100</pubDate>
+    <description>In seiner Neujahrsansprache bilanziert Selenskyj 3.738 Ukrainer, die 2026 aus russischer Gefangenschaft heimkehrten. Zugleich wurde Ex-Oberbefehlshaber Valerii Zaluzhnyi per Dekret formell als Botschafter in Großbritannien entlassen.</description>
+    <category>Politik</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://kyivindependent.com/ukraine-brought-home-3-738-people-from-russian-captivity-in-2026-zelensky-says-in-new-years-address/" />
+    <r724:quelle url="https://kyivindependent.com/zelensky-formally-dismisses-zaluzhnyi-from-uk-ambassador-post/" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>NATO-Ostflanke: Estland warnt — Russland reaktiviert WWII-Luftfelder nahe der Grenze</title>
+    <link>https://radar724.de/dossier/ukraine/posts/2027-01-01.html#artikel-6</link>
+    <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2027-01-01.html#artikel-6</guid>
+    <pubDate>Fri, 01 Jan 2027 05:52:00 +0100</pubDate>
+    <description>Estlands Verteidigungsministerium warnt, Russland stelle mehrere sowjetische Luftfelder aus dem Zweiten Weltkrieg nahe der Grenze zu Estland wieder her — ein Indikator für die strategische Ausrichtung Moskaus jenseits des Ukraine-Krieges.</description>
+    <category>Politik</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://kyivindependent.com/russia-moves-to-restore-world-war-ii-era-airfields-near-estonian-border-minister-says/" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>Boykott im Musikverein: ukrainische und baltische Diplomaten verlassen das Neujahrskonzert</title>
+    <link>https://radar724.de/dossier/ukraine/posts/2027-01-01.html#artikel-7</link>
+    <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2027-01-01.html#artikel-7</guid>
+    <pubDate>Fri, 01 Jan 2027 05:52:00 +0100</pubDate>
+    <description>Ukrainische und baltische Diplomaten verließen das Neujahrskonzert der Wiener Philharmoniker aus Protest gegen die Teilnahme eines umstrittenen russischen Musikers.</description>
+    <category>Politik</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/kultur/musik/wien-neujahrskonzert-boykott-100.html" />
+    <r724:ki>true</r724:ki>
+  </item>
+<item>
+    <title>Verlustzahlen: heute ohne Ausgabe — keine neuen Oryx-Belege</title>
+    <link>https://radar724.de/dossier/ukraine/posts/2027-01-01.html#artikel-8</link>
+    <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2027-01-01.html#artikel-8</guid>
+    <pubDate>Fri, 01 Jan 2027 05:52:00 +0100</pubDate>
+    <description>Im heutigen Datenfenster sind bei Oryx keine neuen foto- oder videobelegten Verluste veröffentlicht worden; der Verlustzahlen-Block entfällt.</description>
+    <category>Verlustzahlen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.oryxspioenkop.com/" />
+    <r724:ki>true</r724:ki>
+  </item>
 <item>
     <title>48-Stunden-Waffenruhe zum Jahreswechsel in Kraft — zweite Feuerpause binnen einer Woche</title>
     <link>https://radar724.de/dossier/ukraine/posts/2026-12-31.html#artikel-1</link>
@@ -515,103 +610,6 @@
     <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
     <r724:quelle url="https://www.oryxspioenkop.com/">RADAR 724 Quellenliste Ukraine</r724:quelle>
     <r724:quelle url="https://www.mod.gov.ua/">RADAR 724 Quellenliste Ukraine</r724:quelle>
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Erste Feuerpause beendet — beide Parteien melden Verstöße, nächste Fenster im Januar</title>
-    <link>https://radar724.de/dossier/ukraine/posts/2026-12-26.html#artikel-1</link>
-    <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-26.html#artikel-1</guid>
-    <pubDate>Sat, 26 Dec 2026 06:35:10 +0100</pubDate>
-    <description>Die von den USA vermittelte 48-Stunden-Waffenruhe ist ausgelaufen; der Kreml lehnte eine Verlängerung ab. Dem ukrainischen Generalstab zufolge gab es 101 russische Angriffsversuche während der Pause, Russland meldete über 3.000 ukrainische Verstöße — beide Zahlen sind Partei-Angaben ohne unabhängige Bestätigung.</description>
-    <category>Front</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.rferl.org/a/russia-ukraine-ceasefire-finland-airspace-violation-nato/33927967.html">RADAR 724 Quellenliste Ukraine</r724:quelle>
-    <r724:quelle url="https://www.afp.com/en/russian-missiles-target-kyiv-after-christmas-truce-ends">RADAR 724 Quellenliste Ukraine</r724:quelle>
-    <r724:quelle url="https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-106.html">RADAR 724 Quellenliste Ukraine</r724:quelle>
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Cherson: Russischer Drohnenangriff mitten in der Feuerpause — ein Toter, mindestens fünf Verletzte</title>
-    <link>https://radar724.de/dossier/ukraine/posts/2026-12-26.html#artikel-2</link>
-    <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-26.html#artikel-2</guid>
-    <pubDate>Sat, 26 Dec 2026 06:35:10 +0100</pubDate>
-    <description>Noch vor Ende der Feuerpause hat ein russischer Drohnenangriff in der Oblast Cherson laut ukrainischen Behörden einen Menschen getötet und mindestens fünf weitere verletzt. Für den Weihnachtstag waren landesweit zwei Tote und zehn Verletzte gemeldet worden.</description>
-    <category>Front</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://kyivindependent.com/russian-drone-attack-injures-at-least-3-in-kherson-oblast-despite-ceasefire-offici">RADAR 724 Quellenliste Ukraine</r724:quelle>
-    <r724:quelle url="https://www.rferl.org/a/russia-ukraine-ceasefire-finland-airspace-violation-nato/33927967.html">RADAR 724 Quellenliste Ukraine</r724:quelle>
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Kiew unter Ballistik-Beschuss: Infrastruktur getroffen, tausende Haushalte ohne Heizung</title>
-    <link>https://radar724.de/dossier/ukraine/posts/2026-12-26.html#artikel-3</link>
-    <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-26.html#artikel-3</guid>
-    <pubDate>Sat, 26 Dec 2026 06:35:10 +0100</pubDate>
-    <description>Rund eine Stunde nach dem Ende der Waffenruhe meldete Kiews Bürgermeister Klitschko einen ballistischen Raketenangriff; getroffen wurde laut Stadtverwaltung eine Infrastruktur-Einrichtung. AFP berichtet, dass in Kiew bereits tausende Haushalte ohne Heizung auskommen müssen.</description>
-    <category>Luftangriffe</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.afp.com/en/russian-missiles-target-kyiv-after-christmas-truce-ends">RADAR 724 Quellenliste Ukraine</r724:quelle>
-    <r724:quelle url="https://1-e8259.azureedge.net/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor">RADAR 724 Quellenliste Ukraine</r724:quelle>
-    <r724:quelle url="https://news.sky.com/story/ukraine-war-latest-zelenskyy-backs-christmas-ceasefire-putin-agrees-12541713">RADAR 724 Quellenliste Ukraine</r724:quelle>
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Krim-Brücke: Autoverkehr für wenige Stunden freigegeben — Eisenbahn bleibt ausgesetzt</title>
-    <link>https://radar724.de/dossier/ukraine/posts/2026-12-26.html#artikel-4</link>
-    <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-26.html#artikel-4</guid>
-    <pubDate>Sat, 26 Dec 2026 06:35:10 +0100</pubDate>
-    <description>Die russischen Besatzungsbehörden haben die Krim-Brücke kurzzeitig für Autos geöffnet und die Freigabe nach Angaben aus dem besetzten Gebiet binnen Stunden wieder zurückgenommen; der Zugverkehr bleibt ausgesetzt. Die Angaben stammen von der Besatzungsverwaltung und sind nicht unabhängig bestätigt.</description>
-    <category>Luftangriffe</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://kyivindependent.com/russia-reopens-then-closes-crimean-bridge-to-car-traffic-within-hours/">RADAR 724 Quellenliste Ukraine</r724:quelle>
-    <r724:quelle url="https://www.dw.com/es/rusia-reabre-el-puente-de-crimea-bajo-un-esquema-temporal/a-80295015">RADAR 724 Quellenliste Ukraine</r724:quelle>
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Finnland: Abgefangenes Objekt war nach Regierungsangaben mit hoher Wahrscheinlichkeit eine Ch-101</title>
-    <link>https://radar724.de/dossier/ukraine/posts/2026-12-26.html#artikel-5</link>
-    <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-26.html#artikel-5</guid>
-    <pubDate>Sat, 26 Dec 2026 06:35:10 +0100</pubDate>
-    <description>Präsident Stubb bestätigte, dass es sich beim abgefangenen Objekt höchstwahrscheinlich um einen russischen Marschflugkörper vom Typ Ch-101 handelte. Zwei Tage später meldete die Regierung eine erneute Verletzung des finnischen Luftraums durch ein russisches Militärflugzeug.</description>
-    <category>Luftangriffe</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html">RADAR 724 Quellenliste Ukraine</r724:quelle>
-    <r724:quelle url="https://www.rferl.org/a/russia-ukraine-ceasefire-finland-airspace-violation-nato/33927967.html">RADAR 724 Quellenliste Ukraine</r724:quelle>
-    <r724:quelle url="https://kyivindependent.com/object-shot-down-in-finnish-airspace-highly-likely-russian-kh-101-cruise-missile-s">RADAR 724 Quellenliste Ukraine</r724:quelle>
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Trump: Die Ukraine brauche „verzweifelt“ Patriot-Systeme — keine Details zu Lieferungen</title>
-    <link>https://radar724.de/dossier/ukraine/posts/2026-12-26.html#artikel-6</link>
-    <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-26.html#artikel-6</guid>
-    <pubDate>Sat, 26 Dec 2026 06:35:10 +0100</pubDate>
-    <description>US-Präsident Trump hat laut Bloomberg erklärt, die Ukraine brauche dringend Patriot-Luftabwehrsysteme — ohne Stückzahlen oder Zeitplan. Eine formale Lieferentscheidung wurde nicht verkündet; die Aussage ist nicht unabhängig bestätigt.</description>
-    <category>Politik</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://kyivindependent.com/trump-says-ukraine-desperately-needs-patriot-missiles-bloomberg-reports-gives-no-d">RADAR 724 Quellenliste Ukraine</r724:quelle>
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Energieschutz vor Gericht: Ukrainische Ermittler decken Bestechungsschema auf</title>
-    <link>https://radar724.de/dossier/ukraine/posts/2026-12-26.html#artikel-7</link>
-    <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-26.html#artikel-7</guid>
-    <pubDate>Sat, 26 Dec 2026 06:35:10 +0100</pubDate>
-    <description>Ukrainische Strafverfolger haben nach eigenen Angaben ein Bestechungsschema im Umfeld des Schutzes von Energieinfrastruktur aufgedeckt. Der Fall ist brisant, weil Russland die Energieversorgung weiter angreift; die Vorwürfe sind nicht unabhängig überprüfbar.</description>
-    <category>Politik</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://kyivindependent.com/who-cares-it-wont-withstand-a-missile-ukraine-uncovers-alleged-corruption-in-energ">RADAR 724 Quellenliste Ukraine</r724:quelle>
-    <r724:ki>true</r724:ki>
-  </item>
-<item>
-    <title>Heute ohne Ausgabe — keine neuen Oryx-Belege</title>
-    <link>https://radar724.de/dossier/ukraine/posts/2026-12-26.html#artikel-8</link>
-    <guid isPermaLink="true">https://radar724.de/dossier/ukraine/posts/2026-12-26.html#artikel-8</guid>
-    <pubDate>Sat, 26 Dec 2026 06:35:10 +0100</pubDate>
-    <description>Im Datenfenster liegen keine neuen foto- oder videobewiesenen Verlustbelege nach Oryx-Standard vor. Die Generalstab-Angabe zu kumulierten russischen Verlusten (rund 1.704.626 Soldaten) ist als Partei-Claim aus Kiew gekennzeichnet und nicht unabhängig überprüfbar.</description>
-    <category>Verlustzahlen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.oryxspioenkop.com/">RADAR 724 Quellenliste Ukraine</r724:quelle>
-    <r724:quelle url="https://kyivindependent.com/general-staff-russia-has-lost-1-704-626-troops-in-ukraine-since-feb-24-2022/">RADAR 724 Quellenliste Ukraine</r724:quelle>
     <r724:ki>true</r724:ki>
   </item>
   </channel>
