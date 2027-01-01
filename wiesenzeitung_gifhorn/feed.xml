@@ -6,8 +6,83 @@
     <atom:link href="https://radar724.de/wiesenzeitung_gifhorn/feed.xml" rel="self" type="application/rss+xml" />
     <description>KI-generierte Lokalnachrichten für Gifhorn (Ableger von RADAR 247).</description>
     <language>de-de</language>
-    <lastBuildDate>Thu, 31 Dec 2026 06:16:04 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 05:29:00 +0100</lastBuildDate>
+                <item>
+      <title>Ruhiger Jahreswechsel: Keine neue Meldung der Polizeiinspektion nach der Silvesternacht</title>
+      <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2027-01-01-morgens.html#artikel-1</link>
+      <guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2027-01-01-morgens.html#artikel-1</guid>
+      <pubDate>Fri, 01 Jan 2027 05:29:00 +0100</pubDate>
+      <description>Nach der Silvesternacht hat die Polizeiinspektion Gifhorn bis zum Morgen keine neue Meldung veröffentlicht. Eine offizielle Einsatz-Bilanz lag noch nicht vor.</description>
+      <category>Meldung des Tages</category>
+      <category>Gifhorn</category>
+      <dc:creator>Wiesenzeitung Gifhorn Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.presseportal.de/blaulicht/nr/56517">Quelle</r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
         <item>
+      <title>Neujahrstag: Verwaltungen bleiben geschlossen, Abfall-Annahmestellen wieder regulär</title>
+      <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2027-01-01-morgens.html#artikel-2</link>
+      <guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2027-01-01-morgens.html#artikel-2</guid>
+      <pubDate>Fri, 01 Jan 2027 05:29:00 +0100</pubDate>
+      <description>Am Neujahrstag bleiben Rathäuser und Verwaltungen geschlossen. Die Sonderöffnungszeiten der Abfall-Annahmestellen sind beendet, die Papenteicher Bücherei öffnet erst am 7. Januar.</description>
+      <category>Aus dem Rathaus</category>
+      <category>Gifhorn</category>
+      <dc:creator>Wiesenzeitung Gifhorn Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.landkreis-gifhorn.de/Aktuelles/Pressemitteilungen/">Quelle</r724:quelle>
+      <r724:quelle url="https://www.papenteich.de/">Quelle</r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+        <item>
+      <title>A7: Neue Staugefahr zwischen Egestorf und Evendorf</title>
+      <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2027-01-01-morgens.html#artikel-3</link>
+      <guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2027-01-01-morgens.html#artikel-3</guid>
+      <pubDate>Fri, 01 Jan 2027 05:29:00 +0100</pubDate>
+      <description>Die VMZ Niedersachsen meldet zum Jahresauftakt eine neue Staugefahr auf der A7 zwischen Egestorf und Evendorf. Die Staugefahr auf der A2 bei Eilsleben besteht weiter.</description>
+      <category>Verkehr</category>
+      <category>Gifhorn</category>
+      <dc:creator>Wiesenzeitung Gifhorn Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.vmz-niedersachsen.de/niedersachsen/baustellen-aktuell/">Quelle</r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+        <item>
+      <title>Volkswagen: Erika Rasch übernimmt Personalarbeit der Marke</title>
+      <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2027-01-01-morgens.html#artikel-4</link>
+      <guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2027-01-01-morgens.html#artikel-4</guid>
+      <pubDate>Fri, 01 Jan 2027 05:29:00 +0100</pubDate>
+      <description>Konzernpersonalvorständin Erika Rasch wird zum 1. Januar 2027 zusätzlich Mitglied des Markenvorstands Volkswagen Pkw und führt die Personalarbeit von Konzern und Marke in Personalunion.</description>
+      <category>Wirtschaft</category>
+      <category>Gifhorn</category>
+      <dc:creator>Wiesenzeitung Gifhorn Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.volkswagen-group.com/de/pressemitteilungen">Quelle</r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+        <item>
+      <title>Neujahrstag: Kalender bleibt still</title>
+      <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2027-01-01-morgens.html#artikel-5</link>
+      <guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2027-01-01-morgens.html#artikel-5</guid>
+      <pubDate>Fri, 01 Jan 2027 05:29:00 +0100</pubDate>
+      <description>Am Neujahrstag verzeichnet der städtische Veranstaltungskalender keine öffentlichen Termine. Terminvereinbarungen mit den Ämtern laufen online.</description>
+      <category>Termine heute</category>
+      <category>Gifhorn</category>
+      <dc:creator>Wiesenzeitung Gifhorn Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.stadt-gifhorn.de/sv_gifhorn/Aktuell/Veranstaltungen/">Quelle</r724:quelle>
+      <r724:quelle url="https://www.papenteich.de/">Quelle</r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+        <item>
+      <title>Wochenend-Vorschau: Kalt, nass und stellenweise glatt</title>
+      <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2027-01-01-morgens.html#artikel-6</link>
+      <guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2027-01-01-morgens.html#artikel-6</guid>
+      <pubDate>Fri, 01 Jan 2027 05:29:00 +0100</pubDate>
+      <description>Am Samstag erwartet Gifhorn Regen und Schnee bei 3 Grad, in den Nächten Glättegefahr. Für die Rückreise sind A7 und A2 Staugefahren zu beachten.</description>
+      <category>Wochenend-Vorschau</category>
+      <category>Gifhorn</category>
+      <dc:creator>Wiesenzeitung Gifhorn Redaktion – KI-generiert</dc:creator>
+      <r724:quelle url="https://www.ndr.de/wetter?location=38518">Quelle</r724:quelle>
+      <r724:quelle url="https://www.vmz-niedersachsen.de/niedersachsen/baustellen-aktuell/">Quelle</r724:quelle>
+      <r724:ki>true</r724:ki>
+    </item>
+<item>
       <title>Silvester in Gifhorn: Mild und meist trocken ins neue Jahr — zum Neujahrstag steigt die Glättegefahr</title>
       <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-31-morgens.html#artikel-1</link>
       <guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-31-morgens.html#artikel-1</guid>
@@ -19,7 +94,7 @@
       <r724:quelle url="https://www.ndr.de/wetter?location=38518">Quelle</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+<item>
       <title>Update Silvester: Sonder-Öffnungszeiten der Abfall-Annahmestellen enden heute — ab Januar wieder regulär</title>
       <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-31-morgens.html#artikel-2</link>
       <guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-31-morgens.html#artikel-2</guid>
@@ -32,7 +107,7 @@
       <r724:quelle url="https://www.papenteich.de/">Quelle</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+<item>
       <title>Gifhorn: Polizei kontrolliert berauschten E-Scooter-Fahrer auf dem Calberlaher Damm</title>
       <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-31-morgens.html#artikel-3</link>
       <guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-31-morgens.html#artikel-3</guid>
@@ -44,7 +119,7 @@
       <r724:quelle url="https://www.presseportal.de/blaulicht/nr/56517">Quelle</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+<item>
       <title>Börsenjahr 2026 beendet: DAX schließt bei 26.585 Punkten mit Jahresplus von 8,5 Prozent</title>
       <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-31-morgens.html#artikel-4</link>
       <guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-31-morgens.html#artikel-4</guid>
@@ -58,7 +133,7 @@
       <r724:quelle url="https://de.finance.yahoo.com/quote/VOW3.DE/history/">Quelle</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
-    <item>
+<item>
       <title>Silvestertag: Veranstaltungskalender bleibt still — heute Abend Silvesterparty in Isenbüttel</title>
       <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-31-morgens.html#artikel-5</link>
       <guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-31-morgens.html#artikel-5</guid>
@@ -549,81 +624,6 @@
       <dc:creator>Wiesenzeitung Gifhorn Redaktion – KI-generiert</dc:creator>
       <r724:quelle url="https://www.papenteich.de/" >Quelle</r724:quelle>
       <r724:quelle url="https://www.gifhorn.de/" >Quelle</r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Update Festtage: Polizei erinnert an Feuerwerk-Regeln und Einbruchschutz</title>
-      <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-24-morgens.html#artikel-3</link>
-      <guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-24-morgens.html#artikel-3</guid>
-      <pubDate>Thu, 24 Dec 2026 05:27:02 +0100</pubDate>
-      <description>Die Polizeiinspektion Gifhorn veröffentlicht Hinweise zum Jahreswechsel — Empfehlungen zum Umgang mit Feuerwerk und zu Sicherungsmaßnahmen in der Winterzeit stehen im Mittelpunkt.</description>
-      <category>Blaulicht</category>
-      <category>Gifhorn</category>
-      <dc:creator>Wiesenzeitung Gifhorn Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.presseportal.de/blaulicht/nr/56517" >Quelle</r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>VMZ-Baustellenlage zu den Feiertagen: A2-Abschnitt bleibt im Blick</title>
-      <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-24-morgens.html#artikel-4</link>
-      <guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-24-morgens.html#artikel-4</guid>
-      <pubDate>Thu, 24 Dec 2026 05:27:02 +0100</pubDate>
-      <description>Die Baustellenliste des VMZ Niedersachsen listet für den Landkreis Gifhorn weiterhin den A2-Abschnitt zwischen Eilsleben und Rennau. Vor Feiertagsfahrten lohnt der Blick in die Übersicht.</description>
-      <category>Verkehr</category>
-      <category>Gifhorn</category>
-      <dc:creator>Wiesenzeitung Gifhorn Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.vmz-niedersachsen.de/" >Quelle</r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Heiligabend: Feiertag in Stadt und Kreis — Christvespern in den Gemeinden</title>
-      <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-24-morgens.html#artikel-5</link>
-      <guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-24-morgens.html#artikel-5</guid>
-      <pubDate>Thu, 24 Dec 2026 05:27:02 +0100</pubDate>
-      <description>Am Heiligabend weist der städtische Kalender keine Termine aus; der Weihnachtsmarkt ist beendet. Die Gemeinden des Kirchenkreises feiern Christvespern — in Isenbüttel lädt eine Silvesterparty am 31. Dezember.</description>
-      <category>Termine heute</category>
-      <category>Gifhorn</category>
-      <dc:creator>Wiesenzeitung Gifhorn Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.kirche-gifhorn.de/" >Quelle</r724:quelle>
-      <r724:quelle url="https://www.stadt-gifhorn.de/sv_gifhorn/Aktuell/Veranstaltungen/" >Quelle</r724:quelle>
-      <r724:quelle url="https://www.isenbuettel.de/" >Quelle</r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>2.500 Euro gegen Einsamkeit: Entenrennen-Erlöse für das Projekt „Gemeinsam statt einsam“</title>
-      <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-24-morgens.html#artikel-6</link>
-      <guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-24-morgens.html#artikel-6</guid>
-      <pubDate>Thu, 24 Dec 2026 05:27:02 +0100</pubDate>
-      <description>Der Kirchenkreis Gifhorn steckt 2.500 Euro aus den Erlösen des Entenrennens in das Projekt gegen Einsamkeit. Ein Thema, das gerade an Weihnachten schwer wiegt.</description>
-      <category>Vereine &amp; Ehrenamt</category>
-      <category>Gifhorn</category>
-      <dc:creator>Wiesenzeitung Gifhorn Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.kirche-gifhorn.de/" >Quelle</r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>InnoNetz Wasser: Landkreis und Partner entwickeln Strategien gegen die Wasserknappheit</title>
-      <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-23-morgens.html#artikel-1</link>
-      <guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-23-morgens.html#artikel-1</guid>
-      <pubDate>Wed, 23 Dec 2026 05:35:23 +0100</pubDate>
-      <description>Im Bündnis InnoNetz Wasser entwickeln Landwirtschaft, Wissenschaft, Wasserwirtschaft und Kommunen Strategien für den Wasserrückhalt in SüdOstNiedersachsen. Der Landkreis Gifhorn nennt konkrete Projektideen als nächsten Schritt.</description>
-      <category>Meldung des Tages</category>
-      <category>Gifhorn</category>
-      <dc:creator>Wiesenzeitung Gifhorn Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.landkreis-gifhorn.de/Aktuelles/Pressemitteilungen/">Quelle</r724:quelle>
-      <r724:ki>true</r724:ki>
-    </item>
-<item>
-      <title>Update Feiertags-Service: Rathäuser, Bücherei und Entsorgung über die Festtage</title>
-      <link>https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-23-morgens.html#artikel-2</link>
-      <guid isPermaLink="true">https://radar724.de/wiesenzeitung_gifhorn/posts/2026-12-23-morgens.html#artikel-2</guid>
-      <pubDate>Wed, 23 Dec 2026 05:35:23 +0100</pubDate>
-      <description>Ab Heiligabend ist das Papenteicher Rathaus geschlossen, die Bücherei bleibt bis zum 7. Januar zu. Der Landkreis hat die Öffnungszeiten der Abfall-Annahmestellen zum Jahreswechsel angepasst.</description>
-      <category>Aus dem Rathaus</category>
-      <category>Gifhorn</category>
-      <dc:creator>Wiesenzeitung Gifhorn Redaktion – KI-generiert</dc:creator>
-      <r724:quelle url="https://www.papenteich.de/">Quelle</r724:quelle>
-      <r724:quelle url="https://www.landkreis-gifhorn.de/Aktuelles/Pressemitteilungen/">Quelle</r724:quelle>
       <r724:ki>true</r724:ki>
     </item>
   </channel>
