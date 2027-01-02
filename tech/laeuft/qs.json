@@ -3,6 +3,12 @@
   "job": "QS",
   "laeufe": [
     {
+      "datum": "2027-01-02",
+      "ist_start": "2027-01-02T03:13:45+01:00",
+      "dauer_min": 8,
+      "status": "ok"
+    },
+    {
       "datum": "2027-01-01",
       "ist_start": "2027-01-01T02:41:46+01:00",
       "dauer_min": 7,
