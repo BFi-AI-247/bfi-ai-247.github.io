@@ -1,15 +1,15 @@
 {
   "format": "wiesenzeitung",
-  "ausgabe": "Morgenausgabe #99",
-  "titel": "Wiesenzeitung Gifhorn — Morgenausgabe #99",
-  "link": "posts/2027-01-01-morgens.html",
+  "ausgabe": "Morgenausgabe #100",
+  "titel": "Wiesenzeitung Gifhorn — Morgenausgabe #100",
+  "link": "posts/2027-01-02-morgens.html",
   "kicker": [
-    "Neujahr: Ruhiger Jahreswechsel",
-    "A7: Neue Staugefahr bei Egestorf",
-    "VW: Rasch-Regie ab heute",
-    "Wochenende: Kalt und zeitweise glatt"
+    "Jahresstart: Polizei meldet neue Vorgänge",
+    "Gas und Strom: Preise steigen 2027",
+    "Audi-Werk Georgia beschlossen",
+    "Kalt: Glätte am Wochenende"
   ],
-  "datum": "2027-01-01",
-  "uhrzeit": "05:29",
+  "datum": "2027-01-02",
+  "uhrzeit": "05:17",
   "fertig_um": "07:00"
 }
