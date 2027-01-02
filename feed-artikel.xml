@@ -6,8 +6,99 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-                <lastBuildDate>Sat, 2 Jan 2027 06:33:54 +0100</lastBuildDate>
-  <item>
+                <lastBuildDate>Sat, 2 Jan 2027 12:25:28 +0100</lastBuildDate>
+    <item>
+    <title>Artikel 1 der Ausgabe #425: Update: Iran kündigt „vernichtende Antwort“ an — Raketen auf Israel und Golfstaaten, Netz weitgehend gekappt</title>
+    <link>https://radar724.de/posts/2027-01-02-mittags.html#artikel-1</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2027-01-02-mittags.html#artikel-1</guid>
+    <pubDate>Sat, 2 Jan 2027 12:25:28 +0100</pubDate>
+    <description>Nach dem gemeinsamen Angriff von USA und Israel kündigt Iran Vergeltung an; Raketen wurden auf Israel und Golfstaaten abgefeuert, das iranische Internet ist weitgehend gekappt.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html">tagesschau</r724:quelle>
+    <r724:quelle url="https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials">Al Jazeera</r724:quelle>
+    <r724:quelle url="https://www.zdfheute.de/politik/ausland/iran-explosion-teheran-maschhad-usa-israel-100.html">ZDFheute</r724:quelle>
+    <r724:ki>true</r724:ki>
+  </item>  <item>
+    <title>Artikel 2 der Ausgabe #425: Update: Nach dem Ablauf: Russland schickt wieder Kampfdrohnen gegen ukrainische Städte</title>
+    <link>https://radar724.de/posts/2027-01-02-mittags.html#artikel-2</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2027-01-02-mittags.html#artikel-2</guid>
+    <pubDate>Sat, 2 Jan 2027 12:25:28 +0100</pubDate>
+    <description>Kurz nach dem Ende der Neujahrs-Waffenruhe hat Russland wieder Kampfdrohnen gegen ukrainische Städte gestartet; die nächste Feuerpause ist für das orthodoxe Weihnachten angekündigt.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-164.html">tagesschau</r724:quelle>
+    <r724:quelle url="https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-die-neujahrs-waffenruhe-ist-offiziell-beendet">SRF</r724:quelle>
+    <r724:ki>true</r724:ki>
+  </item>  <item>
+    <title>Artikel 3 der Ausgabe #425: Regionale Ausweitung: Israels Armee trifft Hunderte Ziele — auch Atomanlage Fordo</title>
+    <link>https://radar724.de/posts/2027-01-02-mittags.html#artikel-3</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2027-01-02-mittags.html#artikel-3</guid>
+    <pubDate>Sat, 2 Jan 2027 12:25:28 +0100</pubDate>
+    <description>Israels Armee traf nach eigenen Angaben Hunderte militärische Ziele im Iran, darunter die Atomanlage Fordo; im Irak griffen Milizen Ziele in Bagdad und Erbil an.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.zdfheute.de/politik/ausland/iran-explosion-teheran-maschhad-usa-israel-100.html">ZDFheute</r724:quelle>
+    <r724:quelle url="https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials">Al Jazeera</r724:quelle>
+    <r724:ki>true</r724:ki>
+  </item>  <item>
+    <title>Artikel 4 der Ausgabe #425: Analysten sehen Öl wieder auf Kurs Richtung 100 Dollar — WTI im Wochenendhandel knapp acht Prozent höher</title>
+    <link>https://radar724.de/posts/2027-01-02-mittags.html#artikel-4</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2027-01-02-mittags.html#artikel-4</guid>
+    <pubDate>Sat, 2 Jan 2027 12:25:28 +0100</pubDate>
+    <description>WTI legte im Wochenendhandel um fast acht Prozent zu; Analysten sehen Öl nach dem Angriff auf Iran wieder auf Kurs Richtung 100 Dollar.</description>
+    <category>Wirtschaft &amp; Finanzen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html">CNBC</r724:quelle>
+    <r724:quelle url="https://financefeeds.com/de/oelpreis-heute-brent-90-33-iran-angriffe-vor-wiedereroeffnung/">FinanceFeeds</r724:quelle>
+    <r724:ki>true</r724:ki>
+  </item>  <item>
+    <title>Artikel 5 der Ausgabe #425: Euro startet schwach ins Jahr: „KI-Dollar“ drückt — Parität wird diskutiert</title>
+    <link>https://radar724.de/posts/2027-01-02-mittags.html#artikel-5</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2027-01-02-mittags.html#artikel-5</guid>
+    <pubDate>Sat, 2 Jan 2027 12:25:28 +0100</pubDate>
+    <description>Der Euro startet mit rund 1,0550 Dollar schwach ins Jahr; 2026 war sein schwächstes Jahr seit 2015, die Paritätsdiskussion kehrt zurück.</description>
+    <category>Wirtschaft &amp; Finanzen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://de.euronews.com/2026/12/26/ai-dollar-setzt-euro-unter-druck-droht-2027-wieder-paritat">Euronews</r724:quelle>
+    <r724:quelle url="https://tradingeconomics.com/euro-area/currency">Trading Economics</r724:quelle>
+    <r724:ki>true</r724:ki>
+  </item>  <item>
+    <title>Artikel 6 der Ausgabe #425: River-1-Base: Offenes KI-Modell mit 2,66 Billionen Parametern veröffentlicht</title>
+    <link>https://radar724.de/posts/2027-01-02-mittags.html#artikel-6</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2027-01-02-mittags.html#artikel-6</guid>
+    <pubDate>Sat, 2 Jan 2027 12:25:28 +0100</pubDate>
+    <description>Ein vierköpfiges Team veröffentlicht die Gewichte von River-1-Base mit 2,66 Billionen Parametern; der Download umfasst 5,32 Terabyte.</description>
+    <category>Tech &amp; KI</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://aitoolsrecap.com/ai-news-today">AI Tools Recap</r724:quelle>
+    <r724:quelle url="https://theaicook.com/ai-news-today.html">The AI Cook</r724:quelle>
+    <r724:ki>true</r724:ki>
+  </item>  <item>
+    <title>Artikel 7 der Ausgabe #425: OpenAI räumt ein: ChatGPT-Desktop-App übertrug lokalen Code trotz deaktivierter Datenfreigabe</title>
+    <link>https://radar724.de/posts/2027-01-02-mittags.html#artikel-7</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2027-01-02-mittags.html#artikel-7</guid>
+    <pubDate>Sat, 2 Jan 2027 12:25:28 +0100</pubDate>
+    <description>OpenAI räumt ein, dass die ChatGPT-Desktop-App lokalen Code übertrug, obwohl die Datenfreigabe deaktiviert war; die Funktion ist abgeschaltet.</description>
+    <category>Tech &amp; KI</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://block-builders.de/anthropic-und-openai-unter-datenschutzdruck-grok-5-startet-als-beta-block-builders-ai-briefing/">Block-Builders</r724:quelle>
+    <r724:quelle url="https://theaicook.com/ai-news-today.html">The AI Cook</r724:quelle>
+    <r724:quelle url="https://aibriefing.dev/">AI Briefing</r724:quelle>
+    <r724:ki>true</r724:ki>
+  </item>  <item>
+    <title>Artikel 8 der Ausgabe #425: Update: Anthropic wegen versteckter Geräteprüfung verklagt</title>
+    <link>https://radar724.de/posts/2027-01-02-mittags.html#artikel-8</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2027-01-02-mittags.html#artikel-8</guid>
+    <pubDate>Sat, 2 Jan 2027 12:25:28 +0100</pubDate>
+    <description>Nach dem Sift-Eingeständnis sind zwei Klagen gegen Anthropic eingereicht; Gegenstand ist die versteckte Geräteprüfung Umber Finch.</description>
+    <category>Tech &amp; KI</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://block-builders.de/anthropic-und-openai-unter-datenschutzdruck-grok-5-startet-als-beta-block-builders-ai-briefing/">Block-Builders</r724:quelle>
+    <r724:quelle url="https://aibriefing.dev/">AI Briefing</r724:quelle>
+    <r724:quelle url="https://aitoolsrecap.com/ai-news-today">AI Tools Recap</r724:quelle>
+    <r724:ki>true</r724:ki>
+  </item><item>
     <title>Artikel 1 der Ausgabe #424: USA und Israel greifen Iran an — Raketen, Drohnen und eine Superbombe</title>
     <link>https://radar724.de/posts/2027-01-02-morgens.html#artikel-1</link>
     <guid isPermaLink="true">https://radar724.de/posts/2027-01-02-morgens.html#artikel-1</guid>
@@ -19,8 +110,7 @@
     <r724:quelle url="https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"></r724:quelle>
     <r724:quelle url="https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation"></r724:quelle>
     <r724:ki>true</r724:ki>
-  </item>
-  <item>
+  </item><item>
     <title>Artikel 2 der Ausgabe #424: Update: Neujahrs-Waffenruhe in der Ukraine offiziell beendet</title>
     <link>https://radar724.de/posts/2027-01-02-morgens.html#artikel-2</link>
     <guid isPermaLink="true">https://radar724.de/posts/2027-01-02-morgens.html#artikel-2</guid>
@@ -31,8 +121,7 @@
     <r724:quelle url="https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-164.html"></r724:quelle>
     <r724:quelle url="https://www.mdr.de/nachrichten/welt/osteuropa/politik/russland-krieg-kiew-raketenalarm-waffenruhe-jahreswechsel,ukraine-news-kw-53-100.html"></r724:quelle>
     <r724:ki>true</r724:ki>
-  </item>
-  <item>
+  </item><item>
     <title>Artikel 3 der Ausgabe #424: Silvesterbilanz: Zwei Tote durch selbstgebaute Pyrotechnik, Angriffe auf Einsatzkräfte</title>
     <link>https://radar724.de/posts/2027-01-02-morgens.html#artikel-3</link>
     <guid isPermaLink="true">https://radar724.de/posts/2027-01-02-morgens.html#artikel-3</guid>
@@ -44,8 +133,7 @@
     <r724:quelle url="https://www.br.de/nachrichten/deutschland-welt/tote-und-verletzte-in-der-silvesternacht-in-deutschland,V71dZ7X"></r724:quelle>
     <r724:quelle url="https://www.mdr.de/nachrichten/deutschland/panorama/nacht-bilanz-angriffe-verletzte-tote-polizei,silvester-448.html"></r724:quelle>
     <r724:ki>true</r724:ki>
-  </item>
-  <item>
+  </item><item>
     <title>Artikel 4 der Ausgabe #424: Selenskyj kündigt erste schwedische Gripen-Kampfjets für Februar an</title>
     <link>https://radar724.de/posts/2027-01-02-morgens.html#artikel-4</link>
     <guid isPermaLink="true">https://radar724.de/posts/2027-01-02-morgens.html#artikel-4</guid>
@@ -57,8 +145,7 @@
     <r724:quelle url="https://www.berliner-zeitung.de/article/ukraine-selenskyj-schweden-gripen-kampfjets-februar-f16-10749806"></r724:quelle>
     <r724:quelle url="https://www.ad-hoc-news.de/ausland/ukraine-erhaelt-im-februar-erste-gripen-kampfjets-aus-schweden/70716113"></r724:quelle>
     <r724:ki>true</r724:ki>
-  </item>
-  <item>
+  </item><item>
     <title>Artikel 5 der Ausgabe #424: Anthropic räumt ein: Claude schickte jahrelang Chattitel und Standortdaten an Betrugsdienst Sift</title>
     <link>https://radar724.de/posts/2027-01-02-morgens.html#artikel-5</link>
     <guid isPermaLink="true">https://radar724.de/posts/2027-01-02-morgens.html#artikel-5</guid>
@@ -70,8 +157,7 @@
     <r724:quelle url="https://de.qz.com/anthropic-apologizes-claude-chat-titles-location-data-sift-010127"></r724:quelle>
     <r724:quelle url="https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy"></r724:quelle>
     <r724:ki>true</r724:ki>
-  </item>
-  <item>
+  </item><item>
     <title>Artikel 6 der Ausgabe #424: Datenleck bei KI-Rekorder Plaud: Unbefugter hatte Zugriff auf Aufnahmen und Transkripte</title>
     <link>https://radar724.de/posts/2027-01-02-morgens.html#artikel-6</link>
     <guid isPermaLink="true">https://radar724.de/posts/2027-01-02-morgens.html#artikel-6</guid>
@@ -83,8 +169,7 @@
     <r724:quelle url="https://thenextweb.com/news/plaud-breach-recordings-transcripts-ai-summaries-accessed"></r724:quelle>
     <r724:quelle url="https://www.channelnewsasia.com/singapore/plaud-ai-start-up-cybersecurity-incident-6745676"></r724:quelle>
     <r724:ki>true</r724:ki>
-  </item>
-  <item>
+  </item><item>
     <title>Artikel 7 der Ausgabe #424: Seit Neujahr: EU verbietet Importe russischen Flüssiggases vollständig</title>
     <link>https://radar724.de/posts/2027-01-02-morgens.html#artikel-7</link>
     <guid isPermaLink="true">https://radar724.de/posts/2027-01-02-morgens.html#artikel-7</guid>
@@ -96,8 +181,7 @@
     <r724:quelle url="https://www.tagesschau.de/ausland/europa/fluessiggas-eu-russland-100.html"></r724:quelle>
     <r724:quelle url="https://europa.rlp.de/service/presse/detail/endgueltige-annahme-des-eu-verbots-russischer-gaseinfuhren"></r724:quelle>
     <r724:ki>true</r724:ki>
-  </item>
-  <item>
+  </item><item>
     <title>Artikel 8 der Ausgabe #424: Energie 2027: CO₂-Preis bleibt hoch, Dämm-Bonus kommt, Heizungszuschüsse sinken</title>
     <link>https://radar724.de/posts/2027-01-02-morgens.html#artikel-8</link>
     <guid isPermaLink="true">https://radar724.de/posts/2027-01-02-morgens.html#artikel-8</guid>
@@ -107,8 +191,7 @@
     <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
     <r724:quelle url="https://www.verbraucherzentrale.sh/pressemitteilungen/was-aendert-sich-2027-bei-heizkosten-foerderung-und-solarstrom-127940"></r724:quelle>
     <r724:ki>true</r724:ki>
-  </item>
-    <item>
+  </item><item>
     <title>Artikel 1 der Ausgabe #423: Sturmtief Éric — 550.000 Haushalte ohne Strom, rote Warnstufe, Zug nach Deutschland</title>
     <link>https://radar724.de/posts/2027-01-01-nachts-2.html#artikel-1</link>
     <guid isPermaLink="true">https://radar724.de/posts/2027-01-01-nachts-2.html#artikel-1</guid>
@@ -118,8 +201,7 @@
     <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
   
     <r724:ki>true</r724:ki>
-  </item>
-    <item>
+  </item><item>
     <title>Artikel 2 der Ausgabe #423: Brüchige Feuerpause — Kiew meldet sechs Tote trotz Waffenruhe</title>
     <link>https://radar724.de/posts/2027-01-01-nachts-2.html#artikel-2</link>
     <guid isPermaLink="true">https://radar724.de/posts/2027-01-01-nachts-2.html#artikel-2</guid>
@@ -129,8 +211,7 @@
     <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
   
     <r724:ki>true</r724:ki>
-  </item>
-    <item>
+  </item><item>
     <title>Artikel 3 der Ausgabe #423: Kalifornien: Rose Parade erstmals seit 138 Jahren wegen Sturm verschoben</title>
     <link>https://radar724.de/posts/2027-01-01-nachts-2.html#artikel-3</link>
     <guid isPermaLink="true">https://radar724.de/posts/2027-01-01-nachts-2.html#artikel-3</guid>
@@ -140,8 +221,7 @@
     <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
   
     <r724:ki>true</r724:ki>
-  </item>
-    <item>
+  </item><item>
     <title>Artikel 4 der Ausgabe #423: Grok 5 im unabhängigen Test — Spitzengruppe erreicht, aber hinter Claude</title>
     <link>https://radar724.de/posts/2027-01-01-nachts-2.html#artikel-4</link>
     <guid isPermaLink="true">https://radar724.de/posts/2027-01-01-nachts-2.html#artikel-4</guid>
@@ -151,8 +231,7 @@
     <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
   
     <r724:ki>true</r724:ki>
-  </item>
-    <item>
+  </item><item>
     <title>Artikel 5 der Ausgabe #423: Metas KI-Chef Wang entschuldigt sich für abfällige Äußerungen auf Tonaufnahme</title>
     <link>https://radar724.de/posts/2027-01-01-nachts-2.html#artikel-5</link>
     <guid isPermaLink="true">https://radar724.de/posts/2027-01-01-nachts-2.html#artikel-5</guid>
@@ -162,8 +241,7 @@
     <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
   
     <r724:ki>true</r724:ki>
-  </item>
-    <item>
+  </item><item>
     <title>Artikel 6 der Ausgabe #423: US-Exportkontrollen für KI-Chips sind in Kraft getreten</title>
     <link>https://radar724.de/posts/2027-01-01-nachts-2.html#artikel-6</link>
     <guid isPermaLink="true">https://radar724.de/posts/2027-01-01-nachts-2.html#artikel-6</guid>
@@ -173,8 +251,7 @@
     <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
   
     <r724:ki>true</r724:ki>
-  </item>
-    <item>
+  </item><item>
     <title>Artikel 7 der Ausgabe #423: Golden Globes: «The Odyssey» führt das Feld an — Verleihung am 10. Januar</title>
     <link>https://radar724.de/posts/2027-01-01-nachts-2.html#artikel-7</link>
     <guid isPermaLink="true">https://radar724.de/posts/2027-01-01-nachts-2.html#artikel-7</guid>
@@ -184,8 +261,7 @@
     <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
   
     <r724:ki>true</r724:ki>
-  </item>
-    <item>
+  </item><item>
     <title>Artikel 8 der Ausgabe #423: Netflix startet ins neue Jahr mit Pattinson-Thriller und Serien-Rückkehrern</title>
     <link>https://radar724.de/posts/2027-01-01-nachts-2.html#artikel-8</link>
     <guid isPermaLink="true">https://radar724.de/posts/2027-01-01-nachts-2.html#artikel-8</guid>
@@ -195,8 +271,7 @@
     <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
   
     <r724:ki>true</r724:ki>
-  </item>
-<item>
+  </item><item>
     <title>Artikel 1 der Ausgabe #422: Sturm Éric fegt über Frankreich: 52.000 Haushalte ohne Strom</title>
     <link>https://radar724.de/posts/2027-01-01-abends.html#artikel-1</link>
     <guid isPermaLink="true">https://radar724.de/posts/2027-01-01-abends.html#artikel-1</guid>
@@ -475,98 +550,5 @@
     <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
     <r724:quelle url="https://www.vatican.va/content/leo-xiv/de/messages/peace/documents/20261208-messaggio-pace.html">Heiliger Stuhl</r724:quelle>
     <r724:ki>true</r724:ki>
-  </item><item>
-    <title>Update: Größter Gefangenenaustausch des Ukraine-Kriegs abgeschlossen — Waffenruhe hält weitgehend</title>
-    <link>https://radar724.de/posts/2027-01-01-nachts.html#artikel-3</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2027-01-01-nachts.html#artikel-3</guid>
-    <pubDate>Thu, 31 Dec 2026 23:06:44 +0100</pubDate>
-    <description>Der Austausch von 1.400 Kriegsgefangenen zwischen Russland und der Ukraine ist abgeschlossen; je 700 Menschen kehrten an zwei Tagen heim. Die 48-stündige Waffenruhe wurde weitgehend eingehalten.</description>
-    <category>Weltgeschehen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.watson.ch/international/russland/118913351-die-waffen-ruhen-in-der-ukraine-das-wichtigste-in-5-punkten">watson</r724:quelle>
-    <r724:quelle url="https://www.zdfheute.de/politik/ausland/feuerpause-ukraine-krieg-russland-100.html">ZDFheute</r724:quelle>
-    <r724:quelle url="https://www.zeit.de/news/2026-12/31/zweite-feuerpause-im-ukraine-krieg-laeuft">DIE ZEIT</r724:quelle>
-    <r724:ki>true</r724:ki>
-  </item><item>
-    <title>Update: Wall Street beendet 2026 mit Verlustserie — S&amp;P 500 schließt das Jahr mit 6,1 Prozent Plus</title>
-    <link>https://radar724.de/posts/2027-01-01-nachts.html#artikel-4</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2027-01-01-nachts.html#artikel-4</guid>
-    <pubDate>Thu, 31 Dec 2026 23:06:44 +0100</pubDate>
-    <description>Der S&amp;P 500 fiel am letzten Handelstag um 0,9 Prozent auf 7.265,61 Punkte — vierter Verlusttag und vierter Verlustmonat in Folge. Für das Gesamtjahr bleibt ein Plus von 6,1 Prozent, der schwächste Zuwachs seit 2022.</description>
-    <category>Wirtschaft &amp; Finanzen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html">CNBC</r724:quelle>
-    <r724:quelle url="https://apnews.com/article/stock-markets-holiday-rates-inflation-jobs-98875c4d203d516faf7cc4cf894e86a2">AP News</r724:quelle>
-    <r724:quelle url="https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-31-214941736.html">Yahoo Finance</r724:quelle>
-    <r724:ki>true</r724:ki>
-  </item><item>
-    <title>Gold und Silber erholen sich zum Jahresausklang — größter Jahresverlust seit 2013 bleibt</title>
-    <link>https://radar724.de/posts/2027-01-01-nachts.html#artikel-5</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2027-01-01-nachts.html#artikel-5</guid>
-    <pubDate>Thu, 31 Dec 2026 23:06:44 +0100</pubDate>
-    <description>Die Feinunze Gold kostete am Silvestertag zuletzt rund 3.571 US-Dollar, etwa 1,4 Prozent im Plus. Über zwölf Monate bleibt ein Minus von rund 17 Prozent — der größte Jahresverlust seit 2013.</description>
-    <category>Wirtschaft &amp; Finanzen</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.goldreporter.de/goldpreis-silberpreis-jahresausklang-2026/marktbericht-gold/264180/">GOLDREPORTER</r724:quelle>
-    <r724:quelle url="https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-31-110923931.html">Yahoo Finance</r724:quelle>
-    <r724:ki>true</r724:ki>
-  </item><item>
-    <title>Update: Anthropic-Chef meldet abgewehrte Angriffe nach Google-Code-Diebstahl</title>
-    <link>https://radar724.de/posts/2027-01-01-nachts.html#artikel-6</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2027-01-01-nachts.html#artikel-6</guid>
-    <pubDate>Thu, 31 Dec 2026 23:06:44 +0100</pubDate>
-    <description>Dario Amodei sagt, seine Firma habe die Angriffsversuche der Woche abgewehrt — warnt aber, dass Abwehr oft auch Glück ist. Google hatte zuvor den Diebstahl von Code zweier Gemini-Modelle eingeräumt.</description>
-    <category>Tech &amp; KI</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.euronews.com/2026/12/31/anthropic-blocks-attempted-cyberattack-following-google-ai-code-theft">Euronews</r724:quelle>
-    <r724:quelle url="https://www.tokenstimes.com/en/article/anthropic-says-it-blocked-a-hack-attempt-a-day-after-google-reported-ai-code">Token Times</r724:quelle>
-    <r724:quelle url="https://www.france24.com/en/live-news/20261231-anthropic-ceo-says-hack-prevented-days-after-google-code-stolen">France 24</r724:quelle>
-    <r724:ki>true</r724:ki>
-  </item><item>
-    <title>Kalifornien schärft KI-Regeln zum Neujahrstag: Neue Standards für Chatbots und Entscheidungs-Software</title>
-    <link>https://radar724.de/posts/2027-01-01-nachts.html#artikel-7</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2027-01-01-nachts.html#artikel-7</guid>
-    <pubDate>Thu, 31 Dec 2026 23:06:44 +0100</pubDate>
-    <description>Zum 1. Januar 2027 treten in Kalifornien ADMT-Standards und ein Chatbot-Gesetz in Kraft: KI-Kontakte müssen gekennzeichnet werden, menschlicher Kundenservice muss erreichbar sein.</description>
-    <category>Tech &amp; KI</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.alston.com/en/insights/publications/2026/12/ai-automated-decision-making-chatbot-regulations">Alston &amp; Bird</r724:quelle>
-    <r724:quelle url="https://natlawreview.com/article/californias-new-chatbot-law-requires-human-customer-service-access">National Law Review</r724:quelle>
-    <r724:quelle url="https://www.ailawsbystate.com/law/CA/ab1609-customer-service-chatbots">AI Laws by State</r724:quelle>
-    <r724:ki>true</r724:ki>
-  </item><item>
-    <title>Jahresrückblick Handys: 2026 war ein starkes Smartphone-Jahr — der Testsieg ging an einen Außenseiter</title>
-    <link>https://radar724.de/posts/2027-01-01-nachts.html#artikel-8</link>
-    <guid isPermaLink="true">https://radar724.de/posts/2027-01-01-nachts.html#artikel-8</guid>
-    <pubDate>Thu, 31 Dec 2026 23:06:44 +0100</pubDate>
-    <description>CHIP zieht Bilanz: Neue Formfaktoren, Robo-Kameras und Zusatzdisplays machten 2026 zum starken Handyjahr — der große Test-Sieg ging überraschend an einen Außenseiter.</description>
-    <category>Tech &amp; KI</category>
-    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-    <r724:quelle url="https://www.chip.de/news/handy/von-wegen-stillstand-war-2026-wieder-ein-starkes-jahr-fuer-smartphones_fd7b6541-cf75-4464-9956-cb086370f7f1.html">CHIP</r724:quelle>
-    <r724:ki>true</r724:ki>
-  </item><item>
-  <title>Ölpreis springt um mehr als fünf Prozent — Bericht: Trump prüft neue Iran-Angriffe</title>
-  <link>https://radar724.de/posts/2026-12-31-abends.html#artikel-1</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-31-abends.html#artikel-1</guid>
-  <pubDate>Thu, 31 Dec 2026 18:15:09 +0100</pubDate>
-  <description>Brent legte am letzten Handelstag des Jahres um über fünf Prozent auf knapp 90 Dollar zu. Auslöser ist ein NYT-Bericht über geprüfte neue US-Angriffe auf den Iran; für das Gesamtjahr verbucht Brent rund 46 Prozent Plus.</description>
-  <category>Wirtschaft &amp; Finanzen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.euronews.com/2026/12/31/oil-prices-jump-more-than-5-as-crude-heads-for-biggest-annual-gain-in-five-years">Euronews</r724:quelle>
-  <r724:quelle url="https://energynow.com/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026/">EnergyNow</r724:quelle>
-  <r724:quelle url="https://de.qz.com/brent-crude-rises-near-89-trump-weighs-iran-strikes-123126">QZ Germany</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item><item>
-  <title>Update: Größter Gefangenenaustausch des Ukraine-Kriegs abgeschlossen</title>
-  <link>https://radar724.de/posts/2026-12-31-abends.html#artikel-2</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-31-abends.html#artikel-2</guid>
-  <pubDate>Thu, 31 Dec 2026 18:15:09 +0100</pubDate>
-  <description>Zum Jahreswechsel kehrten 700 ukrainische Kriegsgefangene innerhalb von zwei Tagen heim — die letzte Etappe des 78. Austauschs. Die Waffenruhe hält aber nur teilweise: In Charkiw wurde ein Kind bei einem Drohnenangriff getötet.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/ausland/europa/ukraine-silvester-waffenruhe-kriegsgefangene-100.html">tagesschau</r724:quelle>
-  <r724:quelle url="https://de.euronews.com/2026/12/31/neujahr-ukraine-russland-kriegsgefangene">Euronews</r724:quelle>
-  <r724:quelle url="https://www.zdfheute.de/politik/ausland/feuerpause-ukraine-krieg-russland-100.html">zdfheute</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item>  </channel>
+  </item>  </channel>
 </rss>
