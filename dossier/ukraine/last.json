@@ -1,15 +1,15 @@
 {
   "format": "dossier_ukraine",
-  "ausgabe": "Ukraine #95",
-  "titel": "Dossier Ukraine-Krieg — 01.01.2027",
-  "link": "posts/2027-01-01.html",
+  "ausgabe": "Ukraine #96",
+  "titel": "Dossier Ukraine-Krieg — 02.01.2027",
+  "link": "posts/2027-01-02.html",
   "kicker": [
-    "Größter Gefangenenaustausch des Krieges abgeschlossen — mehr als 3.400 Soldaten frei",
-    "Waffenruhe mit Verstößen: Kiew meldet 3.940 Vorfälle — Moskau 420, je Partei-Angabe",
-    "Neujahrsbotschaft: Selenskyj meldet 3.738 Gefangene 2026 — Zaluzhnyi entlassen",
-    "Massen-Stromausfälle zum Jahreswechsel — Reparaturen an Energienetz laufen"
+    "Neujahrs-Waffenruhe ausgelaufen — Kiew meldet 5.726 Verstöße, Moskau kontert",
+    "EU-LNG-Verbot in Kraft — Russland verliert größten Flüssiggas-Markt",
+    "Neujahrsbotschaft: 3.738 Ukrainer 2026 aus Gefangenschaft heimgekehrt",
+    "Desna: Ukrainisch-norwegisches Luftverteidigungssystem vorgestellt"
   ],
-  "datum": "2027-01-01",
-  "uhrzeit": "05:52",
+  "datum": "2027-01-02",
+  "uhrzeit": "05:57",
   "fertig_um": "07:45"
 }
