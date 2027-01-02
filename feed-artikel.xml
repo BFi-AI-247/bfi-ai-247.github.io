@@ -6,7 +6,108 @@
 <atom:link href="https://radar724.de/feed-artikel.xml" rel="self" type="application/rss+xml" />
 <description>KI-generierte Einzelartikel von RADAR 724. Automatisch recherchiert. Früh, mittags, abends — für alle.</description>
 <language>de-de</language>
-                <lastBuildDate>Sat, 2 Jan 2027 00:03:50 +0100</lastBuildDate>
+                <lastBuildDate>Sat, 2 Jan 2027 06:33:54 +0100</lastBuildDate>
+  <item>
+    <title>Artikel 1 der Ausgabe #424: USA und Israel greifen Iran an — Raketen, Drohnen und eine Superbombe</title>
+    <link>https://radar724.de/posts/2027-01-02-morgens.html#artikel-1</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2027-01-02-morgens.html#artikel-1</guid>
+    <pubDate>Sat, 2 Jan 2027 06:33:54 +0100</pubDate>
+    <description>USA und Israel haben Iran in der Nacht zum Samstag gemeinsam mit Raketen, aus der Luft und mit Drohnen angegriffen; ein Ziel war offenbar Oberster Führer Modschtaba Chamenei. Iran antwortete mit Raketen auf Israel, das US-Militär setzte nach eigenen Angaben eine Superbombe ein.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html"></r724:quelle>
+    <r724:quelle url="https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"></r724:quelle>
+    <r724:quelle url="https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation"></r724:quelle>
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>Artikel 2 der Ausgabe #424: Update: Neujahrs-Waffenruhe in der Ukraine offiziell beendet</title>
+    <link>https://radar724.de/posts/2027-01-02-morgens.html#artikel-2</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2027-01-02-morgens.html#artikel-2</guid>
+    <pubDate>Sat, 2 Jan 2027 06:33:54 +0100</pubDate>
+    <description>Kurz nach Ablauf der Feuerpause meldete die ukrainische Flugabwehr wieder Drohnen und Raketenalarm. Der Generalstab zählte für den Neujahrstag 44 Zusammenstöße an den Fronten im Süden; mindestens sechs Zivilisten starben seit Silvester.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-164.html"></r724:quelle>
+    <r724:quelle url="https://www.mdr.de/nachrichten/welt/osteuropa/politik/russland-krieg-kiew-raketenalarm-waffenruhe-jahreswechsel,ukraine-news-kw-53-100.html"></r724:quelle>
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>Artikel 3 der Ausgabe #424: Silvesterbilanz: Zwei Tote durch selbstgebaute Pyrotechnik, Angriffe auf Einsatzkräfte</title>
+    <link>https://radar724.de/posts/2027-01-02-morgens.html#artikel-3</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2027-01-02-morgens.html#artikel-3</guid>
+    <pubDate>Sat, 2 Jan 2027 06:33:54 +0100</pubDate>
+    <description>Zwei 18-Jährige starben in Bielefeld durch selbstgebaute Pyrotechnik; in Berlin zählte die Polizei über 420 Festnahmen und 30 verletzte Beamte. Die GdP spricht nicht von einem friedlichen Jahreswechsel.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.tagesschau.de/inland/silvester-2026-102.html"></r724:quelle>
+    <r724:quelle url="https://www.br.de/nachrichten/deutschland-welt/tote-und-verletzte-in-der-silvesternacht-in-deutschland,V71dZ7X"></r724:quelle>
+    <r724:quelle url="https://www.mdr.de/nachrichten/deutschland/panorama/nacht-bilanz-angriffe-verletzte-tote-polizei,silvester-448.html"></r724:quelle>
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>Artikel 4 der Ausgabe #424: Selenskyj kündigt erste schwedische Gripen-Kampfjets für Februar an</title>
+    <link>https://radar724.de/posts/2027-01-02-morgens.html#artikel-4</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2027-01-02-morgens.html#artikel-4</guid>
+    <pubDate>Sat, 2 Jan 2027 06:33:54 +0100</pubDate>
+    <description>Die Ukraine soll im Februar die ersten schwedischen Gripen-Kampfjets erhalten, kündigte Selenskyj an; zudem wirbt Kiew um rund 100 weitere F-16-Maschinen.</description>
+    <category>Weltgeschehen</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.swissinfo.ch/ger/selenskyj%3a-ukraine-bekommt-im-februar-erste-gripen-kampfjets/92620948"></r724:quelle>
+    <r724:quelle url="https://www.berliner-zeitung.de/article/ukraine-selenskyj-schweden-gripen-kampfjets-februar-f16-10749806"></r724:quelle>
+    <r724:quelle url="https://www.ad-hoc-news.de/ausland/ukraine-erhaelt-im-februar-erste-gripen-kampfjets-aus-schweden/70716113"></r724:quelle>
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>Artikel 5 der Ausgabe #424: Anthropic räumt ein: Claude schickte jahrelang Chattitel und Standortdaten an Betrugsdienst Sift</title>
+    <link>https://radar724.de/posts/2027-01-02-morgens.html#artikel-5</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2027-01-02-morgens.html#artikel-5</guid>
+    <pubDate>Sat, 2 Jan 2027 06:33:54 +0100</pubDate>
+    <description>Rund zweieinhalb Jahre gingen automatisch erzeugte Chattiteln von Claude an den Betrugsdienst Sift, teils mit Standortdaten. Entdeckt hatte die Übertragung der Forscher David Bellamy; die Zahl der Betroffenen ist offen.</description>
+    <category>Tech &amp; KI</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.heise.de/news/Claude-Anthropic-schickte-Chattitel-jahrelang-an-Betrugsschutzdienst-Sift-11574149.html"></r724:quelle>
+    <r724:quelle url="https://de.qz.com/anthropic-apologizes-claude-chat-titles-location-data-sift-010127"></r724:quelle>
+    <r724:quelle url="https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy"></r724:quelle>
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>Artikel 6 der Ausgabe #424: Datenleck bei KI-Rekorder Plaud: Unbefugter hatte Zugriff auf Aufnahmen und Transkripte</title>
+    <link>https://radar724.de/posts/2027-01-02-morgens.html#artikel-6</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2027-01-02-morgens.html#artikel-6</guid>
+    <pubDate>Sat, 2 Jan 2027 06:33:54 +0100</pubDate>
+    <description>Ein Unbefugter verschaffte sich Zugriff auf Aufnahmen, Transkripte und KI-Zusammenfassungen eines Teils der Plaud-Kunden. Das Unternehmen mit über drei Millionen Nutzern hat den Zugang gesperrt und Ermittler eingeschaltet.</description>
+    <category>Tech &amp; KI</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/"></r724:quelle>
+    <r724:quelle url="https://thenextweb.com/news/plaud-breach-recordings-transcripts-ai-summaries-accessed"></r724:quelle>
+    <r724:quelle url="https://www.channelnewsasia.com/singapore/plaud-ai-start-up-cybersecurity-incident-6745676"></r724:quelle>
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>Artikel 7 der Ausgabe #424: Seit Neujahr: EU verbietet Importe russischen Flüssiggases vollständig</title>
+    <link>https://radar724.de/posts/2027-01-02-morgens.html#artikel-7</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2027-01-02-morgens.html#artikel-7</guid>
+    <pubDate>Sat, 2 Jan 2027 06:33:54 +0100</pubDate>
+    <description>Das EU-Importverbot für russisches LNG gilt seit dem 1. Januar 2027 vollständig. Zuletzt kamen noch rund 15 Prozent der LNG-Einfuhren aus Russland; bis Oktober 2026 flossen rund 7,5 Milliarden Euro nach Moskau.</description>
+    <category>Klima &amp; Umwelt</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://de.euronews.com/2027/01/01/per-01012027-eu-stoppt-russische-flussiggas-importe"></r724:quelle>
+    <r724:quelle url="https://www.tagesschau.de/ausland/europa/fluessiggas-eu-russland-100.html"></r724:quelle>
+    <r724:quelle url="https://europa.rlp.de/service/presse/detail/endgueltige-annahme-des-eu-verbots-russischer-gaseinfuhren"></r724:quelle>
+    <r724:ki>true</r724:ki>
+  </item>
+  <item>
+    <title>Artikel 8 der Ausgabe #424: Energie 2027: CO₂-Preis bleibt hoch, Dämm-Bonus kommt, Heizungszuschüsse sinken</title>
+    <link>https://radar724.de/posts/2027-01-02-morgens.html#artikel-8</link>
+    <guid isPermaLink="true">https://radar724.de/posts/2027-01-02-morgens.html#artikel-8</guid>
+    <pubDate>Sat, 2 Jan 2027 06:33:54 +0100</pubDate>
+    <description>Der CO₂-Preis bleibt 2027 bei 55 bis 65 Euro je Tonne. Ab Q1 2027 erhöht ein Bonus die Dämm-Zuschüsse auf 20 Prozent, während die Heizungsförderung ab Februar im Halbjahresrhythmus sinkt.</description>
+    <category>Klima &amp; Umwelt</category>
+    <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
+    <r724:quelle url="https://www.verbraucherzentrale.sh/pressemitteilungen/was-aendert-sich-2027-bei-heizkosten-foerderung-und-solarstrom-127940"></r724:quelle>
+    <r724:ki>true</r724:ki>
+  </item>
     <item>
     <title>Artikel 1 der Ausgabe #423: Sturmtief Éric — 550.000 Haushalte ohne Strom, rote Warnstufe, Zug nach Deutschland</title>
     <link>https://radar724.de/posts/2027-01-01-nachts-2.html#artikel-1</link>
@@ -466,98 +567,6 @@
   <r724:quelle url="https://www.tagesschau.de/ausland/europa/ukraine-silvester-waffenruhe-kriegsgefangene-100.html">tagesschau</r724:quelle>
   <r724:quelle url="https://de.euronews.com/2026/12/31/neujahr-ukraine-russland-kriegsgefangene">Euronews</r724:quelle>
   <r724:quelle url="https://www.zdfheute.de/politik/ausland/feuerpause-ukraine-krieg-russland-100.html">zdfheute</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item><item>
-  <title>Merz ruft in der Neujahrsansprache zu Zuversicht und Zusammenhalt auf</title>
-  <link>https://radar724.de/posts/2026-12-31-abends.html#artikel-3</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-31-abends.html#artikel-3</guid>
-  <pubDate>Thu, 31 Dec 2026 18:15:09 +0100</pubDate>
-  <description>Bundeskanzler Merz warnt in seiner Neujahrsansprache vor Spaltung und fordert, Fremdenfeindlichkeit und Antisemitismus keinen Raum zu geben. Reformen erreiche man in vielen kleinen Schritten.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.zdfheute.de/politik/deutschland/friedrich-merz-bundeskanzler-neujahrsansprache-fuer-2027-100.html">ZDFheute</r724:quelle>
-  <r724:quelle url="https://www.tagesschau.de/video/video-1709102.html">tagesschau</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item><item>
-  <title>Silvester: Kliniken warnen vor massiver Belastung in der Silvesternacht</title>
-  <link>https://radar724.de/posts/2026-12-31-abends.html#artikel-4</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-31-abends.html#artikel-4</guid>
-  <pubDate>Thu, 31 Dec 2026 18:15:09 +0100</pubDate>
-  <description>Verletzungen mit der Feuerwerk-Diagnose W49.9 wurden in der Silvesternacht viermal so häufig registriert wie sonst. Die DKG fordert eine Öffnungsklausel im Sprengstoffgesetz für großflächigere Verbote.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.dkgev.de/dkg/presse/details/kliniken-in-der-silvesternacht-uebermaessig-stark-belastet-dkg-fordert-mehr-befugnisse-fuer-laender/">DKG</r724:quelle>
-  <r724:quelle url="https://www.zeit.de/news/2026-12/29/diese-verbotszonen-fuer-feuerwerk-gelten-im-land-zu-silvester">DIE ZEIT</r724:quelle>
-  <r724:quelle url="https://www.tagesschau.de/inland/innenpolitik/boellern-feuerwerk-silvester-was-ist-erlaubt-100.html">tagesschau</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item><item>
-  <title>Update: Wall Street schwach in den letzten Handelstag des Jahres gestartet</title>
-  <link>https://radar724.de/posts/2026-12-31-abends.html#artikel-5</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-31-abends.html#artikel-5</guid>
-  <pubDate>Thu, 31 Dec 2026 18:15:09 +0100</pubDate>
-  <description>Der S&amp;P 500 gab am Donnernachmittag um rund 1,3 Prozent auf 7.233 Punkte nach — nach drei Verlusttagen in Folge. Das Fed-Protokoll nährt Sorgen vor weiteren Zinserhöhungen im Jahr 2027.</description>
-  <category>Wirtschaft &amp; Finanzen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-31-072000614.html">Zacks via Yahoo Finance</r724:quelle>
-  <r724:quelle url="https://chartsview.co.uk/daily-briefing/daily-market-briefing---31-december-2026">ChartsView</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item><item>
-  <title>Trump verhängt 15-Prozent-Zoll auf raffiniertes Kupfer</title>
-  <link>https://radar724.de/posts/2026-12-31-abends.html#artikel-6</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-31-abends.html#artikel-6</guid>
-  <pubDate>Thu, 31 Dec 2026 18:15:09 +0100</pubDate>
-  <description>Ab dem 1. Januar 2027 gelten 15 Prozent Zoll auf Importe raffinierten Kupfers, in einem Jahr 30 Prozent. Der Weltmarktpreis reagierte mit einem Sprung um rund neun Prozent.</description>
-  <category>Wirtschaft &amp; Finanzen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://de.euronews.com/2026/12/31/trump-verhangt-kupferzolle-weltmarktpreise-steigen-versorgungsangste-wachsen">Euronews</r724:quelle>
-  <r724:quelle url="https://www.derstandard.at/story/3000000356474/trump-verh228ngt-z246lle-auf-kupfer-preise-schnellen-hoch">DER STANDARD</r724:quelle>
-  <r724:quelle url="https://www.n-tv.de/wirtschaft/Trump-verhaengt-Zoll-auf-Kupfer-Preise-steigen-deutlich-id31691756.html">n-tv</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item><item>
-  <title>Neujahrskonzert 2027: Tugan Sokhiev dirigiert erstmals die Wiener Philharmoniker</title>
-  <link>https://radar724.de/posts/2026-12-31-abends.html#artikel-7</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-31-abends.html#artikel-7</guid>
-  <pubDate>Thu, 31 Dec 2026 18:15:09 +0100</pubDate>
-  <description>Am 1. Jänner 2027 steht Tugan Sokhiev erstmals am Pult des Neujahrskonzerts. Übertragen wird das Konzert in über 150 Ländern, verfolgt von rund 50 Millionen Menschen.</description>
-  <category>Kultur &amp; Medien</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.wienerphilharmoniker.at/de/neujahrskonzert/neujahrskonzert2027">Wiener Philharmoniker</r724:quelle>
-  <r724:quelle url="https://tv.orf.at/program/orf2/neujahrsko1728.html">ORF</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item><item>
-  <title>Yeah 27!: Berlin feiert Silvester mit Gratis-Party am Brandenburger Tor</title>
-  <link>https://radar724.de/posts/2026-12-31-abends.html#artikel-8</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-31-abends.html#artikel-8</guid>
-  <pubDate>Thu, 31 Dec 2026 18:15:09 +0100</pubDate>
-  <description>Kostenlos, mit Feuerwerk in 100 Metern Höhe und Live-Übertragung im Ersten und ZDF: Berlin feiert den Jahreswechsel am Brandenburger Tor. Einlass nur mit personalisiertem Ticket.</description>
-  <category>Kultur &amp; Medien</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://kultur-projekte.berlin/yeah-27-info/">Kulturprojekte Berlin</r724:quelle>
-  <r724:quelle url="https://berlin.t-online.de/region/berlin/id_101576328/silvester-party-berlin-2026-programm-am-brandenburger-tor-und-ticket-info.html">t-online</r724:quelle>
-  <r724:quelle url="https://www.rbb888.de/veranstaltungen/praesentationen/yeah-27-.html">rbb 88.8</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item><item>
-  <title>USA: Importverbot für Autos mit China-Bezug in Kraft getreten</title>
-  <link>https://radar724.de/posts/2026-12-31-mittags.html#artikel-1</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-31-mittags.html#artikel-1</guid>
-  <pubDate>Thu, 31 Dec 2026 12:09:08 +0100</pubDate>
-  <description>Mit Trumps Unterschrift gilt der Connected Vehicle Security Act 2026: 15 Jahre lang sind Einfuhr, Produktion und Verkauf von Autos mit China-Bezug in den USA verboten. China protestiert scharf und wirft Washington Protektionismus vor.</description>
-  <category>Weltgeschehen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.tagesschau.de/ausland/asien/china-usa-automobile-100.html">tagesschau</r724:quelle>
-  <r724:quelle url="https://www.zeit.de/politik/ausland/2026-12/chinesische-autos-usa-import-verbot-repraesentantenhaus-donald-trump">DIE ZEIT</r724:quelle>
-  <r724:quelle url="https://www.berliner-zeitung.de/article/donald-trump-usa-china-autos-verbot-15-jahre-handelskrieg-10748185">Berliner Zeitung</r724:quelle>
-  <r724:ki>true</r724:ki>
-</item><item>
-  <title>Update: DAX am letzten Handelstag leicht fester — siebter Gewinntag in Folge</title>
-  <link>https://radar724.de/posts/2026-12-31-mittags.html#artikel-2</link>
-  <guid isPermaLink="true">https://radar724.de/posts/2026-12-31-mittags.html#artikel-2</guid>
-  <pubDate>Thu, 31 Dec 2026 12:09:08 +0100</pubDate>
-  <description>Der DAX setzt am verkürzten letzten Handelstag seine Jahresendrally fort und notiert im frühen Handel rund 26.535 Punkte im Plus. Beobachter stufen Kuba-Krise und Chip-Exportstreit bislang nicht als Konjunkturbelastung ein.</description>
-  <category>Wirtschaft &amp; Finanzen</category>
-  <dc:creator>RADAR 724 Redaktion – KI-generiert</dc:creator>
-  <r724:quelle url="https://www.wallstreet-online.de/nachricht/21904782-dax-trotzt-kuba-krise-chipstreit-jahresendrally">wallstreet-online</r724:quelle>
-  <r724:quelle url="https://www.onvista.de/news/2026/12-30-sk-hynix-bestellt-fuer-6-5-milliarden-euro-chipanlagen-bei-asml-0-20-26598374">onvista</r724:quelle>
   <r724:ki>true</r724:ki>
 </item>  </channel>
 </rss>
